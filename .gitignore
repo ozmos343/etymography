@@ -1,0 +1,4 @@
+import/etymwn.tsv
+import/etymwn-20130208.zip
+__pycache__/
+*.pyc

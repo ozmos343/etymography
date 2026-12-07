@@ -1,0 +1,1822 @@
+{
+  "edges": [
+    {
+      "confidence": "probable",
+      "from": "pie-h2wes",
+      "id": "pie-h2wes--pie-h2weseti",
+      "note": "Reconstructed thematic present of the root.",
+      "sources": [
+        {
+          "name": "Wiktionary: *h₂wéseti",
+          "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/h%E2%82%82w%C3%A9seti"
+        }
+      ],
+      "to": "pie-h2weseti",
+      "type": "inherited"
+    },
+    {
+      "confidence": "probable",
+      "from": "pie-h2wes",
+      "id": "pie-h2wes--pie-h2wehwose",
+      "note": "Reconstructed stative formation of the root.",
+      "sources": [
+        {
+          "name": "Wiktionary: *h₂wes-",
+          "url": "https://en.wiktionary.org/wiki/Appendix:Proto-Indo-European/h%E2%82%82wes-"
+        }
+      ],
+      "to": "pie-h2wehwose",
+      "type": "inherited"
+    },
+    {
+      "confidence": "probable",
+      "from": "pie-h2wes",
+      "id": "pie-h2wes--pgmc-wistiz",
+      "note": "Reconstructed: *h₂wés-ti-s gives Proto-Germanic *wistiz, essence, nature.",
+      "sources": [
+        {
+          "name": "Wiktionary: *h₂wes-",
+          "url": "https://en.wiktionary.org/wiki/Appendix:Proto-Indo-European/h%E2%82%82wes-"
+        }
+      ],
+      "to": "pgmc-wistiz",
+      "type": "inherited"
+    },
+    {
+      "confidence": "probable",
+      "from": "pie-h2wes",
+      "id": "pie-h2wes--lat-vesta",
+      "note": "Probable. The hearth is the dwelling-place, and both Etymonline (compare vestal) and Wiktionary (whence also vestal) point this way, but neither states the derivation outright.",
+      "sources": [
+        {
+          "name": "Etymonline were",
+          "url": "https://www.etymonline.com/word/were"
+        },
+        {
+          "name": "Wiktionary: was",
+          "url": "https://en.wiktionary.org/wiki/?title=was&oldid=72815419"
+        }
+      ],
+      "to": "lat-vesta",
+      "type": "inherited"
+    },
+    {
+      "confidence": "probable",
+      "from": "pie-h2wes",
+      "id": "pie-h2wes--grc-hestia",
+      "note": "Probable. Wiktionary lists Greek hestia, hearth, as an unsorted formation of *h₂wes-.",
+      "sources": [
+        {
+          "name": "Wiktionary: *h₂wes-",
+          "url": "https://en.wiktionary.org/wiki/Appendix:Proto-Indo-European/h%E2%82%82wes-"
+        }
+      ],
+      "to": "grc-hestia",
+      "type": "inherited"
+    },
+    {
+      "confidence": "probable",
+      "from": "pie-h2wes",
+      "id": "pie-h2wes--san-vasati",
+      "note": "Cognate, not a derivation. Sanskrit shares the parent, it is not a parent of the English words.",
+      "sources": [
+        {
+          "name": "Etymonline were",
+          "url": "https://www.etymonline.com/word/were"
+        }
+      ],
+      "to": "san-vasati",
+      "type": "cognate"
+    },
+    {
+      "confidence": "probable",
+      "from": "pie-h2wes",
+      "id": "pie-h2wes--hit-huiszi",
+      "note": "Cognate, not a derivation. Hittite shares the parent, it is not a parent of the English words.",
+      "sources": [
+        {
+          "name": "Wiktionary: *h₂wes-",
+          "url": "https://en.wiktionary.org/wiki/Appendix:Proto-Indo-European/h%E2%82%82wes-"
+        }
+      ],
+      "to": "hit-huiszi",
+      "type": "cognate"
+    },
+    {
+      "confidence": "probable",
+      "from": "pie-h2weseti",
+      "id": "pie-h2weseti--pgmc-wesana",
+      "note": "Reconstructed: the PIE thematic present gives Proto-Germanic *wesaną.",
+      "sources": [
+        {
+          "name": "Wiktionary: *h₂wéseti",
+          "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/h%E2%82%82w%C3%A9seti"
+        }
+      ],
+      "to": "pgmc-wesana",
+      "type": "inherited"
+    },
+    {
+      "confidence": "probable",
+      "from": "pie-h2wehwose",
+      "id": "pie-h2wehwose--pgmc-was",
+      "note": "Reconstructed: the PIE stative gives Proto-Germanic *was, the past singular.",
+      "sources": [
+        {
+          "name": "Wiktionary: *h₂wes-",
+          "url": "https://en.wiktionary.org/wiki/Appendix:Proto-Indo-European/h%E2%82%82wes-"
+        }
+      ],
+      "to": "pgmc-was",
+      "type": "inherited"
+    },
+    {
+      "confidence": "probable",
+      "from": "pie-h2wehwose",
+      "id": "pie-h2wehwose--pgmc-wezun",
+      "note": "Reconstructed: the PIE stative gives Proto-Germanic *wēzun, the past plural, with Verner's Law voicing of s to z.",
+      "sources": [
+        {
+          "name": "Etymonline were",
+          "url": "https://www.etymonline.com/word/were"
+        }
+      ],
+      "to": "pgmc-wezun",
+      "type": "inherited"
+    },
+    {
+      "confidence": "probable",
+      "from": "pgmc-wesana",
+      "id": "pgmc-wesana--ang-wesan",
+      "note": "Old English wesan from Proto-Germanic *wesaną.",
+      "sources": [
+        {
+          "name": "Etymonline were",
+          "url": "https://www.etymonline.com/word/were"
+        }
+      ],
+      "to": "ang-wesan",
+      "type": "inherited"
+    },
+    {
+      "confidence": "probable",
+      "from": "pgmc-wesana",
+      "id": "pgmc-wesana--non-vesa",
+      "note": "Old Norse vesa from Proto-Germanic *wesaną.",
+      "sources": [
+        {
+          "name": "Etymonline were",
+          "url": "https://www.etymonline.com/word/were"
+        }
+      ],
+      "to": "non-vesa",
+      "type": "inherited"
+    },
+    {
+      "confidence": "probable",
+      "from": "pgmc-wesana",
+      "id": "pgmc-wesana--got-wisan",
+      "note": "Gothic wisan from Proto-Germanic *wesaną.",
+      "sources": [
+        {
+          "name": "Etymonline were",
+          "url": "https://www.etymonline.com/word/were"
+        }
+      ],
+      "to": "got-wisan",
+      "type": "inherited"
+    },
+    {
+      "confidence": "probable",
+      "from": "pgmc-was",
+      "id": "pgmc-was--ang-waes",
+      "note": "Old English wæs from Proto-Germanic *was, the past singular.",
+      "sources": [
+        {
+          "name": "Etymonline were",
+          "url": "https://www.etymonline.com/word/were"
+        }
+      ],
+      "to": "ang-waes",
+      "type": "inherited"
+    },
+    {
+      "confidence": "probable",
+      "from": "pgmc-wezun",
+      "id": "pgmc-wezun--ang-waeron",
+      "note": "Old English wæron from Proto-Germanic *wēzun, the past plural.",
+      "sources": [
+        {
+          "name": "Etymonline were",
+          "url": "https://www.etymonline.com/word/were"
+        }
+      ],
+      "to": "ang-waeron",
+      "type": "inherited"
+    },
+    {
+      "confidence": "probable",
+      "from": "ang-wesan",
+      "id": "ang-wesan--ang-wes",
+      "note": "Imperative of wesan: wes, be!",
+      "sources": [
+        {
+          "name": "UT Austin Indo-European Lexicon: *wes-",
+          "url": "https://lrc.la.utexas.edu/lex/master/2184"
+        }
+      ],
+      "to": "ang-wes",
+      "type": "derived"
+    },
+    {
+      "confidence": "probable",
+      "from": "pgmc-wistiz",
+      "id": "pgmc-wistiz--en-wist",
+      "note": "Old English wist, being, substance, from Proto-Germanic *wistiz. Obsolete in modern English.",
+      "sources": [
+        {
+          "name": "Wiktionary: *h₂wes-",
+          "url": "https://en.wiktionary.org/wiki/Appendix:Proto-Indo-European/h%E2%82%82wes-"
+        }
+      ],
+      "to": "en-wist",
+      "type": "inherited"
+    },
+    {
+      "confidence": "probable",
+      "from": "ang-waes",
+      "id": "ang-waes--en-was",
+      "note": "Middle English was from Old English wæs.",
+      "sources": [
+        {
+          "name": "Etymonline were",
+          "url": "https://www.etymonline.com/word/were"
+        }
+      ],
+      "to": "en-was",
+      "type": "inherited"
+    },
+    {
+      "confidence": "probable",
+      "from": "ang-waeron",
+      "id": "ang-waeron--en-were",
+      "note": "Middle English were from Old English wæron.",
+      "sources": [
+        {
+          "name": "Etymonline were",
+          "url": "https://www.etymonline.com/word/were"
+        }
+      ],
+      "to": "en-were",
+      "type": "inherited"
+    },
+    {
+      "confidence": "probable",
+      "from": "en-was",
+      "id": "en-was--en-wast",
+      "note": "Probable. Wast was formed in the 1500s on analogy of be / beest, displacing were as the second-person singular past, so this is an analogical formation off was, not a straight inheritance.",
+      "sources": [
+        {
+          "name": "Etymonline were",
+          "url": "https://www.etymonline.com/word/were"
+        }
+      ],
+      "to": "en-wast",
+      "type": "derived"
+    },
+    {
+      "confidence": "probable",
+      "from": "non-vesa",
+      "id": "non-vesa--en-wassail",
+      "note": "From Old Norse ves heill, be healthy, from ves, imperative of vesa, to be. The heill half is not in this graph.",
+      "sources": [
+        {
+          "name": "Etymonline wassail",
+          "url": "https://www.etymonline.com/word/wassail"
+        }
+      ],
+      "to": "en-wassail",
+      "type": "borrowed"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-vesta",
+      "id": "lat-vesta--en-vesta",
+      "note": "Borrowed from Latin Vesta.",
+      "sources": [
+        {
+          "name": "Wiktionary: was",
+          "url": "https://en.wiktionary.org/wiki/?title=was&oldid=72815419"
+        }
+      ],
+      "to": "en-vesta",
+      "type": "borrowed"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-vesta",
+      "id": "lat-vesta--en-vestal",
+      "note": "From Latin vestalis, of Vesta. The Vesta link to *h₂wes- is itself only probable, so this edge stays probable.",
+      "sources": [
+        {
+          "name": "Etymonline were",
+          "url": "https://www.etymonline.com/word/were"
+        },
+        {
+          "name": "Wiktionary: was",
+          "url": "https://en.wiktionary.org/wiki/?title=was&oldid=72815419"
+        }
+      ],
+      "to": "en-vestal",
+      "type": "borrowed"
+    },
+    {
+      "confidence": "probable",
+      "from": "grc-hestia",
+      "id": "grc-hestia--en-hestia",
+      "note": "Borrowed from Greek hestia, hearth, the goddess of the hearth.",
+      "sources": [
+        {
+          "name": "Wiktionary: *h₂wes-",
+          "url": "https://en.wiktionary.org/wiki/Appendix:Proto-Indo-European/h%E2%82%82wes-"
+        }
+      ],
+      "to": "en-hestia",
+      "type": "borrowed"
+    },
+    {
+      "confidence": "probable",
+      "from": "pie-mer",
+      "id": "pie-mer--pie-mrto",
+      "note": "Reconstructed adjective, dead, from *mer-.",
+      "sources": [
+        {
+          "name": "Etymonline mortgage",
+          "url": "https://www.etymonline.com/word/mortgage"
+        }
+      ],
+      "to": "pie-mrto",
+      "type": "inherited"
+    },
+    {
+      "confidence": "probable",
+      "from": "pie-mer",
+      "id": "pie-mer--pie-mrti",
+      "note": "Reconstructed noun, death, from *mer-.",
+      "sources": [
+        {
+          "name": "Etymonline mortgage",
+          "url": "https://www.etymonline.com/word/mortgage"
+        }
+      ],
+      "to": "pie-mrti",
+      "type": "inherited"
+    },
+    {
+      "confidence": "probable",
+      "from": "pie-mer",
+      "id": "pie-mer--pie-mrtro",
+      "note": "Reconstructed noun, killing, from *mer-.",
+      "sources": [
+        {
+          "name": "Wiktionary: murder",
+          "url": "https://en.wiktionary.org/wiki/?title=murder&oldid=71222022"
+        }
+      ],
+      "to": "pie-mrtro",
+      "type": "inherited"
+    },
+    {
+      "confidence": "probable",
+      "from": "pie-mer",
+      "id": "pie-mer--lat-mori",
+      "note": "Reconstructed link, Latin form itself is attested.",
+      "sources": [
+        {
+          "name": "Etymonline *mer-",
+          "url": "https://www.etymonline.com/word/*mer-"
+        }
+      ],
+      "to": "lat-mori",
+      "type": "inherited"
+    },
+    {
+      "confidence": "probable",
+      "from": "pie-mer",
+      "id": "pie-mer--lat-morbus",
+      "note": "Probable. Morbus runs through the 'rub away, harm' side of *mer-, which Etymonline only says is possibly identical with 'to die'.",
+      "sources": [
+        {
+          "name": "Etymonline *mer-",
+          "url": "https://www.etymonline.com/word/*mer-"
+        }
+      ],
+      "to": "lat-morbus",
+      "type": "inherited"
+    },
+    {
+      "confidence": "probable",
+      "from": "pie-mer",
+      "id": "pie-mer--lat-mordere",
+      "note": "Probable. Etymonline says mordēre is perhaps from an extended form of *mer-, to rub away, harm.",
+      "sources": [
+        {
+          "name": "Etymonline morsel",
+          "url": "https://www.etymonline.com/word/morsel"
+        }
+      ],
+      "to": "lat-mordere",
+      "type": "inherited"
+    },
+    {
+      "confidence": "probable",
+      "from": "pie-mer",
+      "id": "pie-mer--grc-marainein",
+      "note": "Reconstructed link, Greek form itself is attested.",
+      "sources": [
+        {
+          "name": "Etymonline *mer-",
+          "url": "https://www.etymonline.com/word/*mer-"
+        }
+      ],
+      "to": "grc-marainein",
+      "type": "inherited"
+    },
+    {
+      "confidence": "probable",
+      "from": "pie-mer",
+      "id": "pie-mer--san-mriyate",
+      "note": "Cognate, not a derivation. Sanskrit shares the parent, it is not a parent of the English words.",
+      "sources": [
+        {
+          "name": "Wiktionary: *mriyátay",
+          "url": "https://En.Wiktionary.org/wiki/Reconstruction:Proto-Indo-Iranian/mriy%C3%A1tay"
+        }
+      ],
+      "to": "san-mriyate",
+      "type": "cognate"
+    },
+    {
+      "confidence": "probable",
+      "from": "pie-mrto",
+      "id": "pie-mrto--grc-brotos",
+      "note": "Reconstructed: Greek brotos, mortal, from PIE *mrotos, dead. The initial b is the Greek treatment of mr-.",
+      "sources": [
+        {
+          "name": "Etymonline *mer-",
+          "url": "https://www.etymonline.com/word/*mer-"
+        }
+      ],
+      "to": "grc-brotos",
+      "type": "inherited"
+    },
+    {
+      "confidence": "probable",
+      "from": "pie-mrti",
+      "id": "pie-mrti--lat-mors",
+      "note": "Reconstructed: Latin mors, death, from PIE *mr-ti-.",
+      "sources": [
+        {
+          "name": "Etymonline mortgage",
+          "url": "https://www.etymonline.com/word/mortgage"
+        }
+      ],
+      "to": "lat-mors",
+      "type": "inherited"
+    },
+    {
+      "confidence": "probable",
+      "from": "pie-mrtro",
+      "id": "pie-mrtro--pgmc-murthra",
+      "note": "Reconstructed: Proto-Germanic *murþrą, death, killing, murder, from PIE *mr̥tro-, killing.",
+      "sources": [
+        {
+          "name": "Wiktionary: murder",
+          "url": "https://en.wiktionary.org/wiki/?title=murder&oldid=71222022"
+        }
+      ],
+      "to": "pgmc-murthra",
+      "type": "inherited"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-mori",
+      "id": "lat-mori--lat-mortuus",
+      "note": "Latin mortuus, dead, past participle of mori, to die.",
+      "sources": [
+        {
+          "name": "Etymonline mortuary",
+          "url": "https://www.etymonline.com/word/mortuary"
+        }
+      ],
+      "to": "lat-mortuus",
+      "type": "derived"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-mors",
+      "id": "lat-mors--lat-mortalis",
+      "note": "Latin mortalis, subject to death, from mors, death.",
+      "sources": [
+        {
+          "name": "Etymonline mortgage",
+          "url": "https://www.etymonline.com/word/mortgage"
+        }
+      ],
+      "to": "lat-mortalis",
+      "type": "derived"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-mortalis",
+      "id": "lat-mortalis--lat-immortalis",
+      "note": "Latin immortalis, deathless, from in- not plus mortalis.",
+      "sources": [
+        {
+          "name": "Etymonline *mer-",
+          "url": "https://www.etymonline.com/word/*mer-"
+        }
+      ],
+      "to": "lat-immortalis",
+      "type": "derived"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-mortalis",
+      "id": "lat-mortalis--en-mortal",
+      "note": "From Old French mortel and directly from Latin mortalis, subject to death.",
+      "sources": [
+        {
+          "name": "Etymonline mortgage",
+          "url": "https://www.etymonline.com/word/mortgage"
+        }
+      ],
+      "to": "en-mortal",
+      "type": "borrowed"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-mortalis",
+      "id": "lat-mortalis--en-mortality",
+      "note": "From Latin mortalitas, from mortalis.",
+      "sources": [
+        {
+          "name": "Etymonline *mer-",
+          "url": "https://www.etymonline.com/word/*mer-"
+        }
+      ],
+      "to": "en-mortality",
+      "type": "borrowed"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-immortalis",
+      "id": "lat-immortalis--en-immortal",
+      "note": "From Latin immortalis, deathless, undying.",
+      "sources": [
+        {
+          "name": "Etymonline *mer-",
+          "url": "https://www.etymonline.com/word/*mer-"
+        }
+      ],
+      "to": "en-immortal",
+      "type": "borrowed"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-morbus",
+      "id": "lat-morbus--en-morbid",
+      "note": "From Latin morbidus, diseased, from morbus, disease. The morbus link runs through the 'harm' sense of *mer-, so this chain is probable.",
+      "sources": [
+        {
+          "name": "Etymonline *mer-",
+          "url": "https://www.etymonline.com/word/*mer-"
+        }
+      ],
+      "to": "en-morbid",
+      "type": "borrowed"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-mordere",
+      "id": "lat-mordere--en-morsel",
+      "note": "Probable. From Old French morsel, diminutive of mors, a bite, from Latin morsum, past participle of mordēre, to bite, which is perhaps from an extended form of *mer-. The perhaps is Etymonline's.",
+      "sources": [
+        {
+          "name": "Etymonline morsel",
+          "url": "https://www.etymonline.com/word/morsel"
+        }
+      ],
+      "to": "en-morsel",
+      "type": "borrowed"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-mortuus",
+      "id": "lat-mortuus--en-mortgage",
+      "note": "From Old French morgage, mort gaige, literally dead pledge, from mort, dead, from Vulgar Latin *mortus, from Latin mortuus, past participle of mori, to die.",
+      "sources": [
+        {
+          "name": "Etymonline mortgage",
+          "url": "https://www.etymonline.com/word/mortgage"
+        }
+      ],
+      "to": "en-mortgage",
+      "type": "borrowed"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-mortuus",
+      "id": "lat-mortuus--en-mortuary",
+      "note": "From Medieval Latin mortuarium, from Late Latin mortuarius, pertaining to the dead, from Latin mortuus, dead.",
+      "sources": [
+        {
+          "name": "Etymonline mortuary",
+          "url": "https://www.etymonline.com/word/mortuary"
+        }
+      ],
+      "to": "en-mortuary",
+      "type": "borrowed"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-mortuus",
+      "id": "lat-mortuus--en-mortify",
+      "note": "From Latin mortificare, to deaden, from mortuus, dead, plus facere, to make.",
+      "sources": [
+        {
+          "name": "Etymonline *mer-",
+          "url": "https://www.etymonline.com/word/*mer-"
+        }
+      ],
+      "to": "en-mortify",
+      "type": "borrowed"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-mori",
+      "id": "lat-mori--en-moribund",
+      "note": "From Latin moribundus, dying, from mori, to die.",
+      "sources": [
+        {
+          "name": "Etymonline *mer-",
+          "url": "https://www.etymonline.com/word/*mer-"
+        }
+      ],
+      "to": "en-moribund",
+      "type": "borrowed"
+    },
+    {
+      "confidence": "probable",
+      "from": "pgmc-murthra",
+      "id": "pgmc-murthra--ang-morthor",
+      "note": "Old English morþor from Proto-Germanic *murþrą.",
+      "sources": [
+        {
+          "name": "Etymonline murder",
+          "url": "https://www.etymonline.com/word/murder"
+        }
+      ],
+      "to": "ang-morthor",
+      "type": "inherited"
+    },
+    {
+      "confidence": "probable",
+      "from": "ang-morthor",
+      "id": "ang-morthor--en-murder",
+      "note": "Middle English murdre from Old English morþor. The d spelling reflects Anglo-French influence.",
+      "sources": [
+        {
+          "name": "Etymonline murder",
+          "url": "https://www.etymonline.com/word/murder"
+        }
+      ],
+      "to": "en-murder",
+      "type": "inherited"
+    },
+    {
+      "confidence": "probable",
+      "from": "grc-brotos",
+      "id": "grc-brotos--grc-ambrotos",
+      "note": "Greek ambrotos, immortal, from a- not plus brotos, mortal.",
+      "sources": [
+        {
+          "name": "Etymonline *mer-",
+          "url": "https://www.etymonline.com/word/*mer-"
+        }
+      ],
+      "to": "grc-ambrotos",
+      "type": "derived"
+    },
+    {
+      "confidence": "probable",
+      "from": "grc-ambrotos",
+      "id": "grc-ambrotos--en-ambrosia",
+      "note": "From Greek ambrosia, food of the gods, from ambrotos, immortal.",
+      "sources": [
+        {
+          "name": "Etymonline *mer-",
+          "url": "https://www.etymonline.com/word/*mer-"
+        }
+      ],
+      "to": "en-ambrosia",
+      "type": "borrowed"
+    },
+    {
+      "confidence": "probable",
+      "from": "grc-marainein",
+      "id": "grc-marainein--en-amaranth",
+      "note": "From Greek amarantos, unfading, from a- not plus the stem of marainein, to die away, wither.",
+      "sources": [
+        {
+          "name": "Etymonline *mer-",
+          "url": "https://www.etymonline.com/word/*mer-"
+        }
+      ],
+      "to": "en-amaranth",
+      "type": "borrowed"
+    }
+  ],
+  "families": [
+    {
+      "gloss": "to dwell, live, reside",
+      "id": "h2wes",
+      "name": "*h₂wes-",
+      "note": "Was and were are the past of be, supplied by Old English wesan from this root; the present tense (am, is, are) comes from other roots. The noun were (a man) is a different root (*wi-ro-) and is left out. Vesta and Hestia sit on the hearth-as-dwelling link, kept probable.",
+      "root_id": "pie-h2wes",
+      "status": "imported"
+    },
+    {
+      "gloss": "to die",
+      "id": "mer",
+      "name": "*mer-",
+      "note": "Etymonline gives the root as 'to rub away, harm' and says it is possibly identical with the root meaning 'to die'; this family follows the death sense. Mare (night-goblin) and nightmare are left out: their link is only a 'might form' listing. Mortar is left out for the same reason.",
+      "root_id": "pie-mer",
+      "status": "imported"
+    }
+  ],
+  "family_ids": [
+    "h2wes",
+    "mer"
+  ],
+  "languages": [
+    {
+      "family": "germanic",
+      "id": "non",
+      "name": "Old Norse",
+      "reconstructed": false
+    },
+    {
+      "family": "germanic",
+      "id": "got",
+      "name": "Gothic",
+      "reconstructed": false
+    },
+    {
+      "family": "anatolian",
+      "id": "hit",
+      "name": "Hittite",
+      "reconstructed": false
+    }
+  ],
+  "messiest_links": [
+    "pie-h2wes -> lat-vesta: Etymonline only says 'compare vestal' and Wiktionary only says 'whence also vestal'; the hearth-as-dwelling derivation is probable, not stated outright by either source.",
+    "pie-mer -> lat-mordere -> en-morsel: Etymonline says mordēre is 'perhaps' from an extended form of *mer-; the whole bite branch hangs on that perhaps.",
+    "pie-mer -> lat-morbus -> en-morbid: the disease link runs through the 'rub away, harm' sense of *mer-, which Etymonline only says is possibly identical with the 'to die' root."
+  ],
+  "nodes": [
+    {
+      "attested": false,
+      "display": "*h₂wes-",
+      "family_id": "h2wes",
+      "form": "*h₂wes-",
+      "frequency": 2,
+      "gloss": "to dwell, live, reside",
+      "id": "pie-h2wes",
+      "kind": "root",
+      "language": "pie",
+      "note": "PIE root. Etymonline writes *wes- (3), Wiktionary writes *h₂wes-; same root, different transcription conventions.",
+      "period": "reconstructed",
+      "sources": [
+        {
+          "name": "Wiktionary: *h₂wes-",
+          "url": "https://en.wiktionary.org/wiki/Appendix:Proto-Indo-European/h%E2%82%82wes-"
+        },
+        {
+          "name": "Etymonline were",
+          "url": "https://www.etymonline.com/word/were"
+        }
+      ],
+      "variants": [
+        "*wes-"
+      ]
+    },
+    {
+      "attested": false,
+      "display": "*h₂wéseti",
+      "family_id": "h2wes",
+      "form": "*h₂wéseti",
+      "frequency": 1,
+      "gloss": "to dwell, remain",
+      "id": "pie-h2weseti",
+      "kind": "form",
+      "language": "pie",
+      "note": "Thematic root present of *h₂wes-, reconstructed.",
+      "period": "reconstructed",
+      "sources": [
+        {
+          "name": "Wiktionary: *h₂wéseti",
+          "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/h%E2%82%82w%C3%A9seti"
+        }
+      ]
+    },
+    {
+      "attested": false,
+      "display": "*h₂we-h₂wós-e",
+      "family_id": "h2wes",
+      "form": "*h₂we-h₂wós-e",
+      "frequency": 1,
+      "gloss": "was, had dwelt (stative)",
+      "id": "pie-h2wehwose",
+      "kind": "form",
+      "language": "pie",
+      "note": "Stative formation of *h₂wes-, reconstructed. The source of the Proto-Germanic past forms *was and *wēzun.",
+      "period": "reconstructed",
+      "sources": [
+        {
+          "name": "Wiktionary: *h₂wes-",
+          "url": "https://en.wiktionary.org/wiki/Appendix:Proto-Indo-European/h%E2%82%82wes-"
+        }
+      ]
+    },
+    {
+      "attested": false,
+      "display": "*wesaną",
+      "family_id": "h2wes",
+      "form": "*wesaną",
+      "frequency": 1,
+      "gloss": "to be, dwell, remain",
+      "id": "pgmc-wesana",
+      "kind": "form",
+      "language": "pgmc",
+      "note": "Proto-Germanic form, reconstructed. In Old English it was a distinct verb that came to supply the past tense of be.",
+      "period": "reconstructed",
+      "sources": [
+        {
+          "name": "Etymonline were",
+          "url": "https://www.etymonline.com/word/were"
+        },
+        {
+          "name": "Wiktionary: *h₂wéseti",
+          "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/h%E2%82%82w%C3%A9seti"
+        }
+      ]
+    },
+    {
+      "attested": false,
+      "display": "*was",
+      "family_id": "h2wes",
+      "form": "*was",
+      "frequency": 1,
+      "gloss": "was (past singular of *wesaną)",
+      "id": "pgmc-was",
+      "kind": "form",
+      "language": "pgmc",
+      "note": "Proto-Germanic past singular, reconstructed, from the PIE stative.",
+      "period": "reconstructed",
+      "sources": [
+        {
+          "name": "Wiktionary: was",
+          "url": "https://en.wiktionary.org/wiki/?title=was&oldid=72815419"
+        }
+      ]
+    },
+    {
+      "attested": false,
+      "display": "*wēzun",
+      "family_id": "h2wes",
+      "form": "*wēzun",
+      "frequency": 1,
+      "gloss": "were (past plural of *wesaną)",
+      "id": "pgmc-wezun",
+      "kind": "form",
+      "language": "pgmc",
+      "note": "Proto-Germanic past plural, reconstructed. The z is Verner's Law voicing of s, the same alternation as was / were.",
+      "period": "reconstructed",
+      "sources": [
+        {
+          "name": "Etymonline were",
+          "url": "https://www.etymonline.com/word/were"
+        }
+      ]
+    },
+    {
+      "attested": false,
+      "display": "*wistiz",
+      "family_id": "h2wes",
+      "form": "*wistiz",
+      "frequency": 1,
+      "gloss": "essence, nature, being",
+      "id": "pgmc-wistiz",
+      "kind": "form",
+      "language": "pgmc",
+      "note": "Proto-Germanic form from *h₂wés-ti-s, reconstructed. Literally a being, a thing that dwells or exists.",
+      "period": "reconstructed",
+      "sources": [
+        {
+          "name": "Wiktionary: *h₂wes-",
+          "url": "https://en.wiktionary.org/wiki/Appendix:Proto-Indo-European/h%E2%82%82wes-"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "wesan",
+      "family_id": "h2wes",
+      "form": "wesan",
+      "frequency": 1,
+      "gloss": "to be, remain",
+      "id": "ang-wesan",
+      "kind": "form",
+      "language": "ang",
+      "note": "Old English wesan, to remain, from Proto-Germanic *wesaną. A distinct verb that supplied the past tense of be.",
+      "period": "old english",
+      "sources": [
+        {
+          "name": "Etymonline were",
+          "url": "https://www.etymonline.com/word/were"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "wæs",
+      "family_id": "h2wes",
+      "form": "wæs",
+      "frequency": 1,
+      "gloss": "was (past singular of wesan)",
+      "id": "ang-waes",
+      "kind": "form",
+      "language": "ang",
+      "note": "Old English wæs, first and third person singular past of wesan.",
+      "period": "old english",
+      "sources": [
+        {
+          "name": "Etymonline were",
+          "url": "https://www.etymonline.com/word/were"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "wæron",
+      "family_id": "h2wes",
+      "form": "wæron",
+      "frequency": 1,
+      "gloss": "were (past plural of wesan)",
+      "id": "ang-waeron",
+      "kind": "form",
+      "language": "ang",
+      "note": "Old English wæron, past plural indicative of wesan.",
+      "period": "old english",
+      "sources": [
+        {
+          "name": "Etymonline were",
+          "url": "https://www.etymonline.com/word/were"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "wes",
+      "family_id": "h2wes",
+      "form": "wes",
+      "frequency": 1,
+      "gloss": "be! (imperative of wesan)",
+      "id": "ang-wes",
+      "kind": "form",
+      "language": "ang",
+      "note": "Old English wes, second person singular imperative of wesan. The dwelling sense fits an imperative: be here, remain.",
+      "period": "old english",
+      "sources": [
+        {
+          "name": "UT Austin Indo-European Lexicon: *wes-",
+          "url": "https://lrc.la.utexas.edu/lex/master/2184"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "was",
+      "family_id": "h2wes",
+      "form": "was",
+      "frequency": 3,
+      "gloss": "past of be",
+      "id": "en-was",
+      "kind": "word",
+      "language": "en",
+      "note": "Middle English was, from Old English wæs. Once it meant dwelled or remained; now it is simply the past of be.",
+      "period": "old english",
+      "sources": [
+        {
+          "name": "Etymonline were",
+          "url": "https://www.etymonline.com/word/were"
+        },
+        {
+          "name": "Wiktionary: was",
+          "url": "https://en.wiktionary.org/wiki/?title=was&oldid=72815419"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "were",
+      "family_id": "h2wes",
+      "form": "were",
+      "frequency": 3,
+      "gloss": "past plural and subjunctive of be",
+      "id": "en-were",
+      "kind": "word",
+      "language": "en",
+      "note": "From Old English wæron (past plural) and wære (subjunctive). The r is Verner's Law voicing of the s in was.",
+      "period": "old english",
+      "sources": [
+        {
+          "name": "Etymonline were",
+          "url": "https://www.etymonline.com/word/were"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "wast",
+      "family_id": "h2wes",
+      "form": "wast",
+      "frequency": 1,
+      "gloss": "thou wast (archaic second-person past of be)",
+      "id": "en-wast",
+      "kind": "word",
+      "language": "en",
+      "note": "Archaic. Formed in the 1500s on analogy of be / beest, displacing were as the second-person singular past.",
+      "period": "16c.",
+      "sources": [
+        {
+          "name": "Etymonline were",
+          "url": "https://www.etymonline.com/word/were"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "wassail",
+      "family_id": "h2wes",
+      "form": "wassail",
+      "frequency": 1,
+      "gloss": "a drinking toast; spiced ale drunk at Christmas",
+      "id": "en-wassail",
+      "kind": "word",
+      "language": "en",
+      "note": "From Old Norse ves heill, be healthy, from ves, imperative of vesa, to be, plus heill, healthy. The heill half is not in this graph.",
+      "sources": [
+        {
+          "name": "Etymonline wassail",
+          "url": "https://www.etymonline.com/word/wassail"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "wist",
+      "family_id": "h2wes",
+      "form": "wist",
+      "frequency": 1,
+      "gloss": "being, existence, essence (obsolete)",
+      "id": "en-wist",
+      "kind": "word",
+      "language": "en",
+      "note": "Obsolete. Old English wist, being, substance, from Proto-Germanic *wistiz, essence, nature. A thing that is, from a root meaning to dwell.",
+      "period": "obsolete",
+      "sources": [
+        {
+          "name": "Wiktionary: *h₂wes-",
+          "url": "https://en.wiktionary.org/wiki/Appendix:Proto-Indo-European/h%E2%82%82wes-"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "Vesta",
+      "family_id": "h2wes",
+      "form": "Vesta",
+      "frequency": 1,
+      "gloss": "goddess of the hearth",
+      "id": "lat-vesta",
+      "kind": "form",
+      "language": "la",
+      "note": "Latin Vesta, goddess of the hearth. The link to *h₂wes- is probable: the hearth is the dwelling-place, and both Etymonline (compare vestal) and Wiktionary (whence also vestal) point this way, but neither states the derivation outright.",
+      "sources": [
+        {
+          "name": "Etymonline were",
+          "url": "https://www.etymonline.com/word/were"
+        },
+        {
+          "name": "Wiktionary: was",
+          "url": "https://en.wiktionary.org/wiki/?title=was&oldid=72815419"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "Vesta",
+      "family_id": "h2wes",
+      "form": "Vesta",
+      "frequency": 1,
+      "gloss": "the Roman goddess of the hearth",
+      "id": "en-vesta",
+      "kind": "word",
+      "language": "en",
+      "note": "Borrowed from Latin Vesta, the goddess whose name likely comes from *h₂wes-, to dwell.",
+      "sources": [
+        {
+          "name": "Wiktionary: was",
+          "url": "https://en.wiktionary.org/wiki/?title=was&oldid=72815419"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "vestal",
+      "family_id": "h2wes",
+      "form": "vestal",
+      "frequency": 2,
+      "gloss": "a priestess of Vesta; chaste",
+      "id": "en-vestal",
+      "kind": "word",
+      "language": "en",
+      "note": "From Latin vestalis, of Vesta. Etymonline lists vestal as a cognate to compare against *wes- (3), and Wiktionary says vestal comes whence was does.",
+      "sources": [
+        {
+          "name": "Etymonline were",
+          "url": "https://www.etymonline.com/word/were"
+        },
+        {
+          "name": "Wiktionary: was",
+          "url": "https://en.wiktionary.org/wiki/?title=was&oldid=72815419"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "hestia",
+      "family_id": "h2wes",
+      "form": "hestia",
+      "frequency": 1,
+      "gloss": "hearth",
+      "id": "grc-hestia",
+      "kind": "form",
+      "language": "grc",
+      "note": "Ancient Greek hestia, hearth, listed as an unsorted formation of *h₂wes- on the Wiktionary reconstruction page.",
+      "sources": [
+        {
+          "name": "Wiktionary: *h₂wes-",
+          "url": "https://en.wiktionary.org/wiki/Appendix:Proto-Indo-European/h%E2%82%82wes-"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "Hestia",
+      "family_id": "h2wes",
+      "form": "Hestia",
+      "frequency": 1,
+      "gloss": "the Greek goddess of the hearth",
+      "id": "en-hestia",
+      "kind": "word",
+      "language": "en",
+      "note": "The Greek goddess of the hearth, from Greek hestia. Her name is the hearth itself, from *h₂wes-, to dwell.",
+      "sources": [
+        {
+          "name": "Wiktionary: *h₂wes-",
+          "url": "https://en.wiktionary.org/wiki/Appendix:Proto-Indo-European/h%E2%82%82wes-"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "vasati",
+      "family_id": "h2wes",
+      "form": "vasati",
+      "frequency": 1,
+      "gloss": "he dwells, stays",
+      "id": "san-vasati",
+      "kind": "form",
+      "language": "sa",
+      "note": "Sanskrit, attested cognate, not a parent of the English words.",
+      "sources": [
+        {
+          "name": "Etymonline were",
+          "url": "https://www.etymonline.com/word/were"
+        },
+        {
+          "name": "Wiktionary: *h₂wes-",
+          "url": "https://en.wiktionary.org/wiki/Appendix:Proto-Indo-European/h%E2%82%82wes-"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "ḫuišzi",
+      "family_id": "h2wes",
+      "form": "ḫuišzi",
+      "frequency": 1,
+      "gloss": "to live",
+      "id": "hit-huiszi",
+      "kind": "form",
+      "language": "hit",
+      "note": "Hittite, attested cognate, not a parent of the English words.",
+      "sources": [
+        {
+          "name": "Wiktionary: *h₂wes-",
+          "url": "https://en.wiktionary.org/wiki/Appendix:Proto-Indo-European/h%E2%82%82wes-"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "vesa",
+      "family_id": "h2wes",
+      "form": "vesa",
+      "frequency": 1,
+      "gloss": "to be, stay",
+      "id": "non-vesa",
+      "kind": "form",
+      "language": "non",
+      "note": "Old Norse vesa, to be, from Proto-Germanic *wesaną. Its imperative ves is the first half of wassail.",
+      "sources": [
+        {
+          "name": "Etymonline were",
+          "url": "https://www.etymonline.com/word/were"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "wisan",
+      "family_id": "h2wes",
+      "form": "wisan",
+      "frequency": 1,
+      "gloss": "to be",
+      "id": "got-wisan",
+      "kind": "form",
+      "language": "got",
+      "note": "Gothic wisan, to be, from Proto-Germanic *wesaną.",
+      "sources": [
+        {
+          "name": "Etymonline were",
+          "url": "https://www.etymonline.com/word/were"
+        }
+      ]
+    },
+    {
+      "attested": false,
+      "display": "*mer-",
+      "family_id": "mer",
+      "form": "*mer-",
+      "frequency": 2,
+      "gloss": "to die",
+      "id": "pie-mer",
+      "kind": "root",
+      "language": "pie",
+      "note": "PIE root. Etymonline gives it as 'to rub away, harm' and says it is possibly identical with the root meaning 'to die'; this family follows the death sense.",
+      "period": "reconstructed",
+      "sources": [
+        {
+          "name": "Etymonline *mer-",
+          "url": "https://www.etymonline.com/word/*mer-"
+        }
+      ]
+    },
+    {
+      "attested": false,
+      "display": "*mr̥-tó-",
+      "family_id": "mer",
+      "form": "*mr̥-tó-",
+      "frequency": 1,
+      "gloss": "dead",
+      "id": "pie-mrto",
+      "kind": "form",
+      "language": "pie",
+      "note": "Reconstructed adjective, dead, from *mer-. Etymonline reconstructs *mr-to- as the source of mortal and of Greek brotos.",
+      "period": "reconstructed",
+      "sources": [
+        {
+          "name": "Etymonline mortgage",
+          "url": "https://www.etymonline.com/word/mortgage"
+        }
+      ]
+    },
+    {
+      "attested": false,
+      "display": "*mr̥-ti-",
+      "family_id": "mer",
+      "form": "*mr̥-ti-",
+      "frequency": 1,
+      "gloss": "death",
+      "id": "pie-mrti",
+      "kind": "form",
+      "language": "pie",
+      "note": "Reconstructed noun, death, from *mer-. Etymonline reconstructs *mr-ti- as the source of Latin mors.",
+      "period": "reconstructed",
+      "sources": [
+        {
+          "name": "Etymonline mortgage",
+          "url": "https://www.etymonline.com/word/mortgage"
+        }
+      ]
+    },
+    {
+      "attested": false,
+      "display": "*mr̥tro-",
+      "family_id": "mer",
+      "form": "*mr̥tro-",
+      "frequency": 1,
+      "gloss": "killing",
+      "id": "pie-mrtro",
+      "kind": "form",
+      "language": "pie",
+      "note": "Reconstructed noun, killing, from *mer-. Wiktionary derives Proto-Germanic *murþrą from it.",
+      "period": "reconstructed",
+      "sources": [
+        {
+          "name": "Wiktionary: murder",
+          "url": "https://en.wiktionary.org/wiki/?title=murder&oldid=71222022"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "mori",
+      "family_id": "mer",
+      "form": "mori",
+      "frequency": 1,
+      "gloss": "to die",
+      "id": "lat-mori",
+      "kind": "form",
+      "language": "la",
+      "note": "Latin mori, to die, from PIE *mer-.",
+      "sources": [
+        {
+          "name": "Etymonline *mer-",
+          "url": "https://www.etymonline.com/word/*mer-"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "mors",
+      "family_id": "mer",
+      "form": "mors",
+      "frequency": 1,
+      "gloss": "death",
+      "id": "lat-mors",
+      "kind": "form",
+      "language": "la",
+      "note": "Latin mors, genitive mortis, death, from PIE *mr-ti-.",
+      "sources": [
+        {
+          "name": "Etymonline *mer-",
+          "url": "https://www.etymonline.com/word/*mer-"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "mortuus",
+      "family_id": "mer",
+      "form": "mortuus",
+      "frequency": 1,
+      "gloss": "dead",
+      "id": "lat-mortuus",
+      "kind": "form",
+      "language": "la",
+      "note": "Latin mortuus, dead, past participle of mori, to die.",
+      "sources": [
+        {
+          "name": "Etymonline mortuary",
+          "url": "https://www.etymonline.com/word/mortuary"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "mortalis",
+      "family_id": "mer",
+      "form": "mortalis",
+      "frequency": 1,
+      "gloss": "subject to death, mortal",
+      "id": "lat-mortalis",
+      "kind": "form",
+      "language": "la",
+      "note": "Latin mortalis, subject to death, from mors, death.",
+      "sources": [
+        {
+          "name": "Etymonline mortgage",
+          "url": "https://www.etymonline.com/word/mortgage"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "immortalis",
+      "family_id": "mer",
+      "form": "immortalis",
+      "frequency": 1,
+      "gloss": "deathless, undying",
+      "id": "lat-immortalis",
+      "kind": "form",
+      "language": "la",
+      "note": "Latin immortalis, deathless, from in- not plus mortalis.",
+      "sources": [
+        {
+          "name": "Etymonline *mer-",
+          "url": "https://www.etymonline.com/word/*mer-"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "morbus",
+      "family_id": "mer",
+      "form": "morbus",
+      "frequency": 1,
+      "gloss": "disease, sickness",
+      "id": "lat-morbus",
+      "kind": "form",
+      "language": "la",
+      "note": "Latin morbus, disease. Its link runs through the 'rub away, harm' side of *mer-, which Etymonline only says is possibly identical with 'to die', so this edge is probable.",
+      "sources": [
+        {
+          "name": "Etymonline *mer-",
+          "url": "https://www.etymonline.com/word/*mer-"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "mordēre",
+      "family_id": "mer",
+      "form": "mordēre",
+      "frequency": 1,
+      "gloss": "to bite",
+      "id": "lat-mordere",
+      "kind": "form",
+      "language": "la",
+      "note": "Latin mordēre, to bite, perhaps from an extended form of PIE *mer-, to rub away, harm. The perhaps is Etymonline's.",
+      "sources": [
+        {
+          "name": "Etymonline morsel",
+          "url": "https://www.etymonline.com/word/morsel"
+        }
+      ]
+    },
+    {
+      "attested": false,
+      "display": "*murþrą",
+      "family_id": "mer",
+      "form": "*murþrą",
+      "frequency": 1,
+      "gloss": "death, killing, murder",
+      "id": "pgmc-murthra",
+      "kind": "form",
+      "language": "pgmc",
+      "note": "Proto-Germanic form, reconstructed, from PIE *mr̥tro-, killing.",
+      "period": "reconstructed",
+      "sources": [
+        {
+          "name": "Etymonline murder",
+          "url": "https://www.etymonline.com/word/murder"
+        },
+        {
+          "name": "Wiktionary: murder",
+          "url": "https://en.wiktionary.org/wiki/?title=murder&oldid=71222022"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "morþor",
+      "family_id": "mer",
+      "form": "morþor",
+      "frequency": 1,
+      "gloss": "secret killing, murder",
+      "id": "ang-morthor",
+      "kind": "form",
+      "language": "ang",
+      "note": "Old English morþor, secret killing of a person, unlawful killing, from Proto-Germanic *murþrą.",
+      "period": "old english",
+      "sources": [
+        {
+          "name": "Etymonline murder",
+          "url": "https://www.etymonline.com/word/murder"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "brotos",
+      "family_id": "mer",
+      "form": "brotos",
+      "frequency": 1,
+      "gloss": "mortal",
+      "id": "grc-brotos",
+      "kind": "form",
+      "language": "grc",
+      "note": "Greek brotos, mortal, from PIE *mrotos, dead. The initial b is the Greek treatment of mr-.",
+      "sources": [
+        {
+          "name": "Etymonline *mer-",
+          "url": "https://www.etymonline.com/word/*mer-"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "marainein",
+      "family_id": "mer",
+      "form": "marainein",
+      "frequency": 1,
+      "gloss": "to waste away, quench, extinguish",
+      "id": "grc-marainein",
+      "kind": "form",
+      "language": "grc",
+      "note": "Greek marainein, to consume, exhaust, put out, quench, from PIE *mer-. The dying-away sense.",
+      "sources": [
+        {
+          "name": "Etymonline *mer-",
+          "url": "https://www.etymonline.com/word/*mer-"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "ambrotos",
+      "family_id": "mer",
+      "form": "ambrotos",
+      "frequency": 1,
+      "gloss": "immortal, imperishable",
+      "id": "grc-ambrotos",
+      "kind": "form",
+      "language": "grc",
+      "note": "Greek ambrotos, immortal, from a- not plus brotos, mortal.",
+      "sources": [
+        {
+          "name": "Etymonline *mer-",
+          "url": "https://www.etymonline.com/word/*mer-"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "mriyate",
+      "family_id": "mer",
+      "form": "mriyate",
+      "frequency": 1,
+      "gloss": "dies, is dying",
+      "id": "san-mriyate",
+      "kind": "form",
+      "language": "sa",
+      "note": "Sanskrit, attested cognate, not a parent of the English words. The passive of mṛ, to die, functions as the main present verb.",
+      "sources": [
+        {
+          "name": "Wiktionary: mṛ",
+          "url": "https://En.wiktionary.org/wiki/%E0%A4%AE%E0%A5%83"
+        },
+        {
+          "name": "Wiktionary: *mriyátay",
+          "url": "https://En.Wiktionary.org/wiki/Reconstruction:Proto-Indo-Iranian/mriy%C3%A1tay"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "mortal",
+      "family_id": "mer",
+      "form": "mortal",
+      "frequency": 3,
+      "gloss": "subject to death; human",
+      "id": "en-mortal",
+      "kind": "word",
+      "language": "en",
+      "note": "From Old French mortel and directly from Latin mortalis, subject to death, from mors, death.",
+      "sources": [
+        {
+          "name": "Etymonline mortgage",
+          "url": "https://www.etymonline.com/word/mortgage"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "mortality",
+      "family_id": "mer",
+      "form": "mortality",
+      "frequency": 2,
+      "gloss": "the state of being mortal; death rate",
+      "id": "en-mortality",
+      "kind": "word",
+      "language": "en",
+      "note": "From Latin mortalitas, from mortalis. The death-rate sense is later; the root sense is being subject to death.",
+      "sources": [
+        {
+          "name": "Etymonline *mer-",
+          "url": "https://www.etymonline.com/word/*mer-"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "immortal",
+      "family_id": "mer",
+      "form": "immortal",
+      "frequency": 3,
+      "gloss": "deathless, undying",
+      "id": "en-immortal",
+      "kind": "word",
+      "language": "en",
+      "note": "From Latin immortalis, deathless, from in- not plus mortalis, mortal.",
+      "sources": [
+        {
+          "name": "Etymonline *mer-",
+          "url": "https://www.etymonline.com/word/*mer-"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "murder",
+      "family_id": "mer",
+      "form": "murder",
+      "frequency": 3,
+      "gloss": "unlawful killing",
+      "id": "en-murder",
+      "kind": "word",
+      "language": "en",
+      "note": "From Old English morþor, secret killing, from Proto-Germanic *murþrą, from PIE *mr̥tro-, killing. The spelling with d reflects Anglo-French influence.",
+      "sources": [
+        {
+          "name": "Etymonline murder",
+          "url": "https://www.etymonline.com/word/murder"
+        },
+        {
+          "name": "Wiktionary: murder",
+          "url": "https://en.wiktionary.org/wiki/?title=murder&oldid=71222022"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "mortgage",
+      "family_id": "mer",
+      "form": "mortgage",
+      "frequency": 3,
+      "gloss": "a dead pledge; a loan secured on property",
+      "id": "en-mortgage",
+      "kind": "word",
+      "language": "en",
+      "note": "From Old French morgage, mort gaige, literally dead pledge, from mort, dead, from Latin mortuus, past participle of mori, to die. So called because the deal dies when the debt is paid or the payment fails.",
+      "sources": [
+        {
+          "name": "Etymonline mortgage",
+          "url": "https://www.etymonline.com/word/mortgage"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "mortuary",
+      "family_id": "mer",
+      "form": "mortuary",
+      "frequency": 2,
+      "gloss": "pertaining to the dead; a place for the dead",
+      "id": "en-mortuary",
+      "kind": "word",
+      "language": "en",
+      "note": "From Medieval Latin mortuarium, from Late Latin mortuarius, pertaining to the dead, from Latin mortuus, dead.",
+      "sources": [
+        {
+          "name": "Etymonline mortuary",
+          "url": "https://www.etymonline.com/word/mortuary"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "morbid",
+      "family_id": "mer",
+      "form": "morbid",
+      "frequency": 2,
+      "gloss": "diseased; unwholesome",
+      "id": "en-morbid",
+      "kind": "word",
+      "language": "en",
+      "note": "From Latin morbidus, diseased, from morbus, disease. The morbus link runs through the 'rub away, harm' side of *mer-, so this chain is probable.",
+      "sources": [
+        {
+          "name": "Etymonline *mer-",
+          "url": "https://www.etymonline.com/word/*mer-"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "morsel",
+      "family_id": "mer",
+      "form": "morsel",
+      "frequency": 2,
+      "gloss": "a small bite, mouthful",
+      "id": "en-morsel",
+      "kind": "word",
+      "language": "en",
+      "note": "From Old French morsel, diminutive of mors, a bite, from Latin morsum, past participle of mordēre, to bite, which is perhaps from an extended form of PIE *mer-. The perhaps is Etymonline's.",
+      "sources": [
+        {
+          "name": "Etymonline morsel",
+          "url": "https://www.etymonline.com/word/morsel"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "mortify",
+      "family_id": "mer",
+      "form": "mortify",
+      "frequency": 2,
+      "gloss": "to deaden; to humiliate",
+      "id": "en-mortify",
+      "kind": "word",
+      "language": "en",
+      "note": "From Latin mortificare, to deaden, from mortuus, dead, plus facere, to make. The humiliation sense is a later extension of deadening the flesh.",
+      "sources": [
+        {
+          "name": "Etymonline *mer-",
+          "url": "https://www.etymonline.com/word/*mer-"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "moribund",
+      "family_id": "mer",
+      "form": "moribund",
+      "frequency": 1,
+      "gloss": "at the point of death",
+      "id": "en-moribund",
+      "kind": "word",
+      "language": "en",
+      "note": "From Latin moribundus, dying, from mori, to die.",
+      "sources": [
+        {
+          "name": "Etymonline *mer-",
+          "url": "https://www.etymonline.com/word/*mer-"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "amaranth",
+      "family_id": "mer",
+      "form": "amaranth",
+      "frequency": 1,
+      "gloss": "an unfading flower",
+      "id": "en-amaranth",
+      "kind": "word",
+      "language": "en",
+      "note": "From Greek amarantos, unfading, undecaying, from a- not plus the stem of marainein, to die away, wither. A flower that does not die.",
+      "sources": [
+        {
+          "name": "Etymonline *mer-",
+          "url": "https://www.etymonline.com/word/*mer-"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "ambrosia",
+      "family_id": "mer",
+      "form": "ambrosia",
+      "frequency": 2,
+      "gloss": "food of the gods",
+      "id": "en-ambrosia",
+      "kind": "word",
+      "language": "en",
+      "note": "From Greek ambrosia, food of the gods, from ambrotos, immortal, from a- not plus brotos, mortal. Literally food of the immortals.",
+      "sources": [
+        {
+          "name": "Etymonline *mer-",
+          "url": "https://www.etymonline.com/word/*mer-"
+        }
+      ]
+    }
+  ],
+  "swapped_out": null
+}

@@ -1,0 +1,1904 @@
+{
+  "edges": [
+    {
+      "confidence": "probable",
+      "from": "pie-deh3",
+      "id": "pie-deh3--lat-dare",
+      "note": "Reconstructed link; the Latin form itself is attested.",
+      "sources": [
+        {
+          "name": "Etymonline *do-",
+          "url": "https://www.etymonline.com/word/*do-?ref=etymonline_crossreference"
+        }
+      ],
+      "to": "lat-dare",
+      "type": "inherited"
+    },
+    {
+      "confidence": "probable",
+      "from": "pie-deh3",
+      "id": "pie-deh3--lat-donum",
+      "note": "Reconstructed link; the Latin form itself is attested.",
+      "sources": [
+        {
+          "name": "Etymonline *do-",
+          "url": "https://www.etymonline.com/word/*do-?ref=etymonline_crossreference"
+        }
+      ],
+      "to": "lat-donum",
+      "type": "inherited"
+    },
+    {
+      "confidence": "probable",
+      "from": "pie-deh3",
+      "id": "pie-deh3--lat-dos",
+      "note": "Reconstructed link via PIE *do-ti, a giving; the Latin form itself is attested.",
+      "sources": [
+        {
+          "name": "Etymonline *do-",
+          "url": "https://www.etymonline.com/word/*do-?ref=etymonline_crossreference"
+        }
+      ],
+      "to": "lat-dos",
+      "type": "inherited"
+    },
+    {
+      "confidence": "probable",
+      "from": "pie-deh3",
+      "id": "pie-deh3--grc-didomi",
+      "note": "Reconstructed link; the Greek form itself is attested.",
+      "sources": [
+        {
+          "name": "Etymonline *do-",
+          "url": "https://www.etymonline.com/word/*do-?ref=etymonline_crossreference"
+        }
+      ],
+      "to": "grc-didomi",
+      "type": "inherited"
+    },
+    {
+      "confidence": "probable",
+      "from": "pie-deh3",
+      "id": "pie-deh3--grc-doron",
+      "note": "Reconstructed link; the Greek form itself is attested.",
+      "sources": [
+        {
+          "name": "Etymonline *do-",
+          "url": "https://www.etymonline.com/word/*do-?ref=etymonline_crossreference"
+        }
+      ],
+      "to": "grc-doron",
+      "type": "inherited"
+    },
+    {
+      "confidence": "probable",
+      "from": "pie-deh3",
+      "id": "pie-deh3--san-dadati",
+      "note": "Cognate, not a derivation. Sanskrit shares the parent, it is not a parent of the English words.",
+      "sources": [
+        {
+          "name": "Etymonline *do-",
+          "url": "https://www.etymonline.com/word/*do-?ref=etymonline_crossreference"
+        }
+      ],
+      "to": "san-dadati",
+      "type": "cognate"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-donum",
+      "id": "lat-donum--lat-donare",
+      "note": "Latin donare, from donum, gift.",
+      "sources": [
+        {
+          "name": "Etymonline donation",
+          "url": "https://www.etymonline.com/word/donation"
+        }
+      ],
+      "to": "lat-donare",
+      "type": "derived"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-dare",
+      "id": "lat-dare--lat-datus",
+      "note": "Latin datus, past participle of dare.",
+      "sources": [
+        {
+          "name": "Etymonline data",
+          "url": "https://www.etymonline.com/word/data"
+        }
+      ],
+      "to": "lat-datus",
+      "type": "derived"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-dare",
+      "id": "lat-dare--lat-tradere",
+      "note": "Latin tradere, trans- + dare, to hand over.",
+      "sources": [
+        {
+          "name": "Etymonline *do-",
+          "url": "https://www.etymonline.com/word/*do-?ref=etymonline_crossreference"
+        }
+      ],
+      "to": "lat-tradere",
+      "type": "derived"
+    },
+    {
+      "confidence": "probable",
+      "from": "grc-didomi",
+      "id": "grc-didomi--grc-dosis",
+      "note": "Greek dosis, a giving, from didonai.",
+      "sources": [
+        {
+          "name": "Etymonline *do-",
+          "url": "https://www.etymonline.com/word/*do-?ref=etymonline_crossreference"
+        }
+      ],
+      "to": "grc-dosis",
+      "type": "derived"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-datus",
+      "id": "lat-datus--en-data",
+      "note": "Classical plural of Latin datum, (thing) given, from dare.",
+      "sources": [
+        {
+          "name": "Etymonline data",
+          "url": "https://www.etymonline.com/word/data"
+        }
+      ],
+      "to": "en-data",
+      "type": "borrowed"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-datus",
+      "id": "lat-datus--en-datum",
+      "note": "Learned borrowing from Latin datum.",
+      "sources": [
+        {
+          "name": "Etymonline data",
+          "url": "https://www.etymonline.com/word/data"
+        }
+      ],
+      "to": "en-datum",
+      "type": "borrowed"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-datus",
+      "id": "lat-datus--en-date",
+      "note": "From Medieval Latin data, feminine singular of datus, given.",
+      "sources": [
+        {
+          "name": "Etymonline data",
+          "url": "https://www.etymonline.com/word/data"
+        }
+      ],
+      "to": "en-date",
+      "type": "borrowed"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-datus",
+      "id": "lat-datus--en-dative",
+      "note": "From Latin dativus, pertaining to giving, from datus.",
+      "sources": [
+        {
+          "name": "Etymonline dative",
+          "url": "https://www.etymonline.com/word/dative"
+        }
+      ],
+      "to": "en-dative",
+      "type": "borrowed"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-donare",
+      "id": "lat-donare--en-donate",
+      "note": "Back-formation from donation.",
+      "sources": [
+        {
+          "name": "Etymonline donation",
+          "url": "https://www.etymonline.com/word/donation"
+        }
+      ],
+      "to": "en-donate",
+      "type": "borrowed"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-donare",
+      "id": "lat-donare--en-donation",
+      "note": "From Old French donacion and Latin donatio, from donare.",
+      "sources": [
+        {
+          "name": "Etymonline donation",
+          "url": "https://www.etymonline.com/word/donation"
+        }
+      ],
+      "to": "en-donation",
+      "type": "borrowed"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-donare",
+      "id": "lat-donare--en-donor",
+      "note": "From Latin donator, giver, from donare.",
+      "sources": [
+        {
+          "name": "Etymonline donor",
+          "url": "https://www.etymonline.com/word/donor"
+        }
+      ],
+      "to": "en-donor",
+      "type": "borrowed"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-donare",
+      "id": "lat-donare--en-condone",
+      "note": "From Latin condonare, com- + donare, to give up.",
+      "sources": [
+        {
+          "name": "Etymonline condone",
+          "url": "https://www.etymonline.com/word/condone"
+        }
+      ],
+      "to": "en-condone",
+      "type": "borrowed"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-donare",
+      "id": "lat-donare--en-pardon",
+      "note": "From Latin perdonare, per- + donare.",
+      "sources": [
+        {
+          "name": "Etymonline *do-",
+          "url": "https://www.etymonline.com/word/*do-?ref=etymonline_crossreference"
+        }
+      ],
+      "to": "en-pardon",
+      "type": "borrowed"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-dos",
+      "id": "lat-dos--en-dowry",
+      "note": "From Medieval Latin dotarium, from Latin dotare, from dos.",
+      "sources": [
+        {
+          "name": "Etymonline dowry",
+          "url": "https://www.etymonline.com/word/dowry"
+        }
+      ],
+      "to": "en-dowry",
+      "type": "borrowed"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-dos",
+      "id": "lat-dos--en-endow",
+      "note": "From Latin dotare, from dos, from PIE *do-ti.",
+      "sources": [
+        {
+          "name": "Etymonline endow",
+          "url": "https://www.etymonline.com/word/endow"
+        }
+      ],
+      "to": "en-endow",
+      "type": "borrowed"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-tradere",
+      "id": "lat-tradere--en-betray",
+      "note": "From Old French trair, Latin tradere, trans- + dare.",
+      "sources": [
+        {
+          "name": "Etymonline *do-",
+          "url": "https://www.etymonline.com/word/*do-?ref=etymonline_crossreference"
+        }
+      ],
+      "to": "en-betray",
+      "type": "borrowed"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-dare",
+      "id": "lat-dare--en-render",
+      "note": "Via Latin reddere, re- + dare, to give back, and Old French rendre.",
+      "sources": [
+        {
+          "name": "Etymonline *do-",
+          "url": "https://www.etymonline.com/word/*do-?ref=etymonline_crossreference"
+        }
+      ],
+      "to": "en-render",
+      "type": "borrowed"
+    },
+    {
+      "confidence": "probable",
+      "from": "en-render",
+      "id": "en-render--en-surrender",
+      "note": "From Old French surrendre, sur- + rendre.",
+      "sources": [
+        {
+          "name": "Etymonline *do-",
+          "url": "https://www.etymonline.com/word/*do-?ref=etymonline_crossreference"
+        }
+      ],
+      "to": "en-surrender",
+      "type": "derived"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-dare",
+      "id": "lat-dare--en-vend",
+      "note": "From Latin vendere, venum + dare, to give for sale.",
+      "sources": [
+        {
+          "name": "Etymonline *do-",
+          "url": "https://www.etymonline.com/word/*do-?ref=etymonline_crossreference"
+        }
+      ],
+      "to": "en-vend",
+      "type": "borrowed"
+    },
+    {
+      "confidence": "probable",
+      "from": "grc-didomi",
+      "id": "grc-didomi--en-anecdote",
+      "note": "From Greek anekdota, things unpublished, an- + didonai.",
+      "sources": [
+        {
+          "name": "Etymonline *do-",
+          "url": "https://www.etymonline.com/word/*do-?ref=etymonline_crossreference"
+        }
+      ],
+      "to": "en-anecdote",
+      "type": "borrowed"
+    },
+    {
+      "confidence": "probable",
+      "from": "grc-didomi",
+      "id": "grc-didomi--en-antidote",
+      "note": "From Greek antidoton, (drug) given as a remedy, anti- + didonai.",
+      "sources": [
+        {
+          "name": "Etymonline *do-",
+          "url": "https://www.etymonline.com/word/*do-?ref=etymonline_crossreference"
+        }
+      ],
+      "to": "en-antidote",
+      "type": "borrowed"
+    },
+    {
+      "confidence": "probable",
+      "from": "grc-dosis",
+      "id": "grc-dosis--en-dose",
+      "note": "From Greek dosis, a giving, via Latin dosis and French dose.",
+      "sources": [
+        {
+          "name": "Etymonline *do-",
+          "url": "https://www.etymonline.com/word/*do-?ref=etymonline_crossreference"
+        }
+      ],
+      "to": "en-dose",
+      "type": "borrowed"
+    },
+    {
+      "confidence": "probable",
+      "from": "grc-doron",
+      "id": "grc-doron--en-theodore",
+      "note": "From Greek Theodoros, theos + doron, gift of god.",
+      "sources": [
+        {
+          "name": "Etymonline *do-",
+          "url": "https://www.etymonline.com/word/*do-?ref=etymonline_crossreference"
+        }
+      ],
+      "to": "en-theodore",
+      "type": "borrowed"
+    },
+    {
+      "confidence": "probable",
+      "from": "pie-man-2",
+      "id": "pie-man-2--lat-manus",
+      "note": "Reconstructed link; the Latin form itself is attested.",
+      "sources": [
+        {
+          "name": "Etymonline manufacture",
+          "url": "https://www.etymonline.com/word/manufacture"
+        }
+      ],
+      "to": "lat-manus",
+      "type": "inherited"
+    },
+    {
+      "confidence": "probable",
+      "from": "pie-man-2",
+      "id": "pie-man-2--ang-mund",
+      "note": "Reconstructed link; the Old English form itself is attested.",
+      "sources": [
+        {
+          "name": "Etymonline Sigismund",
+          "url": "https://www.etymonline.com/word/Sigismund"
+        }
+      ],
+      "to": "ang-mund",
+      "type": "inherited"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-manus",
+      "id": "lat-manus--lat-manualis",
+      "note": "Latin manualis, of the hand, from manus.",
+      "sources": [
+        {
+          "name": "Merriam-Webster manual",
+          "url": "https://www.merriam-webster.com:443/dictionary/manual"
+        }
+      ],
+      "to": "lat-manualis",
+      "type": "derived"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-manus",
+      "id": "lat-manus--lat-mandare",
+      "note": "Latin mandare, probably manus + dare, to give into one's hand. The dare half is the deh3 root; no edge crosses families.",
+      "sources": [
+        {
+          "name": "Etymonline mandamus",
+          "url": "https://www.etymonline.com/word/mandamus"
+        }
+      ],
+      "to": "lat-mandare",
+      "type": "derived"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-manus",
+      "id": "lat-manus--lat-manipulus",
+      "note": "Latin manipulus, handful, from manus + plere, to fill.",
+      "sources": [
+        {
+          "name": "Etymonline manipulation",
+          "url": "https://www.etymonline.com/word/manipulation"
+        }
+      ],
+      "to": "lat-manipulus",
+      "type": "derived"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-manus",
+      "id": "lat-manus--lat-mancipium",
+      "note": "Latin mancipium, from manceps, a taking in hand, manus + capere.",
+      "sources": [
+        {
+          "name": "Etymonline manciple",
+          "url": "https://www.etymonline.com/word/manciple"
+        }
+      ],
+      "to": "lat-mancipium",
+      "type": "derived"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-mancipium",
+      "id": "lat-mancipium--lat-emancipare",
+      "note": "Latin emancipare, from ex- + mancipium.",
+      "sources": [
+        {
+          "name": "Etymonline manciple",
+          "url": "https://www.etymonline.com/word/manciple"
+        }
+      ],
+      "to": "lat-emancipare",
+      "type": "derived"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-manualis",
+      "id": "lat-manualis--en-manual",
+      "note": "From Latin manualis, of the hand, from manus.",
+      "sources": [
+        {
+          "name": "Merriam-Webster manual",
+          "url": "https://www.merriam-webster.com:443/dictionary/manual"
+        }
+      ],
+      "to": "en-manual",
+      "type": "borrowed"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-manus",
+      "id": "lat-manus--en-manage",
+      "note": "Via Italian maneggiare, to handle, and Old French manège, from Latin manus.",
+      "sources": [
+        {
+          "name": "Etymonline manage",
+          "url": "https://www.etymonline.com/word/manage?ref=etymonline_crossreference"
+        }
+      ],
+      "to": "en-manage",
+      "type": "borrowed"
+    },
+    {
+      "confidence": "probable",
+      "from": "en-manage",
+      "id": "en-manage--en-manager",
+      "note": "Agent noun from manage.",
+      "sources": [
+        {
+          "name": "Etymonline manage",
+          "url": "https://www.etymonline.com/word/manage?ref=etymonline_crossreference"
+        }
+      ],
+      "to": "en-manager",
+      "type": "derived"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-manus",
+      "id": "lat-manus--en-maintain",
+      "note": "Via Latin manu tenere, to hold in the hand, and Old French maintenir.",
+      "sources": [
+        {
+          "name": "Etymonline manufacture",
+          "url": "https://www.etymonline.com/word/manufacture"
+        }
+      ],
+      "to": "en-maintain",
+      "type": "borrowed"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-manus",
+      "id": "lat-manus--en-manufacture",
+      "note": "Via Medieval Latin manufactura, a making by hand, manu + factura.",
+      "sources": [
+        {
+          "name": "Etymonline manufacture",
+          "url": "https://www.etymonline.com/word/manufacture"
+        }
+      ],
+      "to": "en-manufacture",
+      "type": "borrowed"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-manus",
+      "id": "lat-manus--en-manuscript",
+      "note": "From Latin manu scriptus, written by hand.",
+      "sources": [
+        {
+          "name": "Etymonline manufacture",
+          "url": "https://www.etymonline.com/word/manufacture"
+        }
+      ],
+      "to": "en-manuscript",
+      "type": "borrowed"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-manus",
+      "id": "lat-manus--en-manicure",
+      "note": "From Latin manus + cura, care, via French manicure.",
+      "sources": [
+        {
+          "name": "Etymonline manicure",
+          "url": "https://www.etymonline.com/word/manicure"
+        }
+      ],
+      "to": "en-manicure",
+      "type": "borrowed"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-manipulus",
+      "id": "lat-manipulus--en-manipulate",
+      "note": "From Latin manipulus, handful, from manus.",
+      "sources": [
+        {
+          "name": "Etymonline manipulation",
+          "url": "https://www.etymonline.com/word/manipulation"
+        }
+      ],
+      "to": "en-manipulate",
+      "type": "borrowed"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-mandare",
+      "id": "lat-mandare--en-mandate",
+      "note": "From Latin mandatum, past participle of mandare, to give into one's hand.",
+      "sources": [
+        {
+          "name": "Etymonline mandamus",
+          "url": "https://www.etymonline.com/word/mandamus"
+        }
+      ],
+      "to": "en-mandate",
+      "type": "borrowed"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-mandare",
+      "id": "lat-mandare--en-command",
+      "note": "From Latin commandare, com- + mandare.",
+      "sources": [
+        {
+          "name": "Etymonline manufacture",
+          "url": "https://www.etymonline.com/word/manufacture"
+        }
+      ],
+      "to": "en-command",
+      "type": "borrowed"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-mandare",
+      "id": "lat-mandare--en-demand",
+      "note": "From Latin demandare, de- + mandare.",
+      "sources": [
+        {
+          "name": "Etymonline manufacture",
+          "url": "https://www.etymonline.com/word/manufacture"
+        }
+      ],
+      "to": "en-demand",
+      "type": "borrowed"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-mandare",
+      "id": "lat-mandare--en-commend",
+      "note": "From Latin commendare, com- + mandare.",
+      "sources": [
+        {
+          "name": "Etymonline manufacture",
+          "url": "https://www.etymonline.com/word/manufacture"
+        }
+      ],
+      "to": "en-commend",
+      "type": "borrowed"
+    },
+    {
+      "confidence": "probable",
+      "from": "en-commend",
+      "id": "en-commend--en-recommend",
+      "note": "From Latin recommendare, re- + commendare.",
+      "sources": [
+        {
+          "name": "Etymonline manufacture",
+          "url": "https://www.etymonline.com/word/manufacture"
+        }
+      ],
+      "to": "en-recommend",
+      "type": "derived"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-emancipare",
+      "id": "lat-emancipare--en-emancipate",
+      "note": "From Latin emancipatus, past participle of emancipare.",
+      "sources": [
+        {
+          "name": "Etymonline manciple",
+          "url": "https://www.etymonline.com/word/manciple"
+        }
+      ],
+      "to": "en-emancipate",
+      "type": "borrowed"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-manus",
+      "id": "lat-manus--en-manacle",
+      "note": "Via Latin manicula, little hand, diminutive of manus.",
+      "sources": [
+        {
+          "name": "Etymonline manacle",
+          "url": "https://www.etymonline.com/index.php?term=manacle"
+        }
+      ],
+      "to": "en-manacle",
+      "type": "borrowed"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-manus",
+      "id": "lat-manus--en-manner",
+      "note": "Via Vulgar Latin *manuaria, way of handling, from manuārius, of the hand.",
+      "sources": [
+        {
+          "name": "Etymonline manufacture",
+          "url": "https://www.etymonline.com/word/manufacture"
+        }
+      ],
+      "to": "en-manner",
+      "type": "borrowed"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-manus",
+      "id": "lat-manus--en-maneuver",
+      "note": "Via Latin manu operare, to work with the hand, and French manœuvre.",
+      "sources": [
+        {
+          "name": "Etymonline manufacture",
+          "url": "https://www.etymonline.com/word/manufacture"
+        }
+      ],
+      "to": "en-maneuver",
+      "type": "borrowed"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-manus",
+      "id": "lat-manus--en-manure",
+      "note": "Same source as maneuver: Latin manu operare via Old French manovrer.",
+      "sources": [
+        {
+          "name": "Etymonline manufacture",
+          "url": "https://www.etymonline.com/word/manufacture"
+        }
+      ],
+      "to": "en-manure",
+      "type": "borrowed"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-manus",
+      "id": "lat-manus--en-amanuensis",
+      "note": "From Latin (servus) a manu, servant from the hand.",
+      "sources": [
+        {
+          "name": "Etymonline amanuensis",
+          "url": "https://www.etymonline.com/word/amanuensis"
+        }
+      ],
+      "to": "en-amanuensis",
+      "type": "borrowed"
+    },
+    {
+      "confidence": "probable",
+      "from": "lat-manus",
+      "id": "lat-manus--en-mastiff",
+      "note": "Probable. Via Old French mastin, probably from Latin mansuetus, tame, accustomed to the hand. The mansuetus step is the weak link.",
+      "sources": [
+        {
+          "name": "Etymonline manufacture",
+          "url": "https://www.etymonline.com/word/manufacture"
+        }
+      ],
+      "to": "en-mastiff",
+      "type": "borrowed"
+    }
+  ],
+  "families": [
+    {
+      "gloss": "to give",
+      "id": "deh3",
+      "name": "*deh₃-",
+      "note": "Built from Etymonline's *do- root page. mandate is a compound of manus (hand) + dare (give) and is filed in the man family, not here, so the two families stay separate.",
+      "root_id": "pie-deh3",
+      "status": "imported"
+    },
+    {
+      "gloss": "hand",
+      "id": "man",
+      "name": "*man- (2)",
+      "note": "Picked over *ǵʰes- 'hand', whose English family is only the chiro- cluster (chiral, surgeon, surgery, enchiridion); *man- (2) gives manage, manual, manufacture, mandate, command and the rest. mandate is a compound of manus + dare, so it also touches the deh3 family, but it is filed here only.",
+      "root_id": "pie-man-2",
+      "status": "imported"
+    }
+  ],
+  "family_ids": [
+    "deh3",
+    "man"
+  ],
+  "languages": [],
+  "messiest_links": [
+    "lat-manus--en-mastiff: mastiff reaches *man- only through Latin mansuetus, tame, accustomed to the hand, via Old French mastin; the mansuetus step is the weak link.",
+    "lat-dare--en-vend: vend is Latin vendere, venum + dare, give for sale; the dare half is buried inside a compound and the sense has drifted from give to sell.",
+    "grc-didomi--en-anecdote: anecdote is Greek anekdota, things unpublished, from an- + didonai, to give; the give sense is invisible in the modern meaning, a short story.",
+    "pie-deh3--lat-dos: dos, dowry, is from PIE *do-ti, a giving, but the link runs through a reconstructed suffix form, not a plain reflex."
+  ],
+  "nodes": [
+    {
+      "attested": false,
+      "display": "*deh₃-",
+      "family_id": "deh3",
+      "form": "*deh₃-",
+      "frequency": 2,
+      "gloss": "to give",
+      "id": "pie-deh3",
+      "kind": "root",
+      "language": "pie",
+      "note": "PIE root. Etymonline writes *dō- / *do-, Wiktionary writes *deh₃-. Same root, different transcription conventions.",
+      "period": "reconstructed",
+      "sources": [
+        {
+          "name": "Etymonline *do-",
+          "url": "https://www.etymonline.com/word/*do-?ref=etymonline_crossreference"
+        }
+      ],
+      "variants": [
+        "*dō-",
+        "*do-"
+      ]
+    },
+    {
+      "attested": true,
+      "display": "dare",
+      "family_id": "deh3",
+      "form": "dare",
+      "frequency": 2,
+      "gloss": "to give, grant, offer",
+      "id": "lat-dare",
+      "kind": "form",
+      "language": "la",
+      "note": "Latin verb, attested. The direct Latin reflex of the root.",
+      "sources": [
+        {
+          "name": "Etymonline *do-",
+          "url": "https://www.etymonline.com/word/*do-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "donum",
+      "family_id": "deh3",
+      "form": "donum",
+      "frequency": 1,
+      "gloss": "gift",
+      "id": "lat-donum",
+      "kind": "form",
+      "language": "la",
+      "note": "Latin noun, gift, from PIE *donum, from the root.",
+      "sources": [
+        {
+          "name": "Etymonline *do-",
+          "url": "https://www.etymonline.com/word/*do-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "donare",
+      "family_id": "deh3",
+      "form": "donare",
+      "frequency": 1,
+      "gloss": "to give as a gift",
+      "id": "lat-donare",
+      "kind": "form",
+      "language": "la",
+      "note": "Latin verb, from donum, gift.",
+      "sources": [
+        {
+          "name": "Etymonline donation",
+          "url": "https://www.etymonline.com/word/donation"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "datus",
+      "family_id": "deh3",
+      "form": "datus",
+      "frequency": 1,
+      "gloss": "given",
+      "id": "lat-datus",
+      "kind": "form",
+      "language": "la",
+      "note": "Latin past participle of dare, given.",
+      "sources": [
+        {
+          "name": "Etymonline data",
+          "url": "https://www.etymonline.com/word/data"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "dos",
+      "family_id": "deh3",
+      "form": "dos",
+      "frequency": 1,
+      "gloss": "dowry, marriage portion",
+      "id": "lat-dos",
+      "kind": "form",
+      "language": "la",
+      "note": "Latin dos, genitive dotis, from PIE *do-ti, a giving.",
+      "sources": [
+        {
+          "name": "Etymonline dowry",
+          "url": "https://www.etymonline.com/word/dowry"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "tradere",
+      "family_id": "deh3",
+      "form": "tradere",
+      "frequency": 1,
+      "gloss": "to hand over, deliver",
+      "id": "lat-tradere",
+      "kind": "form",
+      "language": "la",
+      "note": "Latin tradere, trans- across + dare, to hand over, deliver.",
+      "sources": [
+        {
+          "name": "Etymonline *do-",
+          "url": "https://www.etymonline.com/word/*do-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "didomi",
+      "family_id": "deh3",
+      "form": "didomi",
+      "frequency": 1,
+      "gloss": "to give, offer",
+      "id": "grc-didomi",
+      "kind": "form",
+      "language": "grc",
+      "note": "Greek verb, attested.",
+      "sources": [
+        {
+          "name": "Etymonline *do-",
+          "url": "https://www.etymonline.com/word/*do-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "dosis",
+      "family_id": "deh3",
+      "form": "dosis",
+      "frequency": 1,
+      "gloss": "a giving",
+      "id": "grc-dosis",
+      "kind": "form",
+      "language": "grc",
+      "note": "Greek dosis, a giving, from didonai, to give.",
+      "sources": [
+        {
+          "name": "Etymonline *do-",
+          "url": "https://www.etymonline.com/word/*do-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "doron",
+      "family_id": "deh3",
+      "form": "doron",
+      "frequency": 1,
+      "gloss": "gift",
+      "id": "grc-doron",
+      "kind": "form",
+      "language": "grc",
+      "note": "Greek doron, gift.",
+      "sources": [
+        {
+          "name": "Etymonline *do-",
+          "url": "https://www.etymonline.com/word/*do-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "dadati",
+      "family_id": "deh3",
+      "form": "dadati",
+      "frequency": 1,
+      "gloss": "gives",
+      "id": "san-dadati",
+      "kind": "form",
+      "language": "sa",
+      "note": "Sanskrit, attested cognate, not a parent of the English words.",
+      "sources": [
+        {
+          "name": "Etymonline *do-",
+          "url": "https://www.etymonline.com/word/*do-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "data",
+      "family_id": "deh3",
+      "form": "data",
+      "frequency": 3,
+      "gloss": "facts given or granted",
+      "id": "en-data",
+      "kind": "word",
+      "language": "en",
+      "note": "Classical plural of datum, from Latin datum, (thing) given, past participle of dare.",
+      "period": "1640s",
+      "sources": [
+        {
+          "name": "Etymonline data",
+          "url": "https://www.etymonline.com/word/data"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "datum",
+      "family_id": "deh3",
+      "form": "datum",
+      "frequency": 2,
+      "gloss": "a thing given, a fact taken as a basis",
+      "id": "en-datum",
+      "kind": "word",
+      "language": "en",
+      "note": "Learned borrowing from Latin datum, past participle of dare.",
+      "sources": [
+        {
+          "name": "Etymonline data",
+          "url": "https://www.etymonline.com/word/data"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "date",
+      "family_id": "deh3",
+      "form": "date",
+      "frequency": 3,
+      "gloss": "a day, a time",
+      "id": "en-date",
+      "kind": "word",
+      "language": "en",
+      "note": "From Medieval Latin data, noun use of feminine singular of Latin datus, given, past participle of dare.",
+      "sources": [
+        {
+          "name": "Etymonline data",
+          "url": "https://www.etymonline.com/word/data"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "dative",
+      "family_id": "deh3",
+      "form": "dative",
+      "frequency": 1,
+      "gloss": "the case of giving",
+      "id": "en-dative",
+      "kind": "word",
+      "language": "en",
+      "note": "From Latin dativus, pertaining to giving, from datus, given.",
+      "period": "mid-15c.",
+      "sources": [
+        {
+          "name": "Etymonline dative",
+          "url": "https://www.etymonline.com/word/dative"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "donate",
+      "family_id": "deh3",
+      "form": "donate",
+      "frequency": 3,
+      "gloss": "to give, present as a gift",
+      "id": "en-donate",
+      "kind": "word",
+      "language": "en",
+      "note": "Back-formation from donation.",
+      "period": "1819",
+      "sources": [
+        {
+          "name": "Etymonline donation",
+          "url": "https://www.etymonline.com/word/donation"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "donation",
+      "family_id": "deh3",
+      "form": "donation",
+      "frequency": 3,
+      "gloss": "act of giving; a gift",
+      "id": "en-donation",
+      "kind": "word",
+      "language": "en",
+      "note": "From Old French donacion and Latin donatio, from donare, to give as a gift, from donum.",
+      "period": "mid-15c.",
+      "sources": [
+        {
+          "name": "Etymonline donation",
+          "url": "https://www.etymonline.com/word/donation"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "donor",
+      "family_id": "deh3",
+      "form": "donor",
+      "frequency": 2,
+      "gloss": "one who gives",
+      "id": "en-donor",
+      "kind": "word",
+      "language": "en",
+      "note": "From Latin donator, giver, from donare.",
+      "period": "mid-15c.",
+      "sources": [
+        {
+          "name": "Etymonline donor",
+          "url": "https://www.etymonline.com/word/donor"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "dose",
+      "family_id": "deh3",
+      "form": "dose",
+      "frequency": 2,
+      "gloss": "a measured amount given at one time",
+      "id": "en-dose",
+      "kind": "word",
+      "language": "en",
+      "note": "From Greek dosis, a giving, via Latin dosis and French dose.",
+      "sources": [
+        {
+          "name": "Etymonline *do-",
+          "url": "https://www.etymonline.com/word/*do-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "anecdote",
+      "family_id": "deh3",
+      "form": "anecdote",
+      "frequency": 2,
+      "gloss": "a short story, originally an unpublished thing",
+      "id": "en-anecdote",
+      "kind": "word",
+      "language": "en",
+      "note": "From Greek anekdota, things unpublished, from an- not + didonai, to give.",
+      "period": "1670s",
+      "sources": [
+        {
+          "name": "Etymonline *do-",
+          "url": "https://www.etymonline.com/word/*do-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "antidote",
+      "family_id": "deh3",
+      "form": "antidote",
+      "frequency": 2,
+      "gloss": "a remedy given against poison",
+      "id": "en-antidote",
+      "kind": "word",
+      "language": "en",
+      "note": "From Greek antidoton, (drug) given as a remedy, from anti- against + didonai, to give.",
+      "period": "early 15c.",
+      "sources": [
+        {
+          "name": "Etymonline *do-",
+          "url": "https://www.etymonline.com/word/*do-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "betray",
+      "family_id": "deh3",
+      "form": "betray",
+      "frequency": 3,
+      "gloss": "to deliver up by treachery",
+      "id": "en-betray",
+      "kind": "word",
+      "language": "en",
+      "note": "From be- + trayen, from Old French trair, Latin tradere, to hand over, deliver, trans- + dare.",
+      "period": "early 13c.",
+      "sources": [
+        {
+          "name": "Etymonline *do-",
+          "url": "https://www.etymonline.com/word/*do-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "condone",
+      "family_id": "deh3",
+      "form": "condone",
+      "frequency": 2,
+      "gloss": "to forgive, pardon, give up",
+      "id": "en-condone",
+      "kind": "word",
+      "language": "en",
+      "note": "From Latin condonare, to give up, remit, from com- + donare.",
+      "period": "1857",
+      "sources": [
+        {
+          "name": "Etymonline condone",
+          "url": "https://www.etymonline.com/word/condone"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "dowry",
+      "family_id": "deh3",
+      "form": "dowry",
+      "frequency": 2,
+      "gloss": "property a bride brings to marriage",
+      "id": "en-dowry",
+      "kind": "word",
+      "language": "en",
+      "note": "From Anglo-French dowarie, Old French doaire, from Medieval Latin dotarium, from Latin dotare, from dos, marriage portion, from PIE *do-ti.",
+      "period": "c. 1400",
+      "sources": [
+        {
+          "name": "Etymonline dowry",
+          "url": "https://www.etymonline.com/word/dowry"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "endow",
+      "family_id": "deh3",
+      "form": "endow",
+      "frequency": 2,
+      "gloss": "to provide with an income or gift",
+      "id": "en-endow",
+      "kind": "word",
+      "language": "en",
+      "note": "From Anglo-French endover, Old French douer, from Latin dotare, to endow, from dos, from PIE *do-ti.",
+      "period": "late 14c.",
+      "sources": [
+        {
+          "name": "Etymonline endow",
+          "url": "https://www.etymonline.com/word/endow"
+        },
+        {
+          "name": "Wiktionary: endow",
+          "url": "https://en.wiktionary.org/wiki/endow"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "render",
+      "family_id": "deh3",
+      "form": "render",
+      "frequency": 3,
+      "gloss": "to give back, yield, deliver",
+      "id": "en-render",
+      "kind": "word",
+      "language": "en",
+      "note": "From Old French rendre, Latin reddere, to give back, re- + dare.",
+      "sources": [
+        {
+          "name": "Etymonline *do-",
+          "url": "https://www.etymonline.com/word/*do-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "surrender",
+      "family_id": "deh3",
+      "form": "surrender",
+      "frequency": 3,
+      "gloss": "to give oneself up, yield",
+      "id": "en-surrender",
+      "kind": "word",
+      "language": "en",
+      "note": "From Old French surrendre, sur- over + rendre, to give back, from Latin reddere.",
+      "sources": [
+        {
+          "name": "Etymonline *do-",
+          "url": "https://www.etymonline.com/word/*do-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "pardon",
+      "family_id": "deh3",
+      "form": "pardon",
+      "frequency": 3,
+      "gloss": "to forgive, free from penalty",
+      "id": "en-pardon",
+      "kind": "word",
+      "language": "en",
+      "note": "From Latin perdonare, per- through + donare, to give; to give up a penalty.",
+      "sources": [
+        {
+          "name": "Etymonline *do-",
+          "url": "https://www.etymonline.com/word/*do-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "vend",
+      "family_id": "deh3",
+      "form": "vend",
+      "frequency": 2,
+      "gloss": "to sell, give for sale",
+      "id": "en-vend",
+      "kind": "word",
+      "language": "en",
+      "note": "From Latin vendere, to sell, from venum, sale + dare, to give; literally to give for sale.",
+      "sources": [
+        {
+          "name": "Etymonline *do-",
+          "url": "https://www.etymonline.com/word/*do-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "Theodore",
+      "family_id": "deh3",
+      "form": "Theodore",
+      "frequency": 2,
+      "gloss": "gift of god",
+      "id": "en-theodore",
+      "kind": "word",
+      "language": "en",
+      "note": "Proper name, from Greek Theodoros, theos, god + doron, gift.",
+      "sources": [
+        {
+          "name": "Etymonline *do-",
+          "url": "https://www.etymonline.com/word/*do-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "attested": false,
+      "display": "*man- (2)",
+      "family_id": "man",
+      "form": "*man- (2)",
+      "frequency": 2,
+      "gloss": "hand",
+      "id": "pie-man-2",
+      "kind": "root",
+      "language": "pie",
+      "note": "PIE root (2), hand. Not to be confused with *man- (1), man, human being.",
+      "period": "reconstructed",
+      "sources": [
+        {
+          "name": "Etymonline manage",
+          "url": "https://www.etymonline.com/word/manage?ref=etymonline_crossreference"
+        },
+        {
+          "name": "Etymonline manufacture",
+          "url": "https://www.etymonline.com/word/manufacture"
+        }
+      ],
+      "variants": [
+        "*man-"
+      ]
+    },
+    {
+      "attested": true,
+      "display": "manus",
+      "family_id": "man",
+      "form": "manus",
+      "frequency": 2,
+      "gloss": "hand; strength, power over; armed force; handwriting",
+      "id": "lat-manus",
+      "kind": "form",
+      "language": "la",
+      "note": "Latin noun, attested. The central Latin form of the family.",
+      "sources": [
+        {
+          "name": "Etymonline manufacture",
+          "url": "https://www.etymonline.com/word/manufacture"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "manualis",
+      "family_id": "man",
+      "form": "manualis",
+      "frequency": 1,
+      "gloss": "of the hand",
+      "id": "lat-manualis",
+      "kind": "form",
+      "language": "la",
+      "note": "Latin adjective, from manus.",
+      "sources": [
+        {
+          "name": "Merriam-Webster manual",
+          "url": "https://www.merriam-webster.com:443/dictionary/manual"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "mandare",
+      "family_id": "man",
+      "form": "mandare",
+      "frequency": 1,
+      "gloss": "to order, commit to one's charge; literally to give into one's hand",
+      "id": "lat-mandare",
+      "kind": "form",
+      "language": "la",
+      "note": "Latin verb, probably from manus, hand + dare, to give. The dare half belongs to the deh3 family; no edge crosses families.",
+      "sources": [
+        {
+          "name": "Etymonline mandamus",
+          "url": "https://www.etymonline.com/word/mandamus"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "manipulus",
+      "family_id": "man",
+      "form": "manipulus",
+      "frequency": 1,
+      "gloss": "handful, sheaf, bundle",
+      "id": "lat-manipulus",
+      "kind": "form",
+      "language": "la",
+      "note": "Latin noun, from manus, hand + root of plere, to fill.",
+      "sources": [
+        {
+          "name": "Etymonline manipulation",
+          "url": "https://www.etymonline.com/word/manipulation"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "mancipium",
+      "family_id": "man",
+      "form": "mancipium",
+      "frequency": 1,
+      "gloss": "ownership; a formal purchase; a slave obtained by legal transfer",
+      "id": "lat-mancipium",
+      "kind": "form",
+      "language": "la",
+      "note": "Latin noun, from manceps, a purchaser, etymologically a taking in hand, from manus + capere, to take.",
+      "sources": [
+        {
+          "name": "Etymonline manciple",
+          "url": "https://www.etymonline.com/word/manciple"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "emancipare",
+      "family_id": "man",
+      "form": "emancipare",
+      "frequency": 1,
+      "gloss": "to put out of paternal authority, declare free",
+      "id": "lat-emancipare",
+      "kind": "form",
+      "language": "la",
+      "note": "Latin verb, from ex- + mancipium, ownership, from manus + capere.",
+      "sources": [
+        {
+          "name": "Etymonline manciple",
+          "url": "https://www.etymonline.com/word/manciple"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "mund",
+      "family_id": "man",
+      "form": "mund",
+      "frequency": 1,
+      "gloss": "hand, protection",
+      "id": "ang-mund",
+      "kind": "form",
+      "language": "ang",
+      "note": "Old English mund, hand, protection. The Germanic reflex of the root; also behind names like Edmund and Sigismund.",
+      "sources": [
+        {
+          "name": "Etymonline Sigismund",
+          "url": "https://www.etymonline.com/word/Sigismund"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "manual",
+      "family_id": "man",
+      "form": "manual",
+      "frequency": 3,
+      "gloss": "of or done by the hand; a handbook",
+      "id": "en-manual",
+      "kind": "word",
+      "language": "en",
+      "note": "From Latin manualis, of the hand, from manus.",
+      "period": "15c.",
+      "sources": [
+        {
+          "name": "Merriam-Webster manual",
+          "url": "https://www.merriam-webster.com:443/dictionary/manual"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "manage",
+      "family_id": "man",
+      "form": "manage",
+      "frequency": 3,
+      "gloss": "to handle, direct, control",
+      "id": "en-manage",
+      "kind": "word",
+      "language": "en",
+      "note": "From Old French manège, horsemanship, from Italian maneggio, from maneggiare, to handle, from Latin manus, hand.",
+      "period": "1560s",
+      "sources": [
+        {
+          "name": "Etymonline manage",
+          "url": "https://www.etymonline.com/word/manage?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "manager",
+      "family_id": "man",
+      "form": "manager",
+      "frequency": 3,
+      "gloss": "one who handles or directs",
+      "id": "en-manager",
+      "kind": "word",
+      "language": "en",
+      "note": "Agent noun from manage.",
+      "sources": [
+        {
+          "name": "Etymonline manage",
+          "url": "https://www.etymonline.com/word/manage?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "maintain",
+      "family_id": "man",
+      "form": "maintain",
+      "frequency": 3,
+      "gloss": "to hold, keep up, support",
+      "id": "en-maintain",
+      "kind": "word",
+      "language": "en",
+      "note": "From Old French maintenir, from Latin manu tenere, to hold in the hand.",
+      "sources": [
+        {
+          "name": "Etymonline manufacture",
+          "url": "https://www.etymonline.com/word/manufacture"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "manufacture",
+      "family_id": "man",
+      "form": "manufacture",
+      "frequency": 3,
+      "gloss": "to make by hand; to produce goods",
+      "id": "en-manufacture",
+      "kind": "word",
+      "language": "en",
+      "note": "From French manufacture, Medieval Latin manufactura, a making by hand, from Latin manu, ablative of manus, hand + factura, a working.",
+      "period": "1560s",
+      "sources": [
+        {
+          "name": "Etymonline manufacture",
+          "url": "https://www.etymonline.com/word/manufacture"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "manuscript",
+      "family_id": "man",
+      "form": "manuscript",
+      "frequency": 3,
+      "gloss": "a document written by hand",
+      "id": "en-manuscript",
+      "kind": "word",
+      "language": "en",
+      "note": "From Latin manu scriptus, written by hand.",
+      "sources": [
+        {
+          "name": "Etymonline manufacture",
+          "url": "https://www.etymonline.com/word/manufacture"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "manicure",
+      "family_id": "man",
+      "form": "manicure",
+      "frequency": 2,
+      "gloss": "care of the hands and fingernails",
+      "id": "en-manicure",
+      "kind": "word",
+      "language": "en",
+      "note": "From French manicure, from Latin manus, hand + cura, care.",
+      "period": "1873",
+      "sources": [
+        {
+          "name": "Etymonline manicure",
+          "url": "https://www.etymonline.com/word/manicure"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "manipulate",
+      "family_id": "man",
+      "form": "manipulate",
+      "frequency": 3,
+      "gloss": "to handle or control skillfully",
+      "id": "en-manipulate",
+      "kind": "word",
+      "language": "en",
+      "note": "From Latin manipulus, handful, from manus, hand + plere, to fill.",
+      "sources": [
+        {
+          "name": "Etymonline manipulation",
+          "url": "https://www.etymonline.com/word/manipulation"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "mandate",
+      "family_id": "man",
+      "form": "mandate",
+      "frequency": 3,
+      "gloss": "an official order, a command",
+      "id": "en-mandate",
+      "kind": "word",
+      "language": "en",
+      "note": "From Latin mandatum, commission, command, past participle of mandare, to give into one's hand, from manus + dare. The dare half is the deh3 root, filed in that family.",
+      "period": "c. 1500",
+      "sources": [
+        {
+          "name": "Etymonline mandamus",
+          "url": "https://www.etymonline.com/word/mandamus"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "command",
+      "family_id": "man",
+      "form": "command",
+      "frequency": 3,
+      "gloss": "an order; to order",
+      "id": "en-command",
+      "kind": "word",
+      "language": "en",
+      "note": "From Old French comander, Latin commandare, com- + mandare, to give into one's hand.",
+      "sources": [
+        {
+          "name": "Etymonline manufacture",
+          "url": "https://www.etymonline.com/word/manufacture"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "demand",
+      "family_id": "man",
+      "form": "demand",
+      "frequency": 3,
+      "gloss": "to ask with authority; a request",
+      "id": "en-demand",
+      "kind": "word",
+      "language": "en",
+      "note": "From Old French demander, Latin demandare, de- + mandare.",
+      "sources": [
+        {
+          "name": "Etymonline manufacture",
+          "url": "https://www.etymonline.com/word/manufacture"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "commend",
+      "family_id": "man",
+      "form": "commend",
+      "frequency": 2,
+      "gloss": "to entrust, praise, commit to one's care",
+      "id": "en-commend",
+      "kind": "word",
+      "language": "en",
+      "note": "From Latin commendare, com- + mandare, to give into one's hand.",
+      "sources": [
+        {
+          "name": "Etymonline manufacture",
+          "url": "https://www.etymonline.com/word/manufacture"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "recommend",
+      "family_id": "man",
+      "form": "recommend",
+      "frequency": 3,
+      "gloss": "to commend, suggest favourably",
+      "id": "en-recommend",
+      "kind": "word",
+      "language": "en",
+      "note": "From Latin recommendare, re- + commendare, from mandare.",
+      "sources": [
+        {
+          "name": "Etymonline manufacture",
+          "url": "https://www.etymonline.com/word/manufacture"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "emancipate",
+      "family_id": "man",
+      "form": "emancipate",
+      "frequency": 2,
+      "gloss": "to set free from control",
+      "id": "en-emancipate",
+      "kind": "word",
+      "language": "en",
+      "note": "From Latin emancipatus, past participle of emancipare, to put out of paternal authority, from ex- + mancipium, from manus + capere.",
+      "period": "1620s",
+      "sources": [
+        {
+          "name": "Etymonline manciple",
+          "url": "https://www.etymonline.com/word/manciple"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "manacle",
+      "family_id": "man",
+      "form": "manacle",
+      "frequency": 1,
+      "gloss": "an iron fetter for the hand",
+      "id": "en-manacle",
+      "kind": "word",
+      "language": "en",
+      "note": "From Old French manicle, Latin manicula, little hand, diminutive of manus.",
+      "period": "mid-14c.",
+      "sources": [
+        {
+          "name": "Etymonline manacle",
+          "url": "https://www.etymonline.com/index.php?term=manacle"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "manner",
+      "family_id": "man",
+      "form": "manner",
+      "frequency": 3,
+      "gloss": "a way of handling; a way of doing",
+      "id": "en-manner",
+      "kind": "word",
+      "language": "en",
+      "note": "From Anglo-Norman manere, Vulgar Latin *manuaria, way of handling, from Latin manuārius, of the hand, from manus.",
+      "sources": [
+        {
+          "name": "Etymonline manufacture",
+          "url": "https://www.etymonline.com/word/manufacture"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "maneuver",
+      "family_id": "man",
+      "form": "maneuver",
+      "frequency": 2,
+      "gloss": "a skillful movement; to move skillfully",
+      "id": "en-maneuver",
+      "kind": "word",
+      "language": "en",
+      "note": "From French manœuvre, from Latin manu operare, to work with the hand.",
+      "sources": [
+        {
+          "name": "Etymonline manufacture",
+          "url": "https://www.etymonline.com/word/manufacture"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "manure",
+      "family_id": "man",
+      "form": "manure",
+      "frequency": 2,
+      "gloss": "fertilizer; to spread fertilizer",
+      "id": "en-manure",
+      "kind": "word",
+      "language": "en",
+      "note": "Essentially the same word as maneuver: from Latin manu operare, work with the hand, via Old French manovrer.",
+      "sources": [
+        {
+          "name": "Etymonline manufacture",
+          "url": "https://www.etymonline.com/word/manufacture"
+        },
+        {
+          "name": "Quword: manoeuvre/manure",
+          "url": "https://www.quword.com/etym/page/m/3"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "amanuensis",
+      "family_id": "man",
+      "form": "amanuensis",
+      "frequency": 1,
+      "gloss": "one who takes dictation",
+      "id": "en-amanuensis",
+      "kind": "word",
+      "language": "en",
+      "note": "From Latin amanuensis, alteration of (servus) a manu, servant from the hand, from manu, ablative of manus.",
+      "period": "1610s",
+      "sources": [
+        {
+          "name": "Etymonline amanuensis",
+          "url": "https://www.etymonline.com/word/amanuensis"
+        }
+      ]
+    },
+    {
+      "attested": true,
+      "display": "mastiff",
+      "family_id": "man",
+      "form": "mastiff",
+      "frequency": 1,
+      "gloss": "a large dog",
+      "id": "en-mastiff",
+      "kind": "word",
+      "language": "en",
+      "note": "From Old French mastin, probably from Latin mansuetus, tame, accustomed to the hand, from manus + suescere. The longest chain in the family; the mansuetus step is the weak link.",
+      "sources": [
+        {
+          "name": "Etymonline manufacture",
+          "url": "https://www.etymonline.com/word/manufacture"
+        }
+      ]
+    }
+  ],
+  "swapped_out": "*ǵʰes- — swapped out in favour of *man- (2) 'hand': Etymonline's *ghes- list is only the chiro- cluster (chiral, surgeon, surgery, enchiridion), while *man- (2) gives the big manage/manual/manufacture/mandate family."
+}

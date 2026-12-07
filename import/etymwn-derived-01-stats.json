@@ -1,0 +1,148 @@
+{
+  "stats": {
+    "raw_child_wrong_lang": 224,
+    "raw": 3200,
+    "dedupe": 159,
+    "drop_self": 5,
+    "pruned_total": 1498,
+    "drop_multiword_or_proper": 873,
+    "drop_inflection": 353,
+    "drop_cap": 293,
+    "drop_bad_chars_or_short": 19
+  },
+  "new_nodes": 1476,
+  "new_edges": 1486,
+  "skipped_cross_family": [
+    [
+      "en-sleep",
+      "en-sleepaway",
+      "wegh"
+    ],
+    [
+      "en-way",
+      "en-footway",
+      "ped"
+    ],
+    [
+      "en-weight",
+      "en-birthweight",
+      "bher-1"
+    ],
+    [
+      "lat-via",
+      "la-quadrivium",
+      "kwetwores"
+    ]
+  ],
+  "skipped_existing_edge": [
+    "ang-waes--en-was",
+    "en-insomnia--en-insomniac",
+    "en-kin--en-kindred",
+    "en-manage--en-manager",
+    "en-weigh--en-weight",
+    "lat-immortalis--en-immortal",
+    "lat-impedire--en-impede",
+    "lat-quartus--en-quarto"
+  ],
+  "top_parents": [
+    [
+      "en-black",
+      40
+    ],
+    [
+      "en-blue",
+      40
+    ],
+    [
+      "en-foot",
+      40
+    ],
+    [
+      "en-sleep",
+      40
+    ],
+    [
+      "en-way",
+      40
+    ],
+    [
+      "lat-pedo",
+      40
+    ],
+    [
+      "lat-quattuor",
+      40
+    ],
+    [
+      "en-weight",
+      33
+    ],
+    [
+      "en-four",
+      31
+    ],
+    [
+      "en-wave",
+      29
+    ]
+  ],
+  "longest_kept": [
+    [
+      "vectorcardiography",
+      "en-vector"
+    ],
+    [
+      "strawberry-blonde",
+      "en-blond"
+    ],
+    [
+      "four-on-the-floor",
+      "en-four"
+    ],
+    [
+      "square-shouldered",
+      "en-square"
+    ],
+    [
+      "dishwater-blonde",
+      "en-blond"
+    ],
+    [
+      "strawberry-blond",
+      "en-blond"
+    ],
+    [
+      "four-dimensional",
+      "en-four"
+    ],
+    [
+      "microperspective",
+      "en-perspective"
+    ],
+    [
+      "multiperspective",
+      "en-perspective"
+    ],
+    [
+      "nonquadrilateral",
+      "en-quadrilateral"
+    ]
+  ],
+  "ambiguous_parents": [
+    [
+      [
+        "eng",
+        "bear"
+      ],
+      [
+        "en-bear-v",
+        "en-bear-n"
+      ]
+    ]
+  ],
+  "totals_after": {
+    "nodes": 1814,
+    "edges": 1811
+  },
+  "note": "combined totals for the import (first run 1474/1483 + case-fix re-run 2/3). skipped_existing_edge is the original 8 from the first run; a later idempotency re-run lists 1494 because all imported edges then already exist."
+}
