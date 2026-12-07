@@ -9,36 +9,70 @@ the next export.
 
 this builder is the durable step after the export. it re-applies the
 additions that must survive the export cycle: the apple touch icon,
-and the opengraph / twitter tags.
+the opengraph / twitter tags, and the offline PWA (manifest +
+service worker).
 
 ## files
 
 - `build-wordspace.py` — the builder script (generates the pngs if
-  missing, injects the head tags idempotently, verifies the page).
+  missing, injects the head tags idempotently, writes the manifest
+  and service worker, verifies the page).
+- `deploy-wordspace.sh` — one command for build + deploy + live
+  verification (see below).
 - `apple-touch-icon.png` — 180x180, one icon for the whole wordspace
   project. parchment background, branching root/tree motif, brown
   accent #9a5b12, matching the site.
 - `og-image.png` — 1200x630, same style, with the site title.
+- `icon-192.png`, `icon-512.png` — same motif, for the PWA manifest.
 
 ## flow (every currentize)
 
+the export cannot live in a shell script — there is no cli for it,
+artifact.export is an agent tool, not a command on disk. so the flow
+is one agent step, then one command:
+
 ```sh
 # 1. export the artifact (etymology-explorer) to a fresh index.html
-# 2. run the builder — input defaults to the current deploy copy,
-#    pass --input to use a fresh export instead:
-python3 ~/workspace/etymology-explorer/build/build-wordspace.py \
-  --input /path/to/exported/index.html
-
-# 3. deploy (vercel project wordspace, org ozmos):
-cd ~/workspace/vercel-apps/wordspace
-~/workspace/vercel-cli/node_modules/.bin/vercel deploy --prod --yes --scope ozmos
-
-# 4. curl-verify:
-curl -s -o /dev/null -w "%{http_code}\n" https://wordspace.casuconsulto.click/
-curl -s -o /dev/null -w "%{http_code}\n" https://wordspace.casuconsulto.click/apple-touch-icon.png
-curl -s -o /dev/null -w "%{http_code}\n" https://wordspace.casuconsulto.click/og-image.png
-curl -s https://wordspace.casuconsulto.click/ | grep -o 'og:title[^>]*'
+# 2. one command: build + deploy + curl-verify live:
+~/workspace/etymology-explorer/build/deploy-wordspace.sh /path/to/exported/index.html
 ```
+
+with no argument it reuses the current deploy copy as input. what the
+script does, in order, stopping on any failure (`set -e`):
+
+1. `build-wordspace.py --input <export>` (or no --input, deploy copy)
+2. `vercel deploy --prod --yes --scope ozmos` from
+   `~/workspace/vercel-apps/wordspace` (vercel project wordspace,
+   org ozmos)
+3. curl-verify live: index 200 with the counts string, builder block
+   present once, manifest link + sw registration present, manifest
+   200 and parses as json, sw.js 200, all four pngs 200. pass/fail
+   printed per check, exit non-zero on any fail.
+
+## offline PWA
+
+oz approved this as the exception to his earlier no-offline-pwa call:
+wordspace is one static page with the data baked in and nothing to
+call out to, so offline is real here.
+
+- `manifest.webmanifest` — name Etymography, short_name wordspace,
+  display standalone, theme/background #f7f3ea (the light parchment;
+  the dark #16130e exists in the site palette too, but a manifest
+  takes one colour, so light parchment is the choice), icons
+  192 + 512 + the 180 touch icon.
+- `sw.js` — cache-first for the page + manifest + all icons, with a
+  versioned cache name `wordspace-<first 12 of the data.json sha256>`.
+  a new deploy with new data gets a new cache name, and old caches
+  are deleted on activate, so a stale copy of the etymology is never
+  served forever. navigation requests fall back to the cached page
+  when offline. the page registers the worker on load, from the
+  builder's head block.
+- the builder writes manifest + sw.js + icons + index.html into the
+  deploy dir every run, and the deploy script verifies all of them
+  live. there is no vercel.json in wordspace (the hub's sw.js
+  no-store rule is a hub rule, not wordspace's) — the deploy script
+  prints the live cache-control headers for sw.js so the posture is
+  visible instead of assumed.
 
 ## vercel deploy set
 
@@ -48,13 +82,18 @@ wordspace used to deploy as `index.html` + `.vercel/` only. it is now:
 index.html
 apple-touch-icon.png
 og-image.png
+icon-192.png
+icon-512.png
+manifest.webmanifest
+sw.js
 .vercel/
 ```
 
-all three files must be in `~/workspace/vercel-apps/wordspace/` at deploy
-time. a deploy that drops the pngs silently breaks the touch icon and
-the og image — the builder writes all three into that dir every run,
-so check they are there before deploying.
+all seven files must be in `~/workspace/vercel-apps/wordspace/` at
+deploy time. a deploy that drops any of them silently breaks the
+touch icon, the og image, or the offline install. the builder writes
+all seven into that dir every run, so check they are there before
+deploying.
 
 ## what the script injects
 
@@ -62,6 +101,9 @@ into `<head>`, inside a `<!-- wordspace-builder:begin -->` … `<!-- wordspace-b
 block that is stripped and re-inserted on every run (never double-injected):
 
 - `<link rel="apple-touch-icon" href="/apple-touch-icon.png" />`
+- `<link rel="manifest" href="/manifest.webmanifest" />` +
+  `<meta name="theme-color" content="#f7f3ea" />` + the service-worker
+  registration (`navigator.serviceWorker.register("/sw.js")` on load)
 - meta description + og:type website + og:url
   https://wordspace.casuconsulto.click/ + og:site_name wordspace +
   og:title + og:description + og:image (absolute url on wordspace) +
@@ -77,7 +119,9 @@ title/description come from the page's own copy, never invented.
   (2,222 nodes, 3,019 edges, 25 families, 67 empty glosses at time
   of writing), and the counts string is present
 - every injected tag is present exactly once
-- both pngs are real png bytes at exactly the right dimensions
+- all four pngs are real png bytes at exactly the right dimensions
+- the manifest parses as json, and sw.js carries the versioned cache
+  name for the current data hash
 - a second run is a no-op on the tags (idempotency check)
 
 ## honest note
