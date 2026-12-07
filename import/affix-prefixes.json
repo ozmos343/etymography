@@ -1,0 +1,4044 @@
+{
+ "nodes": [
+  {
+   "id": "aff-un",
+   "form": "un-",
+   "display": "un-",
+   "language": "ang",
+   "gloss": "not, opposite of; reversal, deprivation, removal",
+   "attested": true,
+   "kind": "affix",
+   "family_id": null,
+   "note": "Two Old English sources merged in one English prefix: un- (1) of negation, from OE un-, PGmc *un-, PIE *n-, combining form of PIE *ne- 'not'; un- (2) of reversal and deprivation, from OE on-/un-, PGmc *andi-, PIE *anti 'against, opposite'. Etymonline treats them as un- (1) and un- (2).",
+   "sources": [
+    {
+     "name": "Etymonline un-",
+     "url": "https://www.etymonline.com/word/un-"
+    }
+   ],
+   "affix_role": "prefix"
+  },
+  {
+   "id": "aff-re",
+   "form": "re-",
+   "display": "re-",
+   "language": "la",
+   "gloss": "back, back from, back to the original place; again, anew, once more; undoing, backward",
+   "attested": true,
+   "kind": "affix",
+   "family_id": null,
+   "note": "From Old French re-, Latin re-, PIE *ure 'back' (de Vaan) or *wret-/*wert- 'to turn' (Watkins). Reduced to red- before vowels and h.",
+   "sources": [
+    {
+     "name": "Etymonline re-",
+     "url": "https://www.etymonline.com/word/re-"
+    }
+   ],
+   "affix_role": "prefix"
+  },
+  {
+   "id": "aff-dis",
+   "form": "dis-",
+   "display": "dis-",
+   "language": "la",
+   "gloss": "lack of, not; opposite of, do the opposite of; apart, away",
+   "attested": true,
+   "kind": "affix",
+   "family_id": null,
+   "note": "From Old French des-, Latin dis- 'apart, asunder, not, un-', PIE *dis- 'apart, asunder', secondary form of *dwis-, related to bis and duo. Assimilates to dif- before f-, di- before voiced consonants.",
+   "sources": [
+    {
+     "name": "Etymonline dis-",
+     "url": "https://www.etymonline.com/word/dis-"
+    }
+   ],
+   "affix_role": "prefix"
+  },
+  {
+   "id": "aff-mis",
+   "form": "mis-",
+   "display": "mis-",
+   "language": "ang",
+   "gloss": "bad, wrong; badly, wrongly; failed, mistaken",
+   "attested": true,
+   "kind": "affix",
+   "family_id": null,
+   "note": "From Middle English mys-, mis-, Old English mis-, PGmc *missa- 'wrongly, badly', from *missaz (whence also miss), PIE *mit-stos 'mutual, reciprocal', from *meyt(h2)- 'to replace, switch, exchange, swap', extended from *mey- 'to change'. The PIE root is marked uncertain on Wiktionary.",
+   "sources": [
+    {
+     "name": "Wiktionary mis-",
+     "url": "https://en.wiktionary.org/wiki/mis-"
+    }
+   ],
+   "affix_role": "prefix"
+  },
+  {
+   "id": "aff-pre",
+   "form": "pre-",
+   "display": "pre-",
+   "language": "la",
+   "gloss": "before, in front of (in time or place)",
+   "attested": true,
+   "kind": "affix",
+   "family_id": null,
+   "note": "From Old French pre-, Medieval Latin pre-, Latin prae 'before in time or place', PIE *peri-, extended form of *per- (1) 'forward'.",
+   "sources": [
+    {
+     "name": "Etymonline pre-",
+     "url": "https://www.etymonline.com/word/pre-"
+    }
+   ],
+   "affix_role": "prefix"
+  },
+  {
+   "id": "aff-post",
+   "form": "post-",
+   "display": "post-",
+   "language": "la",
+   "gloss": "after, behind, afterward",
+   "attested": true,
+   "kind": "affix",
+   "family_id": null,
+   "note": "From Latin post 'behind, after, afterward', from *pos-ti, PIE *apo-.",
+   "sources": [
+    {
+     "name": "Etymonline post-",
+     "url": "https://www.etymonline.com/word/post-"
+    }
+   ],
+   "affix_role": "prefix"
+  },
+  {
+   "id": "aff-anti",
+   "form": "anti-",
+   "display": "anti-",
+   "language": "grc",
+   "gloss": "against, opposed to, opposite of, instead",
+   "attested": true,
+   "kind": "affix",
+   "family_id": null,
+   "note": "From Old French anti-, Latin anti-, Greek anti, PIE *anti 'against' (also 'in front of, before', root *ant- 'front, forehead'). Shortened to ant- before vowels and h. In a few English words (anticipate, antique) anti- represents Latin ante-, not anti-.",
+   "sources": [
+    {
+     "name": "Etymonline anti-",
+     "url": "https://www.etymonline.com/word/anti-"
+    }
+   ],
+   "affix_role": "prefix"
+  },
+  {
+   "id": "aff-de",
+   "form": "de-",
+   "display": "de-",
+   "language": "la",
+   "gloss": "down, off, away, from among, down from; down to the bottom, totally (intensive/completive); undo, reverse, privative",
+   "attested": true,
+   "kind": "affix",
+   "family_id": null,
+   "note": "From Latin de, PIE demonstrative stem *de-. As a living prefix in English its primary function is privative/reversive (defrost, defuse, de-escalate); in older borrowings it is often intensive/completive.",
+   "sources": [
+    {
+     "name": "Etymonline de-",
+     "url": "https://www.etymonline.com/word/de-"
+    }
+   ],
+   "affix_role": "prefix"
+  },
+  {
+   "id": "aff-ex",
+   "form": "ex-",
+   "display": "ex-",
+   "language": "la",
+   "gloss": "out of, from; upwards, completely, deprive of, without; former",
+   "attested": true,
+   "kind": "affix",
+   "family_id": null,
+   "note": "From Latin ex, PIE *eghs 'out'. Reduced to e- before b/d/g, consonantal i/l/m/n/v. The intensive sense ('thoroughly') is common in borrowings such as expect.",
+   "sources": [
+    {
+     "name": "Etymonline ex-",
+     "url": "https://www.etymonline.com/word/ex-"
+    }
+   ],
+   "affix_role": "prefix"
+  },
+  {
+   "id": "aff-sub",
+   "form": "sub-",
+   "display": "sub-",
+   "language": "la",
+   "gloss": "under, beneath; behind; from under; resulting from further division; inferior, subordinate; somewhat, partial",
+   "attested": true,
+   "kind": "affix",
+   "family_id": null,
+   "note": "From Latin sub, PIE *(s)up-, variant of *upo 'under'. Assimilated before c/f/g/p/r/m; su- before s-.",
+   "sources": [
+    {
+     "name": "Etymonline sub-",
+     "url": "https://www.etymonline.com/word/sub-"
+    }
+   ],
+   "affix_role": "prefix"
+  },
+  {
+   "id": "aff-super",
+   "form": "super-",
+   "display": "super-",
+   "language": "la",
+   "gloss": "above, over; over, beyond",
+   "attested": true,
+   "kind": "affix",
+   "family_id": null,
+   "note": "From Latin super, PIE *(s)uper-, variant of *uper 'over'. Appears as sur- in words via Old French.",
+   "sources": [
+    {
+     "name": "Etymonline super-",
+     "url": "https://www.etymonline.com/word/super-"
+    }
+   ],
+   "affix_role": "prefix"
+  },
+  {
+   "id": "aff-inter",
+   "form": "inter-",
+   "display": "inter-",
+   "language": "la",
+   "gloss": "between, among, during",
+   "attested": true,
+   "kind": "affix",
+   "family_id": null,
+   "note": "From Latin inter, PIE *enter 'between, among', comparative of *en 'in'. Appears as entre- in French borrowings; intel- before l- in Latin.",
+   "sources": [
+    {
+     "name": "Etymonline inter-",
+     "url": "https://www.etymonline.com/word/inter-"
+    }
+   ],
+   "affix_role": "prefix"
+  },
+  {
+   "id": "aff-trans",
+   "form": "trans-",
+   "display": "trans-",
+   "language": "la",
+   "gloss": "across, beyond, through, on the other side of; go beyond",
+   "attested": true,
+   "kind": "affix",
+   "family_id": null,
+   "note": "From Latin trans, PIE *tra-, variant of *tere- (2) 'cross over, pass through, overcome'.",
+   "sources": [
+    {
+     "name": "Etymonline trans-",
+     "url": "https://www.etymonline.com/word/trans-"
+    }
+   ],
+   "affix_role": "prefix"
+  },
+  {
+   "id": "aff-over",
+   "form": "over-",
+   "display": "over-",
+   "language": "ang",
+   "gloss": "above; highest; across; higher in power or authority; too much; above normal; outer; beyond in time, too long",
+   "attested": true,
+   "kind": "affix",
+   "family_id": null,
+   "note": "From Old English ofer, PIE *uper 'over'.",
+   "sources": [
+    {
+     "name": "Etymonline over-",
+     "url": "https://www.etymonline.com/word/over-"
+    }
+   ],
+   "affix_role": "prefix"
+  },
+  {
+   "id": "aff-under",
+   "form": "under-",
+   "display": "under-",
+   "language": "ang",
+   "gloss": "beneath, under; less than, deficient, insufficient; subordinate to",
+   "attested": true,
+   "kind": "affix",
+   "family_id": null,
+   "note": "From Middle English under-, Old English under-, PGmc *under, PIE *(H)ndher 'below' and *h1nter 'inside'.",
+   "sources": [
+    {
+     "name": "Wiktionary under-",
+     "url": "https://en.wiktionary.org/wiki/under-"
+    }
+   ],
+   "affix_role": "prefix"
+  },
+  {
+   "id": "aff-out",
+   "form": "out-",
+   "display": "out-",
+   "language": "ang",
+   "gloss": "motion/direction from within; removal; to a full end, completely; beyond the bounds of",
+   "attested": true,
+   "kind": "affix",
+   "family_id": null,
+   "note": "From Old English ut, PGmc *ut-, PIE *widh- 'up, out'.",
+   "sources": [
+    {
+     "name": "Etymonline out-",
+     "url": "https://www.etymonline.com/word/out-"
+    }
+   ],
+   "affix_role": "prefix"
+  },
+  {
+   "id": "aff-fore",
+   "form": "fore-",
+   "display": "fore-",
+   "language": "ang",
+   "gloss": "before in time, rank, position; front part; earliest time",
+   "attested": true,
+   "kind": "affix",
+   "family_id": null,
+   "note": "From Old English fore-, PGmc *fura 'before', PIE *prae-, extended form of *per- (1) 'forward'.",
+   "sources": [
+    {
+     "name": "Etymonline fore-",
+     "url": "https://www.etymonline.com/word/fore-"
+    }
+   ],
+   "affix_role": "prefix"
+  },
+  {
+   "id": "aff-non",
+   "form": "non-",
+   "display": "non-",
+   "language": "la",
+   "gloss": "not, lack of; sham",
+   "attested": true,
+   "kind": "affix",
+   "family_id": null,
+   "note": "From Anglo-French noun-, Old French non-, Latin non 'not', from Old Latin noenum (*ne oinom, PIE *ne- 'not' + *oi-no- 'one'). Mere negation or absence, as against un-, which gives the opposite.",
+   "sources": [
+    {
+     "name": "Etymonline non-",
+     "url": "https://www.etymonline.com/word/non-"
+    }
+   ],
+   "affix_role": "prefix"
+  },
+  {
+   "id": "aff-a",
+   "form": "a-",
+   "display": "a-",
+   "language": "grc",
+   "gloss": "not, without",
+   "attested": true,
+   "kind": "affix",
+   "family_id": null,
+   "note": "Greek a-, an- (the alpha privative), PIE *ne- 'not'. an- before vowels. Distinct from Old English a- (1) (aflame, akin, afoot, from OE an 'on, in, into') and from Latin a-/ab- 'away' (aff-ab): Etymonline lists three separate a- prefixes.",
+   "sources": [
+    {
+     "name": "Etymonline a-",
+     "url": "https://www.etymonline.com/word/a-"
+    }
+   ],
+   "affix_role": "prefix"
+  },
+  {
+   "id": "aff-ab",
+   "form": "ab-",
+   "display": "ab-",
+   "language": "la",
+   "gloss": "away, from, from off, down; disjunction, separation, departure",
+   "attested": true,
+   "kind": "affix",
+   "family_id": null,
+   "note": "From Latin ab, PIE *apo- 'off, away'. Reduced to a- before m/p/v; abs- before c/q/t. No English word in data.json yet attests it; the prefix is added sourced, with zero component edges.",
+   "sources": [
+    {
+     "name": "Etymonline ab-",
+     "url": "https://www.etymonline.com/word/ab-"
+    }
+   ],
+   "affix_role": "prefix"
+  },
+  {
+   "id": "aff-be",
+   "form": "be-",
+   "display": "be-",
+   "language": "ang",
+   "gloss": "near, in, by, during, about; around",
+   "attested": true,
+   "kind": "affix",
+   "family_id": null,
+   "note": "From Old English be-/bi, PGmc *bi 'around, about', PIE *bhi, reduced form of *ambhi- 'around'.",
+   "sources": [
+    {
+     "name": "Etymonline be-",
+     "url": "https://www.etymonline.com/word/be-"
+    }
+   ],
+   "affix_role": "prefix"
+  },
+  {
+   "id": "aff-en",
+   "form": "en-",
+   "display": "en-",
+   "language": "la",
+   "gloss": "in; into; put in or on; cause to be, make into; intensive",
+   "attested": true,
+   "kind": "affix",
+   "family_id": null,
+   "note": "en- (1): from French en-, Latin in- (PIE *en 'in'); en- (2): Greek en 'in'. Assimilates to em- before p/b/m/l/r.",
+   "sources": [
+    {
+     "name": "Etymonline en-",
+     "url": "https://www.etymonline.com/word/en-"
+    }
+   ],
+   "affix_role": "prefix"
+  },
+  {
+   "id": "aff-pro",
+   "form": "pro-",
+   "display": "pro-",
+   "language": "la",
+   "gloss": "forward, forth, toward the front; beforehand, in advance; taking care of; in place of, on behalf of",
+   "attested": true,
+   "kind": "affix",
+   "family_id": null,
+   "note": "From Latin pro / Greek pro, PIE *pro-, extended form of *per- (1) 'forward'. The modern 'in favor of' sense is 19th century.",
+   "sources": [
+    {
+     "name": "Etymonline pro-",
+     "url": "https://www.etymonline.com/word/pro-"
+    }
+   ],
+   "affix_role": "prefix"
+  },
+  {
+   "id": "aff-retro",
+   "form": "retro-",
+   "display": "retro-",
+   "language": "la",
+   "gloss": "backwards; behind",
+   "attested": true,
+   "kind": "affix",
+   "family_id": null,
+   "note": "From Latin retro, probably the ablative of *reteros, based on re- 'back'.",
+   "sources": [
+    {
+     "name": "Etymonline retro-",
+     "url": "https://www.etymonline.com/word/retro-"
+    }
+   ],
+   "affix_role": "prefix"
+  },
+  {
+   "id": "aff-semi",
+   "form": "semi-",
+   "display": "semi-",
+   "language": "la",
+   "gloss": "half; partial, incomplete; somewhat, rather, quasi-",
+   "attested": true,
+   "kind": "affix",
+   "family_id": null,
+   "note": "Borrowed from Latin semi- 'half', PIE *semi-/*semi 'half'. Cognate with Greek hemi- and English sam.",
+   "sources": [
+    {
+     "name": "Wiktionary semi-",
+     "url": "https://en.wiktionary.org/wiki/semi-"
+    }
+   ],
+   "affix_role": "prefix"
+  },
+  {
+   "id": "aff-bi",
+   "form": "bi-",
+   "display": "bi-",
+   "language": "la",
+   "gloss": "two, having two, twice, double, doubly, twofold, once every two",
+   "attested": true,
+   "kind": "affix",
+   "family_id": null,
+   "note": "From Latin bi-, Old Latin dvi-, PIE *dwo- 'two'. bin- before vowels.",
+   "sources": [
+    {
+     "name": "Etymonline bi-",
+     "url": "https://www.etymonline.com/word/bi-"
+    }
+   ],
+   "affix_role": "prefix"
+  },
+  {
+   "id": "aff-tri",
+   "form": "tri-",
+   "display": "tri-",
+   "language": "la",
+   "gloss": "three, having three, once every three",
+   "attested": true,
+   "kind": "affix",
+   "family_id": null,
+   "note": "From Latin tres (neuter tria) / Greek trias, treis, PIE *trei- 'three'. Of Latin and Greek origin.",
+   "sources": [
+    {
+     "name": "Etymonline tri-",
+     "url": "https://www.etymonline.com/word/tri-"
+    }
+   ],
+   "affix_role": "prefix"
+  },
+  {
+   "id": "aff-mono",
+   "form": "mono-",
+   "display": "mono-",
+   "language": "grc",
+   "gloss": "one, single, alone; containing one",
+   "attested": true,
+   "kind": "affix",
+   "family_id": null,
+   "note": "From Greek monos 'single, alone', PIE *men- (4) 'small, isolated'.",
+   "sources": [
+    {
+     "name": "Etymonline mono-",
+     "url": "https://www.etymonline.com/word/mono-"
+    }
+   ],
+   "affix_role": "prefix"
+  },
+  {
+   "id": "aff-multi",
+   "form": "multi-",
+   "display": "multi-",
+   "language": "la",
+   "gloss": "many, many times, much",
+   "attested": true,
+   "kind": "affix",
+   "family_id": null,
+   "note": "From Latin multus 'much, many', PIE *ml-to-, root *mel- (2) 'strong, great, numerous'. mult- before vowels.",
+   "sources": [
+    {
+     "name": "Etymonline multi-",
+     "url": "https://www.etymonline.com/word/multi-"
+    }
+   ],
+   "affix_role": "prefix"
+  },
+  {
+   "id": "aff-poly",
+   "form": "poly-",
+   "display": "poly-",
+   "language": "grc",
+   "gloss": "many, much, multi-, one or more",
+   "attested": true,
+   "kind": "affix",
+   "family_id": null,
+   "note": "From Greek polys 'much', PIE *pele- (1) 'to fill'. The Greek equivalent of Latin multi-.",
+   "sources": [
+    {
+     "name": "Etymonline poly-",
+     "url": "https://www.etymonline.com/word/poly-"
+    }
+   ],
+   "affix_role": "prefix"
+  },
+  {
+   "id": "aff-auto",
+   "form": "auto-",
+   "display": "auto-",
+   "language": "grc",
+   "gloss": "self, one's own, by oneself, of oneself",
+   "attested": true,
+   "kind": "affix",
+   "family_id": null,
+   "note": "From Greek autos 'self, same'. aut- before vowels, auth- before aspirates. From 1895 also 'automobile'.",
+   "sources": [
+    {
+     "name": "Etymonline auto-",
+     "url": "https://www.etymonline.com/word/auto-"
+    }
+   ],
+   "affix_role": "prefix"
+  },
+  {
+   "id": "aff-tele",
+   "form": "tele-",
+   "display": "tele-",
+   "language": "grc",
+   "gloss": "far, far off, operating over distance",
+   "attested": true,
+   "kind": "affix",
+   "family_id": null,
+   "note": "Word-forming element of Greek origin, from Greek tele 'far off, afar, at or to a distance', related to teleos (genitive telos) 'end, goal, completion, result', PIE *kwel- (2) 'far' in space or time. tel- before vowels. Built here as a prefix; do not also build it as a stem.",
+   "sources": [
+    {
+     "name": "Etymonline tele-",
+     "url": "https://www.etymonline.com/word/tele-"
+    }
+   ],
+   "affix_role": "prefix"
+  },
+  {
+   "id": "aff-in-neg",
+   "form": "in-",
+   "display": "in-",
+   "language": "la",
+   "gloss": "not, opposite of, without",
+   "attested": true,
+   "kind": "affix",
+   "family_id": null,
+   "note": "Negative Latin in- 'not', PIE *ne- 'not', cognate with Greek an- and Old English un-. im-/il-/ir- by assimilation of -n- with the following consonant. Distinct from directional in- (aff-in, PIE *en 'in'): the two Latin prefixes are unrelated homophones; Etymonline lists them as in- (1) 'not' and in- (2) 'in'. One node covers all allomorphs (im-/il-/ir-).",
+   "sources": [
+    {
+     "name": "Etymonline in-",
+     "url": "https://www.etymonline.com/word/in-"
+    }
+   ],
+   "affix_role": "prefix"
+  }
+ ],
+ "edges": [
+  {
+   "id": "aff-un--en-unbirth--component",
+   "from": "aff-un",
+   "to": "en-unbirth",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists unbirth in 'English terms prefixed with un-'.",
+   "sources": [
+    {
+     "name": "Wiktionary unbirth",
+     "url": "https://en.wiktionary.org/wiki/unbirth"
+    }
+   ]
+  },
+  {
+   "id": "aff-un--en-unbishop--component",
+   "from": "aff-un",
+   "to": "en-unbishop",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists unbishop in 'English terms prefixed with un-'.",
+   "sources": [
+    {
+     "name": "Wiktionary unbishop",
+     "url": "https://en.wiktionary.org/wiki/unbishop"
+    }
+   ]
+  },
+  {
+   "id": "aff-un--en-unblack--component",
+   "from": "aff-un",
+   "to": "en-unblack",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists unblack in 'English terms prefixed with un-'.",
+   "sources": [
+    {
+     "name": "Wiktionary unblack",
+     "url": "https://en.wiktionary.org/wiki/unblack"
+    }
+   ]
+  },
+  {
+   "id": "aff-un--en-unblue--component",
+   "from": "aff-un",
+   "to": "en-unblue",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists unblue in 'English terms prefixed with un-'.",
+   "sources": [
+    {
+     "name": "Wiktionary unblue",
+     "url": "https://en.wiktionary.org/wiki/unblue"
+    }
+   ]
+  },
+  {
+   "id": "aff-un--en-unexpected--component",
+   "from": "aff-un",
+   "to": "en-unexpected",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists unexpected in 'English terms prefixed with un-'.",
+   "sources": [
+    {
+     "name": "Wiktionary unexpected",
+     "url": "https://en.wiktionary.org/wiki/unexpected"
+    }
+   ]
+  },
+  {
+   "id": "aff-un--en-unfetter--component",
+   "from": "aff-un",
+   "to": "en-unfetter",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists unfetter in 'English terms prefixed with un-'.",
+   "sources": [
+    {
+     "name": "Wiktionary unfetter",
+     "url": "https://en.wiktionary.org/wiki/unfetter"
+    }
+   ]
+  },
+  {
+   "id": "aff-un--en-ungender--component",
+   "from": "aff-un",
+   "to": "en-ungender",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists ungender in 'English terms prefixed with un-'.",
+   "sources": [
+    {
+     "name": "Wiktionary ungender",
+     "url": "https://en.wiktionary.org/wiki/ungender"
+    }
+   ]
+  },
+  {
+   "id": "aff-un--en-unhypnotic--component",
+   "from": "aff-un",
+   "to": "en-unhypnotic",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists unhypnotic in 'English terms prefixed with un-'.",
+   "sources": [
+    {
+     "name": "Wiktionary unhypnotic",
+     "url": "https://en.wiktionary.org/wiki/unhypnotic"
+    }
+   ]
+  },
+  {
+   "id": "aff-un--en-unkind--component",
+   "from": "aff-un",
+   "to": "en-unkind",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists unkind in 'English terms prefixed with un-'.",
+   "sources": [
+    {
+     "name": "Wiktionary unkind",
+     "url": "https://en.wiktionary.org/wiki/unkind"
+    }
+   ]
+  },
+  {
+   "id": "aff-un--en-unkindred--component",
+   "from": "aff-un",
+   "to": "en-unkindred",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists unkindred in 'English terms prefixed with un-'.",
+   "sources": [
+    {
+     "name": "Wiktionary unkindred",
+     "url": "https://en.wiktionary.org/wiki/unkindred"
+    }
+   ]
+  },
+  {
+   "id": "aff-un--en-unmanacle--component",
+   "from": "aff-un",
+   "to": "en-unmanacle",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists unmanacle in 'English terms prefixed with un-'.",
+   "sources": [
+    {
+     "name": "Wiktionary unmanacle",
+     "url": "https://en.wiktionary.org/wiki/unmanacle"
+    }
+   ]
+  },
+  {
+   "id": "aff-un--en-unmanageable--component",
+   "from": "aff-un",
+   "to": "en-unmanageable",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists unmanageable in 'English terms prefixed with un-'.",
+   "sources": [
+    {
+     "name": "Wiktionary unmanageable",
+     "url": "https://en.wiktionary.org/wiki/unmanageable"
+    }
+   ]
+  },
+  {
+   "id": "aff-un--en-unmorbid--component",
+   "from": "aff-un",
+   "to": "en-unmorbid",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists unmorbid in 'English terms prefixed with un-'.",
+   "sources": [
+    {
+     "name": "Wiktionary unmorbid",
+     "url": "https://en.wiktionary.org/wiki/unmorbid"
+    }
+   ]
+  },
+  {
+   "id": "aff-un--en-unnature--component",
+   "from": "aff-un",
+   "to": "en-unnature",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists unnature in 'English terms prefixed with un-'.",
+   "sources": [
+    {
+     "name": "Wiktionary unnature",
+     "url": "https://en.wiktionary.org/wiki/unnature"
+    }
+   ]
+  },
+  {
+   "id": "aff-un--en-unobvious--component",
+   "from": "aff-un",
+   "to": "en-unobvious",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists unobvious in 'English terms prefixed with un-'.",
+   "sources": [
+    {
+     "name": "Wiktionary unobvious",
+     "url": "https://en.wiktionary.org/wiki/unobvious"
+    }
+   ]
+  },
+  {
+   "id": "aff-un--en-unpardonable--component",
+   "from": "aff-un",
+   "to": "en-unpardonable",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists unpardonable in 'English terms prefixed with un-'.",
+   "sources": [
+    {
+     "name": "Wiktionary unpardonable",
+     "url": "https://en.wiktionary.org/wiki/unpardonable"
+    }
+   ]
+  },
+  {
+   "id": "aff-un--en-unrespect--component",
+   "from": "aff-un",
+   "to": "en-unrespect",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists unrespect in 'English terms prefixed with un-'.",
+   "sources": [
+    {
+     "name": "Wiktionary unrespect",
+     "url": "https://en.wiktionary.org/wiki/unrespect"
+    }
+   ]
+  },
+  {
+   "id": "aff-un--en-unspectacular--component",
+   "from": "aff-un",
+   "to": "en-unspectacular",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists unspectacular in 'English terms prefixed with un-'.",
+   "sources": [
+    {
+     "name": "Wiktionary unspectacular",
+     "url": "https://en.wiktionary.org/wiki/unspectacular"
+    }
+   ]
+  },
+  {
+   "id": "aff-un--en-unsufferable--component",
+   "from": "aff-un",
+   "to": "en-unsufferable",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists unsufferable in 'English terms prefixed with un-'.",
+   "sources": [
+    {
+     "name": "Wiktionary unsufferable",
+     "url": "https://en.wiktionary.org/wiki/unsufferable"
+    }
+   ]
+  },
+  {
+   "id": "aff-un--en-unsurrendering--component",
+   "from": "aff-un",
+   "to": "en-unsurrendering",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists unsurrendering in 'English terms prefixed with un-'.",
+   "sources": [
+    {
+     "name": "Wiktionary unsurrendering",
+     "url": "https://en.wiktionary.org/wiki/unsurrendering"
+    }
+   ]
+  },
+  {
+   "id": "aff-un--en-unsuspect--component",
+   "from": "aff-un",
+   "to": "en-unsuspect",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists unsuspect in 'English terms prefixed with un-'.",
+   "sources": [
+    {
+     "name": "Wiktionary unsuspect",
+     "url": "https://en.wiktionary.org/wiki/unsuspect"
+    }
+   ]
+  },
+  {
+   "id": "aff-un--en-unwayed--component",
+   "from": "aff-un",
+   "to": "en-unwayed",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists unwayed in 'English terms prefixed with un-'.",
+   "sources": [
+    {
+     "name": "Wiktionary unwayed",
+     "url": "https://en.wiktionary.org/wiki/unwayed"
+    }
+   ]
+  },
+  {
+   "id": "aff-un--en-unweight--component",
+   "from": "aff-un",
+   "to": "en-unweight",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists unweight in 'English terms prefixed with un-'.",
+   "sources": [
+    {
+     "name": "Wiktionary unweight",
+     "url": "https://en.wiktionary.org/wiki/unweight"
+    }
+   ]
+  },
+  {
+   "id": "aff-re--en-rebirth--component",
+   "from": "aff-re",
+   "to": "en-rebirth",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists rebirth in 'English terms prefixed with re-'.",
+   "sources": [
+    {
+     "name": "Wiktionary rebirth",
+     "url": "https://en.wiktionary.org/wiki/rebirth"
+    }
+   ]
+  },
+  {
+   "id": "aff-re--en-respect--component",
+   "from": "aff-re",
+   "to": "en-respect",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists respect in 'English terms prefixed with re-'.",
+   "sources": [
+    {
+     "name": "Wiktionary respect",
+     "url": "https://en.wiktionary.org/wiki/respect"
+    }
+   ]
+  },
+  {
+   "id": "aff-re--en-rebleach--component",
+   "from": "aff-re",
+   "to": "en-rebleach",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists rebleach in 'English terms prefixed with re-'.",
+   "sources": [
+    {
+     "name": "Wiktionary rebleach",
+     "url": "https://en.wiktionary.org/wiki/rebleach"
+    }
+   ]
+  },
+  {
+   "id": "aff-re--en-reconvey--component",
+   "from": "aff-re",
+   "to": "en-reconvey",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists reconvey in 'English terms prefixed with re-'.",
+   "sources": [
+    {
+     "name": "Wiktionary reconvey",
+     "url": "https://en.wiktionary.org/wiki/reconvey"
+    }
+   ]
+  },
+  {
+   "id": "aff-re--en-redate--component",
+   "from": "aff-re",
+   "to": "en-redate",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists redate in 'English terms prefixed with re-'.",
+   "sources": [
+    {
+     "name": "Wiktionary redate",
+     "url": "https://en.wiktionary.org/wiki/redate"
+    }
+   ]
+  },
+  {
+   "id": "aff-re--en-reendow--component",
+   "from": "aff-re",
+   "to": "en-reendow",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists reendow in 'English terms prefixed with re-'.",
+   "sources": [
+    {
+     "name": "Wiktionary reendow",
+     "url": "https://en.wiktionary.org/wiki/reendow"
+    }
+   ]
+  },
+  {
+   "id": "aff-re--en-reflame--component",
+   "from": "aff-re",
+   "to": "en-reflame",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists reflame in 'English terms prefixed with re-'.",
+   "sources": [
+    {
+     "name": "Wiktionary reflame",
+     "url": "https://en.wiktionary.org/wiki/reflame"
+    }
+   ]
+  },
+  {
+   "id": "aff-re--en-regender--component",
+   "from": "aff-re",
+   "to": "en-regender",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists regender in 'English terms prefixed with re-'.",
+   "sources": [
+    {
+     "name": "Wiktionary regender",
+     "url": "https://en.wiktionary.org/wiki/regender"
+    }
+   ]
+  },
+  {
+   "id": "aff-re--en-regenesis--component",
+   "from": "aff-re",
+   "to": "en-regenesis",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists regenesis in 'English terms prefixed with re-'.",
+   "sources": [
+    {
+     "name": "Wiktionary regenesis",
+     "url": "https://en.wiktionary.org/wiki/regenesis"
+    }
+   ]
+  },
+  {
+   "id": "aff-re--en-remanufacture--component",
+   "from": "aff-re",
+   "to": "en-remanufacture",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists remanufacture in 'English terms prefixed with re-'.",
+   "sources": [
+    {
+     "name": "Wiktionary remanufacture",
+     "url": "https://en.wiktionary.org/wiki/remanufacture"
+    }
+   ]
+  },
+  {
+   "id": "aff-re--en-reweight--component",
+   "from": "aff-re",
+   "to": "en-reweight",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists reweight in 'English terms prefixed with re-'.",
+   "sources": [
+    {
+     "name": "Wiktionary reweight",
+     "url": "https://en.wiktionary.org/wiki/reweight"
+    }
+   ]
+  },
+  {
+   "id": "aff-re--en-rerender--component",
+   "from": "aff-re",
+   "to": "en-rerender",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists rerender in 'English terms prefixed with re-'.",
+   "sources": [
+    {
+     "name": "Wiktionary rerender",
+     "url": "https://en.wiktionary.org/wiki/rerender"
+    }
+   ]
+  },
+  {
+   "id": "aff-re--en-rescope--component",
+   "from": "aff-re",
+   "to": "en-rescope",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists rescope in 'English terms prefixed with re-'.",
+   "sources": [
+    {
+     "name": "Wiktionary rescope",
+     "url": "https://en.wiktionary.org/wiki/rescope"
+    }
+   ]
+  },
+  {
+   "id": "aff-re--en-retransfer--component",
+   "from": "aff-re",
+   "to": "en-retransfer",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists retransfer in 'English terms prefixed with re-'.",
+   "sources": [
+    {
+     "name": "Wiktionary retransfer",
+     "url": "https://en.wiktionary.org/wiki/retransfer"
+    }
+   ]
+  },
+  {
+   "id": "aff-re--en-recommend--component",
+   "from": "aff-re",
+   "to": "en-recommend",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Etymonline (recommend entry, on the commend page): from Latin re-, here perhaps an intensive prefix, + commendare 'commit to one's care'.",
+   "sources": [
+    {
+     "name": "Etymonline commend",
+     "url": "https://www.etymonline.com/word/commend"
+    }
+   ]
+  },
+  {
+   "id": "aff-re--en-render--component",
+   "from": "aff-re",
+   "to": "en-render",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Etymonline (render entry, linked from the execute page): from Vulgar Latin *rendere, a variant of Latin reddere 'give back, return, restore', from red- 'back' + dare 'to give'.",
+   "sources": [
+    {
+     "name": "Etymonline execute",
+     "url": "https://www.etymonline.com/word/execute"
+    }
+   ]
+  },
+  {
+   "id": "aff-dis--en-disrespect--component",
+   "from": "aff-dis",
+   "to": "en-disrespect",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists disrespect in 'English terms prefixed with dis-'.",
+   "sources": [
+    {
+     "name": "Wiktionary disrespect",
+     "url": "https://en.wiktionary.org/wiki/disrespect"
+    }
+   ]
+  },
+  {
+   "id": "aff-dis--en-disburden--component",
+   "from": "aff-dis",
+   "to": "en-disburden",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists disburden in 'English terms prefixed with dis-'.",
+   "sources": [
+    {
+     "name": "Wiktionary disburden",
+     "url": "https://en.wiktionary.org/wiki/disburden"
+    }
+   ]
+  },
+  {
+   "id": "aff-dis--en-discommend--component",
+   "from": "aff-dis",
+   "to": "en-discommend",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists discommend in 'English terms prefixed with dis-'.",
+   "sources": [
+    {
+     "name": "Wiktionary discommend",
+     "url": "https://en.wiktionary.org/wiki/discommend"
+    }
+   ]
+  },
+  {
+   "id": "aff-dis--en-disprefer--component",
+   "from": "aff-dis",
+   "to": "en-disprefer",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists disprefer in 'English terms prefixed with dis-'.",
+   "sources": [
+    {
+     "name": "Wiktionary disprefer",
+     "url": "https://en.wiktionary.org/wiki/disprefer"
+    }
+   ]
+  },
+  {
+   "id": "aff-dis--en-disendow--component",
+   "from": "aff-dis",
+   "to": "en-disendow",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists disendow in 'English terms prefixed with dis-'.",
+   "sources": [
+    {
+     "name": "Wiktionary disendow",
+     "url": "https://en.wiktionary.org/wiki/disendow"
+    }
+   ]
+  },
+  {
+   "id": "aff-dis--en-dismortgage--component",
+   "from": "aff-dis",
+   "to": "en-dismortgage",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists dismortgage in 'English terms prefixed with dis-'.",
+   "sources": [
+    {
+     "name": "Wiktionary dismortgage",
+     "url": "https://en.wiktionary.org/wiki/dismortgage"
+    }
+   ]
+  },
+  {
+   "id": "aff-mis--en-misdate--component",
+   "from": "aff-mis",
+   "to": "en-misdate",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists misdate in 'English terms prefixed with mis-'.",
+   "sources": [
+    {
+     "name": "Wiktionary misdate",
+     "url": "https://en.wiktionary.org/wiki/misdate"
+    }
+   ]
+  },
+  {
+   "id": "aff-mis--en-misrender--component",
+   "from": "aff-mis",
+   "to": "en-misrender",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists misrender in 'English terms prefixed with mis-'.",
+   "sources": [
+    {
+     "name": "Wiktionary misrender",
+     "url": "https://en.wiktionary.org/wiki/misrender"
+    }
+   ]
+  },
+  {
+   "id": "aff-mis--en-misinfer--component",
+   "from": "aff-mis",
+   "to": "en-misinfer",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists misinfer in 'English terms prefixed with mis-'.",
+   "sources": [
+    {
+     "name": "Wiktionary misinfer",
+     "url": "https://en.wiktionary.org/wiki/misinfer"
+    }
+   ]
+  },
+  {
+   "id": "aff-mis--en-misrespect--component",
+   "from": "aff-mis",
+   "to": "en-misrespect",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists misrespect in 'English terms prefixed with mis-'.",
+   "sources": [
+    {
+     "name": "Wiktionary misrespect",
+     "url": "https://en.wiktionary.org/wiki/misrespect"
+    }
+   ]
+  },
+  {
+   "id": "aff-pre--en-preferment--component",
+   "from": "aff-pre",
+   "to": "en-preferment",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists preferment in 'English terms prefixed with pre-'.",
+   "sources": [
+    {
+     "name": "Wiktionary preferment",
+     "url": "https://en.wiktionary.org/wiki/preferment"
+    }
+   ]
+  },
+  {
+   "id": "aff-pre--en-prefetch--component",
+   "from": "aff-pre",
+   "to": "en-prefetch",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists prefetch in 'English terms prefixed with pre-'.",
+   "sources": [
+    {
+     "name": "Wiktionary prefetch",
+     "url": "https://en.wiktionary.org/wiki/prefetch"
+    }
+   ]
+  },
+  {
+   "id": "aff-pre--en-premorbid--component",
+   "from": "aff-pre",
+   "to": "en-premorbid",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists premorbid in 'English terms prefixed with pre-'.",
+   "sources": [
+    {
+     "name": "Wiktionary premorbid",
+     "url": "https://en.wiktionary.org/wiki/premorbid"
+    }
+   ]
+  },
+  {
+   "id": "aff-pre--en-premortal--component",
+   "from": "aff-pre",
+   "to": "en-premortal",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists premortal in 'English terms prefixed with pre-'.",
+   "sources": [
+    {
+     "name": "Wiktionary premortal",
+     "url": "https://en.wiktionary.org/wiki/premortal"
+    }
+   ]
+  },
+  {
+   "id": "aff-pre--en-predose--component",
+   "from": "aff-pre",
+   "to": "en-predose",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists predose in 'English terms prefixed with pre-'.",
+   "sources": [
+    {
+     "name": "Wiktionary predose",
+     "url": "https://en.wiktionary.org/wiki/predose"
+    }
+   ]
+  },
+  {
+   "id": "aff-pre--en-preweight--component",
+   "from": "aff-pre",
+   "to": "en-preweight",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists preweight in 'English terms prefixed with pre-'.",
+   "sources": [
+    {
+     "name": "Wiktionary preweight",
+     "url": "https://en.wiktionary.org/wiki/preweight"
+    }
+   ]
+  },
+  {
+   "id": "aff-pre--en-presleep--component",
+   "from": "aff-pre",
+   "to": "en-presleep",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists presleep in 'English terms prefixed with pre-'.",
+   "sources": [
+    {
+     "name": "Wiktionary presleep",
+     "url": "https://en.wiktionary.org/wiki/presleep"
+    }
+   ]
+  },
+  {
+   "id": "aff-pre--en-prefer--component",
+   "from": "aff-pre",
+   "to": "en-prefer",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Etymonline: from Latin praeferre 'place or set before, carry in front', from prae 'before' + ferre 'to carry'.",
+   "sources": [
+    {
+     "name": "Etymonline prefer",
+     "url": "https://www.etymonline.com/word/prefer"
+    }
+   ]
+  },
+  {
+   "id": "aff-post--en-postdate--component",
+   "from": "aff-post",
+   "to": "en-postdate",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists postdate in 'English terms prefixed with post-'.",
+   "sources": [
+    {
+     "name": "Wiktionary postdate",
+     "url": "https://en.wiktionary.org/wiki/postdate"
+    }
+   ]
+  },
+  {
+   "id": "aff-post--en-posthypnotic--component",
+   "from": "aff-post",
+   "to": "en-posthypnotic",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists posthypnotic in 'English terms prefixed with post-'.",
+   "sources": [
+    {
+     "name": "Wiktionary posthypnotic",
+     "url": "https://en.wiktionary.org/wiki/posthypnotic"
+    }
+   ]
+  },
+  {
+   "id": "aff-post--en-postdose--component",
+   "from": "aff-post",
+   "to": "en-postdose",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists postdose in 'English terms prefixed with post-'.",
+   "sources": [
+    {
+     "name": "Wiktionary postdose",
+     "url": "https://en.wiktionary.org/wiki/postdose"
+    }
+   ]
+  },
+  {
+   "id": "aff-post--en-postgenderism--component",
+   "from": "aff-post",
+   "to": "en-postgenderism",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists postgenderism in 'English terms prefixed with post-'.",
+   "sources": [
+    {
+     "name": "Wiktionary postgenderism",
+     "url": "https://en.wiktionary.org/wiki/postgenderism"
+    }
+   ]
+  },
+  {
+   "id": "aff-post--en-postsleep--component",
+   "from": "aff-post",
+   "to": "en-postsleep",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists postsleep in 'English terms prefixed with post-'.",
+   "sources": [
+    {
+     "name": "Wiktionary postsleep",
+     "url": "https://en.wiktionary.org/wiki/postsleep"
+    }
+   ]
+  },
+  {
+   "id": "aff-post--en-postfertile--component",
+   "from": "aff-post",
+   "to": "en-postfertile",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists postfertile in 'English terms prefixed with post-'.",
+   "sources": [
+    {
+     "name": "Wiktionary postfertile",
+     "url": "https://en.wiktionary.org/wiki/postfertile"
+    }
+   ]
+  },
+  {
+   "id": "aff-anti--en-antigene--component",
+   "from": "aff-anti",
+   "to": "en-antigene",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists antigene in 'English terms prefixed with anti-'.",
+   "sources": [
+    {
+     "name": "Wiktionary antigene",
+     "url": "https://en.wiktionary.org/wiki/antigene"
+    }
+   ]
+  },
+  {
+   "id": "aff-anti--en-antiblue--component",
+   "from": "aff-anti",
+   "to": "en-antiblue",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists antiblue in 'English terms prefixed with anti-'.",
+   "sources": [
+    {
+     "name": "Wiktionary antiblue",
+     "url": "https://en.wiktionary.org/wiki/antiblue"
+    }
+   ]
+  },
+  {
+   "id": "aff-anti--en-antiblack--component",
+   "from": "aff-anti",
+   "to": "en-antiblack",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists antiblack in 'English terms prefixed with anti-'.",
+   "sources": [
+    {
+     "name": "Wiktionary antiblack",
+     "url": "https://en.wiktionary.org/wiki/antiblack"
+    }
+   ]
+  },
+  {
+   "id": "aff-anti--en-antigender--component",
+   "from": "aff-anti",
+   "to": "en-antigender",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists antigender in 'English terms prefixed with anti-'.",
+   "sources": [
+    {
+     "name": "Wiktionary antigender",
+     "url": "https://en.wiktionary.org/wiki/antigender"
+    }
+   ]
+  },
+  {
+   "id": "aff-anti--en-antimurder--component",
+   "from": "aff-anti",
+   "to": "en-antimurder",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists antimurder in 'English terms prefixed with anti-'.",
+   "sources": [
+    {
+     "name": "Wiktionary antimurder",
+     "url": "https://en.wiktionary.org/wiki/antimurder"
+    }
+   ]
+  },
+  {
+   "id": "aff-anti--en-antisleep--component",
+   "from": "aff-anti",
+   "to": "en-antisleep",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists antisleep in 'English terms prefixed with anti-'.",
+   "sources": [
+    {
+     "name": "Wiktionary antisleep",
+     "url": "https://en.wiktionary.org/wiki/antisleep"
+    }
+   ]
+  },
+  {
+   "id": "aff-anti--en-antiking--component",
+   "from": "aff-anti",
+   "to": "en-antiking",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists antiking in 'English terms prefixed with anti-'.",
+   "sources": [
+    {
+     "name": "Wiktionary antiking",
+     "url": "https://en.wiktionary.org/wiki/antiking"
+    }
+   ]
+  },
+  {
+   "id": "aff-anti--en-antinature--component",
+   "from": "aff-anti",
+   "to": "en-antinature",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists antinature in 'English terms prefixed with anti-'.",
+   "sources": [
+    {
+     "name": "Wiktionary antinature",
+     "url": "https://en.wiktionary.org/wiki/antinature"
+    }
+   ]
+  },
+  {
+   "id": "aff-anti--en-antihypnotic--component",
+   "from": "aff-anti",
+   "to": "en-antihypnotic",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists antihypnotic in 'English terms prefixed with anti-'.",
+   "sources": [
+    {
+     "name": "Wiktionary antihypnotic",
+     "url": "https://en.wiktionary.org/wiki/antihypnotic"
+    }
+   ]
+  },
+  {
+   "id": "aff-anti--en-antiskeptic--component",
+   "from": "aff-anti",
+   "to": "en-antiskeptic",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists antiskeptic in 'English terms prefixed with anti-'.",
+   "sources": [
+    {
+     "name": "Wiktionary antiskeptic",
+     "url": "https://en.wiktionary.org/wiki/antiskeptic"
+    }
+   ]
+  },
+  {
+   "id": "aff-anti--en-antibirth--component",
+   "from": "aff-anti",
+   "to": "en-antibirth",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists antibirth in 'English terms prefixed with anti-'.",
+   "sources": [
+    {
+     "name": "Wiktionary antibirth",
+     "url": "https://en.wiktionary.org/wiki/antibirth"
+    }
+   ]
+  },
+  {
+   "id": "aff-anti--en-antidote--component",
+   "from": "aff-anti",
+   "to": "en-antidote",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary: from Greek antididomi 'to give in return, repay', from anti 'against' + didomi 'to give'.",
+   "sources": [
+    {
+     "name": "Wiktionary antidote",
+     "url": "https://en.wiktionary.org/wiki/antidote"
+    }
+   ]
+  },
+  {
+   "id": "aff-de--en-descope--component",
+   "from": "aff-de",
+   "to": "en-descope",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists descope in 'English terms prefixed with de-'.",
+   "sources": [
+    {
+     "name": "Wiktionary descope",
+     "url": "https://en.wiktionary.org/wiki/descope"
+    }
+   ]
+  },
+  {
+   "id": "aff-de--en-demanufacture--component",
+   "from": "aff-de",
+   "to": "en-demanufacture",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists demanufacture in 'English terms prefixed with de-'.",
+   "sources": [
+    {
+     "name": "Wiktionary demanufacture",
+     "url": "https://en.wiktionary.org/wiki/demanufacture"
+    }
+   ]
+  },
+  {
+   "id": "aff-de--en-dephlegm--component",
+   "from": "aff-de",
+   "to": "en-dephlegm",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists dephlegm in 'English terms prefixed with de-'.",
+   "sources": [
+    {
+     "name": "Wiktionary dephlegm",
+     "url": "https://en.wiktionary.org/wiki/dephlegm"
+    }
+   ]
+  },
+  {
+   "id": "aff-de--en-deweight--component",
+   "from": "aff-de",
+   "to": "en-deweight",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists deweight in 'English terms prefixed with de-'.",
+   "sources": [
+    {
+     "name": "Wiktionary deweight",
+     "url": "https://en.wiktionary.org/wiki/deweight"
+    }
+   ]
+  },
+  {
+   "id": "aff-de--en-defend--component",
+   "from": "aff-de",
+   "to": "en-defend",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Etymonline: from Latin defendere 'ward off, protect', from de 'from, away' + -fendere 'to strike, hit, push'.",
+   "sources": [
+    {
+     "name": "Etymonline defend",
+     "url": "https://www.etymonline.com/word/defend"
+    }
+   ]
+  },
+  {
+   "id": "aff-de--en-demand--component",
+   "from": "aff-de",
+   "to": "en-demand",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Etymonline: from Latin demandare 'entrust, charge', from de- 'completely' + mandare 'to order'.",
+   "sources": [
+    {
+     "name": "Etymonline demand",
+     "url": "https://www.etymonline.com/word/demand"
+    }
+   ]
+  },
+  {
+   "id": "aff-de--en-despise--component",
+   "from": "aff-de",
+   "to": "en-despise",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Etymonline: from Latin despicere 'look down on, scorn', from de- 'down' + spicere/specere 'to look at'.",
+   "sources": [
+    {
+     "name": "Etymonline despise",
+     "url": "https://www.etymonline.com/word/despise"
+    }
+   ]
+  },
+  {
+   "id": "aff-de--en-deviate--component",
+   "from": "aff-de",
+   "to": "en-deviate",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Etymonline: from Late Latin deviare 'to turn aside', from Latin phrase de via, from de 'off' + via 'way'.",
+   "sources": [
+    {
+     "name": "Etymonline deviate",
+     "url": "https://www.etymonline.com/word/deviate"
+    }
+   ]
+  },
+  {
+   "id": "aff-ex--en-execute--component",
+   "from": "aff-ex",
+   "to": "en-execute",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Etymonline: from Latin exequi/exsequi 'to follow out', from ex- 'out' + sequi 'follow'.",
+   "sources": [
+    {
+     "name": "Etymonline execute",
+     "url": "https://www.etymonline.com/word/execute"
+    }
+   ]
+  },
+  {
+   "id": "aff-ex--en-expect--component",
+   "from": "aff-ex",
+   "to": "en-expect",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Etymonline: from Latin expectare/exspectare 'await, look out for', from ex- 'thoroughly' + spectare 'to look'.",
+   "sources": [
+    {
+     "name": "Etymonline expect",
+     "url": "https://www.etymonline.com/word/expect"
+    }
+   ]
+  },
+  {
+   "id": "aff-ex--en-emancipate--component",
+   "from": "aff-ex",
+   "to": "en-emancipate",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Etymonline: from Latin emancipare 'put (a son) out of paternal authority', from assimilated form of ex- 'out, away' + mancipare 'deliver, transfer or sell'. The em- is ex- assimilated before m, NOT en-.",
+   "sources": [
+    {
+     "name": "Etymonline emancipate",
+     "url": "https://www.etymonline.com/word/emancipate"
+    }
+   ]
+  },
+  {
+   "id": "aff-sub--en-subspecies--component",
+   "from": "aff-sub",
+   "to": "en-subspecies",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists subspecies in 'English terms prefixed with sub-'.",
+   "sources": [
+    {
+     "name": "Wiktionary subspecies",
+     "url": "https://en.wiktionary.org/wiki/subspecies"
+    }
+   ]
+  },
+  {
+   "id": "aff-sub--en-subgenre--component",
+   "from": "aff-sub",
+   "to": "en-subgenre",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists subgenre in 'English terms prefixed with sub-'.",
+   "sources": [
+    {
+     "name": "Wiktionary subgenre",
+     "url": "https://en.wiktionary.org/wiki/subgenre"
+    }
+   ]
+  },
+  {
+   "id": "aff-sub--en-subgeneration--component",
+   "from": "aff-sub",
+   "to": "en-subgeneration",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists subgeneration in 'English terms prefixed with sub-'.",
+   "sources": [
+    {
+     "name": "Wiktionary subgeneration",
+     "url": "https://en.wiktionary.org/wiki/subgeneration"
+    }
+   ]
+  },
+  {
+   "id": "aff-sub--en-subsquare--component",
+   "from": "aff-sub",
+   "to": "en-subsquare",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists subsquare in 'English terms prefixed with sub-'.",
+   "sources": [
+    {
+     "name": "Wiktionary subsquare",
+     "url": "https://en.wiktionary.org/wiki/subsquare"
+    }
+   ]
+  },
+  {
+   "id": "aff-sub--en-subcommand--component",
+   "from": "aff-sub",
+   "to": "en-subcommand",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists subcommand in 'English terms prefixed with sub-'.",
+   "sources": [
+    {
+     "name": "Wiktionary subcommand",
+     "url": "https://en.wiktionary.org/wiki/subcommand"
+    }
+   ]
+  },
+  {
+   "id": "aff-sub--en-subfertile--component",
+   "from": "aff-sub",
+   "to": "en-subfertile",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists subfertile in 'English terms prefixed with sub-'.",
+   "sources": [
+    {
+     "name": "Wiktionary subfertile",
+     "url": "https://en.wiktionary.org/wiki/subfertile"
+    }
+   ]
+  },
+  {
+   "id": "aff-sub--en-submanager--component",
+   "from": "aff-sub",
+   "to": "en-submanager",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists submanager in 'English terms prefixed with sub-'.",
+   "sources": [
+    {
+     "name": "Wiktionary submanager",
+     "url": "https://en.wiktionary.org/wiki/submanager"
+    }
+   ]
+  },
+  {
+   "id": "aff-sub--en-subquadruple--component",
+   "from": "aff-sub",
+   "to": "en-subquadruple",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists subquadruple in 'English terms prefixed with sub-'.",
+   "sources": [
+    {
+     "name": "Wiktionary subquadruple",
+     "url": "https://en.wiktionary.org/wiki/subquadruple"
+    }
+   ]
+  },
+  {
+   "id": "aff-sub--en-subscope--component",
+   "from": "aff-sub",
+   "to": "en-subscope",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists subscope in 'English terms prefixed with sub-'.",
+   "sources": [
+    {
+     "name": "Wiktionary subscope",
+     "url": "https://en.wiktionary.org/wiki/subscope"
+    }
+   ]
+  },
+  {
+   "id": "aff-sub--en-subaspect--component",
+   "from": "aff-sub",
+   "to": "en-subaspect",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists subaspect in 'English terms prefixed with sub-'.",
+   "sources": [
+    {
+     "name": "Wiktionary subaspect",
+     "url": "https://en.wiktionary.org/wiki/subaspect"
+    }
+   ]
+  },
+  {
+   "id": "aff-super--en-superwave--component",
+   "from": "aff-super",
+   "to": "en-superwave",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists superwave in 'English terms prefixed with super-'.",
+   "sources": [
+    {
+     "name": "Wiktionary superwave",
+     "url": "https://en.wiktionary.org/wiki/superwave"
+    }
+   ]
+  },
+  {
+   "id": "aff-super--en-supermorbid--component",
+   "from": "aff-super",
+   "to": "en-supermorbid",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists supermorbid in 'English terms prefixed with super-'.",
+   "sources": [
+    {
+     "name": "Wiktionary supermorbid",
+     "url": "https://en.wiktionary.org/wiki/supermorbid"
+    }
+   ]
+  },
+  {
+   "id": "aff-super--en-supergene--component",
+   "from": "aff-super",
+   "to": "en-supergene",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists supergene in 'English terms prefixed with super-'.",
+   "sources": [
+    {
+     "name": "Wiktionary supergene",
+     "url": "https://en.wiktionary.org/wiki/supergene"
+    }
+   ]
+  },
+  {
+   "id": "aff-super--en-supernation--component",
+   "from": "aff-super",
+   "to": "en-supernation",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists supernation in 'English terms prefixed with super-'.",
+   "sources": [
+    {
+     "name": "Wiktionary supernation",
+     "url": "https://en.wiktionary.org/wiki/supernation"
+    }
+   ]
+  },
+  {
+   "id": "aff-super--en-superspectacle--component",
+   "from": "aff-super",
+   "to": "en-superspectacle",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists superspectacle in 'English terms prefixed with super-'.",
+   "sources": [
+    {
+     "name": "Wiktionary superspectacle",
+     "url": "https://en.wiktionary.org/wiki/superspectacle"
+    }
+   ]
+  },
+  {
+   "id": "aff-super--en-superspectacular--component",
+   "from": "aff-super",
+   "to": "en-superspectacular",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists superspectacular in 'English terms prefixed with super-'.",
+   "sources": [
+    {
+     "name": "Wiktionary superspectacular",
+     "url": "https://en.wiktionary.org/wiki/superspectacular"
+    }
+   ]
+  },
+  {
+   "id": "aff-super--en-supermanager--component",
+   "from": "aff-super",
+   "to": "en-supermanager",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists supermanager in 'English terms prefixed with super-'.",
+   "sources": [
+    {
+     "name": "Wiktionary supermanager",
+     "url": "https://en.wiktionary.org/wiki/supermanager"
+    }
+   ]
+  },
+  {
+   "id": "aff-super--en-superspecies--component",
+   "from": "aff-super",
+   "to": "en-superspecies",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists superspecies in 'English terms prefixed with super-'.",
+   "sources": [
+    {
+     "name": "Wiktionary superspecies",
+     "url": "https://en.wiktionary.org/wiki/superspecies"
+    }
+   ]
+  },
+  {
+   "id": "aff-super--en-superscope--component",
+   "from": "aff-super",
+   "to": "en-superscope",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists superscope in 'English terms prefixed with super-'.",
+   "sources": [
+    {
+     "name": "Wiktionary superscope",
+     "url": "https://en.wiktionary.org/wiki/superscope"
+    }
+   ]
+  },
+  {
+   "id": "aff-super--en-superinspect--component",
+   "from": "aff-super",
+   "to": "en-superinspect",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists superinspect in 'English terms prefixed with super-'.",
+   "sources": [
+    {
+     "name": "Wiktionary superinspect",
+     "url": "https://en.wiktionary.org/wiki/superinspect"
+    }
+   ]
+  },
+  {
+   "id": "aff-inter--en-intergender--component",
+   "from": "aff-inter",
+   "to": "en-intergender",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists intergender in 'English terms prefixed with inter-'.",
+   "sources": [
+    {
+     "name": "Wiktionary intergender",
+     "url": "https://en.wiktionary.org/wiki/intergender"
+    }
+   ]
+  },
+  {
+   "id": "aff-inter--en-intervehicle--component",
+   "from": "aff-inter",
+   "to": "en-intervehicle",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists intervehicle in 'English terms prefixed with inter-'.",
+   "sources": [
+    {
+     "name": "Wiktionary intervehicle",
+     "url": "https://en.wiktionary.org/wiki/intervehicle"
+    }
+   ]
+  },
+  {
+   "id": "aff-inter--en-interbring--component",
+   "from": "aff-inter",
+   "to": "en-interbring",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists interbring in 'English terms prefixed with inter-'.",
+   "sources": [
+    {
+     "name": "Wiktionary interbring",
+     "url": "https://en.wiktionary.org/wiki/interbring"
+    }
+   ]
+  },
+  {
+   "id": "aff-inter--en-interwave--component",
+   "from": "aff-inter",
+   "to": "en-interwave",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists interwave in 'English terms prefixed with inter-'.",
+   "sources": [
+    {
+     "name": "Wiktionary interwave",
+     "url": "https://en.wiktionary.org/wiki/interwave"
+    }
+   ]
+  },
+  {
+   "id": "aff-inter--en-intergene--component",
+   "from": "aff-inter",
+   "to": "en-intergene",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists intergene in 'English terms prefixed with inter-'.",
+   "sources": [
+    {
+     "name": "Wiktionary intergene",
+     "url": "https://en.wiktionary.org/wiki/intergene"
+    }
+   ]
+  },
+  {
+   "id": "aff-trans--en-transgender--component",
+   "from": "aff-trans",
+   "to": "en-transgender",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists transgender in 'English terms prefixed with trans-'.",
+   "sources": [
+    {
+     "name": "Wiktionary transgender",
+     "url": "https://en.wiktionary.org/wiki/transgender"
+    }
+   ]
+  },
+  {
+   "id": "aff-trans--en-transnature--component",
+   "from": "aff-trans",
+   "to": "en-transnature",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists transnature in 'English terms prefixed with trans-'.",
+   "sources": [
+    {
+     "name": "Wiktionary transnature",
+     "url": "https://en.wiktionary.org/wiki/transnature"
+    }
+   ]
+  },
+  {
+   "id": "aff-trans--en-transfer--component",
+   "from": "aff-trans",
+   "to": "en-transfer",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Etymonline: from Latin transferre 'bear across, carry over', from trans 'across, beyond' + ferre 'to carry'.",
+   "sources": [
+    {
+     "name": "Etymonline transfer",
+     "url": "https://www.etymonline.com/word/transfer"
+    }
+   ]
+  },
+  {
+   "id": "aff-trans--en-transit--component",
+   "from": "aff-trans",
+   "to": "en-transit",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Etymonline: from Latin transire 'cross over, go over', from trans 'across, beyond' + ire 'to go'.",
+   "sources": [
+    {
+     "name": "Etymonline transit",
+     "url": "https://www.etymonline.com/word/transit"
+    }
+   ]
+  },
+  {
+   "id": "aff-trans--en-translucent--component",
+   "from": "aff-trans",
+   "to": "en-translucent",
+   "type": "component",
+   "confidence": "attested",
+   "note": "data.json note: 'From Latin translucentem, shining through, from trans-, through, + lucere, to shine'; Wiktionary: from Latin translucens, accusative of translucens, present participle of translucere.",
+   "sources": [
+    {
+     "name": "Wiktionary translucent",
+     "url": "https://en.wiktionary.org/wiki/translucent"
+    }
+   ]
+  },
+  {
+   "id": "aff-over--en-overburden--component",
+   "from": "aff-over",
+   "to": "en-overburden",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists overburden in 'English terms prefixed with over-'.",
+   "sources": [
+    {
+     "name": "Wiktionary overburden",
+     "url": "https://en.wiktionary.org/wiki/overburden"
+    }
+   ]
+  },
+  {
+   "id": "aff-over--en-overgenerate--component",
+   "from": "aff-over",
+   "to": "en-overgenerate",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists overgenerate in 'English terms prefixed with over-'.",
+   "sources": [
+    {
+     "name": "Wiktionary overgenerate",
+     "url": "https://en.wiktionary.org/wiki/overgenerate"
+    }
+   ]
+  },
+  {
+   "id": "aff-over--en-overdate--component",
+   "from": "aff-over",
+   "to": "en-overdate",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists overdate in 'English terms prefixed with over-'.",
+   "sources": [
+    {
+     "name": "Wiktionary overdate",
+     "url": "https://en.wiktionary.org/wiki/overdate"
+    }
+   ]
+  },
+  {
+   "id": "aff-over--en-overdemand--component",
+   "from": "aff-over",
+   "to": "en-overdemand",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists overdemand in 'English terms prefixed with over-'.",
+   "sources": [
+    {
+     "name": "Wiktionary overdemand",
+     "url": "https://en.wiktionary.org/wiki/overdemand"
+    }
+   ]
+  },
+  {
+   "id": "aff-over--en-oversleep--component",
+   "from": "aff-over",
+   "to": "en-oversleep",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists oversleep in 'English terms prefixed with over-'.",
+   "sources": [
+    {
+     "name": "Wiktionary oversleep",
+     "url": "https://en.wiktionary.org/wiki/oversleep"
+    }
+   ]
+  },
+  {
+   "id": "aff-over--en-oversquare--component",
+   "from": "aff-over",
+   "to": "en-oversquare",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists oversquare in 'English terms prefixed with over-'.",
+   "sources": [
+    {
+     "name": "Wiktionary oversquare",
+     "url": "https://en.wiktionary.org/wiki/oversquare"
+    }
+   ]
+  },
+  {
+   "id": "aff-over--en-overpedal--component",
+   "from": "aff-over",
+   "to": "en-overpedal",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists overpedal in 'English terms prefixed with over-'.",
+   "sources": [
+    {
+     "name": "Wiktionary overpedal",
+     "url": "https://en.wiktionary.org/wiki/overpedal"
+    }
+   ]
+  },
+  {
+   "id": "aff-over--en-overmanipulate--component",
+   "from": "aff-over",
+   "to": "en-overmanipulate",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists overmanipulate in 'English terms prefixed with over-'.",
+   "sources": [
+    {
+     "name": "Wiktionary overmanipulate",
+     "url": "https://en.wiktionary.org/wiki/overmanipulate"
+    }
+   ]
+  },
+  {
+   "id": "aff-over--en-overspeculate--component",
+   "from": "aff-over",
+   "to": "en-overspeculate",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists overspeculate in 'English terms prefixed with over-'.",
+   "sources": [
+    {
+     "name": "Wiktionary overspeculate",
+     "url": "https://en.wiktionary.org/wiki/overspeculate"
+    }
+   ]
+  },
+  {
+   "id": "aff-over--en-overking--component",
+   "from": "aff-over",
+   "to": "en-overking",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists overking in 'English terms prefixed with over-'.",
+   "sources": [
+    {
+     "name": "Wiktionary overking",
+     "url": "https://en.wiktionary.org/wiki/overking"
+    }
+   ]
+  },
+  {
+   "id": "aff-over--en-overkind--component",
+   "from": "aff-over",
+   "to": "en-overkind",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists overkind in 'English terms prefixed with over-'.",
+   "sources": [
+    {
+     "name": "Wiktionary overkind",
+     "url": "https://en.wiktionary.org/wiki/overkind"
+    }
+   ]
+  },
+  {
+   "id": "aff-over--en-overweigh--component",
+   "from": "aff-over",
+   "to": "en-overweigh",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists overweigh in 'English terms prefixed with over-'.",
+   "sources": [
+    {
+     "name": "Wiktionary overweigh",
+     "url": "https://en.wiktionary.org/wiki/overweigh"
+    }
+   ]
+  },
+  {
+   "id": "aff-over--en-overobvious--component",
+   "from": "aff-over",
+   "to": "en-overobvious",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists overobvious in 'English terms prefixed with over-'.",
+   "sources": [
+    {
+     "name": "Wiktionary overobvious",
+     "url": "https://en.wiktionary.org/wiki/overobvious"
+    }
+   ]
+  },
+  {
+   "id": "aff-over--en-overmanage--component",
+   "from": "aff-over",
+   "to": "en-overmanage",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists overmanage in 'English terms prefixed with over-'.",
+   "sources": [
+    {
+     "name": "Wiktionary overmanage",
+     "url": "https://en.wiktionary.org/wiki/overmanage"
+    }
+   ]
+  },
+  {
+   "id": "aff-under--en-underweight--component",
+   "from": "aff-under",
+   "to": "en-underweight",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists underweight in 'English terms prefixed with under-'.",
+   "sources": [
+    {
+     "name": "Wiktionary underweight",
+     "url": "https://en.wiktionary.org/wiki/underweight"
+    }
+   ]
+  },
+  {
+   "id": "aff-under--en-underdose--component",
+   "from": "aff-under",
+   "to": "en-underdose",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists underdose in 'English terms prefixed with under-'.",
+   "sources": [
+    {
+     "name": "Wiktionary underdose",
+     "url": "https://en.wiktionary.org/wiki/underdose"
+    }
+   ]
+  },
+  {
+   "id": "aff-under--en-undermaintain--component",
+   "from": "aff-under",
+   "to": "en-undermaintain",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists undermaintain in 'English terms prefixed with under-'.",
+   "sources": [
+    {
+     "name": "Wiktionary undermaintain",
+     "url": "https://en.wiktionary.org/wiki/undermaintain"
+    }
+   ]
+  },
+  {
+   "id": "aff-under--en-undersleep--component",
+   "from": "aff-under",
+   "to": "en-undersleep",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists undersleep in 'English terms prefixed with under-'.",
+   "sources": [
+    {
+     "name": "Wiktionary undersleep",
+     "url": "https://en.wiktionary.org/wiki/undersleep"
+    }
+   ]
+  },
+  {
+   "id": "aff-under--en-underbring--component",
+   "from": "aff-under",
+   "to": "en-underbring",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists underbring in 'English terms prefixed with under-'.",
+   "sources": [
+    {
+     "name": "Wiktionary underbring",
+     "url": "https://en.wiktionary.org/wiki/underbring"
+    }
+   ]
+  },
+  {
+   "id": "aff-under--en-underkind--component",
+   "from": "aff-under",
+   "to": "en-underkind",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists underkind in 'English terms prefixed with under-'.",
+   "sources": [
+    {
+     "name": "Wiktionary underkind",
+     "url": "https://en.wiktionary.org/wiki/underkind"
+    }
+   ]
+  },
+  {
+   "id": "aff-under--en-undermanage--component",
+   "from": "aff-under",
+   "to": "en-undermanage",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists undermanage in 'English terms prefixed with under-'.",
+   "sources": [
+    {
+     "name": "Wiktionary undermanage",
+     "url": "https://en.wiktionary.org/wiki/undermanage"
+    }
+   ]
+  },
+  {
+   "id": "aff-out--en-outgeneral--component",
+   "from": "aff-out",
+   "to": "en-outgeneral",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists outgeneral in 'English terms prefixed with out-'.",
+   "sources": [
+    {
+     "name": "Wiktionary outgeneral",
+     "url": "https://en.wiktionary.org/wiki/outgeneral"
+    }
+   ]
+  },
+  {
+   "id": "aff-out--en-outmaneuver--component",
+   "from": "aff-out",
+   "to": "en-outmaneuver",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists outmaneuver in 'English terms prefixed with out-'.",
+   "sources": [
+    {
+     "name": "Wiktionary outmaneuver",
+     "url": "https://en.wiktionary.org/wiki/outmaneuver"
+    }
+   ]
+  },
+  {
+   "id": "aff-out--en-outsleep--component",
+   "from": "aff-out",
+   "to": "en-outsleep",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists outsleep in 'English terms prefixed with out-'.",
+   "sources": [
+    {
+     "name": "Wiktionary outsleep",
+     "url": "https://en.wiktionary.org/wiki/outsleep"
+    }
+   ]
+  },
+  {
+   "id": "aff-out--en-outmanage--component",
+   "from": "aff-out",
+   "to": "en-outmanage",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists outmanage in 'English terms prefixed with out-'.",
+   "sources": [
+    {
+     "name": "Wiktionary outmanage",
+     "url": "https://en.wiktionary.org/wiki/outmanage"
+    }
+   ]
+  },
+  {
+   "id": "aff-out--en-outbring--component",
+   "from": "aff-out",
+   "to": "en-outbring",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists outbring in 'English terms prefixed with out-'.",
+   "sources": [
+    {
+     "name": "Wiktionary outbring",
+     "url": "https://en.wiktionary.org/wiki/outbring"
+    }
+   ]
+  },
+  {
+   "id": "aff-out--en-outsuffer--component",
+   "from": "aff-out",
+   "to": "en-outsuffer",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists outsuffer in 'English terms prefixed with out-'.",
+   "sources": [
+    {
+     "name": "Wiktionary outsuffer",
+     "url": "https://en.wiktionary.org/wiki/outsuffer"
+    }
+   ]
+  },
+  {
+   "id": "aff-out--en-outfoot--component",
+   "from": "aff-out",
+   "to": "en-outfoot",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists outfoot in 'English terms prefixed with out-'.",
+   "sources": [
+    {
+     "name": "Wiktionary outfoot",
+     "url": "https://en.wiktionary.org/wiki/outfoot"
+    }
+   ]
+  },
+  {
+   "id": "aff-fore--en-foreweigh--component",
+   "from": "aff-fore",
+   "to": "en-foreweigh",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists foreweigh in 'English terms prefixed with fore-'.",
+   "sources": [
+    {
+     "name": "Wiktionary foreweigh",
+     "url": "https://en.wiktionary.org/wiki/foreweigh"
+    }
+   ]
+  },
+  {
+   "id": "aff-fore--en-foreking--component",
+   "from": "aff-fore",
+   "to": "en-foreking",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists foreking in 'English terms prefixed with fore-'.",
+   "sources": [
+    {
+     "name": "Wiktionary foreking",
+     "url": "https://en.wiktionary.org/wiki/foreking"
+    }
+   ]
+  },
+  {
+   "id": "aff-fore--en-foreway--component",
+   "from": "aff-fore",
+   "to": "en-foreway",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists foreway in 'English terms prefixed with fore-'.",
+   "sources": [
+    {
+     "name": "Wiktionary foreway",
+     "url": "https://en.wiktionary.org/wiki/foreway"
+    }
+   ]
+  },
+  {
+   "id": "aff-fore--en-foredate--component",
+   "from": "aff-fore",
+   "to": "en-foredate",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists foredate in 'English terms prefixed with fore-'.",
+   "sources": [
+    {
+     "name": "Wiktionary foredate",
+     "url": "https://en.wiktionary.org/wiki/foredate"
+    }
+   ]
+  },
+  {
+   "id": "aff-fore--en-forebring--component",
+   "from": "aff-fore",
+   "to": "en-forebring",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists forebring in 'English terms prefixed with fore-'.",
+   "sources": [
+    {
+     "name": "Wiktionary forebring",
+     "url": "https://en.wiktionary.org/wiki/forebring"
+    }
+   ]
+  },
+  {
+   "id": "aff-non--en-nonmortal--component",
+   "from": "aff-non",
+   "to": "en-nonmortal",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists nonmortal in 'English terms prefixed with non-'.",
+   "sources": [
+    {
+     "name": "Wiktionary nonmortal",
+     "url": "https://en.wiktionary.org/wiki/nonmortal"
+    }
+   ]
+  },
+  {
+   "id": "aff-non--en-nonmorbid--component",
+   "from": "aff-non",
+   "to": "en-nonmorbid",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists nonmorbid in 'English terms prefixed with non-'.",
+   "sources": [
+    {
+     "name": "Wiktionary nonmorbid",
+     "url": "https://en.wiktionary.org/wiki/nonmorbid"
+    }
+   ]
+  },
+  {
+   "id": "aff-non--en-nongender--component",
+   "from": "aff-non",
+   "to": "en-nongender",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists nongender in 'English terms prefixed with non-'.",
+   "sources": [
+    {
+     "name": "Wiktionary nongender",
+     "url": "https://en.wiktionary.org/wiki/nongender"
+    }
+   ]
+  },
+  {
+   "id": "aff-non--en-nonmurder--component",
+   "from": "aff-non",
+   "to": "en-nonmurder",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists nonmurder in 'English terms prefixed with non-'.",
+   "sources": [
+    {
+     "name": "Wiktionary nonmurder",
+     "url": "https://en.wiktionary.org/wiki/nonmurder"
+    }
+   ]
+  },
+  {
+   "id": "aff-non--en-nonhypnotic--component",
+   "from": "aff-non",
+   "to": "en-nonhypnotic",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists nonhypnotic in 'English terms prefixed with non-'.",
+   "sources": [
+    {
+     "name": "Wiktionary nonhypnotic",
+     "url": "https://en.wiktionary.org/wiki/nonhypnotic"
+    }
+   ]
+  },
+  {
+   "id": "aff-non--en-nonmanual--component",
+   "from": "aff-non",
+   "to": "en-nonmanual",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists nonmanual in 'English terms prefixed with non-'.",
+   "sources": [
+    {
+     "name": "Wiktionary nonmanual",
+     "url": "https://en.wiktionary.org/wiki/nonmanual"
+    }
+   ]
+  },
+  {
+   "id": "aff-non--en-nonbleach--component",
+   "from": "aff-non",
+   "to": "en-nonbleach",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists nonbleach in 'English terms prefixed with non-'.",
+   "sources": [
+    {
+     "name": "Wiktionary nonbleach",
+     "url": "https://en.wiktionary.org/wiki/nonbleach"
+    }
+   ]
+  },
+  {
+   "id": "aff-non--en-nonblue--component",
+   "from": "aff-non",
+   "to": "en-nonblue",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists nonblue in 'English terms prefixed with non-'.",
+   "sources": [
+    {
+     "name": "Wiktionary nonblue",
+     "url": "https://en.wiktionary.org/wiki/nonblue"
+    }
+   ]
+  },
+  {
+   "id": "aff-non--en-nonmanager--component",
+   "from": "aff-non",
+   "to": "en-nonmanager",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists nonmanager in 'English terms prefixed with non-'.",
+   "sources": [
+    {
+     "name": "Wiktionary nonmanager",
+     "url": "https://en.wiktionary.org/wiki/nonmanager"
+    }
+   ]
+  },
+  {
+   "id": "aff-non--en-nondonor--component",
+   "from": "aff-non",
+   "to": "en-nondonor",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists nondonor in 'English terms prefixed with non-'.",
+   "sources": [
+    {
+     "name": "Wiktionary nondonor",
+     "url": "https://en.wiktionary.org/wiki/nondonor"
+    }
+   ]
+  },
+  {
+   "id": "aff-non--en-nonmortuary--component",
+   "from": "aff-non",
+   "to": "en-nonmortuary",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists nonmortuary in 'English terms prefixed with non-'.",
+   "sources": [
+    {
+     "name": "Wiktionary nonmortuary",
+     "url": "https://en.wiktionary.org/wiki/nonmortuary"
+    }
+   ]
+  },
+  {
+   "id": "aff-non--en-nonking--component",
+   "from": "aff-non",
+   "to": "en-nonking",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists nonking in 'English terms prefixed with non-'.",
+   "sources": [
+    {
+     "name": "Wiktionary nonking",
+     "url": "https://en.wiktionary.org/wiki/nonking"
+    }
+   ]
+  },
+  {
+   "id": "aff-non--en-nonnature--component",
+   "from": "aff-non",
+   "to": "en-nonnature",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists nonnature in 'English terms prefixed with non-'.",
+   "sources": [
+    {
+     "name": "Wiktionary nonnature",
+     "url": "https://en.wiktionary.org/wiki/nonnature"
+    }
+   ]
+  },
+  {
+   "id": "aff-non--en-nonbirth--component",
+   "from": "aff-non",
+   "to": "en-nonbirth",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists nonbirth in 'English terms prefixed with non-'.",
+   "sources": [
+    {
+     "name": "Wiktionary nonbirth",
+     "url": "https://en.wiktionary.org/wiki/nonbirth"
+    }
+   ]
+  },
+  {
+   "id": "aff-non--en-nondemand--component",
+   "from": "aff-non",
+   "to": "en-nondemand",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists nondemand in 'English terms prefixed with non-'.",
+   "sources": [
+    {
+     "name": "Wiktionary nondemand",
+     "url": "https://en.wiktionary.org/wiki/nondemand"
+    }
+   ]
+  },
+  {
+   "id": "aff-non--en-nonobvious--component",
+   "from": "aff-non",
+   "to": "en-nonobvious",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists nonobvious in 'English terms prefixed with non-'.",
+   "sources": [
+    {
+     "name": "Wiktionary nonobvious",
+     "url": "https://en.wiktionary.org/wiki/nonobvious"
+    }
+   ]
+  },
+  {
+   "id": "aff-non--en-nonpedestrian--component",
+   "from": "aff-non",
+   "to": "en-nonpedestrian",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists nonpedestrian in 'English terms prefixed with non-'.",
+   "sources": [
+    {
+     "name": "Wiktionary nonpedestrian",
+     "url": "https://en.wiktionary.org/wiki/nonpedestrian"
+    }
+   ]
+  },
+  {
+   "id": "aff-non--en-nonsleep--component",
+   "from": "aff-non",
+   "to": "en-nonsleep",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists nonsleep in 'English terms prefixed with non-'.",
+   "sources": [
+    {
+     "name": "Wiktionary nonsleep",
+     "url": "https://en.wiktionary.org/wiki/nonsleep"
+    }
+   ]
+  },
+  {
+   "id": "aff-non--en-nonspectacular--component",
+   "from": "aff-non",
+   "to": "en-nonspectacular",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists nonspectacular in 'English terms prefixed with non-'.",
+   "sources": [
+    {
+     "name": "Wiktionary nonspectacular",
+     "url": "https://en.wiktionary.org/wiki/nonspectacular"
+    }
+   ]
+  },
+  {
+   "id": "aff-non--en-nonpedigree--component",
+   "from": "aff-non",
+   "to": "en-nonpedigree",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists nonpedigree in 'English terms prefixed with non-'.",
+   "sources": [
+    {
+     "name": "Wiktionary nonpedigree",
+     "url": "https://en.wiktionary.org/wiki/nonpedigree"
+    }
+   ]
+  },
+  {
+   "id": "aff-non--en-nonsquare--component",
+   "from": "aff-non",
+   "to": "en-nonsquare",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists nonsquare in 'English terms prefixed with non-'.",
+   "sources": [
+    {
+     "name": "Wiktionary nonsquare",
+     "url": "https://en.wiktionary.org/wiki/nonsquare"
+    }
+   ]
+  },
+  {
+   "id": "aff-non--en-nonquadrilateral--component",
+   "from": "aff-non",
+   "to": "en-nonquadrilateral",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists nonquadrilateral in 'English terms prefixed with non-'.",
+   "sources": [
+    {
+     "name": "Wiktionary nonquadrilateral",
+     "url": "https://en.wiktionary.org/wiki/nonquadrilateral"
+    }
+   ]
+  },
+  {
+   "id": "aff-non--en-nonquarantine--component",
+   "from": "aff-non",
+   "to": "en-nonquarantine",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists nonquarantine in 'English terms prefixed with non-'.",
+   "sources": [
+    {
+     "name": "Wiktionary nonquarantine",
+     "url": "https://en.wiktionary.org/wiki/nonquarantine"
+    }
+   ]
+  },
+  {
+   "id": "aff-non--en-nonsoporific--component",
+   "from": "aff-non",
+   "to": "en-nonsoporific",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists nonsoporific in 'English terms prefixed with non-'.",
+   "sources": [
+    {
+     "name": "Wiktionary nonsoporific",
+     "url": "https://en.wiktionary.org/wiki/nonsoporific"
+    }
+   ]
+  },
+  {
+   "id": "aff-non--en-nonskeptic--component",
+   "from": "aff-non",
+   "to": "en-nonskeptic",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists nonskeptic in 'English terms prefixed with non-'.",
+   "sources": [
+    {
+     "name": "Wiktionary nonskeptic",
+     "url": "https://en.wiktionary.org/wiki/nonskeptic"
+    }
+   ]
+  },
+  {
+   "id": "aff-non--en-nonsuspect--component",
+   "from": "aff-non",
+   "to": "en-nonsuspect",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists nonsuspect in 'English terms prefixed with non-'.",
+   "sources": [
+    {
+     "name": "Wiktionary nonsuspect",
+     "url": "https://en.wiktionary.org/wiki/nonsuspect"
+    }
+   ]
+  },
+  {
+   "id": "aff-non--en-nonblack--component",
+   "from": "aff-non",
+   "to": "en-nonblack",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists nonblack in 'English terms prefixed with non- (not)'.",
+   "sources": [
+    {
+     "name": "Wiktionary nonblack",
+     "url": "https://en.wiktionary.org/wiki/nonblack"
+    }
+   ]
+  },
+  {
+   "id": "aff-non--en-nonfertile--component",
+   "from": "aff-non",
+   "to": "en-nonfertile",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists nonfertile in 'English terms prefixed with non- (not)'.",
+   "sources": [
+    {
+     "name": "Wiktionary nonfertile",
+     "url": "https://en.wiktionary.org/wiki/nonfertile"
+    }
+   ]
+  },
+  {
+   "id": "aff-non--en-nonmortgage--component",
+   "from": "aff-non",
+   "to": "en-nonmortgage",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists nonmortgage in 'English terms prefixed with non- (not)'.",
+   "sources": [
+    {
+     "name": "Wiktionary nonmortgage",
+     "url": "https://en.wiktionary.org/wiki/nonmortgage"
+    }
+   ]
+  },
+  {
+   "id": "aff-a--en-agender--component",
+   "from": "aff-a",
+   "to": "en-agender",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists agender in 'English terms prefixed with a- (not)'.",
+   "sources": [
+    {
+     "name": "Wiktionary agender",
+     "url": "https://en.wiktionary.org/wiki/agender"
+    }
+   ]
+  },
+  {
+   "id": "aff-a--en-amaranth--component",
+   "from": "aff-a",
+   "to": "en-amaranth",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Etymonline: from Greek amarantos 'unfading, undecaying', from a- 'not' + stem of marainein 'die away, waste away, decay'.",
+   "sources": [
+    {
+     "name": "Etymonline amaranth",
+     "url": "https://www.etymonline.com/word/amaranth"
+    }
+   ]
+  },
+  {
+   "id": "aff-a--en-anecdote--component",
+   "from": "aff-a",
+   "to": "en-anecdote",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Etymonline: from Greek anekdota 'things unpublished', from an- 'not' + ekdotos 'published'. an- is a- before vowels.",
+   "sources": [
+    {
+     "name": "Etymonline anecdote",
+     "url": "https://www.etymonline.com/word/anecdote"
+    }
+   ]
+  },
+  {
+   "id": "aff-be--en-become--component",
+   "from": "aff-be",
+   "to": "en-become",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists become in 'English terms prefixed with be-'.",
+   "sources": [
+    {
+     "name": "Wiktionary become",
+     "url": "https://en.wiktionary.org/wiki/become"
+    }
+   ]
+  },
+  {
+   "id": "aff-be--en-betray--component",
+   "from": "aff-be",
+   "to": "en-betray",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists betray in 'English terms prefixed with be-'.",
+   "sources": [
+    {
+     "name": "Wiktionary betray",
+     "url": "https://en.wiktionary.org/wiki/betray"
+    }
+   ]
+  },
+  {
+   "id": "aff-be--en-bespectacled--component",
+   "from": "aff-be",
+   "to": "en-bespectacled",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists bespectacled in 'English terms prefixed with be-'.",
+   "sources": [
+    {
+     "name": "Wiktionary bespectacled",
+     "url": "https://en.wiktionary.org/wiki/bespectacled"
+    }
+   ]
+  },
+  {
+   "id": "aff-be--en-beblind--component",
+   "from": "aff-be",
+   "to": "en-beblind",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists beblind in 'English terms prefixed with be-'.",
+   "sources": [
+    {
+     "name": "Wiktionary beblind",
+     "url": "https://en.wiktionary.org/wiki/beblind"
+    }
+   ]
+  },
+  {
+   "id": "aff-be--en-beweigh--component",
+   "from": "aff-be",
+   "to": "en-beweigh",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists beweigh in 'English terms prefixed with be-'.",
+   "sources": [
+    {
+     "name": "Wiktionary beweigh",
+     "url": "https://en.wiktionary.org/wiki/beweigh"
+    }
+   ]
+  },
+  {
+   "id": "aff-be--en-bewag--component",
+   "from": "aff-be",
+   "to": "en-bewag",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists bewag in 'English terms prefixed with be-'.",
+   "sources": [
+    {
+     "name": "Wiktionary bewag",
+     "url": "https://en.wiktionary.org/wiki/bewag"
+    }
+   ]
+  },
+  {
+   "id": "aff-be--en-bewave--component",
+   "from": "aff-be",
+   "to": "en-bewave",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists bewave in 'English terms prefixed with be-'.",
+   "sources": [
+    {
+     "name": "Wiktionary bewave",
+     "url": "https://en.wiktionary.org/wiki/bewave"
+    }
+   ]
+  },
+  {
+   "id": "aff-be--en-besleep--component",
+   "from": "aff-be",
+   "to": "en-besleep",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists besleep in 'English terms prefixed with be-'.",
+   "sources": [
+    {
+     "name": "Wiktionary besleep",
+     "url": "https://en.wiktionary.org/wiki/besleep"
+    }
+   ]
+  },
+  {
+   "id": "aff-en--en-emblaze--component",
+   "from": "aff-en",
+   "to": "en-emblaze",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists emblaze in 'English terms prefixed with en-'. em- is en- assimilated before b.",
+   "sources": [
+    {
+     "name": "Wiktionary emblaze",
+     "url": "https://en.wiktionary.org/wiki/emblaze"
+    }
+   ]
+  },
+  {
+   "id": "aff-en--en-engender--component",
+   "from": "aff-en",
+   "to": "en-engender",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists engender in 'English terms prefixed with en-'.",
+   "sources": [
+    {
+     "name": "Wiktionary engender",
+     "url": "https://en.wiktionary.org/wiki/engender"
+    }
+   ]
+  },
+  {
+   "id": "aff-en--en-enfetter--component",
+   "from": "aff-en",
+   "to": "en-enfetter",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists enfetter in 'English terms prefixed with en-'.",
+   "sources": [
+    {
+     "name": "Wiktionary enfetter",
+     "url": "https://en.wiktionary.org/wiki/enfetter"
+    }
+   ]
+  },
+  {
+   "id": "aff-en--en-enlighten--component",
+   "from": "aff-en",
+   "to": "en-enlighten",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Etymonline: 'see en- (1) + lighten'.",
+   "sources": [
+    {
+     "name": "Etymonline enlighten",
+     "url": "https://www.etymonline.com/word/enlighten"
+    }
+   ]
+  },
+  {
+   "id": "aff-pro--en-prospect--component",
+   "from": "aff-pro",
+   "to": "en-prospect",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists prospect in 'English terms prefixed with pro-'.",
+   "sources": [
+    {
+     "name": "Wiktionary prospect",
+     "url": "https://en.wiktionary.org/wiki/prospect"
+    }
+   ]
+  },
+  {
+   "id": "aff-pro--en-progenesis--component",
+   "from": "aff-pro",
+   "to": "en-progenesis",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists progenesis in 'English terms prefixed with pro-'.",
+   "sources": [
+    {
+     "name": "Wiktionary progenesis",
+     "url": "https://en.wiktionary.org/wiki/progenesis"
+    }
+   ]
+  },
+  {
+   "id": "aff-retro--en-retrogenesis--component",
+   "from": "aff-retro",
+   "to": "en-retrogenesis",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists retrogenesis in 'English terms prefixed with retro-'.",
+   "sources": [
+    {
+     "name": "Wiktionary retrogenesis",
+     "url": "https://en.wiktionary.org/wiki/retrogenesis"
+    }
+   ]
+  },
+  {
+   "id": "aff-semi--en-semispecies--component",
+   "from": "aff-semi",
+   "to": "en-semispecies",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists semispecies in 'English terms prefixed with semi-'.",
+   "sources": [
+    {
+     "name": "Wiktionary semispecies",
+     "url": "https://en.wiktionary.org/wiki/semispecies"
+    }
+   ]
+  },
+  {
+   "id": "aff-bi--en-bivector--component",
+   "from": "aff-bi",
+   "to": "en-bivector",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists bivector in 'English terms prefixed with bi-'.",
+   "sources": [
+    {
+     "name": "Wiktionary bivector",
+     "url": "https://en.wiktionary.org/wiki/bivector"
+    }
+   ]
+  },
+  {
+   "id": "aff-bi--en-bigender--component",
+   "from": "aff-bi",
+   "to": "en-bigender",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists bigender in 'English terms prefixed with bi-'.",
+   "sources": [
+    {
+     "name": "Wiktionary bigender",
+     "url": "https://en.wiktionary.org/wiki/bigender"
+    }
+   ]
+  },
+  {
+   "id": "aff-bi--en-bimanual--component",
+   "from": "aff-bi",
+   "to": "en-bimanual",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists bimanual in 'English terms prefixed with bi-'.",
+   "sources": [
+    {
+     "name": "Wiktionary bimanual",
+     "url": "https://en.wiktionary.org/wiki/bimanual"
+    }
+   ]
+  },
+  {
+   "id": "aff-tri--en-tripod--component",
+   "from": "aff-tri",
+   "to": "en-tripod",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists tripod in 'English terms prefixed with tri-'.",
+   "sources": [
+    {
+     "name": "Wiktionary tripod",
+     "url": "https://en.wiktionary.org/wiki/tripod"
+    }
+   ]
+  },
+  {
+   "id": "aff-tri--en-trispectrum--component",
+   "from": "aff-tri",
+   "to": "en-trispectrum",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists trispectrum in 'English terms prefixed with tri-'.",
+   "sources": [
+    {
+     "name": "Wiktionary trispectrum",
+     "url": "https://en.wiktionary.org/wiki/trispectrum"
+    }
+   ]
+  },
+  {
+   "id": "aff-tri--en-trigeneration--component",
+   "from": "aff-tri",
+   "to": "en-trigeneration",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists trigeneration in 'English terms prefixed with tri-'.",
+   "sources": [
+    {
+     "name": "Wiktionary trigeneration",
+     "url": "https://en.wiktionary.org/wiki/trigeneration"
+    }
+   ]
+  },
+  {
+   "id": "aff-tri--en-tri-quarter--component",
+   "from": "aff-tri",
+   "to": "en-tri-quarter",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists tri-quarter in 'English terms prefixed with tri-'.",
+   "sources": [
+    {
+     "name": "Wiktionary tri-quarter",
+     "url": "https://en.wiktionary.org/wiki/tri-quarter"
+    }
+   ]
+  },
+  {
+   "id": "aff-mono--en-monospecies--component",
+   "from": "aff-mono",
+   "to": "en-monospecies",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists monospecies in 'English terms prefixed with mono-'.",
+   "sources": [
+    {
+     "name": "Wiktionary monospecies",
+     "url": "https://en.wiktionary.org/wiki/monospecies"
+    }
+   ]
+  },
+  {
+   "id": "aff-multi--en-multimorbid--component",
+   "from": "aff-multi",
+   "to": "en-multimorbid",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists multimorbid in 'English terms prefixed with multi-'.",
+   "sources": [
+    {
+     "name": "Wiktionary multimorbid",
+     "url": "https://en.wiktionary.org/wiki/multimorbid"
+    }
+   ]
+  },
+  {
+   "id": "aff-multi--en-multigenre--component",
+   "from": "aff-multi",
+   "to": "en-multigenre",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists multigenre in 'English terms prefixed with multi-'.",
+   "sources": [
+    {
+     "name": "Wiktionary multigenre",
+     "url": "https://en.wiktionary.org/wiki/multigenre"
+    }
+   ]
+  },
+  {
+   "id": "aff-multi--en-multispecies--component",
+   "from": "aff-multi",
+   "to": "en-multispecies",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists multispecies in 'English terms prefixed with multi-'.",
+   "sources": [
+    {
+     "name": "Wiktionary multispecies",
+     "url": "https://en.wiktionary.org/wiki/multispecies"
+    }
+   ]
+  },
+  {
+   "id": "aff-multi--en-multidose--component",
+   "from": "aff-multi",
+   "to": "en-multidose",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists multidose in 'English terms prefixed with multi-'.",
+   "sources": [
+    {
+     "name": "Wiktionary multidose",
+     "url": "https://en.wiktionary.org/wiki/multidose"
+    }
+   ]
+  },
+  {
+   "id": "aff-multi--en-multivehicle--component",
+   "from": "aff-multi",
+   "to": "en-multivehicle",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists multivehicle in 'English terms prefixed with multi-'.",
+   "sources": [
+    {
+     "name": "Wiktionary multivehicle",
+     "url": "https://en.wiktionary.org/wiki/multivehicle"
+    }
+   ]
+  },
+  {
+   "id": "aff-multi--en-multigender--component",
+   "from": "aff-multi",
+   "to": "en-multigender",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists multigender in 'English terms prefixed with multi-'.",
+   "sources": [
+    {
+     "name": "Wiktionary multigender",
+     "url": "https://en.wiktionary.org/wiki/multigender"
+    }
+   ]
+  },
+  {
+   "id": "aff-multi--en-multiperspective--component",
+   "from": "aff-multi",
+   "to": "en-multiperspective",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists multiperspective in 'English terms prefixed with multi-'.",
+   "sources": [
+    {
+     "name": "Wiktionary multiperspective",
+     "url": "https://en.wiktionary.org/wiki/multiperspective"
+    }
+   ]
+  },
+  {
+   "id": "aff-multi--en-multination--component",
+   "from": "aff-multi",
+   "to": "en-multination",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists multination in 'English terms prefixed with multi-'.",
+   "sources": [
+    {
+     "name": "Wiktionary multination",
+     "url": "https://en.wiktionary.org/wiki/multination"
+    }
+   ]
+  },
+  {
+   "id": "aff-multi--en-multidate--component",
+   "from": "aff-multi",
+   "to": "en-multidate",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists multidate in 'English terms prefixed with multi-'.",
+   "sources": [
+    {
+     "name": "Wiktionary multidate",
+     "url": "https://en.wiktionary.org/wiki/multidate"
+    }
+   ]
+  },
+  {
+   "id": "aff-multi--en-multimanager--component",
+   "from": "aff-multi",
+   "to": "en-multimanager",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists multimanager in 'English terms prefixed with multi-'.",
+   "sources": [
+    {
+     "name": "Wiktionary multimanager",
+     "url": "https://en.wiktionary.org/wiki/multimanager"
+    }
+   ]
+  },
+  {
+   "id": "aff-multi--en-multicommand--component",
+   "from": "aff-multi",
+   "to": "en-multicommand",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists multicommand in 'English terms prefixed with multi-'.",
+   "sources": [
+    {
+     "name": "Wiktionary multicommand",
+     "url": "https://en.wiktionary.org/wiki/multicommand"
+    }
+   ]
+  },
+  {
+   "id": "aff-multi--en-multiquarter--component",
+   "from": "aff-multi",
+   "to": "en-multiquarter",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists multiquarter in 'English terms prefixed with multi-'.",
+   "sources": [
+    {
+     "name": "Wiktionary multiquarter",
+     "url": "https://en.wiktionary.org/wiki/multiquarter"
+    }
+   ]
+  },
+  {
+   "id": "aff-poly--en-polyspectrum--component",
+   "from": "aff-poly",
+   "to": "en-polyspectrum",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists polyspectrum in 'English terms prefixed with poly-'.",
+   "sources": [
+    {
+     "name": "Wiktionary polyspectrum",
+     "url": "https://en.wiktionary.org/wiki/polyspectrum"
+    }
+   ]
+  },
+  {
+   "id": "aff-auto--en-autohypnosis--component",
+   "from": "aff-auto",
+   "to": "en-autohypnosis",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists autohypnosis in 'English terms prefixed with auto-'.",
+   "sources": [
+    {
+     "name": "Wiktionary autohypnosis",
+     "url": "https://en.wiktionary.org/wiki/autohypnosis"
+    }
+   ]
+  },
+  {
+   "id": "aff-auto--en-autohypnotic--component",
+   "from": "aff-auto",
+   "to": "en-autohypnotic",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists autohypnotic in 'English terms prefixed with auto-'.",
+   "sources": [
+    {
+     "name": "Wiktionary autohypnotic",
+     "url": "https://en.wiktionary.org/wiki/autohypnotic"
+    }
+   ]
+  },
+  {
+   "id": "aff-auto--en-autogenerate--component",
+   "from": "aff-auto",
+   "to": "en-autogenerate",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists autogenerate in 'English terms prefixed with auto-'.",
+   "sources": [
+    {
+     "name": "Wiktionary autogenerate",
+     "url": "https://en.wiktionary.org/wiki/autogenerate"
+    }
+   ]
+  },
+  {
+   "id": "aff-auto--en-autogeneration--component",
+   "from": "aff-auto",
+   "to": "en-autogeneration",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists autogeneration in 'English terms prefixed with auto-'.",
+   "sources": [
+    {
+     "name": "Wiktionary autogeneration",
+     "url": "https://en.wiktionary.org/wiki/autogeneration"
+    }
+   ]
+  },
+  {
+   "id": "aff-tele--en-telegenesis--component",
+   "from": "aff-tele",
+   "to": "en-telegenesis",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists telegenesis in 'English terms prefixed with tele-'.",
+   "sources": [
+    {
+     "name": "Wiktionary telegenesis",
+     "url": "https://en.wiktionary.org/wiki/telegenesis"
+    }
+   ]
+  },
+  {
+   "id": "aff-tele--en-telecommand--component",
+   "from": "aff-tele",
+   "to": "en-telecommand",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists telecommand in 'English terms prefixed with tele-'.",
+   "sources": [
+    {
+     "name": "Wiktionary telecommand",
+     "url": "https://en.wiktionary.org/wiki/telecommand"
+    }
+   ]
+  },
+  {
+   "id": "aff-tele--en-telemanipulate--component",
+   "from": "aff-tele",
+   "to": "en-telemanipulate",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists telemanipulate in 'English terms prefixed with tele-'.",
+   "sources": [
+    {
+     "name": "Wiktionary telemanipulate",
+     "url": "https://en.wiktionary.org/wiki/telemanipulate"
+    }
+   ]
+  },
+  {
+   "id": "aff-in--en-income--component",
+   "from": "aff-in",
+   "to": "en-income",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists income in 'English terms prefixed with in-'. English in- formation (in- + come); linked to Latin in- (2), the prefix English uses for this pattern, not a Latin borrowing.",
+   "sources": [
+    {
+     "name": "Wiktionary income",
+     "url": "https://en.wiktionary.org/wiki/income"
+    }
+   ]
+  },
+  {
+   "id": "aff-in--en-inspect--component",
+   "from": "aff-in",
+   "to": "en-inspect",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists inspect in 'English terms prefixed with in-'. in- + specere 'to look at' (directional 'into').",
+   "sources": [
+    {
+     "name": "Wiktionary inspect",
+     "url": "https://en.wiktionary.org/wiki/inspect"
+    }
+   ]
+  },
+  {
+   "id": "aff-in--en-inbring--component",
+   "from": "aff-in",
+   "to": "en-inbring",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists inbring in 'English terms prefixed with in-'. English in- formation (in- + bring); linked to Latin in- (2), the prefix English uses for this pattern, not a Latin borrowing.",
+   "sources": [
+    {
+     "name": "Wiktionary inbring",
+     "url": "https://en.wiktionary.org/wiki/inbring"
+    }
+   ]
+  },
+  {
+   "id": "aff-in--en-inblind--component",
+   "from": "aff-in",
+   "to": "en-inblind",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists inblind in 'English terms prefixed with in-'. English in- formation (in- + blind); linked to Latin in- (2), the prefix English uses for this pattern, not a Latin borrowing.",
+   "sources": [
+    {
+     "name": "Wiktionary inblind",
+     "url": "https://en.wiktionary.org/wiki/inblind"
+    }
+   ]
+  },
+  {
+   "id": "aff-in--en-immanacle--component",
+   "from": "aff-in",
+   "to": "en-immanacle",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists immanacle in 'English terms prefixed with in-'. im- is in- assimilated before m; directional 'into' (put into manacles).",
+   "sources": [
+    {
+     "name": "Wiktionary immanacle",
+     "url": "https://en.wiktionary.org/wiki/immanacle"
+    }
+   ]
+  },
+  {
+   "id": "aff-in--en-infer--component",
+   "from": "aff-in",
+   "to": "en-infer",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Etymonline: from Latin inferre 'bring into, carry in', from in- 'in' (in- (2)) + ferre 'to carry'.",
+   "sources": [
+    {
+     "name": "Etymonline infer",
+     "url": "https://www.etymonline.com/word/infer"
+    }
+   ]
+  },
+  {
+   "id": "aff-in--en-inhume--component",
+   "from": "aff-in",
+   "to": "en-inhume",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary: from Latin in and humo 'to bury'.",
+   "sources": [
+    {
+     "name": "Wiktionary inhume",
+     "url": "https://en.wiktionary.org/wiki/inhume"
+    }
+   ]
+  },
+  {
+   "id": "aff-in--en-illuminate--component",
+   "from": "aff-in",
+   "to": "en-illuminate",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Etymonline (illumination entry, on the illuminate page): from Latin illuminare 'to throw into light', from assimilated form of in- 'in, into' + lumen 'light'.",
+   "sources": [
+    {
+     "name": "Etymonline illuminate",
+     "url": "https://www.etymonline.com/word/illuminate"
+    }
+   ]
+  },
+  {
+   "id": "aff-in--en-illustrate--component",
+   "from": "aff-in",
+   "to": "en-illustrate",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Etymonline (illustration entry, on the illustrate page): from Latin illustrare 'light up, make light', from assimilated form of in- 'in' + lustrare 'make bright, illuminate'.",
+   "sources": [
+    {
+     "name": "Etymonline illustrate",
+     "url": "https://www.etymonline.com/word/illustrate"
+    }
+   ]
+  },
+  {
+   "id": "aff-con--en-comorbid--component",
+   "from": "aff-con",
+   "to": "en-comorbid",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists comorbid in 'English terms prefixed with co-'. co-/com- is the assimilated form of con- (com- before b/m/p, co- before vowels and h).",
+   "sources": [
+    {
+     "name": "Wiktionary comorbid",
+     "url": "https://en.wiktionary.org/wiki/comorbid"
+    }
+   ]
+  },
+  {
+   "id": "aff-con--en-cogenerate--component",
+   "from": "aff-con",
+   "to": "en-cogenerate",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists cogenerate in 'English terms prefixed with co-'. co-/com- is the assimilated form of con- (com- before b/m/p, co- before vowels and h).",
+   "sources": [
+    {
+     "name": "Wiktionary cogenerate",
+     "url": "https://en.wiktionary.org/wiki/cogenerate"
+    }
+   ]
+  },
+  {
+   "id": "aff-con--en-comanager--component",
+   "from": "aff-con",
+   "to": "en-comanager",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists comanager in 'English terms prefixed with co-'. co-/com- is the assimilated form of con- (com- before b/m/p, co- before vowels and h).",
+   "sources": [
+    {
+     "name": "Wiktionary comanager",
+     "url": "https://en.wiktionary.org/wiki/comanager"
+    }
+   ]
+  },
+  {
+   "id": "aff-con--en-cobishop--component",
+   "from": "aff-con",
+   "to": "en-cobishop",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists cobishop in 'English terms prefixed with co-'. co-/com- is the assimilated form of con- (com- before b/m/p, co- before vowels and h).",
+   "sources": [
+    {
+     "name": "Wiktionary cobishop",
+     "url": "https://en.wiktionary.org/wiki/cobishop"
+    }
+   ]
+  },
+  {
+   "id": "aff-con--en-cogenesis--component",
+   "from": "aff-con",
+   "to": "en-cogenesis",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists cogenesis in 'English terms prefixed with co-'. co-/com- is the assimilated form of con- (com- before b/m/p, co- before vowels and h).",
+   "sources": [
+    {
+     "name": "Wiktionary cogenesis",
+     "url": "https://en.wiktionary.org/wiki/cogenesis"
+    }
+   ]
+  },
+  {
+   "id": "aff-con--en-comanage--component",
+   "from": "aff-con",
+   "to": "en-comanage",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists comanage in 'English terms prefixed with co-'. co-/com- is the assimilated form of con- (com- before b/m/p, co- before vowels and h).",
+   "sources": [
+    {
+     "name": "Wiktionary comanage",
+     "url": "https://en.wiktionary.org/wiki/comanage"
+    }
+   ]
+  },
+  {
+   "id": "aff-con--en-command--component",
+   "from": "aff-con",
+   "to": "en-command",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Etymonline: from Vulgar Latin *commandare, from Latin commendare 'to recommend, entrust to'; the commend entry on the same page gives commendare as com- + mandare.",
+   "sources": [
+    {
+     "name": "Etymonline command",
+     "url": "https://www.etymonline.com/word/command"
+    }
+   ]
+  },
+  {
+   "id": "aff-con--en-commend--component",
+   "from": "aff-con",
+   "to": "en-commend",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Etymonline: from Latin commendare 'to commit to the care or keeping (of someone)', from com-, here perhaps an intensive prefix, + mandare 'to commit to one's charge'.",
+   "sources": [
+    {
+     "name": "Etymonline commend",
+     "url": "https://www.etymonline.com/word/commend"
+    }
+   ]
+  },
+  {
+   "id": "aff-in-neg--en-insomnia--component",
+   "from": "aff-in-neg",
+   "to": "en-insomnia",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists insomnia in 'English terms prefixed with in-'. Negative sense confirmed by the etymology: in- + somnus 'sleep'.",
+   "sources": [
+    {
+     "name": "Wiktionary insomnia",
+     "url": "https://en.wiktionary.org/wiki/insomnia"
+    }
+   ]
+  },
+  {
+   "id": "aff-in-neg--en-insufferable--component",
+   "from": "aff-in-neg",
+   "to": "en-insufferable",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists insufferable in 'English terms prefixed with in-'. Negative sense confirmed by the etymology: in- + sufferable.",
+   "sources": [
+    {
+     "name": "Wiktionary insufferable",
+     "url": "https://en.wiktionary.org/wiki/insufferable"
+    }
+   ]
+  },
+  {
+   "id": "aff-in-neg--en-immortal--component",
+   "from": "aff-in-neg",
+   "to": "en-immortal",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists immortal in 'English terms prefixed with im-'. im- is in- (negative) assimilated before m: in- + mortal.",
+   "sources": [
+    {
+     "name": "Wiktionary immortal",
+     "url": "https://en.wiktionary.org/wiki/immortal"
+    }
+   ]
+  },
+  {
+   "id": "aff-in-neg--en-infertile--component",
+   "from": "aff-in-neg",
+   "to": "en-infertile",
+   "type": "component",
+   "confidence": "attested",
+   "note": "Wiktionary lists infertile in 'English terms prefixed with in- (inverse)'. in- (inverse) + fertile.",
+   "sources": [
+    {
+     "name": "Wiktionary infertile",
+     "url": "https://en.wiktionary.org/wiki/infertile"
+    }
+   ]
+  }
+ ]
+}

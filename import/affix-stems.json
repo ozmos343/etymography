@@ -1,0 +1,5953 @@
+{
+  "nodes": [
+    {
+      "id": "aff-dict",
+      "form": "dict-",
+      "display": "dict-",
+      "language": "la",
+      "gloss": "say, speak",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "affix_role": "stem",
+      "note": "Stem of Latin dicere 'to say, speak': dict- is the past participle stem (dictus; frequentative dictare). From PIE *deik- 'to show, pronounce solemnly'. No English word in data.json yet attests it; the stem is added sourced, with zero component edges.",
+      "sources": [
+        {
+          "name": "Etymonline dictate",
+          "url": "https://www.etymonline.com/word/dictate"
+        }
+      ]
+    },
+    {
+      "id": "aff-port",
+      "form": "port-",
+      "display": "port-",
+      "language": "la",
+      "gloss": "carry",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "affix_role": "stem",
+      "note": "Stem of Latin portare 'to carry' (PIE *per- (2) 'to lead, pass over'). Distinct from the -fer- stem (ferre): portare is the ordinary verb 'carry', ferre the irregular one. No English word in data.json yet attests it; the stem is added sourced, with zero component edges.",
+      "sources": [
+        {
+          "name": "Etymonline transport",
+          "url": "https://www.etymonline.com/word/transport"
+        }
+      ]
+    },
+    {
+      "id": "aff-scrib",
+      "form": "scrib-",
+      "display": "scrib-",
+      "language": "la",
+      "gloss": "write",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "affix_role": "stem",
+      "variants": [
+        "script-"
+      ],
+      "note": "Stem of Latin scribere 'to write' (PIE *skribh- 'to cut'). script- is the past participle stem (scriptus), the shape the piece takes in manuscript (manu scriptus). One node: Etymonline treats scribere and its participle stem as one verb.",
+      "sources": [
+        {
+          "name": "Etymonline scribe",
+          "url": "https://www.etymonline.com/word/scribe"
+        }
+      ]
+    },
+    {
+      "id": "aff-ject",
+      "form": "ject-",
+      "display": "ject-",
+      "language": "la",
+      "gloss": "throw, cast",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "affix_role": "stem",
+      "variants": [
+        "iect-"
+      ],
+      "note": "English spelling of the stem in compounds from Latin -iectus, past participle of iacere 'to throw, cast' (frequentative iactare; cf. deiectare, proiectare). From PIE *ye- 'to throw, impel'. No English word in data.json yet attests it; the stem is added sourced, with zero component edges.",
+      "sources": [
+        {
+          "name": "Etymonline jet",
+          "url": "https://www.etymonline.com/word/jet"
+        }
+      ]
+    },
+    {
+      "id": "aff-mit",
+      "form": "mit-",
+      "display": "mit-",
+      "language": "la",
+      "gloss": "send, let go",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "affix_role": "stem",
+      "variants": [
+        "miss-"
+      ],
+      "note": "Stem of Latin mittere 'to release, let go; send, throw'. miss- is the past participle stem (missus, as in missio 'a sending'). de Vaan traces mittere to PIE *m(e)ith- 'to exchange, remove'. No English word in data.json yet attests it; the stem is added sourced, with zero component edges.",
+      "sources": [
+        {
+          "name": "Etymonline mission",
+          "url": "https://www.etymonline.com/word/mission"
+        }
+      ]
+    },
+    {
+      "id": "aff-fer",
+      "form": "fer-",
+      "display": "fer-",
+      "language": "la",
+      "gloss": "carry, bear",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "affix_role": "stem",
+      "note": "Stem of Latin ferre 'to bear, carry', the Latin shape of PIE *bher- (1) 'to carry' (family bher-1, root pie-bher-1). English -fer- words are built on ferre, not directly on *bher-; this node is the Latin stem piece, distinct from the reconstructed PIE root node.",
+      "sources": [
+        {
+          "name": "Etymonline *bher-",
+          "url": "https://www.etymonline.com/word/*bher-"
+        }
+      ]
+    },
+    {
+      "id": "aff-duc",
+      "form": "duc-",
+      "display": "duc-",
+      "language": "la",
+      "gloss": "lead",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "affix_role": "stem",
+      "variants": [
+        "duct-"
+      ],
+      "note": "Stem of Latin ducere 'to lead' (PIE *deuk- 'to lead'). duct- is the past participle stem (ductus, as in conductus, pp of conducere). No English word in data.json yet attests it; the stem is added sourced, with zero component edges.",
+      "sources": [
+        {
+          "name": "Etymonline conduct",
+          "url": "https://www.etymonline.com/word/conduct"
+        }
+      ]
+    },
+    {
+      "id": "aff-voc",
+      "form": "voc-",
+      "display": "voc-",
+      "language": "la",
+      "gloss": "voice; call",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "affix_role": "stem",
+      "variants": [
+        "vok-"
+      ],
+      "note": "Stem of Latin vox (genitive vocis) 'voice' (PIE *wekw- 'to speak') and of vocare 'to call, appeal to' (cf. invocare). vok- is listed as an allomorph in the brief; no English word in data.json attests it and Latin vocare shows voc- throughout, so it is kept as a variant only and no word is linked on the vok- spelling. Zero component edges.",
+      "sources": [
+        {
+          "name": "Etymonline vocal",
+          "url": "https://www.etymonline.com/word/vocal"
+        },
+        {
+          "name": "Etymonline invoke",
+          "url": "https://www.etymonline.com/word/invoke"
+        }
+      ]
+    },
+    {
+      "id": "aff-graph",
+      "form": "-graph",
+      "display": "-graph",
+      "language": "grc",
+      "gloss": "write, draw",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "affix_role": "stem",
+      "note": "Combining form from Greek graphein 'to write, express by written characters', earlier 'to draw, represent by lines drawn', originally 'to scrape, scratch' (PIE *gerbh- 'to scratch, carve'). Appears as -grapher / -graphy in English formations.",
+      "sources": [
+        {
+          "name": "Etymonline -graphy",
+          "url": "https://www.etymonline.com/word/-graphy"
+        }
+      ]
+    },
+    {
+      "id": "aff-phon",
+      "form": "-phon",
+      "display": "-phon",
+      "language": "grc",
+      "gloss": "sound, voice",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "affix_role": "stem",
+      "note": "Combining form from Greek phōnē 'sound, voice' (PIE *bha- (2) 'to speak, tell, say').",
+      "sources": [
+        {
+          "name": "Etymonline phone",
+          "url": "https://www.etymonline.com/word/phone"
+        }
+      ]
+    },
+    {
+      "id": "aff-bio",
+      "form": "bio-",
+      "display": "bio-",
+      "language": "grc",
+      "gloss": "life",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "affix_role": "stem",
+      "note": "Word-forming element from Greek bios 'one's life, course or way of living, lifetime' (PIE *gwei- 'to live'). In modern scientific compounds extended to 'organic life'.",
+      "sources": [
+        {
+          "name": "Etymonline bio-",
+          "url": "https://www.etymonline.com/word/bio-"
+        }
+      ]
+    },
+    {
+      "id": "aff-geo",
+      "form": "geo-",
+      "display": "geo-",
+      "language": "grc",
+      "gloss": "earth",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "affix_role": "stem",
+      "note": "Combining form of Greek gē 'the earth, land, a land or country' (of unknown origin, perhaps pre-Indo-European).",
+      "sources": [
+        {
+          "name": "Etymonline geo-",
+          "url": "https://www.etymonline.com/word/geo-"
+        }
+      ]
+    },
+    {
+      "id": "aff-therm",
+      "form": "therm-",
+      "display": "therm-",
+      "language": "grc",
+      "gloss": "heat",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "affix_role": "stem",
+      "note": "Word-forming element from Greek thermos 'hot, warm', thermē 'heat' (PIE *gwher- 'to heat, warm'). Before vowels therm-. No English word in data.json yet attests it; the stem is added sourced, with zero component edges.",
+      "sources": [
+        {
+          "name": "Etymonline thermo-",
+          "url": "https://www.etymonline.com/word/thermo-"
+        }
+      ]
+    },
+    {
+      "id": "aff-chron",
+      "form": "chron-",
+      "display": "chron-",
+      "language": "grc",
+      "gloss": "time",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "affix_role": "stem",
+      "note": "Word-forming element from Greek khronos 'time, a defined time, a lifetime, a season, a while', of uncertain origin. Before vowels chron-. No English word in data.json yet attests it; the stem is added sourced, with zero component edges.",
+      "sources": [
+        {
+          "name": "Etymonline chrono-",
+          "url": "https://www.etymonline.com/word/chrono-"
+        }
+      ]
+    },
+    {
+      "id": "aff-morph",
+      "form": "morph-",
+      "display": "morph-",
+      "language": "grc",
+      "gloss": "form, shape",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "affix_role": "stem",
+      "note": "Word-forming element from Greek morphē 'form, shape; beauty, outward appearance', a word of uncertain etymology. Before vowels morph-. No English word in data.json yet attests it; the stem is added sourced, with zero component edges.",
+      "sources": [
+        {
+          "name": "Etymonline morpho-",
+          "url": "https://www.etymonline.com/word/morpho-"
+        }
+      ]
+    },
+    {
+      "id": "aff-log",
+      "form": "-log",
+      "display": "-log",
+      "language": "grc",
+      "gloss": "word, speech; study, discourse",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "affix_role": "stem",
+      "note": "Combining form from Greek -logia, from -log-, combining form of legein 'to speak, tell' (PIE *leg- (1) 'to collect, gather', with derivatives meaning 'to speak, to pick out words'); Greek logos 'word, speech, statement, discourse'. The -log- inside -logy and -logue.",
+      "sources": [
+        {
+          "name": "Etymonline -logy",
+          "url": "https://www.etymonline.com/word/-logy"
+        }
+      ]
+    },
+    {
+      "id": "aff-scope",
+      "form": "-scope",
+      "display": "-scope",
+      "language": "grc",
+      "gloss": "instrument for seeing; watcher",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "affix_role": "stem",
+      "note": "Word-forming element meaning 'an instrument for seeing', from Late Latin -scopium, from Greek -skopion, from skopein 'to look at, examine' (PIE *spek- 'to observe', family spek). The Greek branch of *speḱ-, distinct from the Latin spec- branch: English scope comes via Greek skopos 'watcher', not Latin specere.",
+      "sources": [
+        {
+          "name": "Etymonline -scope",
+          "url": "https://www.etymonline.com/word/-scope"
+        }
+      ]
+    },
+    {
+      "id": "aff-meter",
+      "form": "-meter",
+      "display": "-meter",
+      "language": "grc",
+      "gloss": "measure",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "affix_role": "stem",
+      "note": "Word-forming element from Greek metron 'meter, a verse; that by which anything is measured; measure, length, size, limit, proportion' (PIE *me- (2) 'to measure'). As 'device for measuring', abstracted from gasometer etc. No English word in data.json yet attests it; the stem is added sourced, with zero component edges.",
+      "sources": [
+        {
+          "name": "Etymonline meter",
+          "url": "https://www.etymonline.com/word/meter"
+        }
+      ]
+    },
+    {
+      "id": "aff-crat",
+      "form": "-crat",
+      "display": "-crat",
+      "language": "grc",
+      "gloss": "rule, power",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "affix_role": "stem",
+      "note": "Word-forming element forming nouns meaning 'rule or government by', from Greek -kratia 'power, might; rule, sway; power over', from kratos 'strength' (PIE *kre-tes- 'power, strength'). Productive in English from c. 1800. No English word in data.json yet attests it; the stem is added sourced, with zero component edges.",
+      "sources": [
+        {
+          "name": "Etymonline -crat",
+          "url": "https://www.etymonline.com/word/-crat"
+        }
+      ]
+    },
+    {
+      "id": "aff-phob",
+      "form": "-phob",
+      "display": "-phob",
+      "language": "grc",
+      "gloss": "fear",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "affix_role": "stem",
+      "note": "Word-forming element from Greek -phobia 'panic fear of', from phobos 'fear, panic fear, terror', originally 'flight' (PIE *bhegw- 'to run'). The stem is phob-; -phobia is the abstract noun. No English word in data.json yet attests it; the stem is added sourced, with zero component edges.",
+      "sources": [
+        {
+          "name": "Etymonline -phobia",
+          "url": "https://www.etymonline.com/word/-phobia"
+        }
+      ]
+    },
+    {
+      "id": "aff-phil",
+      "form": "phil-",
+      "display": "phil-",
+      "language": "grc",
+      "gloss": "love, loving",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "affix_role": "stem",
+      "note": "Word-forming element from Greek philos 'loving', as in Philadelphia, 'brotherly love', from philos + adelphos 'brother'. No English word in data.json yet attests it; the stem is added sourced, with zero component edges.",
+      "sources": [
+        {
+          "name": "Etymonline philo-",
+          "url": "https://www.etymonline.com/word/philo-"
+        }
+      ]
+    },
+    {
+      "id": "aff-ped",
+      "form": "ped-",
+      "display": "ped-",
+      "language": "la",
+      "gloss": "foot",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "affix_role": "stem",
+      "note": "Latin stem of pes (genitive pedis) 'foot': the Latin shape of PIE *ped- 'foot' (family ped, root pie-ped). This node is the Latin stem piece used in English formations (pedalis, pedester, expedire, impedire), distinct from the reconstructed PIE root node pie-ped, which is the root itself.",
+      "sources": [
+        {
+          "name": "Etymonline *ped-",
+          "url": "https://www.etymonline.com/word/*ped-"
+        }
+      ]
+    },
+    {
+      "id": "aff-man",
+      "form": "man-",
+      "display": "man-",
+      "language": "la",
+      "gloss": "hand",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "affix_role": "stem",
+      "note": "Latin stem of manus 'hand, strength, power over; armed force; handwriting': the Latin shape of PIE *man- (2) 'hand' (family man, root pie-man-2). This node is the Latin stem piece used in English formations (manualis, mandare, manipulus), distinct from the reconstructed PIE root node pie-man-2, which is the root itself.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec",
+      "form": "spec-",
+      "display": "spec-",
+      "language": "la",
+      "gloss": "look at, see",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "affix_role": "stem",
+      "variants": [
+        "spect-"
+      ],
+      "note": "Stem of Latin specere 'to look at, see' (PIE *speḱ- 'to observe', family spek, root pie-spek). spect- is the frequentative stem, from spectare 'to watch, look at'. One node: Etymonline treats specere/spectare as one root family.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-aud",
+      "form": "aud-",
+      "display": "aud-",
+      "language": "la",
+      "gloss": "hear",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "affix_role": "stem",
+      "note": "Stem of Latin audire 'to hear' (PIE *au- 'to perceive'). No English word in data.json yet attests it; the stem is added sourced, with zero component edges.",
+      "sources": [
+        {
+          "name": "Etymonline audio-",
+          "url": "https://www.etymonline.com/word/audio-"
+        }
+      ]
+    },
+    {
+      "id": "aff-vis",
+      "form": "vis-",
+      "display": "vis-",
+      "language": "la",
+      "gloss": "see",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "affix_role": "stem",
+      "variants": [
+        "vid-"
+      ],
+      "note": "Past participle stem of Latin videre 'to see' (PIE *weid- 'to see'); vid- is the present stem (video 'I see'). One node: the two spellings are one verb's stems. No English word in data.json yet attests it; the stem is added sourced, with zero component edges.",
+      "sources": [
+        {
+          "name": "Etymonline video",
+          "url": "https://www.etymonline.com/word/video"
+        }
+      ]
+    },
+    {
+      "id": "aff-luc",
+      "form": "luc-",
+      "display": "luc-",
+      "language": "la",
+      "gloss": "light, shine",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "affix_role": "stem",
+      "variants": [
+        "lum-"
+      ],
+      "note": "Stem of Latin lucere 'to shine' (PIE *leuk- 'light, brightness', family leuk, root pie-leuk). lum- is the stem of lumen 'light' (genitive luminis). One node: lucere and lumen are one root's Latin shapes.",
+      "sources": [
+        {
+          "name": "Etymonline *leuk-",
+          "url": "https://www.etymonline.com/word/*leuk-"
+        }
+      ]
+    },
+    {
+      "id": "aff-mort",
+      "form": "mort-",
+      "display": "mort-",
+      "language": "la",
+      "gloss": "death; dead",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "affix_role": "stem",
+      "note": "Stem of Latin mors (genitive mortis) 'death' and mortuus 'dead', past participle of mori 'to die': the Latin shape of PIE *mer- 'to die' (family mer, root pie-mer). Distinct from the reconstructed PIE root node pie-mer: this node is the Latin stem piece used in English formations (mortalis, mortuus).",
+      "sources": [
+        {
+          "name": "Etymonline *mer-",
+          "url": "https://www.etymonline.com/word/*mer-"
+        }
+      ]
+    },
+    {
+      "id": "aff-vit",
+      "form": "vit-",
+      "display": "vit-",
+      "language": "la",
+      "gloss": "life",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "affix_role": "stem",
+      "variants": [
+        "viv-"
+      ],
+      "note": "Stem of Latin vita 'life' (vitalis 'of or belonging to life'), related to vivere 'to live' (PIE *gwei- 'to live'). viv- is the stem of vivere. One node: vita/vivere are one root's Latin shapes. No English word in data.json yet attests it; the stem is added sourced, with zero component edges.",
+      "sources": [
+        {
+          "name": "Etymonline vital",
+          "url": "https://www.etymonline.com/word/vital"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen",
+      "form": "gen-",
+      "display": "gen-",
+      "language": "la",
+      "gloss": "give birth, beget; kind, race",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "affix_role": "stem",
+      "note": "Stem of Latin gignere 'to beget', generare 'to bring forth, beget, produce', and genus (genitive generis) 'race, stock, kind': the Latin shape of PIE *ǵenh1- 'to produce, beget, give birth' (family genh1, root pie-genh1), with the Greek twin genos 'race, kind' (genealogy, genesis, gene). Distinct from the reconstructed PIE root node pie-genh1: this node is the Latin/Greek stem piece used in English formations.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "aff-fer--en-transfer--component",
+      "from": "aff-fer",
+      "to": "en-transfer",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin transferre, trans- across + ferre, literally carry across.",
+      "sources": [
+        {
+          "name": "Etymonline *bher-",
+          "url": "https://www.etymonline.com/word/*bher-"
+        }
+      ]
+    },
+    {
+      "id": "aff-fer--en-prefer--component",
+      "from": "aff-fer",
+      "to": "en-prefer",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin praeferre, prae- before + ferre, carry before.",
+      "sources": [
+        {
+          "name": "Etymonline *bher-",
+          "url": "https://www.etymonline.com/word/*bher-"
+        }
+      ]
+    },
+    {
+      "id": "aff-fer--en-infer--component",
+      "from": "aff-fer",
+      "to": "en-infer",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin inferre, in- in + ferre, carry in.",
+      "sources": [
+        {
+          "name": "Etymonline *bher-",
+          "url": "https://www.etymonline.com/word/*bher-"
+        }
+      ]
+    },
+    {
+      "id": "aff-fer--en-offer--component",
+      "from": "aff-fer",
+      "to": "en-offer",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin offerre, ob- toward + ferre, carry toward.",
+      "sources": [
+        {
+          "name": "Etymonline *bher-",
+          "url": "https://www.etymonline.com/word/*bher-"
+        }
+      ]
+    },
+    {
+      "id": "aff-fer--en-suffer--component",
+      "from": "aff-fer",
+      "to": "en-suffer",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin sufferre, sub- under + ferre, carry under, bear up under.",
+      "sources": [
+        {
+          "name": "Etymonline *bher-",
+          "url": "https://www.etymonline.com/word/*bher-"
+        }
+      ]
+    },
+    {
+      "id": "aff-fer--en-fertile--component",
+      "from": "aff-fer",
+      "to": "en-fertile",
+      "type": "component",
+      "confidence": "attested",
+      "note": "English, via Latin fertilis, from ferre.",
+      "sources": [
+        {
+          "name": "Etymonline *bher-",
+          "url": "https://www.etymonline.com/word/*bher-"
+        }
+      ]
+    },
+    {
+      "id": "aff-fer--en-lucifer--component",
+      "from": "aff-fer",
+      "to": "en-lucifer",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin lucifer, light-bearer, lux, light, + ferre, to carry.",
+      "sources": [
+        {
+          "name": "Etymonline *bher-",
+          "url": "https://www.etymonline.com/word/*bher-"
+        }
+      ]
+    },
+    {
+      "id": "aff-fer--en-somniferous--component",
+      "from": "aff-fer",
+      "to": "en-somniferous",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin somnifer, from somni-, sleep, + ferre, to bear, carry.",
+      "sources": [
+        {
+          "name": "Etymonline *bher-",
+          "url": "https://www.etymonline.com/word/*bher-"
+        }
+      ]
+    },
+    {
+      "id": "aff-ped--en-pedal--component",
+      "from": "aff-ped",
+      "to": "en-pedal",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin pedalis, of the foot.",
+      "sources": [
+        {
+          "name": "Etymonline *ped-",
+          "url": "https://www.etymonline.com/word/*ped-"
+        }
+      ]
+    },
+    {
+      "id": "aff-ped--en-pedestrian--component",
+      "from": "aff-ped",
+      "to": "en-pedestrian",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin pedester, on foot, via pedes, one who goes on foot.",
+      "sources": [
+        {
+          "name": "Etymonline *ped-",
+          "url": "https://www.etymonline.com/word/*ped-"
+        }
+      ]
+    },
+    {
+      "id": "aff-ped--en-expedite--component",
+      "from": "aff-ped",
+      "to": "en-expedite",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin expeditus, past participle of expedire, literally to free the feet from fetters.",
+      "sources": [
+        {
+          "name": "Etymonline *ped-",
+          "url": "https://www.etymonline.com/word/*ped-"
+        }
+      ]
+    },
+    {
+      "id": "aff-ped--en-impede--component",
+      "from": "aff-ped",
+      "to": "en-impede",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin impedire, to entangle the feet, to hinder.",
+      "sources": [
+        {
+          "name": "Etymonline *ped-",
+          "url": "https://www.etymonline.com/word/*ped-"
+        }
+      ]
+    },
+    {
+      "id": "aff-ped--en-impediment--component",
+      "from": "aff-ped",
+      "to": "en-impediment",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin impedimentum, a hindrance, from impedire.",
+      "sources": [
+        {
+          "name": "Etymonline *ped-",
+          "url": "https://www.etymonline.com/word/*ped-"
+        }
+      ]
+    },
+    {
+      "id": "aff-ped--en-expedition--component",
+      "from": "aff-ped",
+      "to": "en-expedition",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin expeditionem, noun of action from expedire.",
+      "sources": [
+        {
+          "name": "Etymonline *ped-",
+          "url": "https://www.etymonline.com/word/*ped-"
+        }
+      ]
+    },
+    {
+      "id": "aff-ped--en-pedicure--component",
+      "from": "aff-ped",
+      "to": "en-pedicure",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Modern coinage from Latin ped-, foot, + cura, care, via French pedicure.",
+      "sources": [
+        {
+          "name": "Etymonline *ped-",
+          "url": "https://www.etymonline.com/word/*ped-"
+        }
+      ]
+    },
+    {
+      "id": "aff-ped--en-quadruped--component",
+      "from": "aff-ped",
+      "to": "en-quadruped",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin quadrupes, four-footed, from quadri-, four, + pes, foot.",
+      "sources": [
+        {
+          "name": "Etymonline *ped-",
+          "url": "https://www.etymonline.com/word/*ped-"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-amanuensis--component",
+      "from": "aff-man",
+      "to": "en-amanuensis",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin amanuensis, alteration of (servus) a manu, servant from the hand.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-command--component",
+      "from": "aff-man",
+      "to": "en-command",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin commandare, com- + mandare, to give into one's hand.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-demand--component",
+      "from": "aff-man",
+      "to": "en-demand",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin demandare, de- + mandare, to give into one's hand.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-emancipate--component",
+      "from": "aff-man",
+      "to": "en-emancipate",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin emancipatus, past participle of emancipare, from ex- + mancipium, from manus + capere.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-manacle--component",
+      "from": "aff-man",
+      "to": "en-manacle",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin manicula, little hand, diminutive of manus.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-manage--component",
+      "from": "aff-man",
+      "to": "en-manage",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Italian maneggio, from maneggiare, to handle, from Latin manus, hand.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-manager--component",
+      "from": "aff-man",
+      "to": "en-manager",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Agent noun from manage, which is from Latin manus, hand.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-mandate--component",
+      "from": "aff-man",
+      "to": "en-mandate",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin mandatum, past participle of mandare, to give into one's hand, from manus + dare.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-maneuver--component",
+      "from": "aff-man",
+      "to": "en-maneuver",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin manu operare, to work with the hand.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-manicure--component",
+      "from": "aff-man",
+      "to": "en-manicure",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin manus, hand + cura, care.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-manipulate--component",
+      "from": "aff-man",
+      "to": "en-manipulate",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin manipulus, handful, from manus, hand + plere, to fill.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-manner--component",
+      "from": "aff-man",
+      "to": "en-manner",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Vulgar Latin *manuaria, way of handling, from Latin manuarius, of the hand, from manus.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-manual--component",
+      "from": "aff-man",
+      "to": "en-manual",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin manualis, of the hand, from manus.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-manufacture--component",
+      "from": "aff-man",
+      "to": "en-manufacture",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Medieval Latin manufactura, a making by hand, from Latin manu, ablative of manus, + factura.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-manure--component",
+      "from": "aff-man",
+      "to": "en-manure",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin manu operare, work with the hand, via Old French manovrer; essentially the same word as maneuver.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-manuscript--component",
+      "from": "aff-man",
+      "to": "en-manuscript",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin manu scriptus, written by hand.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-aspect--component",
+      "from": "aff-spec",
+      "to": "en-aspect",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin aspectus, a look, from aspicere, ad- + specere, to look at.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-inspect--component",
+      "from": "aff-spec",
+      "to": "en-inspect",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin inspectus, past participle of inspicere, in- into + specere, to look at.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-perspective--component",
+      "from": "aff-spec",
+      "to": "en-perspective",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin perspicere, per- through + specere, to see through.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-prospect--component",
+      "from": "aff-spec",
+      "to": "en-prospect",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin prospectus, from prospicere, pro- forward + specere, to look forward.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-respect--component",
+      "from": "aff-spec",
+      "to": "en-respect",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin respectus, from respicere, re- back + specere, to look back at, regard.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-special--component",
+      "from": "aff-spec",
+      "to": "en-special",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin specialis, from species, of a particular kind; species is from specere.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-species--component",
+      "from": "aff-spec",
+      "to": "en-species",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Borrowed from Latin species, appearance, kind, from specere.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-specimen--component",
+      "from": "aff-spec",
+      "to": "en-specimen",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin specimen, a mark or example, from specere, to look at.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-spectacle--component",
+      "from": "aff-spec",
+      "to": "en-spectacle",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin spectaculum, a public show, from spectare, to view, watch.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-spectacular--component",
+      "from": "aff-spec",
+      "to": "en-spectacular",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin spectaculum, a sight or show, + -ar. Derived in English from spectacle.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-spectrum--component",
+      "from": "aff-spec",
+      "to": "en-spectrum",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin spectrum, an appearance, from specere, to look at.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-speculate--component",
+      "from": "aff-spec",
+      "to": "en-speculate",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin speculatus, from speculari, to observe, from speculum, a mirror, from specere.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-speculum--component",
+      "from": "aff-spec",
+      "to": "en-speculum",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin speculum, a reflector or looking-glass, from specere, to look at.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-suspect--component",
+      "from": "aff-spec",
+      "to": "en-suspect",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin suspectus, past participle of suspicere, sub- from below + specere, to look at from below.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-luc--en-elucidate--component",
+      "from": "aff-luc",
+      "to": "en-elucidate",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Late Latin elucidatus, past participle of elucidare, to make light or clear, from ex- + lucidus.",
+      "sources": [
+        {
+          "name": "Etymonline *leuk-",
+          "url": "https://www.etymonline.com/word/*leuk-"
+        }
+      ]
+    },
+    {
+      "id": "aff-luc--en-illuminate--component",
+      "from": "aff-luc",
+      "to": "en-illuminate",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin illuminatus, past participle of illuminare, to light up, from in- + luminare, to shine, from lumen.",
+      "sources": [
+        {
+          "name": "Etymonline *leuk-",
+          "url": "https://www.etymonline.com/word/*leuk-"
+        }
+      ]
+    },
+    {
+      "id": "aff-luc--en-lucent--component",
+      "from": "aff-luc",
+      "to": "en-lucent",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin lucentem, shining, present participle of lucere.",
+      "sources": [
+        {
+          "name": "Etymonline *leuk-",
+          "url": "https://www.etymonline.com/word/*leuk-"
+        }
+      ]
+    },
+    {
+      "id": "aff-luc--en-lucid--component",
+      "from": "aff-luc",
+      "to": "en-lucid",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin lucidus, clear, bright, from lucere, to shine.",
+      "sources": [
+        {
+          "name": "Etymonline *leuk-",
+          "url": "https://www.etymonline.com/word/*leuk-"
+        }
+      ]
+    },
+    {
+      "id": "aff-luc--en-lucifer--component",
+      "from": "aff-luc",
+      "to": "en-lucifer",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin lucifer, light-bearer, lux, light, + ferre, to carry.",
+      "sources": [
+        {
+          "name": "Etymonline *leuk-",
+          "url": "https://www.etymonline.com/word/*leuk-"
+        }
+      ]
+    },
+    {
+      "id": "aff-luc--en-lucubrate--component",
+      "from": "aff-luc",
+      "to": "en-lucubrate",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin lucubratus, past participle of lucubrare, to work by lamplight, from lux, light.",
+      "sources": [
+        {
+          "name": "Etymonline *leuk-",
+          "url": "https://www.etymonline.com/word/*leuk-"
+        }
+      ]
+    },
+    {
+      "id": "aff-luc--en-lumen--component",
+      "from": "aff-luc",
+      "to": "en-lumen",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin lumen, light.",
+      "sources": [
+        {
+          "name": "Etymonline *leuk-",
+          "url": "https://www.etymonline.com/word/*leuk-"
+        }
+      ]
+    },
+    {
+      "id": "aff-luc--en-luminary--component",
+      "from": "aff-luc",
+      "to": "en-luminary",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin luminaria, lights, via Old French luminaire, from lumen.",
+      "sources": [
+        {
+          "name": "Etymonline *leuk-",
+          "url": "https://www.etymonline.com/word/*leuk-"
+        }
+      ]
+    },
+    {
+      "id": "aff-luc--en-luminous--component",
+      "from": "aff-luc",
+      "to": "en-luminous",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin luminosus, full of light, from lumen.",
+      "sources": [
+        {
+          "name": "Etymonline *leuk-",
+          "url": "https://www.etymonline.com/word/*leuk-"
+        }
+      ]
+    },
+    {
+      "id": "aff-luc--en-pellucid--component",
+      "from": "aff-luc",
+      "to": "en-pellucid",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin pellucidus, transparent, from per-, through, + lucidus, clear.",
+      "sources": [
+        {
+          "name": "Etymonline *leuk-",
+          "url": "https://www.etymonline.com/word/*leuk-"
+        }
+      ]
+    },
+    {
+      "id": "aff-luc--en-translucent--component",
+      "from": "aff-luc",
+      "to": "en-translucent",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin translucentem, shining through, from trans-, through, + lucere, to shine.",
+      "sources": [
+        {
+          "name": "Etymonline *leuk-",
+          "url": "https://www.etymonline.com/word/*leuk-"
+        }
+      ]
+    },
+    {
+      "id": "aff-mort--en-immortal--component",
+      "from": "aff-mort",
+      "to": "en-immortal",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin immortalis, deathless, from in- not plus mortalis, mortal.",
+      "sources": [
+        {
+          "name": "Etymonline *mer-",
+          "url": "https://www.etymonline.com/word/*mer-"
+        }
+      ]
+    },
+    {
+      "id": "aff-mort--en-mortal--component",
+      "from": "aff-mort",
+      "to": "en-mortal",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin mortalis, subject to death, from mors, death.",
+      "sources": [
+        {
+          "name": "Etymonline *mer-",
+          "url": "https://www.etymonline.com/word/*mer-"
+        }
+      ]
+    },
+    {
+      "id": "aff-mort--en-mortality--component",
+      "from": "aff-mort",
+      "to": "en-mortality",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin mortalitas, from mortalis.",
+      "sources": [
+        {
+          "name": "Etymonline *mer-",
+          "url": "https://www.etymonline.com/word/*mer-"
+        }
+      ]
+    },
+    {
+      "id": "aff-mort--en-mortgage--component",
+      "from": "aff-mort",
+      "to": "en-mortgage",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Old French morgage, mort gaige, literally dead pledge, from mort, dead, from Latin mortuus.",
+      "sources": [
+        {
+          "name": "Etymonline *mer-",
+          "url": "https://www.etymonline.com/word/*mer-"
+        }
+      ]
+    },
+    {
+      "id": "aff-mort--en-mortify--component",
+      "from": "aff-mort",
+      "to": "en-mortify",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin mortificare, to deaden, from mortuus, dead, plus facere, to make.",
+      "sources": [
+        {
+          "name": "Etymonline *mer-",
+          "url": "https://www.etymonline.com/word/*mer-"
+        }
+      ]
+    },
+    {
+      "id": "aff-mort--en-mortuary--component",
+      "from": "aff-mort",
+      "to": "en-mortuary",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Late Latin mortuarius, pertaining to the dead, from Latin mortuus, dead.",
+      "sources": [
+        {
+          "name": "Etymonline *mer-",
+          "url": "https://www.etymonline.com/word/*mer-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-engender--component",
+      "from": "aff-gen",
+      "to": "en-engender",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin ingenerare, from gignere.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-gender--component",
+      "from": "aff-gen",
+      "to": "en-gender",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Old French gendre, genre, from stem of Latin genus.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-gene--component",
+      "from": "aff-gen",
+      "to": "en-gene",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Coined 1909, from Greek genea, generation, race.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-genealogy--component",
+      "from": "aff-gen",
+      "to": "en-genealogy",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Greek genealogia, genos + logia.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-general--component",
+      "from": "aff-gen",
+      "to": "en-general",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin generalis, from genus.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-generate--component",
+      "from": "aff-gen",
+      "to": "en-generate",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin generare, to beget, produce, from genus.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-generation--component",
+      "from": "aff-gen",
+      "to": "en-generation",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin generatio, noun of action from generare.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-genesis--component",
+      "from": "aff-gen",
+      "to": "en-genesis",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Greek genesis, from gignesthai, and Latin genesis.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-genus--component",
+      "from": "aff-gen",
+      "to": "en-genus",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Borrowed from Latin genus, race, stock, kind.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-genre--component",
+      "from": "aff-gen",
+      "to": "en-genre",
+      "type": "component",
+      "confidence": "attested",
+      "note": "French genre, from Latin genus.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-euphorigenic--component",
+      "from": "aff-gen",
+      "to": "en-euphorigenic",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Wiktionary: euphoria + -genic, the -genic piece from Greek -genēs.",
+      "sources": [
+        {
+          "name": "Wiktionary: euphorigenic",
+          "url": "https://en.wiktionary.org/wiki/euphorigenic"
+        }
+      ]
+    },
+    {
+      "id": "aff-scrib--en-manuscript--component",
+      "from": "aff-scrib",
+      "to": "en-manuscript",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin manu scriptus, written by hand; scriptus is the past participle of scribere.",
+      "sources": [
+        {
+          "name": "Etymonline scribe",
+          "url": "https://www.etymonline.com/word/scribe"
+        }
+      ]
+    },
+    {
+      "id": "aff-graph--en-anecdotographer--component",
+      "from": "aff-graph",
+      "to": "en-anecdotographer",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Wiktionary: anecdote + -o- + -grapher.",
+      "sources": [
+        {
+          "name": "Wiktionary: anecdotographer",
+          "url": "https://en.wiktionary.org/wiki/anecdotographer"
+        }
+      ]
+    },
+    {
+      "id": "aff-graph--en-vectorcardiography--component",
+      "from": "aff-graph",
+      "to": "en-vectorcardiography",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Wiktionary: vector + cardiography; -graphy from Greek -graphia, from graphein.",
+      "sources": [
+        {
+          "name": "Wiktionary: vectorcardiography",
+          "url": "https://en.wiktionary.org/wiki/vectorcardiography"
+        }
+      ]
+    },
+    {
+      "id": "aff-phon--en-dataphone--component",
+      "from": "aff-phon",
+      "to": "en-dataphone",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Wiktionary: data + phone.",
+      "sources": [
+        {
+          "name": "Wiktionary: dataphone",
+          "url": "https://en.wiktionary.org/wiki/dataphone"
+        }
+      ]
+    },
+    {
+      "id": "aff-bio--en-bioburden--component",
+      "from": "aff-bio",
+      "to": "en-bioburden",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Wiktionary: bio- + burden.",
+      "sources": [
+        {
+          "name": "Wiktionary: bioburden",
+          "url": "https://en.wiktionary.org/wiki/bioburden"
+        }
+      ]
+    },
+    {
+      "id": "aff-bio--en-biodata--component",
+      "from": "aff-bio",
+      "to": "en-biodata",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Wiktionary: bio- + data.",
+      "sources": [
+        {
+          "name": "Wiktionary: biodata",
+          "url": "https://en.wiktionary.org/wiki/biodata"
+        }
+      ]
+    },
+    {
+      "id": "aff-bio--en-biospecimen--component",
+      "from": "aff-bio",
+      "to": "en-biospecimen",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Wiktionary: bio- + specimen.",
+      "sources": [
+        {
+          "name": "Wiktionary: biospecimen",
+          "url": "https://en.wiktionary.org/wiki/biospecimen"
+        }
+      ]
+    },
+    {
+      "id": "aff-geo--en-geodata--component",
+      "from": "aff-geo",
+      "to": "en-geodata",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Wiktionary: geo- + data.",
+      "sources": [
+        {
+          "name": "Wiktionary: geodata",
+          "url": "https://en.wiktionary.org/wiki/geodata"
+        }
+      ]
+    },
+    {
+      "id": "aff-scope--en-scope--component",
+      "from": "aff-scope",
+      "to": "en-scope",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Via Latin scopus and Greek skopos, a watcher, from the metathesized form of PIE *speḱ-.",
+      "sources": [
+        {
+          "name": "Etymonline -scope",
+          "url": "https://www.etymonline.com/word/-scope"
+        }
+      ]
+    },
+    {
+      "id": "aff-scope--en-laparoscope--component",
+      "from": "aff-scope",
+      "to": "en-laparoscope",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Wiktionary: laparo- + -scope.",
+      "sources": [
+        {
+          "name": "Wiktionary: laparoscope",
+          "url": "https://en.wiktionary.org/wiki/laparoscope"
+        }
+      ]
+    },
+    {
+      "id": "aff-scope--en-vectorscope--component",
+      "from": "aff-scope",
+      "to": "en-vectorscope",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Wiktionary: vector + -scope.",
+      "sources": [
+        {
+          "name": "Wiktionary: vectorscope",
+          "url": "https://en.wiktionary.org/wiki/vectorscope"
+        }
+      ]
+    },
+    {
+      "id": "aff-scope--en-descope--component",
+      "from": "aff-scope",
+      "to": "en-descope",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Wiktionary: de- + scope.",
+      "sources": [
+        {
+          "name": "Wiktionary: descope",
+          "url": "https://en.wiktionary.org/wiki/descope"
+        }
+      ]
+    },
+    {
+      "id": "aff-scope--en-rescope--component",
+      "from": "aff-scope",
+      "to": "en-rescope",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Wiktionary: re- + scope.",
+      "sources": [
+        {
+          "name": "Wiktionary: rescope",
+          "url": "https://en.wiktionary.org/wiki/rescope"
+        }
+      ]
+    },
+    {
+      "id": "aff-log--en-genealogy--component",
+      "from": "aff-log",
+      "to": "en-genealogy",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Greek genealogia, genos + logia.",
+      "sources": [
+        {
+          "name": "Etymonline -logy",
+          "url": "https://www.etymonline.com/word/-logy"
+        }
+      ]
+    },
+    {
+      "id": "aff-log--en-dosology--component",
+      "from": "aff-log",
+      "to": "en-dosology",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Wiktionary: dose + -ology.",
+      "sources": [
+        {
+          "name": "Wiktionary: dosology",
+          "url": "https://en.wiktionary.org/wiki/dosology"
+        }
+      ]
+    },
+    {
+      "id": "aff-log--en-spectrology--component",
+      "from": "aff-log",
+      "to": "en-spectrology",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Wiktionary: spectro- + -ology (obsolete, spectrometry) or spectre + -ology (study of ghosts); -log- is the piece in both readings.",
+      "sources": [
+        {
+          "name": "Wiktionary: spectrology",
+          "url": "https://en.wiktionary.org/wiki/spectrology"
+        }
+      ]
+    },
+    {
+      "id": "aff-fer--en-aminotransfer--component",
+      "from": "aff-fer",
+      "to": "en-aminotransfer",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via transfer, which contains fer-; data.json derived edge en-transfer -> en-aminotransfer implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *bher-",
+          "url": "https://www.etymonline.com/word/*bher-"
+        }
+      ]
+    },
+    {
+      "id": "aff-fer--en-cotransfer--component",
+      "from": "aff-fer",
+      "to": "en-cotransfer",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via transfer, which contains fer-; data.json derived edge en-transfer -> en-cotransfer implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *bher-",
+          "url": "https://www.etymonline.com/word/*bher-"
+        }
+      ]
+    },
+    {
+      "id": "aff-fer--en-counteroffer--component",
+      "from": "aff-fer",
+      "to": "en-counteroffer",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via offer, which contains fer-; data.json derived edge en-offer -> en-counteroffer implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *bher-",
+          "url": "https://www.etymonline.com/word/*bher-"
+        }
+      ]
+    },
+    {
+      "id": "aff-fer--en-disprefer--component",
+      "from": "aff-fer",
+      "to": "en-disprefer",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via prefer, which contains fer-; data.json derived edge en-prefer -> en-disprefer implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *bher-",
+          "url": "https://www.etymonline.com/word/*bher-"
+        }
+      ]
+    },
+    {
+      "id": "aff-fer--en-electrotransfer--component",
+      "from": "aff-fer",
+      "to": "en-electrotransfer",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via transfer, which contains fer-; data.json derived edge en-transfer -> en-electrotransfer implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *bher-",
+          "url": "https://www.etymonline.com/word/*bher-"
+        }
+      ]
+    },
+    {
+      "id": "aff-fer--en-infertile--component",
+      "from": "aff-fer",
+      "to": "en-infertile",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via fertile, which contains fer-; data.json derived edge en-fertile -> en-infertile implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *bher-",
+          "url": "https://www.etymonline.com/word/*bher-"
+        }
+      ]
+    },
+    {
+      "id": "aff-fer--en-insufferable--component",
+      "from": "aff-fer",
+      "to": "en-insufferable",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via suffer, which contains fer-; data.json derived edge en-suffer -> en-insufferable implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *bher-",
+          "url": "https://www.etymonline.com/word/*bher-"
+        }
+      ]
+    },
+    {
+      "id": "aff-fer--en-misinfer--component",
+      "from": "aff-fer",
+      "to": "en-misinfer",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via infer, which contains fer-; data.json derived edge en-infer -> en-misinfer implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *bher-",
+          "url": "https://www.etymonline.com/word/*bher-"
+        }
+      ]
+    },
+    {
+      "id": "aff-fer--en-outsuffer--component",
+      "from": "aff-fer",
+      "to": "en-outsuffer",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via suffer, which contains fer-; data.json derived edge en-suffer -> en-outsuffer implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *bher-",
+          "url": "https://www.etymonline.com/word/*bher-"
+        }
+      ]
+    },
+    {
+      "id": "aff-fer--en-phosphotransfer--component",
+      "from": "aff-fer",
+      "to": "en-phosphotransfer",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via transfer, which contains fer-; data.json derived edge en-transfer -> en-phosphotransfer implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *bher-",
+          "url": "https://www.etymonline.com/word/*bher-"
+        }
+      ]
+    },
+    {
+      "id": "aff-fer--en-postfertile--component",
+      "from": "aff-fer",
+      "to": "en-postfertile",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via fertile, which contains fer-; data.json derived edge en-fertile -> en-postfertile implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *bher-",
+          "url": "https://www.etymonline.com/word/*bher-"
+        }
+      ]
+    },
+    {
+      "id": "aff-fer--en-preference--component",
+      "from": "aff-fer",
+      "to": "en-preference",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via prefer, which contains fer-; data.json derived edge en-prefer -> en-preference implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *bher-",
+          "url": "https://www.etymonline.com/word/*bher-"
+        }
+      ]
+    },
+    {
+      "id": "aff-fer--en-preferential--component",
+      "from": "aff-fer",
+      "to": "en-preferential",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via prefer, which contains fer-; data.json derived edge en-prefer -> en-preferential implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *bher-",
+          "url": "https://www.etymonline.com/word/*bher-"
+        }
+      ]
+    },
+    {
+      "id": "aff-fer--en-preferment--component",
+      "from": "aff-fer",
+      "to": "en-preferment",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via prefer, which contains fer-; data.json derived edge en-prefer -> en-preferment implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *bher-",
+          "url": "https://www.etymonline.com/word/*bher-"
+        }
+      ]
+    },
+    {
+      "id": "aff-fer--en-preferrer--component",
+      "from": "aff-fer",
+      "to": "en-preferrer",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via prefer, which contains fer-; data.json derived edge en-prefer -> en-preferrer implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *bher-",
+          "url": "https://www.etymonline.com/word/*bher-"
+        }
+      ]
+    },
+    {
+      "id": "aff-fer--en-retransfer--component",
+      "from": "aff-fer",
+      "to": "en-retransfer",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via transfer, which contains fer-; data.json derived edge en-transfer -> en-retransfer implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *bher-",
+          "url": "https://www.etymonline.com/word/*bher-"
+        }
+      ]
+    },
+    {
+      "id": "aff-fer--en-self-fertile--component",
+      "from": "aff-fer",
+      "to": "en-self-fertile",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via fertile, which contains fer-; data.json derived edge en-fertile -> en-self-fertile implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *bher-",
+          "url": "https://www.etymonline.com/word/*bher-"
+        }
+      ]
+    },
+    {
+      "id": "aff-fer--en-subfertile--component",
+      "from": "aff-fer",
+      "to": "en-subfertile",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via fertile, which contains fer-; data.json derived edge en-fertile -> en-subfertile implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *bher-",
+          "url": "https://www.etymonline.com/word/*bher-"
+        }
+      ]
+    },
+    {
+      "id": "aff-fer--en-sufferable--component",
+      "from": "aff-fer",
+      "to": "en-sufferable",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via suffer, which contains fer-; data.json derived edge en-suffer -> en-sufferable implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *bher-",
+          "url": "https://www.etymonline.com/word/*bher-"
+        }
+      ]
+    },
+    {
+      "id": "aff-fer--en-sufferation--component",
+      "from": "aff-fer",
+      "to": "en-sufferation",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via suffer, which contains fer-; data.json derived edge en-suffer -> en-sufferation implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *bher-",
+          "url": "https://www.etymonline.com/word/*bher-"
+        }
+      ]
+    },
+    {
+      "id": "aff-fer--en-transferee--component",
+      "from": "aff-fer",
+      "to": "en-transferee",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via transfer, which contains fer-; data.json derived edge en-transfer -> en-transferee implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *bher-",
+          "url": "https://www.etymonline.com/word/*bher-"
+        }
+      ]
+    },
+    {
+      "id": "aff-fer--en-transferor--component",
+      "from": "aff-fer",
+      "to": "en-transferor",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via transfer, which contains fer-; data.json derived edge en-transfer -> en-transferor implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *bher-",
+          "url": "https://www.etymonline.com/word/*bher-"
+        }
+      ]
+    },
+    {
+      "id": "aff-fer--en-transferrer--component",
+      "from": "aff-fer",
+      "to": "en-transferrer",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via transfer, which contains fer-; data.json derived edge en-transfer -> en-transferrer implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *bher-",
+          "url": "https://www.etymonline.com/word/*bher-"
+        }
+      ]
+    },
+    {
+      "id": "aff-fer--en-unsufferable--component",
+      "from": "aff-fer",
+      "to": "en-unsufferable",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via suffer, which contains fer-; data.json derived edge en-suffer -> en-unsufferable implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *bher-",
+          "url": "https://www.etymonline.com/word/*bher-"
+        }
+      ]
+    },
+    {
+      "id": "aff-ped--en-backpedal--component",
+      "from": "aff-ped",
+      "to": "en-backpedal",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via pedal, which contains ped-; data.json derived edge en-pedal -> en-backpedal implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *ped-",
+          "url": "https://www.etymonline.com/word/*ped-"
+        }
+      ]
+    },
+    {
+      "id": "aff-ped--en-expeditely--component",
+      "from": "aff-ped",
+      "to": "en-expeditely",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via expedite, which contains ped-; data.json derived edge en-expedite -> en-expeditely implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *ped-",
+          "url": "https://www.etymonline.com/word/*ped-"
+        }
+      ]
+    },
+    {
+      "id": "aff-ped--en-expediteness--component",
+      "from": "aff-ped",
+      "to": "en-expediteness",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via expedite, which contains ped-; data.json derived edge en-expedite -> en-expediteness implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *ped-",
+          "url": "https://www.etymonline.com/word/*ped-"
+        }
+      ]
+    },
+    {
+      "id": "aff-ped--en-expediter--component",
+      "from": "aff-ped",
+      "to": "en-expediter",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via expedite, which contains ped-; data.json derived edge en-expedite -> en-expediter implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *ped-",
+          "url": "https://www.etymonline.com/word/*ped-"
+        }
+      ]
+    },
+    {
+      "id": "aff-ped--en-expeditionist--component",
+      "from": "aff-ped",
+      "to": "en-expeditionist",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via expedition, which contains ped-; data.json derived edge en-expedition -> en-expeditionist implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *ped-",
+          "url": "https://www.etymonline.com/word/*ped-"
+        }
+      ]
+    },
+    {
+      "id": "aff-ped--en-expeditious--component",
+      "from": "aff-ped",
+      "to": "en-expeditious",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via expedite, which contains ped-; data.json derived edge en-expedite -> en-expeditious implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *ped-",
+          "url": "https://www.etymonline.com/word/*ped-"
+        }
+      ]
+    },
+    {
+      "id": "aff-ped--en-hydropedal--component",
+      "from": "aff-ped",
+      "to": "en-hydropedal",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via pedal, which contains ped-; data.json derived edge en-pedal -> en-hydropedal implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *ped-",
+          "url": "https://www.etymonline.com/word/*ped-"
+        }
+      ]
+    },
+    {
+      "id": "aff-ped--en-impedance--component",
+      "from": "aff-ped",
+      "to": "en-impedance",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via impede, which contains ped-; data.json derived edge en-impede -> en-impedance implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *ped-",
+          "url": "https://www.etymonline.com/word/*ped-"
+        }
+      ]
+    },
+    {
+      "id": "aff-ped--en-impeder--component",
+      "from": "aff-ped",
+      "to": "en-impeder",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via impede, which contains ped-; data.json derived edge en-impede -> en-impeder implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *ped-",
+          "url": "https://www.etymonline.com/word/*ped-"
+        }
+      ]
+    },
+    {
+      "id": "aff-ped--en-impedible--component",
+      "from": "aff-ped",
+      "to": "en-impedible",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via impede, which contains ped-; data.json derived edge en-impede -> en-impedible implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *ped-",
+          "url": "https://www.etymonline.com/word/*ped-"
+        }
+      ]
+    },
+    {
+      "id": "aff-ped--en-impedimental--component",
+      "from": "aff-ped",
+      "to": "en-impedimental",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via impediment, which contains ped-; data.json derived edge en-impediment -> en-impedimental implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *ped-",
+          "url": "https://www.etymonline.com/word/*ped-"
+        }
+      ]
+    },
+    {
+      "id": "aff-ped--en-nonpedestrian--component",
+      "from": "aff-ped",
+      "to": "en-nonpedestrian",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via pedestrian, which contains ped-; data.json derived edge en-pedestrian -> en-nonpedestrian implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *ped-",
+          "url": "https://www.etymonline.com/word/*ped-"
+        }
+      ]
+    },
+    {
+      "id": "aff-ped--en-overpedal--component",
+      "from": "aff-ped",
+      "to": "en-overpedal",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via pedal, which contains ped-; data.json derived edge en-pedal -> en-overpedal implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *ped-",
+          "url": "https://www.etymonline.com/word/*ped-"
+        }
+      ]
+    },
+    {
+      "id": "aff-ped--en-pedestrianize--component",
+      "from": "aff-ped",
+      "to": "en-pedestrianize",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via pedestrian, which contains ped-; data.json derived edge en-pedestrian -> en-pedestrianize implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *ped-",
+          "url": "https://www.etymonline.com/word/*ped-"
+        }
+      ]
+    },
+    {
+      "id": "aff-ped--en-pedestrial--component",
+      "from": "aff-ped",
+      "to": "en-pedestrial",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via lat-pedester, which contains ped-; data.json derived edge lat-pedester -> en-pedestrial implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *ped-",
+          "url": "https://www.etymonline.com/word/*ped-"
+        }
+      ]
+    },
+    {
+      "id": "aff-ped--en-quadripedal--component",
+      "from": "aff-ped",
+      "to": "en-quadripedal",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via pedal, which contains ped-; data.json derived edge en-pedal -> en-quadripedal implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *ped-",
+          "url": "https://www.etymonline.com/word/*ped-"
+        }
+      ]
+    },
+    {
+      "id": "aff-ped--en-quadrupedal--component",
+      "from": "aff-ped",
+      "to": "en-quadrupedal",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via quadruped, which contains ped-; data.json derived edge en-quadruped -> en-quadrupedal implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *ped-",
+          "url": "https://www.etymonline.com/word/*ped-"
+        }
+      ]
+    },
+    {
+      "id": "aff-ped--en-sesquipedal--component",
+      "from": "aff-ped",
+      "to": "en-sesquipedal",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via pedal, which contains ped-; data.json derived edge en-pedal -> en-sesquipedal implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *ped-",
+          "url": "https://www.etymonline.com/word/*ped-"
+        }
+      ]
+    },
+    {
+      "id": "aff-ped--en-suprapedal--component",
+      "from": "aff-ped",
+      "to": "en-suprapedal",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via pedal, which contains ped-; data.json derived edge en-pedal -> en-suprapedal implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *ped-",
+          "url": "https://www.etymonline.com/word/*ped-"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-bimanual--component",
+      "from": "aff-man",
+      "to": "en-bimanual",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via manual, which contains man-; data.json derived edge en-manual -> en-bimanual implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-comanage--component",
+      "from": "aff-man",
+      "to": "en-comanage",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via manage, which contains man-; data.json derived edge en-manage -> en-comanage implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-comanager--component",
+      "from": "aff-man",
+      "to": "en-comanager",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via manager, which contains man-; data.json derived edge en-manager -> en-comanager implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-commandable--component",
+      "from": "aff-man",
+      "to": "en-commandable",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via command, which contains man-; data.json derived edge en-command -> en-commandable implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-commandeer--component",
+      "from": "aff-man",
+      "to": "en-commandeer",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via command, which contains man-; data.json derived edge en-command -> en-commandeer implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-commander--component",
+      "from": "aff-man",
+      "to": "en-commander",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via command, which contains man-; data.json derived edge en-command -> en-commander implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-commandery--component",
+      "from": "aff-man",
+      "to": "en-commandery",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via command, which contains man-; data.json derived edge en-command -> en-commandery implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-commandment--component",
+      "from": "aff-man",
+      "to": "en-commandment",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via command, which contains man-; data.json derived edge en-command -> en-commandment implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-commandwide--component",
+      "from": "aff-man",
+      "to": "en-commandwide",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via command, which contains man-; data.json derived edge en-command -> en-commandwide implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-cybercommand--component",
+      "from": "aff-man",
+      "to": "en-cybercommand",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via command, which contains man-; data.json derived edge en-command -> en-cybercommand implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-emancipatory--component",
+      "from": "aff-man",
+      "to": "en-emancipatory",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via emancipate, which contains man-; data.json derived edge en-emancipate -> en-emancipatory implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-emancipatrix--component",
+      "from": "aff-man",
+      "to": "en-emancipatrix",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via emancipate, which contains man-; data.json derived edge en-emancipate -> en-emancipatrix implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-manaclelike--component",
+      "from": "aff-man",
+      "to": "en-manaclelike",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via manacle, which contains man-; data.json derived edge en-manacle -> en-manaclelike implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-manageable--component",
+      "from": "aff-man",
+      "to": "en-manageable",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via manage, which contains man-; data.json derived edge en-manage -> en-manageable implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-manageless--component",
+      "from": "aff-man",
+      "to": "en-manageless",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via manage, which contains man-; data.json derived edge en-manage -> en-manageless implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-management--component",
+      "from": "aff-man",
+      "to": "en-management",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via manage, which contains man-; data.json derived edge en-manage -> en-management implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-managerese--component",
+      "from": "aff-man",
+      "to": "en-managerese",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via manager, which contains man-; data.json derived edge en-manager -> en-managerese implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-managerial--component",
+      "from": "aff-man",
+      "to": "en-managerial",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via manage, which contains man-; data.json derived edge en-manage -> en-managerial implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-managership--component",
+      "from": "aff-man",
+      "to": "en-managership",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via manager, which contains man-; data.json derived edge en-manager -> en-managership implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-mandatary--component",
+      "from": "aff-man",
+      "to": "en-mandatary",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via mandate, which contains man-; data.json derived edge en-mandate -> en-mandatary implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-mandator--component",
+      "from": "aff-man",
+      "to": "en-mandator",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via mandate, which contains man-; data.json derived edge en-mandate -> en-mandator implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-maneuverer--component",
+      "from": "aff-man",
+      "to": "en-maneuverer",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via maneuver, which contains man-; data.json derived edge en-maneuver -> en-maneuverer implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-manipulatable--component",
+      "from": "aff-man",
+      "to": "en-manipulatable",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via manipulate, which contains man-; data.json derived edge en-manipulate -> en-manipulatable implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-mannerism--component",
+      "from": "aff-man",
+      "to": "en-mannerism",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via manner, which contains man-; data.json derived edge en-manner -> en-mannerism implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-mannerist--component",
+      "from": "aff-man",
+      "to": "en-mannerist",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via manner, which contains man-; data.json derived edge en-manner -> en-mannerist implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-mannerize--component",
+      "from": "aff-man",
+      "to": "en-mannerize",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via manner, which contains man-; data.json derived edge en-manner -> en-mannerize implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-mannerless--component",
+      "from": "aff-man",
+      "to": "en-mannerless",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via manner, which contains man-; data.json derived edge en-manner -> en-mannerless implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-mannerly--component",
+      "from": "aff-man",
+      "to": "en-mannerly",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via manner, which contains man-; data.json derived edge en-manner -> en-mannerly implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-mannerpunk--component",
+      "from": "aff-man",
+      "to": "en-mannerpunk",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via manner, which contains man-; data.json derived edge en-manner -> en-mannerpunk implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-manualize--component",
+      "from": "aff-man",
+      "to": "en-manualize",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via manual, which contains man-; data.json derived edge en-manual -> en-manualize implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-manually--component",
+      "from": "aff-man",
+      "to": "en-manually",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via manual, which contains man-; data.json derived edge en-manual -> en-manually implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-manufacturable--component",
+      "from": "aff-man",
+      "to": "en-manufacturable",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via manufacture, which contains man-; data.json derived edge en-manufacture -> en-manufacturable implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-manufactural--component",
+      "from": "aff-man",
+      "to": "en-manufactural",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via manufacture, which contains man-; data.json derived edge en-manufacture -> en-manufactural implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-manumation--component",
+      "from": "aff-man",
+      "to": "en-manumation",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via manual, which contains man-; data.json derived edge en-manual -> en-manumation implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-manurable--component",
+      "from": "aff-man",
+      "to": "en-manurable",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via manure, which contains man-; data.json derived edge en-manure -> en-manurable implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-manurage--component",
+      "from": "aff-man",
+      "to": "en-manurage",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via manure, which contains man-; data.json derived edge en-manure -> en-manurage implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-metacommand--component",
+      "from": "aff-man",
+      "to": "en-metacommand",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via command, which contains man-; data.json derived edge en-command -> en-metacommand implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-micromanage--component",
+      "from": "aff-man",
+      "to": "en-micromanage",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via manage, which contains man-; data.json derived edge en-manage -> en-micromanage implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-multicommand--component",
+      "from": "aff-man",
+      "to": "en-multicommand",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via command, which contains man-; data.json derived edge en-command -> en-multicommand implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-multimanager--component",
+      "from": "aff-man",
+      "to": "en-multimanager",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via manager, which contains man-; data.json derived edge en-manager -> en-multimanager implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-nondemand--component",
+      "from": "aff-man",
+      "to": "en-nondemand",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via demand, which contains man-; data.json derived edge en-demand -> en-nondemand implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-nonmanager--component",
+      "from": "aff-man",
+      "to": "en-nonmanager",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via manager, which contains man-; data.json derived edge en-manager -> en-nonmanager implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-nonmanual--component",
+      "from": "aff-man",
+      "to": "en-nonmanual",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via manual, which contains man-; data.json derived edge en-manual -> en-nonmanual implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-outmanage--component",
+      "from": "aff-man",
+      "to": "en-outmanage",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via manage, which contains man-; data.json derived edge en-manage -> en-outmanage implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-outmaneuver--component",
+      "from": "aff-man",
+      "to": "en-outmaneuver",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via maneuver, which contains man-; data.json derived edge en-maneuver -> en-outmaneuver implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-overdemand--component",
+      "from": "aff-man",
+      "to": "en-overdemand",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via demand, which contains man-; data.json derived edge en-demand -> en-overdemand implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-overmanage--component",
+      "from": "aff-man",
+      "to": "en-overmanage",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via manage, which contains man-; data.json derived edge en-manage -> en-overmanage implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-overmanipulate--component",
+      "from": "aff-man",
+      "to": "en-overmanipulate",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via manipulate, which contains man-; data.json derived edge en-manipulate -> en-overmanipulate implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-overmanner--component",
+      "from": "aff-man",
+      "to": "en-overmanner",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via manner, which contains man-; data.json derived edge en-manner -> en-overmanner implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-remanufacture--component",
+      "from": "aff-man",
+      "to": "en-remanufacture",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via manufacture, which contains man-; data.json derived edge en-manufacture -> en-remanufacture implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-self-command--component",
+      "from": "aff-man",
+      "to": "en-self-command",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via command, which contains man-; data.json derived edge en-command -> en-self-command implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-subcommand--component",
+      "from": "aff-man",
+      "to": "en-subcommand",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via command, which contains man-; data.json derived edge en-command -> en-subcommand implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-submanager--component",
+      "from": "aff-man",
+      "to": "en-submanager",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via manager, which contains man-; data.json derived edge en-manager -> en-submanager implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-supermanager--component",
+      "from": "aff-man",
+      "to": "en-supermanager",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via manager, which contains man-; data.json derived edge en-manager -> en-supermanager implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-telecommand--component",
+      "from": "aff-man",
+      "to": "en-telecommand",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via command, which contains man-; data.json derived edge en-command -> en-telecommand implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-telemanipulate--component",
+      "from": "aff-man",
+      "to": "en-telemanipulate",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via manipulate, which contains man-; data.json derived edge en-manipulate -> en-telemanipulate implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-undermanage--component",
+      "from": "aff-man",
+      "to": "en-undermanage",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via manage, which contains man-; data.json derived edge en-manage -> en-undermanage implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-unimanual--component",
+      "from": "aff-man",
+      "to": "en-unimanual",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via manual, which contains man-; data.json derived edge en-manual -> en-unimanual implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-unmanacle--component",
+      "from": "aff-man",
+      "to": "en-unmanacle",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via manacle, which contains man-; data.json derived edge en-manacle -> en-unmanacle implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-unmanageable--component",
+      "from": "aff-man",
+      "to": "en-unmanageable",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via manage, which contains man-; data.json derived edge en-manage -> en-unmanageable implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-manuscriptal--component",
+      "from": "aff-man",
+      "to": "en-manuscriptal",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via manuscript, which contains man-; data.json derived edge en-manuscript -> en-manuscriptal implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--en-manuscription--component",
+      "from": "aff-man",
+      "to": "en-manuscription",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via manuscript, which contains man-; data.json derived edge en-manuscript -> en-manuscription implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-aspectual--component",
+      "from": "aff-spec",
+      "to": "en-aspectual",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via aspect, which contains spec-; data.json derived edge en-aspect -> en-aspectual implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-bespectacled--component",
+      "from": "aff-spec",
+      "to": "en-bespectacled",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via spectacle, which contains spec-; data.json derived edge en-spectacle -> en-bespectacled implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-biospecimen--component",
+      "from": "aff-spec",
+      "to": "en-biospecimen",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via specimen, which contains spec-; data.json derived edge specimen -> biospecimen implies the piece. Wiktionary also gives bio- + specimen.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-disrespect--component",
+      "from": "aff-spec",
+      "to": "en-disrespect",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via respect, which contains spec-; data.json derived edge en-respect -> en-disrespect implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-inspecter--component",
+      "from": "aff-spec",
+      "to": "en-inspecter",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via inspect, which contains spec-; data.json derived edge en-inspect -> en-inspecter implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-inspection--component",
+      "from": "aff-spec",
+      "to": "en-inspection",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via inspect, which contains spec-; data.json derived edge en-inspect -> en-inspection implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-inspector--component",
+      "from": "aff-spec",
+      "to": "en-inspector",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via inspect, which contains spec-; data.json derived edge en-inspect -> en-inspector implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-intraspecies--component",
+      "from": "aff-spec",
+      "to": "en-intraspecies",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via species, which contains spec-; data.json derived edge en-species -> en-intraspecies implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-metaperspective--component",
+      "from": "aff-spec",
+      "to": "en-metaperspective",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via perspective, which contains spec-; data.json derived edge en-perspective -> en-metaperspective implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-microperspective--component",
+      "from": "aff-spec",
+      "to": "en-microperspective",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via perspective, which contains spec-; data.json derived edge en-perspective -> en-microperspective implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-microspecies--component",
+      "from": "aff-spec",
+      "to": "en-microspecies",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via species, which contains spec-; data.json derived edge en-species -> en-microspecies implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-minispectacle--component",
+      "from": "aff-spec",
+      "to": "en-minispectacle",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via spectacle, which contains spec-; data.json derived edge en-spectacle -> en-minispectacle implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-misrespect--component",
+      "from": "aff-spec",
+      "to": "en-misrespect",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via respect, which contains spec-; data.json derived edge en-respect -> en-misrespect implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-monospecies--component",
+      "from": "aff-spec",
+      "to": "en-monospecies",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via species, which contains spec-; data.json derived edge en-species -> en-monospecies implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-multiperspective--component",
+      "from": "aff-spec",
+      "to": "en-multiperspective",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via perspective, which contains spec-; data.json derived edge en-perspective -> en-multiperspective implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-multispecies--component",
+      "from": "aff-spec",
+      "to": "en-multispecies",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via species, which contains spec-; data.json derived edge en-species -> en-multispecies implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-nonspectacular--component",
+      "from": "aff-spec",
+      "to": "en-nonspectacular",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via spectacular, which contains spec-; data.json derived edge en-spectacular -> en-nonspectacular implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-nonsuspect--component",
+      "from": "aff-spec",
+      "to": "en-nonsuspect",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via suspect, which contains spec-; data.json derived edge en-suspect -> en-nonsuspect implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-overspeculate--component",
+      "from": "aff-spec",
+      "to": "en-overspeculate",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via speculate, which contains spec-; data.json derived edge en-speculate -> en-overspeculate implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-perspectival--component",
+      "from": "aff-spec",
+      "to": "en-perspectival",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via perspective, which contains spec-; data.json derived edge en-perspective -> en-perspectival implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-perspectiveless--component",
+      "from": "aff-spec",
+      "to": "en-perspectiveless",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via perspective, which contains spec-; data.json derived edge en-perspective -> en-perspectiveless implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-perspectively--component",
+      "from": "aff-spec",
+      "to": "en-perspectively",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via perspective, which contains spec-; data.json derived edge en-perspective -> en-perspectively implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-phylospecies--component",
+      "from": "aff-spec",
+      "to": "en-phylospecies",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via species, which contains spec-; data.json derived edge en-species -> en-phylospecies implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-polyspectrum--component",
+      "from": "aff-spec",
+      "to": "en-polyspectrum",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via spectrum, which contains spec-; data.json derived edge en-spectrum -> en-polyspectrum implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-prospectless--component",
+      "from": "aff-spec",
+      "to": "en-prospectless",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via prospect, which contains spec-; data.json derived edge en-prospect -> en-prospectless implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-respectability--component",
+      "from": "aff-spec",
+      "to": "en-respectability",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via respect, which contains spec-; data.json derived edge en-respect -> en-respectability implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-respectable--component",
+      "from": "aff-spec",
+      "to": "en-respectable",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via respect, which contains spec-; data.json derived edge en-respect -> en-respectable implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-respectful--component",
+      "from": "aff-spec",
+      "to": "en-respectful",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via respect, which contains spec-; data.json derived edge en-respect -> en-respectful implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-respectworthy--component",
+      "from": "aff-spec",
+      "to": "en-respectworthy",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via respect, which contains spec-; data.json derived edge en-respect -> en-respectworthy implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-self-respect--component",
+      "from": "aff-spec",
+      "to": "en-self-respect",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via respect, which contains spec-; data.json derived edge en-respect -> en-self-respect implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-semispecies--component",
+      "from": "aff-spec",
+      "to": "en-semispecies",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via species, which contains spec-; data.json derived edge en-species -> en-semispecies implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-specialisation--component",
+      "from": "aff-spec",
+      "to": "en-specialisation",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via special, which contains spec-; data.json derived edge en-special -> en-specialisation implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-specialise--component",
+      "from": "aff-spec",
+      "to": "en-specialise",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via special, which contains spec-; data.json derived edge en-special -> en-specialise implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-specialist--component",
+      "from": "aff-spec",
+      "to": "en-specialist",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via special, which contains spec-; data.json derived edge en-special -> en-specialist implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-speciality--component",
+      "from": "aff-spec",
+      "to": "en-speciality",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via special, which contains spec-; data.json derived edge en-special -> en-speciality implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-specially--component",
+      "from": "aff-spec",
+      "to": "en-specially",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via special, which contains spec-; data.json derived edge en-special -> en-specially implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-specialness--component",
+      "from": "aff-spec",
+      "to": "en-specialness",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via special, which contains spec-; data.json derived edge en-special -> en-specialness implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-specialogue--component",
+      "from": "aff-spec",
+      "to": "en-specialogue",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via special, which contains spec-; data.json derived edge en-special -> en-specialogue implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-specialty--component",
+      "from": "aff-spec",
+      "to": "en-specialty",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via special, which contains spec-; data.json derived edge en-special -> en-specialty implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-specieslike--component",
+      "from": "aff-spec",
+      "to": "en-specieslike",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via species, which contains spec-; data.json derived edge en-species -> en-specieslike implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-specieswide--component",
+      "from": "aff-spec",
+      "to": "en-specieswide",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via species, which contains spec-; data.json derived edge en-species -> en-specieswide implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-specimina--component",
+      "from": "aff-spec",
+      "to": "en-specimina",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via specimen, which contains spec-; data.json derived edge en-specimen -> en-specimina implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-spectacularly--component",
+      "from": "aff-spec",
+      "to": "en-spectacularly",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via spectacular, which contains spec-; data.json derived edge en-spectacular -> en-spectacularly implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-spectacularness--component",
+      "from": "aff-spec",
+      "to": "en-spectacularness",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via spectacular, which contains spec-; data.json derived edge en-spectacular -> en-spectacularness implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-spectra--component",
+      "from": "aff-spec",
+      "to": "en-spectra",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via spectrum, which contains spec-; data.json derived edge en-spectrum -> en-spectra implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-spectrology--component",
+      "from": "aff-spec",
+      "to": "en-spectrology",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via spectrum, which contains spec-; data.json derived edge spectrum -> spectrology implies the piece. Wiktionary gives spectro- + -ology (obsolete, spectrometry) or spectre + -ology (study of ghosts); both trace to spectrum.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-spectrumy--component",
+      "from": "aff-spec",
+      "to": "en-spectrumy",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via spectrum, which contains spec-; data.json derived edge en-spectrum -> en-spectrumy implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-specula--component",
+      "from": "aff-spec",
+      "to": "en-specula",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via speculum, which contains spec-; data.json derived edge en-speculum -> en-specula implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-speculatist--component",
+      "from": "aff-spec",
+      "to": "en-speculatist",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via speculate, which contains spec-; data.json derived edge en-speculate -> en-speculatist implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-subaspect--component",
+      "from": "aff-spec",
+      "to": "en-subaspect",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via aspect, which contains spec-; data.json derived edge en-aspect -> en-subaspect implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-subspecies--component",
+      "from": "aff-spec",
+      "to": "en-subspecies",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via species, which contains spec-; data.json derived edge en-species -> en-subspecies implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-superinspect--component",
+      "from": "aff-spec",
+      "to": "en-superinspect",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via inspect, which contains spec-; data.json derived edge en-inspect -> en-superinspect implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-superspecies--component",
+      "from": "aff-spec",
+      "to": "en-superspecies",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via species, which contains spec-; data.json derived edge en-species -> en-superspecies implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-superspectacle--component",
+      "from": "aff-spec",
+      "to": "en-superspectacle",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via spectacle, which contains spec-; data.json derived edge en-spectacle -> en-superspectacle implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-superspectacular--component",
+      "from": "aff-spec",
+      "to": "en-superspectacular",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via spectacular, which contains spec-; data.json derived edge en-spectacular -> en-superspectacular implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-suspectable--component",
+      "from": "aff-spec",
+      "to": "en-suspectable",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via suspect, which contains spec-; data.json derived edge en-suspect -> en-suspectable implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-suspectful--component",
+      "from": "aff-spec",
+      "to": "en-suspectful",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via suspect, which contains spec-; data.json derived edge en-suspect -> en-suspectful implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-suspectless--component",
+      "from": "aff-spec",
+      "to": "en-suspectless",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via suspect, which contains spec-; data.json derived edge en-suspect -> en-suspectless implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-suspector--component",
+      "from": "aff-spec",
+      "to": "en-suspector",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via suspect, which contains spec-; data.json derived edge en-suspect -> en-suspector implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-trispectrum--component",
+      "from": "aff-spec",
+      "to": "en-trispectrum",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via spectrum, which contains spec-; data.json derived edge en-spectrum -> en-trispectrum implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-unrespect--component",
+      "from": "aff-spec",
+      "to": "en-unrespect",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via respect, which contains spec-; data.json derived edge en-respect -> en-unrespect implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-unspectacular--component",
+      "from": "aff-spec",
+      "to": "en-unspectacular",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via spectacular, which contains spec-; data.json derived edge en-spectacular -> en-unspectacular implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--en-unsuspect--component",
+      "from": "aff-spec",
+      "to": "en-unsuspect",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via suspect, which contains spec-; data.json derived edge en-suspect -> en-unsuspect implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-mort--en-dismortgage--component",
+      "from": "aff-mort",
+      "to": "en-dismortgage",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via mortgage, which contains mort-; data.json derived edge en-mortgage -> en-dismortgage implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *mer-",
+          "url": "https://www.etymonline.com/word/*mer-"
+        }
+      ]
+    },
+    {
+      "id": "aff-mort--en-immortalist--component",
+      "from": "aff-mort",
+      "to": "en-immortalist",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via immortal, which contains mort-; data.json derived edge en-immortal -> en-immortalist implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *mer-",
+          "url": "https://www.etymonline.com/word/*mer-"
+        }
+      ]
+    },
+    {
+      "id": "aff-mort--en-immortality--component",
+      "from": "aff-mort",
+      "to": "en-immortality",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via immortal, which contains mort-; data.json derived edge en-immortal -> en-immortality implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *mer-",
+          "url": "https://www.etymonline.com/word/*mer-"
+        }
+      ]
+    },
+    {
+      "id": "aff-mort--en-mortalize--component",
+      "from": "aff-mort",
+      "to": "en-mortalize",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via mortal, which contains mort-; data.json derived edge en-mortal -> en-mortalize implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *mer-",
+          "url": "https://www.etymonline.com/word/*mer-"
+        }
+      ]
+    },
+    {
+      "id": "aff-mort--en-mortalness--component",
+      "from": "aff-mort",
+      "to": "en-mortalness",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via mortal, which contains mort-; data.json derived edge en-mortal -> en-mortalness implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *mer-",
+          "url": "https://www.etymonline.com/word/*mer-"
+        }
+      ]
+    },
+    {
+      "id": "aff-mort--en-mortgageless--component",
+      "from": "aff-mort",
+      "to": "en-mortgageless",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via mortgage, which contains mort-; data.json derived edge en-mortgage -> en-mortgageless implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *mer-",
+          "url": "https://www.etymonline.com/word/*mer-"
+        }
+      ]
+    },
+    {
+      "id": "aff-mort--en-mortification--component",
+      "from": "aff-mort",
+      "to": "en-mortification",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via mortify, which contains mort-; data.json derived edge en-mortify -> en-mortification implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *mer-",
+          "url": "https://www.etymonline.com/word/*mer-"
+        }
+      ]
+    },
+    {
+      "id": "aff-mort--en-mortifier--component",
+      "from": "aff-mort",
+      "to": "en-mortifier",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via mortify, which contains mort-; data.json derived edge en-mortify -> en-mortifier implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *mer-",
+          "url": "https://www.etymonline.com/word/*mer-"
+        }
+      ]
+    },
+    {
+      "id": "aff-mort--en-nonmortal--component",
+      "from": "aff-mort",
+      "to": "en-nonmortal",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via mortal, which contains mort-; data.json derived edge en-mortal -> en-nonmortal implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *mer-",
+          "url": "https://www.etymonline.com/word/*mer-"
+        }
+      ]
+    },
+    {
+      "id": "aff-mort--en-nonmortgage--component",
+      "from": "aff-mort",
+      "to": "en-nonmortgage",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via mortgage, which contains mort-; data.json derived edge en-mortgage -> en-nonmortgage implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *mer-",
+          "url": "https://www.etymonline.com/word/*mer-"
+        }
+      ]
+    },
+    {
+      "id": "aff-mort--en-nonmortuary--component",
+      "from": "aff-mort",
+      "to": "en-nonmortuary",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via mortuary, which contains mort-; data.json derived edge en-mortuary -> en-nonmortuary implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *mer-",
+          "url": "https://www.etymonline.com/word/*mer-"
+        }
+      ]
+    },
+    {
+      "id": "aff-mort--en-premortal--component",
+      "from": "aff-mort",
+      "to": "en-premortal",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via mortal, which contains mort-; data.json derived edge en-mortal -> en-premortal implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *mer-",
+          "url": "https://www.etymonline.com/word/*mer-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-agender--component",
+      "from": "aff-gen",
+      "to": "en-agender",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via gender, which contains gen-; data.json derived edge en-gender -> en-agender implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-ambigender--component",
+      "from": "aff-gen",
+      "to": "en-ambigender",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via gender, which contains gen-; data.json derived edge en-gender -> en-ambigender implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-androgenesis--component",
+      "from": "aff-gen",
+      "to": "en-androgenesis",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via genesis, which contains gen-; data.json derived edge en-genesis -> en-androgenesis implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-antigender--component",
+      "from": "aff-gen",
+      "to": "en-antigender",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via gender, which contains gen-; data.json derived edge en-gender -> en-antigender implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-antigene--component",
+      "from": "aff-gen",
+      "to": "en-antigene",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via gene, which contains gen-; data.json derived edge en-gene -> en-antigene implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-autogenerate--component",
+      "from": "aff-gen",
+      "to": "en-autogenerate",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via generate, which contains gen-; data.json derived edge en-generate -> en-autogenerate implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-autogeneration--component",
+      "from": "aff-gen",
+      "to": "en-autogeneration",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via generation, which contains gen-; data.json derived edge en-generation -> en-autogeneration implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-bigender--component",
+      "from": "aff-gen",
+      "to": "en-bigender",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via gender, which contains gen-; data.json derived edge en-gender -> en-bigender implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-cisgender--component",
+      "from": "aff-gen",
+      "to": "en-cisgender",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via gender, which contains gen-; data.json derived edge en-gender -> en-cisgender implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-cisgenesis--component",
+      "from": "aff-gen",
+      "to": "en-cisgenesis",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via genesis, which contains gen-; data.json derived edge en-genesis -> en-cisgenesis implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-cogenerate--component",
+      "from": "aff-gen",
+      "to": "en-cogenerate",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via generate, which contains gen-; data.json derived edge en-generate -> en-cogenerate implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-cogenesis--component",
+      "from": "aff-gen",
+      "to": "en-cogenesis",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via genesis, which contains gen-; data.json derived edge en-genesis -> en-cogenesis implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-corticogenesis--component",
+      "from": "aff-gen",
+      "to": "en-corticogenesis",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via genesis, which contains gen-; data.json derived edge en-genesis -> en-corticogenesis implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-cosmogenesis--component",
+      "from": "aff-gen",
+      "to": "en-cosmogenesis",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via genesis, which contains gen-; data.json derived edge en-genesis -> en-cosmogenesis implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-crossgender--component",
+      "from": "aff-gen",
+      "to": "en-crossgender",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via gender, which contains gen-; data.json derived edge en-gender -> en-crossgender implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-eigengene--component",
+      "from": "aff-gen",
+      "to": "en-eigengene",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via gene, which contains gen-; data.json derived edge en-gene -> en-eigengene implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-endogenesis--component",
+      "from": "aff-gen",
+      "to": "en-endogenesis",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via genesis, which contains gen-; data.json derived edge en-genesis -> en-endogenesis implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-engenderer--component",
+      "from": "aff-gen",
+      "to": "en-engenderer",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via engender, which contains gen-; data.json derived edge en-engender -> en-engenderer implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-gender-variant--component",
+      "from": "aff-gen",
+      "to": "en-gender-variant",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via gender, which contains gen-; data.json derived edge en-gender -> en-gender-variant implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-gendercide--component",
+      "from": "aff-gen",
+      "to": "en-gendercide",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via gender, which contains gen-; data.json derived edge en-gender -> en-gendercide implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-genderfluid--component",
+      "from": "aff-gen",
+      "to": "en-genderfluid",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via gender, which contains gen-; data.json derived edge en-gender -> en-genderfluid implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-genderfuck--component",
+      "from": "aff-gen",
+      "to": "en-genderfuck",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via gender, which contains gen-; data.json derived edge en-gender -> en-genderfuck implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-genderism--component",
+      "from": "aff-gen",
+      "to": "en-genderism",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via gender, which contains gen-; data.json derived edge en-gender -> en-genderism implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-genderize--component",
+      "from": "aff-gen",
+      "to": "en-genderize",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via gender, which contains gen-; data.json derived edge en-gender -> en-genderize implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-genderqueer--component",
+      "from": "aff-gen",
+      "to": "en-genderqueer",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via gender, which contains gen-; data.json derived edge en-gender -> en-genderqueer implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-gene-splicing--component",
+      "from": "aff-gen",
+      "to": "en-gene-splicing",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via gene, which contains gen-; data.json derived edge en-gene -> en-gene-splicing implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-genealogist--component",
+      "from": "aff-gen",
+      "to": "en-genealogist",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via genealogy, which contains gen-; data.json derived edge en-genealogy -> en-genealogist implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-genealogize--component",
+      "from": "aff-gen",
+      "to": "en-genealogize",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via genealogy, which contains gen-; data.json derived edge en-genealogy -> en-genealogize implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-genelike--component",
+      "from": "aff-gen",
+      "to": "en-genelike",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via gene, which contains gen-; data.json derived edge en-gene -> en-genelike implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-genera--component",
+      "from": "aff-gen",
+      "to": "en-genera",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via genus, which contains gen-; data.json derived edge en-genus -> en-genera implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-generalisation--component",
+      "from": "aff-gen",
+      "to": "en-generalisation",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via general, which contains gen-; data.json derived edge en-general -> en-generalisation implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-generalise--component",
+      "from": "aff-gen",
+      "to": "en-generalise",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via general, which contains gen-; data.json derived edge en-general -> en-generalise implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-generalism--component",
+      "from": "aff-gen",
+      "to": "en-generalism",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via general, which contains gen-; data.json derived edge en-general -> en-generalism implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-generality--component",
+      "from": "aff-gen",
+      "to": "en-generality",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via general, which contains gen-; data.json derived edge en-general -> en-generality implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-generalization--component",
+      "from": "aff-gen",
+      "to": "en-generalization",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via general, which contains gen-; data.json derived edge en-general -> en-generalization implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-generalize--component",
+      "from": "aff-gen",
+      "to": "en-generalize",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via general, which contains gen-; data.json derived edge en-general -> en-generalize implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-generally--component",
+      "from": "aff-gen",
+      "to": "en-generally",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via general, which contains gen-; data.json derived edge en-general -> en-generally implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-generalness--component",
+      "from": "aff-gen",
+      "to": "en-generalness",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via general, which contains gen-; data.json derived edge en-general -> en-generalness implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-generalship--component",
+      "from": "aff-gen",
+      "to": "en-generalship",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via general, which contains gen-; data.json derived edge en-general -> en-generalship implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-generatable--component",
+      "from": "aff-gen",
+      "to": "en-generatable",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via generate, which contains gen-; data.json derived edge en-generate -> en-generatable implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-generational--component",
+      "from": "aff-gen",
+      "to": "en-generational",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via generation, which contains gen-; data.json derived edge en-generation -> en-generational implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-generationer--component",
+      "from": "aff-gen",
+      "to": "en-generationer",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via generation, which contains gen-; data.json derived edge en-generation -> en-generationer implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-geneses--component",
+      "from": "aff-gen",
+      "to": "en-geneses",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via genesis, which contains gen-; data.json derived edge en-genesis -> en-geneses implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-genetic--component",
+      "from": "aff-gen",
+      "to": "en-genetic",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via gene, which contains gen-; data.json derived edge en-gene -> en-genetic implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-geneticist--component",
+      "from": "aff-gen",
+      "to": "en-geneticist",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via gene, which contains gen-; data.json derived edge en-gene -> en-geneticist implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-genetics--component",
+      "from": "aff-gen",
+      "to": "en-genetics",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via gene, which contains gen-; data.json derived edge en-gene -> en-genetics implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-genome--component",
+      "from": "aff-gen",
+      "to": "en-genome",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via gene, which contains gen-; data.json derived edge en-gene -> en-genome implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-genomics--component",
+      "from": "aff-gen",
+      "to": "en-genomics",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via gene, which contains gen-; data.json derived edge en-gene -> en-genomics implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-genotype--component",
+      "from": "aff-gen",
+      "to": "en-genotype",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via gene, which contains gen-; data.json derived edge en-gene -> en-genotype implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-genreless--component",
+      "from": "aff-gen",
+      "to": "en-genreless",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via genre, which contains gen-; data.json derived edge en-genre -> en-genreless implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-genric--component",
+      "from": "aff-gen",
+      "to": "en-genric",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via genre, which contains gen-; data.json derived edge en-genre -> en-genric implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-glottogenesis--component",
+      "from": "aff-gen",
+      "to": "en-glottogenesis",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via genesis, which contains gen-; data.json derived edge en-genesis -> en-glottogenesis implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-glycogenesis--component",
+      "from": "aff-gen",
+      "to": "en-glycogenesis",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via genesis, which contains gen-; data.json derived edge en-genesis -> en-glycogenesis implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-haematogenesis--component",
+      "from": "aff-gen",
+      "to": "en-haematogenesis",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via genesis, which contains gen-; data.json derived edge en-genesis -> en-haematogenesis implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-homogenesis--component",
+      "from": "aff-gen",
+      "to": "en-homogenesis",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via genesis, which contains gen-; data.json derived edge en-genesis -> en-homogenesis implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-hypergenesis--component",
+      "from": "aff-gen",
+      "to": "en-hypergenesis",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via genesis, which contains gen-; data.json derived edge en-genesis -> en-hypergenesis implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-ichnogenus--component",
+      "from": "aff-gen",
+      "to": "en-ichnogenus",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via genus, which contains gen-; data.json derived edge en-genus -> en-ichnogenus implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-immunogene--component",
+      "from": "aff-gen",
+      "to": "en-immunogene",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via gene, which contains gen-; data.json derived edge en-gene -> en-immunogene implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-intergender--component",
+      "from": "aff-gen",
+      "to": "en-intergender",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via gender, which contains gen-; data.json derived edge en-gender -> en-intergender implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-intergene--component",
+      "from": "aff-gen",
+      "to": "en-intergene",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via gene, which contains gen-; data.json derived edge en-gene -> en-intergene implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-intragender--component",
+      "from": "aff-gen",
+      "to": "en-intragender",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via gender, which contains gen-; data.json derived edge en-gender -> en-intragender implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-karyogenesis--component",
+      "from": "aff-gen",
+      "to": "en-karyogenesis",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via genesis, which contains gen-; data.json derived edge en-genesis -> en-karyogenesis implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-kinetogenesis--component",
+      "from": "aff-gen",
+      "to": "en-kinetogenesis",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via genesis, which contains gen-; data.json derived edge en-genesis -> en-kinetogenesis implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-leptogenesis--component",
+      "from": "aff-gen",
+      "to": "en-leptogenesis",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via genesis, which contains gen-; data.json derived edge en-genesis -> en-leptogenesis implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-lithogenesis--component",
+      "from": "aff-gen",
+      "to": "en-lithogenesis",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via genesis, which contains gen-; data.json derived edge en-genesis -> en-lithogenesis implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-metagene--component",
+      "from": "aff-gen",
+      "to": "en-metagene",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via gene, which contains gen-; data.json derived edge en-gene -> en-metagene implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-microgeneration--component",
+      "from": "aff-gen",
+      "to": "en-microgeneration",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via generation, which contains gen-; data.json derived edge en-generation -> en-microgeneration implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-microgenesis--component",
+      "from": "aff-gen",
+      "to": "en-microgenesis",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via genesis, which contains gen-; data.json derived edge en-genesis -> en-microgenesis implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-microgenre--component",
+      "from": "aff-gen",
+      "to": "en-microgenre",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via genre, which contains gen-; data.json derived edge en-genre -> en-microgenre implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-minigene--component",
+      "from": "aff-gen",
+      "to": "en-minigene",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via gene, which contains gen-; data.json derived edge en-gene -> en-minigene implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-minigenre--component",
+      "from": "aff-gen",
+      "to": "en-minigenre",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via genre, which contains gen-; data.json derived edge en-genre -> en-minigenre implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-misgendering--component",
+      "from": "aff-gen",
+      "to": "en-misgendering",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via gender, which contains gen-; data.json derived edge en-gender -> en-misgendering implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-multigender--component",
+      "from": "aff-gen",
+      "to": "en-multigender",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via gender, which contains gen-; data.json derived edge en-gender -> en-multigender implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-multigenre--component",
+      "from": "aff-gen",
+      "to": "en-multigenre",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via genre, which contains gen-; data.json derived edge en-genre -> en-multigenre implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-neogenesis--component",
+      "from": "aff-gen",
+      "to": "en-neogenesis",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via genesis, which contains gen-; data.json derived edge en-genesis -> en-neogenesis implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-nongender--component",
+      "from": "aff-gen",
+      "to": "en-nongender",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via gender, which contains gen-; data.json derived edge en-gender -> en-nongender implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-oncogene--component",
+      "from": "aff-gen",
+      "to": "en-oncogene",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via gene, which contains gen-; data.json derived edge en-gene -> en-oncogene implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-outgeneral--component",
+      "from": "aff-gen",
+      "to": "en-outgeneral",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via general, which contains gen-; data.json derived edge en-general -> en-outgeneral implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-overgenerate--component",
+      "from": "aff-gen",
+      "to": "en-overgenerate",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via generate, which contains gen-; data.json derived edge en-generate -> en-overgenerate implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-perigenesis--component",
+      "from": "aff-gen",
+      "to": "en-perigenesis",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via genesis, which contains gen-; data.json derived edge en-genesis -> en-perigenesis implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-postgenderism--component",
+      "from": "aff-gen",
+      "to": "en-postgenderism",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via gender, which contains gen-; data.json derived edge en-gender -> en-postgenderism implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-progenesis--component",
+      "from": "aff-gen",
+      "to": "en-progenesis",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via genesis, which contains gen-; data.json derived edge en-genesis -> en-progenesis implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-pseudogene--component",
+      "from": "aff-gen",
+      "to": "en-pseudogene",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via gene, which contains gen-; data.json derived edge en-gene -> en-pseudogene implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-radiogenesis--component",
+      "from": "aff-gen",
+      "to": "en-radiogenesis",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via genesis, which contains gen-; data.json derived edge en-genesis -> en-radiogenesis implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-regender--component",
+      "from": "aff-gen",
+      "to": "en-regender",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via gender, which contains gen-; data.json derived edge en-gender -> en-regender implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-regenesis--component",
+      "from": "aff-gen",
+      "to": "en-regenesis",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via genesis, which contains gen-; data.json derived edge en-genesis -> en-regenesis implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-retrogenesis--component",
+      "from": "aff-gen",
+      "to": "en-retrogenesis",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via genesis, which contains gen-; data.json derived edge en-genesis -> en-retrogenesis implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-subgeneration--component",
+      "from": "aff-gen",
+      "to": "en-subgeneration",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via generation, which contains gen-; data.json derived edge en-generation -> en-subgeneration implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-subgenre--component",
+      "from": "aff-gen",
+      "to": "en-subgenre",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via genre, which contains gen-; data.json derived edge en-genre -> en-subgenre implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-subgenus--component",
+      "from": "aff-gen",
+      "to": "en-subgenus",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via genus, which contains gen-; data.json derived edge en-genus -> en-subgenus implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-supergene--component",
+      "from": "aff-gen",
+      "to": "en-supergene",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via gene, which contains gen-; data.json derived edge en-gene -> en-supergene implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-telegenesis--component",
+      "from": "aff-gen",
+      "to": "en-telegenesis",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via genesis, which contains gen-; data.json derived edge en-genesis -> en-telegenesis implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-teleogenesis--component",
+      "from": "aff-gen",
+      "to": "en-teleogenesis",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via genesis, which contains gen-; data.json derived edge en-genesis -> en-teleogenesis implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-telogenesis--component",
+      "from": "aff-gen",
+      "to": "en-telogenesis",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via genesis, which contains gen-; data.json derived edge en-genesis -> en-telogenesis implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-transgender--component",
+      "from": "aff-gen",
+      "to": "en-transgender",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via gender, which contains gen-; data.json derived edge en-gender -> en-transgender implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-trigeneration--component",
+      "from": "aff-gen",
+      "to": "en-trigeneration",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via generation, which contains gen-; data.json derived edge en-generation -> en-trigeneration implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--en-ungender--component",
+      "from": "aff-gen",
+      "to": "en-ungender",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via gender, which contains gen-; data.json derived edge en-gender -> en-ungender implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-scrib--en-manuscriptal--component",
+      "from": "aff-scrib",
+      "to": "en-manuscriptal",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via manuscript, which contains scrib-; data.json derived edge en-manuscript -> en-manuscriptal implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline scribe",
+          "url": "https://www.etymonline.com/word/scribe"
+        }
+      ]
+    },
+    {
+      "id": "aff-scrib--en-manuscription--component",
+      "from": "aff-scrib",
+      "to": "en-manuscription",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via manuscript, which contains scrib-; data.json derived edge en-manuscript -> en-manuscription implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline scribe",
+          "url": "https://www.etymonline.com/word/scribe"
+        }
+      ]
+    },
+    {
+      "id": "aff-log--en-genealogist--component",
+      "from": "aff-log",
+      "to": "en-genealogist",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via genealogy, which contains log-; data.json derived edge en-genealogy -> en-genealogist implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline -logy",
+          "url": "https://www.etymonline.com/word/-logy"
+        }
+      ]
+    },
+    {
+      "id": "aff-log--en-genealogize--component",
+      "from": "aff-log",
+      "to": "en-genealogize",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Via genealogy, which contains log-; data.json derived edge en-genealogy -> en-genealogize implies the piece.",
+      "sources": [
+        {
+          "name": "Etymonline -logy",
+          "url": "https://www.etymonline.com/word/-logy"
+        }
+      ]
+    },
+    {
+      "id": "aff-ped--en-pedetentous--component",
+      "from": "aff-ped",
+      "to": "en-pedetentous",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Derived in data.json from Latin pes; the ped- foot piece. (Not in PROBABLE list: its base is a Latin node, not an English word.)",
+      "sources": [
+        {
+          "name": "Etymonline *ped-",
+          "url": "https://www.etymonline.com/word/*ped-"
+        }
+      ]
+    },
+    {
+      "id": "aff-fer--lat-ferre--component",
+      "from": "aff-fer",
+      "to": "lat-ferre",
+      "type": "component",
+      "confidence": "probable",
+      "note": "fer- is the stem of ferre; kept as probable, the stem is not a separate word.",
+      "sources": [
+        {
+          "name": "Etymonline *bher-",
+          "url": "https://www.etymonline.com/word/*bher-"
+        }
+      ]
+    },
+    {
+      "id": "aff-ped--lat-pes--component",
+      "from": "aff-ped",
+      "to": "lat-pes",
+      "type": "component",
+      "confidence": "probable",
+      "note": "ped- is the stem of pes (genitive pedis); kept as probable, the stem is not a separate word.",
+      "sources": [
+        {
+          "name": "Etymonline *ped-",
+          "url": "https://www.etymonline.com/word/*ped-"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--lat-manus--component",
+      "from": "aff-man",
+      "to": "lat-manus",
+      "type": "component",
+      "confidence": "probable",
+      "note": "man- is the stem of manus; kept as probable, the stem is not a separate word.",
+      "sources": [
+        {
+          "name": "Etymonline manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--lat-specere--component",
+      "from": "aff-spec",
+      "to": "lat-specere",
+      "type": "component",
+      "confidence": "probable",
+      "note": "spec- is the stem of specere; kept as probable, the stem is not a separate word.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-spec--lat-spectare--component",
+      "from": "aff-spec",
+      "to": "lat-spectare",
+      "type": "component",
+      "confidence": "probable",
+      "note": "spect- is the frequentative stem, from spectare; kept as probable, the stem is not a separate word.",
+      "sources": [
+        {
+          "name": "Etymonline *spek-",
+          "url": "https://www.etymonline.com/word/*spek-"
+        }
+      ]
+    },
+    {
+      "id": "aff-luc--lat-lucere--component",
+      "from": "aff-luc",
+      "to": "lat-lucere",
+      "type": "component",
+      "confidence": "probable",
+      "note": "luc- is the stem of lucere; kept as probable, the stem is not a separate word.",
+      "sources": [
+        {
+          "name": "Etymonline *leuk-",
+          "url": "https://www.etymonline.com/word/*leuk-"
+        }
+      ]
+    },
+    {
+      "id": "aff-luc--lat-lumen--component",
+      "from": "aff-luc",
+      "to": "lat-lumen",
+      "type": "component",
+      "confidence": "probable",
+      "note": "lum- is the stem of lumen; kept as probable, the stem is not a separate word.",
+      "sources": [
+        {
+          "name": "Etymonline *leuk-",
+          "url": "https://www.etymonline.com/word/*leuk-"
+        }
+      ]
+    },
+    {
+      "id": "aff-mort--lat-mors--component",
+      "from": "aff-mort",
+      "to": "lat-mors",
+      "type": "component",
+      "confidence": "probable",
+      "note": "mort- is the stem of mors (genitive mortis); kept as probable, the stem is not a separate word.",
+      "sources": [
+        {
+          "name": "Etymonline *mer-",
+          "url": "https://www.etymonline.com/word/*mer-"
+        }
+      ]
+    },
+    {
+      "id": "aff-mort--lat-mortuus--component",
+      "from": "aff-mort",
+      "to": "lat-mortuus",
+      "type": "component",
+      "confidence": "probable",
+      "note": "mort- is the stem of mortuus, past participle of mori; kept as probable, the stem is not a separate word.",
+      "sources": [
+        {
+          "name": "Etymonline *mer-",
+          "url": "https://www.etymonline.com/word/*mer-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--lat-genus--component",
+      "from": "aff-gen",
+      "to": "lat-genus",
+      "type": "component",
+      "confidence": "probable",
+      "note": "gen- is the stem of genus (genitive generis); kept as probable, the stem is not a separate word.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--lat-generare--component",
+      "from": "aff-gen",
+      "to": "lat-generare",
+      "type": "component",
+      "confidence": "probable",
+      "note": "gen- is the stem of generare; kept as probable, the stem is not a separate word.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--lat-gignere--component",
+      "from": "aff-gen",
+      "to": "lat-gignere",
+      "type": "component",
+      "confidence": "probable",
+      "note": "gen- is the perfect stem of gignere (genui, genitus); kept as probable, the stem is not a separate word.",
+      "sources": [
+        {
+          "name": "Etymonline *gene-",
+          "url": "https://www.etymonline.com/word/*gene-"
+        }
+      ]
+    }
+  ]
+}

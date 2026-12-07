@@ -1,0 +1,3922 @@
+{
+  "nodes": [
+    {
+      "id": "aff-ness",
+      "form": "-ness",
+      "display": "-ness",
+      "language": "ang",
+      "gloss": "action, quality, or state",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "Word-forming element denoting action, quality, or state, attached to an adjective or past participle to form an abstract noun, from Old English -nes(s), from Proto-Germanic *in-assu-*.",
+      "sources": [
+        {
+          "name": "Etymonline -ness",
+          "url": "https://www.etymonline.com/word/-ness"
+        }
+      ],
+      "affix_role": "suffix"
+    },
+    {
+      "id": "aff-ment",
+      "form": "-ment",
+      "display": "-ment",
+      "language": "la",
+      "gloss": "result or product of an action; means or instrument of an action",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "Common suffix of Latin origin forming nouns, originally from French and representing Latin -mentum, added to verb stems to make nouns indicating the result or product of the action of the verb or the means or instrument of the action.",
+      "sources": [
+        {
+          "name": "Etymonline -ment",
+          "url": "https://www.etymonline.com/word/-ment"
+        }
+      ],
+      "affix_role": "suffix"
+    },
+    {
+      "id": "aff-ity",
+      "form": "-ity",
+      "display": "-ity",
+      "language": "la",
+      "gloss": "condition or quality of being",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "Word-forming element making abstract nouns from adjectives, meaning 'condition or quality of being ______', from Middle English -ite, from Old French -ete (Modern French -ité) and directly from Latin -itatem (nominative -itas), composed of -i- + the common abstract suffix -tas.",
+      "sources": [
+        {
+          "name": "Etymonline -ity",
+          "url": "https://www.etymonline.com/word/-ity"
+        }
+      ],
+      "affix_role": "suffix"
+    },
+    {
+      "id": "aff-ive",
+      "form": "-ive",
+      "display": "-ive",
+      "language": "la",
+      "gloss": "pertaining to, tending to; doing, serving to do",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "Word-forming element making adjectives from verbs, meaning 'pertaining to, tending to; doing, serving to do', in some cases from Old French -if, but usually directly from Latin adjectival suffix -ivus.",
+      "sources": [
+        {
+          "name": "Etymonline -ive",
+          "url": "https://www.etymonline.com/word/-ive"
+        }
+      ],
+      "affix_role": "suffix"
+    },
+    {
+      "id": "aff-ous",
+      "form": "-ous",
+      "display": "-ous",
+      "language": "la",
+      "gloss": "having, full of, having to do with, doing, inclined to",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "Word-forming element making adjectives from nouns, meaning 'having, full of, having to do with, doing, inclined to', from Old French -ous, -eux, from Latin -osus.",
+      "sources": [
+        {
+          "name": "Etymonline -ous",
+          "url": "https://www.etymonline.com/word/-ous"
+        }
+      ],
+      "affix_role": "suffix"
+    },
+    {
+      "id": "aff-ful",
+      "form": "-ful",
+      "display": "-ful",
+      "language": "ang",
+      "gloss": "full of, having, characterized by",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "Word-forming element attached to nouns (and in modern English to verb stems) and meaning 'full of, having, characterized by', also 'amount or volume contained' (handful, bellyful); from Old English -full, -ful, which is full (adj.) become a suffix by being coalesced with a preceding noun, but originally a separate word.",
+      "sources": [
+        {
+          "name": "Etymonline -ful",
+          "url": "https://www.etymonline.com/word/-ful"
+        }
+      ],
+      "affix_role": "suffix"
+    },
+    {
+      "id": "aff-less",
+      "form": "-less",
+      "display": "-less",
+      "language": "ang",
+      "gloss": "lacking, cannot be, does not",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "Word-forming element meaning 'lacking, cannot be, does not', from Old English -leas, from leas 'free (from), devoid (of), false, feigned', from Proto-Germanic *lausaz, from PIE root *leu- 'to loosen, divide, cut apart'. Related to loose and lease. (Etymonline -less entry, as quoted on the pitiless page.)",
+      "sources": [
+        {
+          "name": "Etymonline -less",
+          "url": "https://www.etymonline.com/word/pitiless"
+        }
+      ],
+      "affix_role": "suffix"
+    },
+    {
+      "id": "aff-ly",
+      "form": "-ly",
+      "display": "-ly",
+      "language": "ang",
+      "gloss": "having the qualities of; in the manner denoted by",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "One node covering Etymonline's -ly (1) and -ly (2), both from Proto-Germanic *-liko-*. -ly (1) forms adjectives from nouns, meaning 'having qualities of, of the form or nature of' (manly, lordly), 'appropriate to, fitting, suited to' (bodily, earthly, daily), from Old English -lic. -ly (2) is the common adverbial suffix, forming from adjectives adverbs signifying 'in a manner denoted by' the adjective, from Old English -lice.",
+      "sources": [
+        {
+          "name": "Etymonline -ly",
+          "url": "https://www.etymonline.com/word/-ly"
+        }
+      ],
+      "affix_role": "suffix"
+    },
+    {
+      "id": "aff-er",
+      "form": "-er",
+      "display": "-er",
+      "language": "ang",
+      "gloss": "one who does or makes; a man who has to do with",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "English agent noun ending, corresponding to Latin -or. In native words it represents Old English -ere (Old Northumbrian also -are) 'man who has to do with', from Proto-Germanic *-ari, from Proto-Germanic *-arjoz*. This node is -er (1), the agent noun only, NOT -er (2), the comparative suffix (blacker, bleaker), which is inflectional and excluded.",
+      "sources": [
+        {
+          "name": "Etymonline -er",
+          "url": "https://www.etymonline.com/word/-er"
+        }
+      ],
+      "affix_role": "suffix"
+    },
+    {
+      "id": "aff-ation",
+      "form": "-ation",
+      "display": "-ation",
+      "language": "la",
+      "gloss": "an action or process; the result of an action or process; a state or quality",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "Inherited from Middle English -acioun, borrowed from Old French -ation, a learned borrowing from Latin -ātiō, from -tiō. By surface analysis, -ate + -ion. Kept distinct from -ion: -ation is its own piece in the sources, while bare -tion (a -t- + -ion spelling) is filed under the existing -ion node, not duplicated here.",
+      "sources": [
+        {
+          "name": "Wiktionary -ation",
+          "url": "https://en.wiktionary.org/wiki/-ation"
+        }
+      ],
+      "affix_role": "suffix"
+    },
+    {
+      "id": "aff-al",
+      "form": "-al",
+      "display": "-al",
+      "language": "la",
+      "gloss": "of, like, related to, pertaining to; act of ___ing",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "One node covering Etymonline's -al (1) and -al (2). -al (1) forms adjectives from nouns or other adjectives, 'of, like, related to, pertaining to', Middle English -al, -el, from French or directly from Latin -alis. -al (2) forms nouns of action from verbs, mostly from Latin and French, meaning 'act of ______ing' (survival, referral).",
+      "sources": [
+        {
+          "name": "Etymonline -al",
+          "url": "https://www.etymonline.com/word/-al"
+        }
+      ],
+      "affix_role": "suffix"
+    },
+    {
+      "id": "aff-ic",
+      "form": "-ic",
+      "display": "-ic",
+      "language": "grc",
+      "gloss": "having to do with, having the nature of, being, made of, caused by, similar to",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "Middle English -ik, -ick, word-forming element making adjectives, 'having to do with, having the nature of, being, made of, caused by, similar to', from French -ique and directly from Latin -icus or from cognate Greek -ikos 'in the manner of; pertaining to'.",
+      "sources": [
+        {
+          "name": "Etymonline -ic",
+          "url": "https://www.etymonline.com/word/-ic"
+        }
+      ],
+      "affix_role": "suffix"
+    },
+    {
+      "id": "aff-ism",
+      "form": "-ism",
+      "display": "-ism",
+      "language": "grc",
+      "gloss": "a practice, system, doctrine",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "Word-forming element making nouns implying a practice, system, doctrine, etc., from French -isme or directly from Latin -isma, -ismus, from Greek -ismos, noun ending signifying the practice or teaching of a thing, from the stem of verbs in -izein.",
+      "sources": [
+        {
+          "name": "Etymonline -ism",
+          "url": "https://www.etymonline.com/word/-ism"
+        }
+      ],
+      "affix_role": "suffix"
+    },
+    {
+      "id": "aff-ist",
+      "form": "-ist",
+      "display": "-ist",
+      "language": "grc",
+      "gloss": "one who does or makes; an adherent of a doctrine",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "Word-forming element meaning 'one who does or makes', also used to indicate adherence to a certain doctrine or custom, from French -iste and directly from Latin -ista, from Greek agent-noun ending -istes, from -is-, ending of the stem of verbs in -izein, + agential suffix -tes.",
+      "sources": [
+        {
+          "name": "Etymonline -ist",
+          "url": "https://www.etymonline.com/word/-ist"
+        }
+      ],
+      "affix_role": "suffix"
+    },
+    {
+      "id": "aff-ize",
+      "form": "-ize",
+      "display": "-ize",
+      "language": "grc",
+      "gloss": "to do, make, or become (the thing named by the base)",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "Word-forming element of Greek origin used to make verbs, Middle English -isen, from Old French -iser/-izer, from Late Latin -izare, from Greek -izein, a verb-forming element denoting the doing of the noun or adjective to which it is attached. -ise is the British spelling variant of -ize (Etymonline -ise: 'see -ize'); no separate -ise node.",
+      "sources": [
+        {
+          "name": "Etymonline -ize",
+          "url": "https://www.etymonline.com/word/-ize"
+        }
+      ],
+      "affix_role": "suffix"
+    },
+    {
+      "id": "aff-able",
+      "form": "-able",
+      "display": "-able",
+      "language": "la",
+      "gloss": "capable of being; liable to be; worthy of being",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "Common termination and word-forming element of English adjectives (typically based on transitive verbs) with the sense 'capable; liable; allowed; worthy; requiring; or bound to be ______ed', sometimes 'full of, causing', from French -able and directly from Latin -abilis. In Latin, -abilis and -ibilis depended on the inflectional vowel of the verb; hence the variant form -ible in Old French, Spanish, English.",
+      "sources": [
+        {
+          "name": "Etymonline -able",
+          "url": "https://www.etymonline.com/word/-able"
+        }
+      ],
+      "affix_role": "suffix"
+    },
+    {
+      "id": "aff-ible",
+      "form": "-ible",
+      "display": "-ible",
+      "language": "la",
+      "gloss": "capable of being; liable to be",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "Word-forming element making adjectives from verbs, borrowed in Middle English from Old French -ible and directly from Latin adjective suffix -ibilis (properly -bilis); see -able. Kept as its own node because Etymonline gives -ible its own entry and English usage splits -able/-ible by the base; Etymonline's -able page calls -ible the variant form of the same Latin -bilis.",
+      "sources": [
+        {
+          "name": "Etymonline -ible",
+          "url": "https://www.etymonline.com/word/-ible"
+        }
+      ],
+      "affix_role": "suffix"
+    },
+    {
+      "id": "aff-ant",
+      "form": "-ant",
+      "display": "-ant",
+      "language": "la",
+      "gloss": "one who does or makes; characterized by or serving in the capacity of (the action)",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "From Middle English -ant, -aunt, partly from Old French -ant, from Latin -āns; and partly (in adjectival derivations) continuing Middle English -ant, a variant of -and, -end, from Old English -ende (present participle ending). Distinct from the existing -ent node (aff-ent): -ant pairs with -ance (Latin -antia), -ent pairs with -ence (Latin -entia); the vowel follows the Latin verb conjugation. No verified component edges in this batch: the only candidate, euphoriant, has no Wiktionary or Etymonline statement.",
+      "sources": [
+        {
+          "name": "Wiktionary -ant",
+          "url": "https://en.wiktionary.org/wiki/-ant"
+        }
+      ],
+      "affix_role": "suffix"
+    },
+    {
+      "id": "aff-ance",
+      "form": "-ance",
+      "display": "-ance",
+      "language": "la",
+      "gloss": "action or process; state or quality",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "Word-forming element attached to verbs to form abstract nouns of process or fact (convergence from converge), or of state or quality (absence from absent); ultimately from Latin -antia and -entia, which depended on the vowel in the stem word, from PIE *-nt-*, adjectival suffix.",
+      "sources": [
+        {
+          "name": "Etymonline -ance",
+          "url": "https://www.etymonline.com/word/-ance"
+        }
+      ],
+      "affix_role": "suffix"
+    },
+    {
+      "id": "aff-ence",
+      "form": "-ence",
+      "display": "-ence",
+      "language": "la",
+      "gloss": "action or process; state or quality",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "From Middle English -ence, from Old French -ence, from Latin -entia. Wiktionary: 'Same as -ance; having the state or condition of', a doublet of -ance. Kept as its own node because Wiktionary treats -ance and -ence as distinct entries and English usage splits them by form, parallel to -ant/-ent and -able/-ible. Etymonline's -ance page covers both Latin -antia and -entia and explains that Old French leveled both to -ance, and -ence was restored selectively after c. 1500 to conform with Latin.",
+      "sources": [
+        {
+          "name": "Wiktionary -ence",
+          "url": "https://en.wiktionary.org/wiki/-ence"
+        }
+      ],
+      "affix_role": "suffix"
+    },
+    {
+      "id": "aff-age",
+      "form": "-age",
+      "display": "-age",
+      "language": "la",
+      "gloss": "act, process, function, condition",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "Word-forming element in nouns of act, process, function, condition, from Old French and French -age, which are from Late Latin -aticum 'belonging to, related to', originally a neuter adjectival suffix.",
+      "sources": [
+        {
+          "name": "Etymonline -age",
+          "url": "https://www.etymonline.com/word/-age"
+        }
+      ],
+      "affix_role": "suffix"
+    },
+    {
+      "id": "aff-dom",
+      "form": "-dom",
+      "display": "-dom",
+      "language": "ang",
+      "gloss": "state, condition, quality; jurisdiction, province",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "Abstract suffix of state, from Old English dom 'statute, judgment' (see doom (n.)). Originally an independent word, but already active as a suffix in Old English (as in freodom, wisdom). Cognate with German -tum (Old High German tuom). 'Jurisdiction', hence 'province, state, condition, quality.'",
+      "sources": [
+        {
+          "name": "Etymonline -dom",
+          "url": "https://www.etymonline.com/word/-dom"
+        }
+      ],
+      "affix_role": "suffix"
+    },
+    {
+      "id": "aff-ship",
+      "form": "-ship",
+      "display": "-ship",
+      "language": "ang",
+      "gloss": "quality, condition; act, power, skill; office, position; relation between",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "Word-forming element meaning 'quality, condition; act, power, skill; office, position; relation between', Middle English -schipe, from Old English -sciepe, Anglian -scip 'state, condition of being', from Proto-Germanic *-skepi-, from *skap- 'to create, ordain, appoint', from PIE root *(s)kep-. It often forms abstracts to go with corresponding concretes (friend/friendship, etc.). (Etymonline -ship entry, as quoted on the kinship page.)",
+      "sources": [
+        {
+          "name": "Etymonline -ship",
+          "url": "https://www.etymonline.com/word/kinship"
+        }
+      ],
+      "affix_role": "suffix"
+    },
+    {
+      "id": "aff-hood",
+      "form": "-hood",
+      "display": "-hood",
+      "language": "ang",
+      "gloss": "state or condition of being",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "Word-forming element meaning 'state or condition of being', from Old English -had 'condition, quality, position' (as in cildhad 'childhood', preosthad 'priesthood', werhad 'manhood'), cognate with German -heit/-keit, Dutch -heid, Old Frisian and Old Saxon -hed, all from Proto-Germanic *haidus 'manner, quality', literally 'bright appearance', from PIE *(s)kai- (1) 'bright, shining'. Originally a free-standing word (see hade); in Modern English it survives only in this suffix.",
+      "sources": [
+        {
+          "name": "Etymonline -hood",
+          "url": "https://www.etymonline.com/word/-hood"
+        }
+      ],
+      "affix_role": "suffix"
+    },
+    {
+      "id": "aff-ward",
+      "form": "-ward",
+      "display": "-ward",
+      "language": "ang",
+      "gloss": "in the direction of; turned toward",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "Adverbial suffix of Germanic origin expressing direction or tendency to or from a point, Old English -weard 'toward', sometimes -weardes (with genitive singular ending of neuter adjectives), from Proto-Germanic *werda-*, variant of PIE *werto- 'to turn, wind' (from root *wer- (2) 'to turn, bend'). The notion is of 'turned in the direction of.' Also used to indicate points of the compass.",
+      "sources": [
+        {
+          "name": "Etymonline -ward",
+          "url": "https://www.etymonline.com/word/-ward"
+        }
+      ],
+      "affix_role": "suffix"
+    },
+    {
+      "id": "aff-wise",
+      "form": "-wise",
+      "display": "-wise",
+      "language": "ang",
+      "gloss": "in the direction or manner of; with regard to",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "From Middle English -wis, from Old English -wīs, from Proto-West Germanic *-wīs, from Proto-Germanic *-wīsaz, from Proto-Germanic *wīsaz 'wise, skilled, knowledgeable', related to Old English wīs, wīse 'manner, way, fashion'. Senses: in the direction or orientation of; in the manner of; in the matter of, with regard to; one at a time. (Etymonline's wise page agrees: '-wise, way of proceeding, manner', Old English wise; 'the adverbial -wise has been used thus since Old English'.)",
+      "sources": [
+        {
+          "name": "Wiktionary -wise",
+          "url": "https://en.wiktionary.org/wiki/-wise"
+        }
+      ],
+      "affix_role": "suffix"
+    },
+    {
+      "id": "aff-y",
+      "form": "-y",
+      "display": "-y",
+      "language": "ang",
+      "gloss": "full of, covered with, or characterized by",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "Etymonline -y (2), the adjective-forming suffix: 'very common adjective suffix, \"full of, covered with, or characterized by\" the thing expressed by the noun', Middle English -i, from Old English -ig, from Proto-Germanic *-iga-*, from PIE *-(i)ko-*, adjectival suffix, cognate with elements in Greek -ikos, Latin -icus (see -ic). Used from 13c. with verbs (drowsy, clingy), and by 15c. with other adjectives (crispy). Not -y (1) (noun suffix from Latin -atus), -y (3) (diminutive), or -y (4) (abstract-noun suffix from Latin -ia).",
+      "sources": [
+        {
+          "name": "Etymonline -y",
+          "url": "https://www.etymonline.com/word/-y"
+        }
+      ],
+      "affix_role": "suffix"
+    },
+    {
+      "id": "aff-th",
+      "form": "-th",
+      "display": "-th",
+      "language": "ang",
+      "gloss": "ordinal number; action, state, or quality",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "One node covering Etymonline's -th (1) and -th (2). -th (1) makes ordinal numbers (fourth, tenth, etc.), Old English -ða, from Proto-Germanic *-tha-*. -th (2) forms nouns of action, state, or quality from verbs or adjectives (birth, bath, depth, death, growth, strength, truth, math), from Old English -ðu, -ð, from Proto-Germanic *-itho*.",
+      "sources": [
+        {
+          "name": "Etymonline -th",
+          "url": "https://www.etymonline.com/word/-th"
+        }
+      ],
+      "affix_role": "suffix"
+    },
+    {
+      "id": "aff-ability",
+      "form": "-ability",
+      "display": "-ability",
+      "language": "la",
+      "gloss": "ability, fitness, or capacity",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "Word-forming element expressing ability, fitness, or capacity, from Latin -abilitas, forming nouns from adjectives ending in -abilis (see -able). Not etymologically related to ability, though popularly connected with it. Wiktionary agrees it is equivalent to -able + -ity, but 'as it involves both a sound and spelling change it can be seen as a suffix in its own right'.",
+      "sources": [
+        {
+          "name": "Etymonline -ability",
+          "url": "http://www.etymonline.com/index.php?term=-ability"
+        }
+      ],
+      "affix_role": "suffix"
+    },
+    {
+      "id": "aff-ization",
+      "form": "-ization",
+      "display": "-ization",
+      "language": "la",
+      "gloss": "action, process, or state (of making something so)",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "Word-forming element of Latin and Greek origin making nouns of action, process, or state; see -ize + -ation. The British spelling -isation is the same piece (Etymonline generalisation: 'chiefly British English spelling of generalization. For spelling, see -ize').",
+      "sources": [
+        {
+          "name": "Etymonline -ization",
+          "url": "https://www.etymonline.com/word/-ization"
+        }
+      ],
+      "affix_role": "suffix"
+    }
+  ],
+  "edges": [
+    {
+      "id": "aff-ness--en-awayness--component",
+      "from": "aff-ness",
+      "to": "en-awayness",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ness--en-blackness--component",
+      "from": "aff-ness",
+      "to": "en-blackness",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ness--en-bleakness--component",
+      "from": "aff-ness",
+      "to": "en-bleakness",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ness--en-blueness--component",
+      "from": "aff-ness",
+      "to": "en-blueness",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ness--en-expediteness--component",
+      "from": "aff-ness",
+      "to": "en-expediteness",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ness--en-fertileness--component",
+      "from": "aff-ness",
+      "to": "en-fertileness",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ness--en-fourness--component",
+      "from": "aff-ness",
+      "to": "en-fourness",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ness--en-fourteenness--component",
+      "from": "aff-ness",
+      "to": "en-fourteenness",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ness--en-fourthness--component",
+      "from": "aff-ness",
+      "to": "en-fourthness",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ness--en-generalness--component",
+      "from": "aff-ness",
+      "to": "en-generalness",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ness--en-kindliness--component",
+      "from": "aff-ness",
+      "to": "en-kindliness",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ness--en-kindness--component",
+      "from": "aff-ness",
+      "to": "en-kindness",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ness--en-moribundness--component",
+      "from": "aff-ness",
+      "to": "en-moribundness",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ness--en-mortalness--component",
+      "from": "aff-ness",
+      "to": "en-mortalness",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ness--en-nativeness--component",
+      "from": "aff-ness",
+      "to": "en-nativeness",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ness--en-obviousness--component",
+      "from": "aff-ness",
+      "to": "en-obviousness",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ness--en-quadrupleness--component",
+      "from": "aff-ness",
+      "to": "en-quadrupleness",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ness--en-sleepness--component",
+      "from": "aff-ness",
+      "to": "en-sleepness",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ness--en-specialness--component",
+      "from": "aff-ness",
+      "to": "en-specialness",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ness--en-spectacularness--component",
+      "from": "aff-ness",
+      "to": "en-spectacularness",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ment--en-betrayment--component",
+      "from": "aff-ment",
+      "to": "en-betrayment",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ment--en-despisement--component",
+      "from": "aff-ment",
+      "to": "en-despisement",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ment--en-management--component",
+      "from": "aff-ment",
+      "to": "en-management",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ment--en-preferment--component",
+      "from": "aff-ment",
+      "to": "en-preferment",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ity--en-moribundity--component",
+      "from": "aff-ity",
+      "to": "en-moribundity",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ity--en-naturity--component",
+      "from": "aff-ity",
+      "to": "en-naturity",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ity--en-speciality--component",
+      "from": "aff-ity",
+      "to": "en-speciality",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ive--en-anecdotive--component",
+      "from": "aff-ive",
+      "to": "en-anecdotive",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ous--en-expeditious--component",
+      "from": "aff-ous",
+      "to": "en-expeditious",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ful--en-respectful--component",
+      "from": "aff-ful",
+      "to": "en-respectful",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ful--en-suspectful--component",
+      "from": "aff-ful",
+      "to": "en-suspectful",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ful--en-wagonful--component",
+      "from": "aff-ful",
+      "to": "en-wagonful",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-less--en-birthless--component",
+      "from": "aff-less",
+      "to": "en-birthless",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-less--en-bishopless--component",
+      "from": "aff-less",
+      "to": "en-bishopless",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-less--en-blackless--component",
+      "from": "aff-less",
+      "to": "en-blackless",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-less--en-blanketless--component",
+      "from": "aff-less",
+      "to": "en-blanketless",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-less--en-blindless--component",
+      "from": "aff-less",
+      "to": "en-blindless",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-less--en-dataless--component",
+      "from": "aff-less",
+      "to": "en-dataless",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-less--en-farthingless--component",
+      "from": "aff-less",
+      "to": "en-farthingless",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-less--en-fetterless--component",
+      "from": "aff-less",
+      "to": "en-fetterless",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-less--en-genreless--component",
+      "from": "aff-less",
+      "to": "en-genreless",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-less--en-kindless--component",
+      "from": "aff-less",
+      "to": "en-kindless",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-less--en-kingless--component",
+      "from": "aff-less",
+      "to": "en-kingless",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-less--en-kinless--component",
+      "from": "aff-less",
+      "to": "en-kinless",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-less--en-manageless--component",
+      "from": "aff-less",
+      "to": "en-manageless",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-less--en-mortgageless--component",
+      "from": "aff-less",
+      "to": "en-mortgageless",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-less--en-nationless--component",
+      "from": "aff-less",
+      "to": "en-nationless",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-less--en-natureless--component",
+      "from": "aff-less",
+      "to": "en-natureless",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-less--en-pardonless--component",
+      "from": "aff-less",
+      "to": "en-pardonless",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-less--en-pawnless--component",
+      "from": "aff-less",
+      "to": "en-pawnless",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-less--en-perspectiveless--component",
+      "from": "aff-less",
+      "to": "en-perspectiveless",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-less--en-prospectless--component",
+      "from": "aff-less",
+      "to": "en-prospectless",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-less--en-quarterless--component",
+      "from": "aff-less",
+      "to": "en-quarterless",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-less--en-scopeless--component",
+      "from": "aff-less",
+      "to": "en-scopeless",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-less--en-sleepless--component",
+      "from": "aff-less",
+      "to": "en-sleepless",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-less--en-suspectless--component",
+      "from": "aff-less",
+      "to": "en-suspectless",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-less--en-wagonless--component",
+      "from": "aff-less",
+      "to": "en-wagonless",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-less--en-waveless--component",
+      "from": "aff-less",
+      "to": "en-waveless",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-less--en-wayless--component",
+      "from": "aff-less",
+      "to": "en-wayless",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-less--en-weightless--component",
+      "from": "aff-less",
+      "to": "en-weightless",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-less--en-dowryless--component",
+      "from": "aff-less",
+      "to": "en-dowryless",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Etymological WordNet lists the component as 'less' (unhyphenated token) for this word.",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ly--en-anecdotally--component",
+      "from": "aff-ly",
+      "to": "en-anecdotally",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ly--en-bairnly--component",
+      "from": "aff-ly",
+      "to": "en-bairnly",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ly--en-bishoply--component",
+      "from": "aff-ly",
+      "to": "en-bishoply",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ly--en-bleakly--component",
+      "from": "aff-ly",
+      "to": "en-bleakly",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ly--en-blindly--component",
+      "from": "aff-ly",
+      "to": "en-blindly",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ly--en-blondly--component",
+      "from": "aff-ly",
+      "to": "en-blondly",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ly--en-bluely--component",
+      "from": "aff-ly",
+      "to": "en-bluely",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ly--en-datively--component",
+      "from": "aff-ly",
+      "to": "en-datively",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ly--en-expeditely--component",
+      "from": "aff-ly",
+      "to": "en-expeditely",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ly--en-fertilely--component",
+      "from": "aff-ly",
+      "to": "en-fertilely",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ly--en-fortnightly--component",
+      "from": "aff-ly",
+      "to": "en-fortnightly",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ly--en-fourthly--component",
+      "from": "aff-ly",
+      "to": "en-fourthly",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ly--en-generally--component",
+      "from": "aff-ly",
+      "to": "en-generally",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ly--en-moribundly--component",
+      "from": "aff-ly",
+      "to": "en-moribundly",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ly--en-natively--component",
+      "from": "aff-ly",
+      "to": "en-natively",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ly--en-obviously--component",
+      "from": "aff-ly",
+      "to": "en-obviously",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ly--en-perspectively--component",
+      "from": "aff-ly",
+      "to": "en-perspectively",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ly--en-quarterly--component",
+      "from": "aff-ly",
+      "to": "en-quarterly",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ly--en-specially--component",
+      "from": "aff-ly",
+      "to": "en-specially",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ly--en-spectacularly--component",
+      "from": "aff-ly",
+      "to": "en-spectacularly",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ly--en-squarely--component",
+      "from": "aff-ly",
+      "to": "en-squarely",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ly--en-vectorially--component",
+      "from": "aff-ly",
+      "to": "en-vectorially",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-er--en-betrayer--component",
+      "from": "aff-er",
+      "to": "en-betrayer",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-er--en-birther--component",
+      "from": "aff-er",
+      "to": "en-birther",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-er--en-blazer--component",
+      "from": "aff-er",
+      "to": "en-blazer",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-er--en-bleacher--component",
+      "from": "aff-er",
+      "to": "en-bleacher",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-er--en-blencher--component",
+      "from": "aff-er",
+      "to": "en-blencher",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-er--en-burdener--component",
+      "from": "aff-er",
+      "to": "en-burdener",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-er--en-commander--component",
+      "from": "aff-er",
+      "to": "en-commander",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-er--en-commender--component",
+      "from": "aff-er",
+      "to": "en-commender",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-er--en-endower--component",
+      "from": "aff-er",
+      "to": "en-endower",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-er--en-engenderer--component",
+      "from": "aff-er",
+      "to": "en-engenderer",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-er--en-expecter--component",
+      "from": "aff-er",
+      "to": "en-expecter",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-er--en-expediter--component",
+      "from": "aff-er",
+      "to": "en-expediter",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-er--en-fetterer--component",
+      "from": "aff-er",
+      "to": "en-fetterer",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-er--en-fourteener--component",
+      "from": "aff-er",
+      "to": "en-fourteener",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-er--en-generationer--component",
+      "from": "aff-er",
+      "to": "en-generationer",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-er--en-impeder--component",
+      "from": "aff-er",
+      "to": "en-impeder",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-er--en-inspecter--component",
+      "from": "aff-er",
+      "to": "en-inspecter",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-er--en-manager--component",
+      "from": "aff-er",
+      "to": "en-manager",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-er--en-maneuverer--component",
+      "from": "aff-er",
+      "to": "en-maneuverer",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-er--en-manurer--component",
+      "from": "aff-er",
+      "to": "en-manurer",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-er--en-mortifier--component",
+      "from": "aff-er",
+      "to": "en-mortifier",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-er--en-murderer--component",
+      "from": "aff-er",
+      "to": "en-murderer",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-er--en-nebulizer--component",
+      "from": "aff-er",
+      "to": "en-nebulizer",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-er--en-pawner--component",
+      "from": "aff-er",
+      "to": "en-pawner",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-er--en-preferrer--component",
+      "from": "aff-er",
+      "to": "en-preferrer",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-er--en-renderer--component",
+      "from": "aff-er",
+      "to": "en-renderer",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-er--en-sleeper--component",
+      "from": "aff-er",
+      "to": "en-sleeper",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-er--en-transferrer--component",
+      "from": "aff-er",
+      "to": "en-transferrer",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-er--en-wagger--component",
+      "from": "aff-er",
+      "to": "en-wagger",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ation--en-specialisation--component",
+      "from": "aff-ation",
+      "to": "en-specialisation",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ation--en-sufferation--component",
+      "from": "aff-ation",
+      "to": "en-sufferation",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-al--en-ambrosial--component",
+      "from": "aff-al",
+      "to": "en-ambrosial",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-al--en-anecdotal--component",
+      "from": "aff-al",
+      "to": "en-anecdotal",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-al--en-betrayal--component",
+      "from": "aff-al",
+      "to": "en-betrayal",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-al--en-despisal--component",
+      "from": "aff-al",
+      "to": "en-despisal",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-al--en-generational--component",
+      "from": "aff-al",
+      "to": "en-generational",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-al--en-impedimental--component",
+      "from": "aff-al",
+      "to": "en-impedimental",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-al--en-manuscriptal--component",
+      "from": "aff-al",
+      "to": "en-manuscriptal",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-al--en-perspectival--component",
+      "from": "aff-al",
+      "to": "en-perspectival",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ic--en-amphoric--component",
+      "from": "aff-ic",
+      "to": "en-amphoric",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ic--en-anecdotic--component",
+      "from": "aff-ic",
+      "to": "en-anecdotic",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ic--en-genric--component",
+      "from": "aff-ic",
+      "to": "en-genric",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ic--en-pheromonic--component",
+      "from": "aff-ic",
+      "to": "en-pheromonic",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ism--en-anecdotalism--component",
+      "from": "aff-ism",
+      "to": "en-anecdotalism",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ism--en-blackism--component",
+      "from": "aff-ism",
+      "to": "en-blackism",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ism--en-blondism--component",
+      "from": "aff-ism",
+      "to": "en-blondism",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ism--en-blueism--component",
+      "from": "aff-ism",
+      "to": "en-blueism",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ism--en-generalism--component",
+      "from": "aff-ism",
+      "to": "en-generalism",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ism--en-hypnotism--component",
+      "from": "aff-ism",
+      "to": "en-hypnotism",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ism--en-mannerism--component",
+      "from": "aff-ism",
+      "to": "en-mannerism",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ism--en-natalism--component",
+      "from": "aff-ism",
+      "to": "en-natalism",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ism--en-nationism--component",
+      "from": "aff-ism",
+      "to": "en-nationism",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ism--en-nativism--component",
+      "from": "aff-ism",
+      "to": "en-nativism",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ism--en-peonism--component",
+      "from": "aff-ism",
+      "to": "en-peonism",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ism--en-postgenderism--component",
+      "from": "aff-ism",
+      "to": "en-postgenderism",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ism--en-spyism--component",
+      "from": "aff-ism",
+      "to": "en-spyism",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ism--en-weightism--component",
+      "from": "aff-ism",
+      "to": "en-weightism",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ist--en-expeditionist--component",
+      "from": "aff-ist",
+      "to": "en-expeditionist",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ist--en-genealogist--component",
+      "from": "aff-ist",
+      "to": "en-genealogist",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ist--en-immortalist--component",
+      "from": "aff-ist",
+      "to": "en-immortalist",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ist--en-metaphorist--component",
+      "from": "aff-ist",
+      "to": "en-metaphorist",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ist--en-natalist--component",
+      "from": "aff-ist",
+      "to": "en-natalist",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ist--en-nationist--component",
+      "from": "aff-ist",
+      "to": "en-nationist",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ist--en-quaternarist--component",
+      "from": "aff-ist",
+      "to": "en-quaternarist",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ist--en-skepticist--component",
+      "from": "aff-ist",
+      "to": "en-skepticist",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ist--en-specialist--component",
+      "from": "aff-ist",
+      "to": "en-specialist",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ist--en-speculatist--component",
+      "from": "aff-ist",
+      "to": "en-speculatist",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ize--en-fertilize--component",
+      "from": "aff-ize",
+      "to": "en-fertilize",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ize--en-genderize--component",
+      "from": "aff-ize",
+      "to": "en-genderize",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ize--en-genealogize--component",
+      "from": "aff-ize",
+      "to": "en-genealogize",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ize--en-generalize--component",
+      "from": "aff-ize",
+      "to": "en-generalize",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ize--en-mannerize--component",
+      "from": "aff-ize",
+      "to": "en-mannerize",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ize--en-manualize--component",
+      "from": "aff-ize",
+      "to": "en-manualize",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ize--en-mortalize--component",
+      "from": "aff-ize",
+      "to": "en-mortalize",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ize--en-naturize--component",
+      "from": "aff-ize",
+      "to": "en-naturize",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ize--en-pedestrianize--component",
+      "from": "aff-ize",
+      "to": "en-pedestrianize",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ize--en-vectorize--component",
+      "from": "aff-ize",
+      "to": "en-vectorize",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ize--en-specialise--component",
+      "from": "aff-ize",
+      "to": "en-specialise",
+      "type": "component",
+      "confidence": "attested",
+      "note": "'-ise' is the British spelling variant of -ize; Etymological WordNet lists specialise under -ise.",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-able--en-betrayable--component",
+      "from": "aff-able",
+      "to": "en-betrayable",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-able--en-blankable--component",
+      "from": "aff-able",
+      "to": "en-blankable",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-able--en-bleachable--component",
+      "from": "aff-able",
+      "to": "en-bleachable",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-able--en-blindable--component",
+      "from": "aff-able",
+      "to": "en-blindable",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-able--en-commandable--component",
+      "from": "aff-able",
+      "to": "en-commandable",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-able--en-condonable--component",
+      "from": "aff-able",
+      "to": "en-condonable",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-able--en-dateable--component",
+      "from": "aff-able",
+      "to": "en-dateable",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-able--en-donatable--component",
+      "from": "aff-able",
+      "to": "en-donatable",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-able--en-fetchable--component",
+      "from": "aff-able",
+      "to": "en-fetchable",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-able--en-generatable--component",
+      "from": "aff-able",
+      "to": "en-generatable",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-able--en-maintainable--component",
+      "from": "aff-able",
+      "to": "en-maintainable",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-able--en-manageable--component",
+      "from": "aff-able",
+      "to": "en-manageable",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-able--en-manipulatable--component",
+      "from": "aff-able",
+      "to": "en-manipulatable",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-able--en-manufacturable--component",
+      "from": "aff-able",
+      "to": "en-manufacturable",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-able--en-murderable--component",
+      "from": "aff-able",
+      "to": "en-murderable",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-able--en-offerable--component",
+      "from": "aff-able",
+      "to": "en-offerable",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-able--en-pawnable--component",
+      "from": "aff-able",
+      "to": "en-pawnable",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-able--en-renderable--component",
+      "from": "aff-able",
+      "to": "en-renderable",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-able--en-respectable--component",
+      "from": "aff-able",
+      "to": "en-respectable",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-able--en-sleepable--component",
+      "from": "aff-able",
+      "to": "en-sleepable",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-able--en-sufferable--component",
+      "from": "aff-able",
+      "to": "en-sufferable",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-able--en-surrenderable--component",
+      "from": "aff-able",
+      "to": "en-surrenderable",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-able--en-suspectable--component",
+      "from": "aff-able",
+      "to": "en-suspectable",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-able--en-unsufferable--component",
+      "from": "aff-able",
+      "to": "en-unsufferable",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Etymological WordNet components: -able + suffer + un-.",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ible--en-impedible--component",
+      "from": "aff-ible",
+      "to": "en-impedible",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ance--en-impedance--component",
+      "from": "aff-ance",
+      "to": "en-impedance",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-age--en-flamage--component",
+      "from": "aff-age",
+      "to": "en-flamage",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-age--en-footage--component",
+      "from": "aff-age",
+      "to": "en-footage",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-age--en-manurage--component",
+      "from": "aff-age",
+      "to": "en-manurage",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-age--en-peonage--component",
+      "from": "aff-age",
+      "to": "en-peonage",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-age--en-wagonage--component",
+      "from": "aff-age",
+      "to": "en-wagonage",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-age--en-weighage--component",
+      "from": "aff-age",
+      "to": "en-weighage",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-dom--en-birthdom--component",
+      "from": "aff-dom",
+      "to": "en-birthdom",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-dom--en-bishopdom--component",
+      "from": "aff-dom",
+      "to": "en-bishopdom",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-dom--en-spydom--component",
+      "from": "aff-dom",
+      "to": "en-spydom",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ship--en-donorship--component",
+      "from": "aff-ship",
+      "to": "en-donorship",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ship--en-generalship--component",
+      "from": "aff-ship",
+      "to": "en-generalship",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ship--en-kingship--component",
+      "from": "aff-ship",
+      "to": "en-kingship",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ship--en-kinship--component",
+      "from": "aff-ship",
+      "to": "en-kinship",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ship--en-managership--component",
+      "from": "aff-ship",
+      "to": "en-managership",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-hood--en-nationhood--component",
+      "from": "aff-hood",
+      "to": "en-nationhood",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ward--en-awayward--component",
+      "from": "aff-ward",
+      "to": "en-awayward",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ward--en-wayward--component",
+      "from": "aff-ward",
+      "to": "en-wayward",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-wise--en-datewise--component",
+      "from": "aff-wise",
+      "to": "en-datewise",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-wise--en-sleepwise--component",
+      "from": "aff-wise",
+      "to": "en-sleepwise",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-wise--en-squarewise--component",
+      "from": "aff-wise",
+      "to": "en-squarewise",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-wise--en-vectorwise--component",
+      "from": "aff-wise",
+      "to": "en-vectorwise",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-wise--en-wedgewise--component",
+      "from": "aff-wise",
+      "to": "en-wedgewise",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-wise--en-weightwise--component",
+      "from": "aff-wise",
+      "to": "en-weightwise",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-y--en-blankety--component",
+      "from": "aff-y",
+      "to": "en-blankety",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-y--en-bluey--component",
+      "from": "aff-y",
+      "to": "en-bluey",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-y--en-ferrety--component",
+      "from": "aff-y",
+      "to": "en-ferrety",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-y--en-manurey--component",
+      "from": "aff-y",
+      "to": "en-manurey",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-y--en-spectrumy--component",
+      "from": "aff-y",
+      "to": "en-spectrumy",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-y--en-wavy--component",
+      "from": "aff-y",
+      "to": "en-wavy",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-y--en-wedgy--component",
+      "from": "aff-y",
+      "to": "en-wedgy",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-y--en-weighty--component",
+      "from": "aff-y",
+      "to": "en-weighty",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ability--en-respectability--component",
+      "from": "aff-ability",
+      "to": "en-respectability",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ization--en-generalization--component",
+      "from": "aff-ization",
+      "to": "en-generalization",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Etymological WordNet: general + -ization. Note: Etymonline instead analyzes it as generalize + -ation.",
+      "sources": [
+        {
+          "name": "Etymological WordNet (Wiktionary)",
+          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
+        }
+      ]
+    },
+    {
+      "id": "aff-ment--en-endowment--component",
+      "from": "aff-ment",
+      "to": "en-endowment",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Wiktionary: 'equivalent to endow + -ment'; Etymonline: 'from endow + -ment'.",
+      "sources": [
+        {
+          "name": "Wiktionary endowment",
+          "url": "https://en.wiktionary.org/wiki/endowment"
+        },
+        {
+          "name": "Etymonline endowment",
+          "url": "https://www.etymonline.com/word/endowment"
+        }
+      ]
+    },
+    {
+      "id": "aff-ity--en-morbidity--component",
+      "from": "aff-ity",
+      "to": "en-morbidity",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Wiktionary: 'from morbid + -ity'; Etymonline: 'from morbid + -ity or from French morbidité'.",
+      "sources": [
+        {
+          "name": "Wiktionary morbidity",
+          "url": "https://en.wiktionary.org/wiki/morbidity"
+        },
+        {
+          "name": "Etymonline morbidity",
+          "url": "https://www.etymonline.com/word/morbidity"
+        }
+      ]
+    },
+    {
+      "id": "aff-ity--en-metaphoricity--component",
+      "from": "aff-ity",
+      "to": "en-metaphoricity",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Wiktionary: 'From metaphoric + -ity'.",
+      "sources": [
+        {
+          "name": "Wiktionary metaphoricity",
+          "url": "https://en.wiktionary.org/wiki/metaphoricity"
+        }
+      ]
+    },
+    {
+      "id": "aff-ity--en-immortality--component",
+      "from": "aff-ity",
+      "to": "en-immortality",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Wiktionary: 'Morphologically immortal + -ity' — surface analysis, not the historical derivation (historically Latin immortālitās via Old French). Quoted verbatim on the New World Encyclopedia page, which credits the Wiktionary entry.",
+      "sources": [
+        {
+          "name": "New World Encyclopedia immortality (quoting Wiktionary)",
+          "url": "https://www.newworldencyclopedia.org/entry/Definition:Immortality"
+        }
+      ]
+    },
+    {
+      "id": "aff-ity--en-generality--component",
+      "from": "aff-ity",
+      "to": "en-generality",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Wiktionary: 'By surface analysis, general + -ity' — surface analysis, not the historical derivation (historically a borrowing).",
+      "sources": [
+        {
+          "name": "Wiktionary generality",
+          "url": "https://en.wiktionary.org/wiki/generality"
+        }
+      ]
+    },
+    {
+      "id": "aff-ity--en-humility--component",
+      "from": "aff-ity",
+      "to": "en-humility",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Wiktionary: 'Equivalent to humble + -ity, with /mb/ reduced to /m/'.",
+      "sources": [
+        {
+          "name": "Wiktionary humility",
+          "url": "https://en.wiktionary.org/wiki/humility"
+        }
+      ]
+    },
+    {
+      "id": "aff-ous--en-murderous--component",
+      "from": "aff-ous",
+      "to": "en-murderous",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Wiktionary: 'From murder + -ous'.",
+      "sources": [
+        {
+          "name": "Wiktionary murderous",
+          "url": "https://en.wiktionary.org/wiki/murderous"
+        }
+      ]
+    },
+    {
+      "id": "aff-ous--en-vexatious--component",
+      "from": "aff-ous",
+      "to": "en-vexatious",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Wiktionary: 'vexation + -ous'; Etymonline: 'see vexation + -ous'.",
+      "sources": [
+        {
+          "name": "Wiktionary vexatious",
+          "url": "https://en.wiktionary.org/wiki/vexatious"
+        },
+        {
+          "name": "Etymonline vexatious",
+          "url": "https://www.etymonline.com/word/vexatious"
+        }
+      ]
+    },
+    {
+      "id": "aff-ful--en-baneful--component",
+      "from": "aff-ful",
+      "to": "en-baneful",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Wiktionary: 'From bane + -ful' (as quoted verbatim on the mirror page, which states its text is extracted from Wiktionary); the data.json node note for baneful says the same.",
+      "sources": [
+        {
+          "name": "Wiktionary baneful (via thesaurus.altervista.org mirror, text extracted from Wiktionary)",
+          "url": "http://thesaurus.altervista.org/dict/en/baneful"
+        }
+      ]
+    },
+    {
+      "id": "aff-ation--en-vexation--component",
+      "from": "aff-ation",
+      "to": "en-vexation",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Wiktionary: 'By surface analysis, vex + -ation'.",
+      "sources": [
+        {
+          "name": "Wiktionary vexation",
+          "url": "https://en.wiktionary.org/wiki/vexation"
+        }
+      ]
+    },
+    {
+      "id": "aff-ion--en-generation--component",
+      "from": "aff-ion",
+      "to": "en-generation",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Wiktionary: 'By surface analysis, generate + -ion'. Links to the existing -ion node; no new node.",
+      "sources": [
+        {
+          "name": "Wiktionary generation",
+          "url": "https://en.wiktionary.org/wiki/generation"
+        }
+      ]
+    },
+    {
+      "id": "aff-ion--en-inspection--component",
+      "from": "aff-ion",
+      "to": "en-inspection",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Wiktionary: 'By surface analysis, inspect + -ion'. Links to the existing -ion node; no new node.",
+      "sources": [
+        {
+          "name": "Wiktionary inspection",
+          "url": "https://en.wiktionary.org/wiki/inspection"
+        }
+      ]
+    },
+    {
+      "id": "aff-ance--en-conveyance--component",
+      "from": "aff-ance",
+      "to": "en-conveyance",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Wiktionary: 'equivalent to convey + -ance'; Etymonline: 'from convey + -ance'.",
+      "sources": [
+        {
+          "name": "Wiktionary conveyance",
+          "url": "https://en.wiktionary.org/wiki/conveyance"
+        },
+        {
+          "name": "Etymonline conveyance",
+          "url": "https://www.etymonline.com/word/conveyance"
+        }
+      ]
+    },
+    {
+      "id": "aff-ence--en-preference--component",
+      "from": "aff-ence",
+      "to": "en-preference",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Wiktionary: 'Morphologically prefer + -ence'; Etymonline: 'from PREFER + -ENCE'. Historically Middle French preference < Medieval Latin preferentia, so this is a surface analysis, hence probable.",
+      "sources": [
+        {
+          "name": "Wiktionary preference",
+          "url": "https://en.wiktionary.org/wiki/preference"
+        }
+      ]
+    },
+    {
+      "id": "aff-dom--en-kingdom--component",
+      "from": "aff-dom",
+      "to": "en-kingdom",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Wiktionary: 'equivalent to king + -dom'; Etymonline kingdom page: 'Old English cyningdom; see king (n.) + -dom'.",
+      "sources": [
+        {
+          "name": "Simple Wiktionary -dom",
+          "url": "https://simple.wiktionary.org/wiki/-dom"
+        }
+      ]
+    },
+    {
+      "id": "aff-th--en-birth--component",
+      "from": "aff-th",
+      "to": "en-birth",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Wiktionary: 'equivalent to bear + -th'; Etymonline -th (2) lists birth explicitly among nouns of action/state/quality.",
+      "sources": [
+        {
+          "name": "Wiktionary birth",
+          "url": "https://en.wiktionary.org/wiki/birth"
+        }
+      ]
+    },
+    {
+      "id": "aff-th--en-fourth--component",
+      "from": "aff-th",
+      "to": "en-fourth",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Wiktionary: 'equivalent to four + -th'; Etymonline: 'see four + -th (1)'.",
+      "sources": [
+        {
+          "name": "Wiktionary fourth",
+          "url": "https://en.wiktionary.org/wiki/fourth"
+        }
+      ]
+    },
+    {
+      "id": "aff-y--en-sleepy--component",
+      "from": "aff-y",
+      "to": "en-sleepy",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Wiktionary: 'equivalent to sleep + -y'.",
+      "sources": [
+        {
+          "name": "Wiktionary sleepy",
+          "url": "https://en.wiktionary.org/wiki/sleepy"
+        }
+      ]
+    },
+    {
+      "id": "aff-ability--en-maintainability--component",
+      "from": "aff-ability",
+      "to": "en-maintainability",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Wiktionary: 'From maintain + -ability'.",
+      "sources": [
+        {
+          "name": "Wiktionary maintainability",
+          "url": "https://en.wiktionary.org/wiki/maintainability"
+        }
+      ]
+    },
+    {
+      "id": "aff-ization--en-generalisation--component",
+      "from": "aff-ization",
+      "to": "en-generalisation",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Etymonline: 'chiefly British English spelling of generalization. For spelling, see -ize'; -isation is the British spelling of -ization.",
+      "sources": [
+        {
+          "name": "Etymonline generalisation",
+          "url": "https://www.etymonline.com/word/generalisation"
+        }
+      ]
+    }
+  ]
+}

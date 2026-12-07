@@ -170,6 +170,51 @@ Etymonline *sta-* (https://www.etymonline.com/word/*sta-),
 Etymonline -ion (https://www.etymonline.com/word/-ion),
 Merriam-Webster insist (in- + sistere, akin to stare).
 
+## affix batch 01, 2026-12-07
+
+oz: "we need more pieces. a lot more pieces." three workers in
+parallel (prefixes, suffixes, stems), fragments in `import/`,
+merge script `import/merge-affix-batch-01.py`.
+
+after the batch: **2,222 nodes, 3,019 edges, 25 families, 11
+languages** (before: 2,129 / 2,149). added 93 affix nodes and 870
+component edges, all verified against Etymonline / Wiktionary,
+no string-matching links. total affixes now 102: 37 prefixes,
+33 stems, 32 suffixes. component edges now 914.
+
+- prefixes (33 nodes, 246 edges): un-, re-, dis-, mis-, pre-,
+  post-, anti-, de-, ex-, sub-, super-, inter-, trans-, over-,
+  under-, out-, fore-, non-, a- (greek privative), ab- (0 words),
+  be-, en-, pro-, retro-, semi-, bi-, tri-, mono-, multi-, poly-,
+  auto-, tele-, plus new in-neg- (negative latin in-, distinct
+  from directional in-) and 17 new edges to existing aff-in /
+  aff-con. co-/com- reuse aff-con, no new node. im-/il-/ir- are
+  one node (in-neg-), not three.
+- suffixes (30 nodes, 240 edges): -ness, -ment, -ity, -ive,
+  -ous, -ful, -less, -ly, -er (agent, not comparative), -ation,
+  -al, -ic, -ism, -ist, -ize, -able, -ible, -ant (0 edges),
+  -ance, -ence, -age, -dom, -ship, -hood, -ward, -wise, -y,
+  -th, -ability, -ization, plus 2 new edges to existing aff-ion.
+  -tion got no node: it is -t- + -ion, words file under aff-ion.
+  -ise left out (etymonline: see -ize).
+- stems (30 nodes, 384 edges): dict-, port-, scrib-, ject-,
+  mit-, fer-, duc-, voc-, graph-, phon-, bio-, geo-, therm-,
+  chron-, morph-, log-, scope-, meter-, crat-, phob-, phil-,
+  ped-, man-, spec-, aud-, vis-, luc-, mort-, vit-, gen-.
+  15 of the 30 have zero verified words in the db yet (sourced,
+  no words to link to). ped-/man-/gen- notes state the latin
+  stem is the latin shape of the PIE root, distinct from the
+  reconstructed root node.
+
+lemma rule (oz correction, Dec 7 ~02:39 CST): lemmas decompose
+too, not just word forms. the tend/sist lemmas got their
+prefix+stem edges in the hand fix (commit 654ab00, new aff-tend
+stem). checked at merge: no batch-01 edge targets any of the 7
+form_of words, so zero lemma edges were added by this batch.
+the rule is: a lemma gets the pieces actually in the lemma,
+not the suffix that made the form (intend gets in- + tend-,
+not -ion).
+
 ## parked, not in v2
 
 a browse-all index: all roots, all prefixes, all suffixes, all
