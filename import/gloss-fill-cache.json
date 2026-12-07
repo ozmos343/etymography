@@ -1,0 +1,7248 @@
+{
+ "en:ambrosial": {
+  "status": "filled",
+  "gloss": "Pertaining to or worthy of the gods.",
+  "lang_found": "en"
+ },
+ "en:anecdotal": {
+  "status": "filled",
+  "gloss": "Of the nature of or relating to an anecdote.",
+  "lang_found": "en"
+ },
+ "en:amphoric": {
+  "status": "filled",
+  "gloss": "Of or related to an amphora, either as a large vessel or a Roman unit of liquid measure.",
+  "lang_found": "en"
+ },
+ "en:anecdotographer": {
+  "status": "filled",
+  "gloss": "Someone who writes, collects or publishes anecdotes.",
+  "lang_found": "en"
+ },
+ "en:anecdotive": {
+  "status": "filled",
+  "gloss": "Anecdotal.",
+  "lang_found": "en"
+ },
+ "en:anecdotally": {
+  "status": "filled",
+  "gloss": "In an anecdotal manner; by means of a recounted incident.",
+  "lang_found": "en"
+ },
+ "en:anecdotalism": {
+  "status": "filled",
+  "gloss": "A predisposition to relate anecdotes.",
+  "lang_found": "en"
+ },
+ "en:anecdotic": {
+  "status": "filled",
+  "gloss": "Anecdotal; of or pertaining to anecdotes.",
+  "lang_found": "en"
+ },
+ "en:subaspect": {
+  "status": "filled",
+  "gloss": "A lesser or subsidiary aspect.",
+  "lang_found": "en"
+ },
+ "en:betrayal": {
+  "status": "filled",
+  "gloss": "The act of betraying.",
+  "lang_found": "en"
+ },
+ "en:awayness": {
+  "status": "filled",
+  "gloss": "The state or condition of being away; distance; remoteness; absence; absenteeism.",
+  "lang_found": "en"
+ },
+ "en:betrayer": {
+  "status": "filled",
+  "gloss": "Someone who betrays, or reveals confidential information; a squealer or informer.",
+  "lang_found": "en"
+ },
+ "en:awayward": {
+  "status": "filled",
+  "gloss": "Turned aside.",
+  "lang_found": "en"
+ },
+ "en:bairnly": {
+  "status": "filled",
+  "gloss": "Bairnlike; childish.",
+  "lang_found": "en"
+ },
+ "en:aspectual": {
+  "status": "filled",
+  "gloss": "Of or pertaining to an aspect.",
+  "lang_found": "en"
+ },
+ "en:betrayable": {
+  "status": "filled",
+  "gloss": "Capable of being betrayed.",
+  "lang_found": "en"
+ },
+ "en:betrayment": {
+  "status": "filled",
+  "gloss": "betrayal",
+  "lang_found": "en"
+ },
+ "en:rebirth": {
+  "status": "filled",
+  "gloss": "Reincarnation; new birth subsequent to one's first.",
+  "lang_found": "en"
+ },
+ "en:birther": {
+  "status": "filled",
+  "gloss": "One who gives birth.",
+  "lang_found": "en"
+ },
+ "en:antibirth": {
+  "status": "filled",
+  "gloss": "Opposing childbirth.",
+  "lang_found": "en"
+ },
+ "en:nonbirth": {
+  "status": "filled",
+  "gloss": "The absence of birth; failure to be born.",
+  "lang_found": "en"
+ },
+ "en:unbirth": {
+  "status": "filled",
+  "gloss": "The absence of birth; failure to be born.",
+  "lang_found": "en"
+ },
+ "en:birthless": {
+  "status": "filled",
+  "gloss": "Without a birth or births.",
+  "lang_found": "en"
+ },
+ "en:birthdom": {
+  "status": "filled",
+  "gloss": "The land of one's birth.",
+  "lang_found": "en"
+ },
+ "en:bishoply": {
+  "status": "filled",
+  "gloss": "Like, relating to, or characteristic of a bishop.",
+  "lang_found": "en"
+ },
+ "en:unbishop": {
+  "status": "filled",
+  "gloss": "To deprive (e.g. a city etc.) of a bishop.",
+  "lang_found": "en"
+ },
+ "en:cobishop": {
+  "status": "filled",
+  "gloss": "A joint or coadjutant bishop.",
+  "lang_found": "en"
+ },
+ "en:nonblack": {
+  "status": "filled",
+  "gloss": "Not black in color.",
+  "lang_found": "en"
+ },
+ "en:blackism": {
+  "status": "filled",
+  "gloss": "A political movement promoting black people.",
+  "lang_found": "en"
+ },
+ "en:unblack": {
+  "status": "filled",
+  "gloss": "Not black.",
+  "lang_found": "en"
+ },
+ "en:bishopdom": {
+  "status": "filled",
+  "gloss": "Synonym of bishopric.",
+  "lang_found": "en"
+ },
+ "en:blackness": {
+  "status": "filled",
+  "gloss": "The state or quality of being black in colour.",
+  "lang_found": "en"
+ },
+ "en:bishopless": {
+  "status": "filled",
+  "gloss": "Without a bishop.",
+  "lang_found": "en"
+ },
+ "en:blackless": {
+  "status": "filled",
+  "gloss": "Without the color black. (Can we add an example for this sense?)",
+  "lang_found": "en"
+ },
+ "en:antiblack": {
+  "status": "filled",
+  "gloss": "Hostile to black people, often specifically African Americans.",
+  "lang_found": "en"
+ },
+ "en:blankable": {
+  "status": "filled",
+  "gloss": "Capable of being blanked.",
+  "lang_found": "en"
+ },
+ "en:blanketless": {
+  "status": "filled",
+  "gloss": "Without a blanket or blankets.",
+  "lang_found": "en"
+ },
+ "en:bleacher": {
+  "status": "filled",
+  "gloss": "One who, or that which, bleaches.",
+  "lang_found": "en"
+ },
+ "en:emblaze": {
+  "status": "filled",
+  "gloss": "To kindle; set ablaze.",
+  "lang_found": "en"
+ },
+ "en:blazer": {
+  "status": "filled",
+  "gloss": "A thing which blazes or shines brightly.",
+  "lang_found": "en"
+ },
+ "en:blankety": {
+  "status": "filled",
+  "gloss": "damnable, damned",
+  "lang_found": "en"
+ },
+ "en:nonbleach": {
+  "status": "filled",
+  "gloss": "Not bleach, or not pertaining to bleach.",
+  "lang_found": "en"
+ },
+ "en:rebleach": {
+  "status": "filled",
+  "gloss": "To bleach again.",
+  "lang_found": "en"
+ },
+ "en:bleachable": {
+  "status": "filled",
+  "gloss": "Capable of being bleached without excessive damage, as articles of laundry.",
+  "lang_found": "en"
+ },
+ "en:bleakness": {
+  "status": "filled",
+  "gloss": "The characteristic of being bleak.",
+  "lang_found": "en"
+ },
+ "en:blencher": {
+  "status": "filled",
+  "gloss": "One who, or that which, scares another; specifically, a person stationed to prevent the escape of the deer during a hunt.",
+  "lang_found": "en"
+ },
+ "en:beblind": {
+  "status": "filled",
+  "gloss": "To blind (cause to be blind); make completely blind.",
+  "lang_found": "en"
+ },
+ "en:bleakly": {
+  "status": "filled",
+  "gloss": "In a bleak manner.",
+  "lang_found": "en"
+ },
+ "en:inblind": {
+  "status": "filled",
+  "gloss": "To produce blindness in; make blind; blind.",
+  "lang_found": "en"
+ },
+ "en:blindly": {
+  "status": "filled",
+  "gloss": "In a blind manner; without sight.",
+  "lang_found": "en"
+ },
+ "en:blindable": {
+  "status": "filled",
+  "gloss": "Of a clinical trial: able to be carried out with information withheld from experimenter and/or participants to avoid influencing the outcome.",
+  "lang_found": "en"
+ },
+ "en:blindless": {
+  "status": "filled",
+  "gloss": "Without blinds.",
+  "lang_found": "en"
+ },
+ "en:blondly": {
+  "status": "filled",
+  "gloss": "In a blond manner.",
+  "lang_found": "en"
+ },
+ "en:blondism": {
+  "status": "filled",
+  "gloss": "The presence of blond hair and relatively pale skin and eyes in a member of a usually darker race.",
+  "lang_found": "en"
+ },
+ "en:unblue": {
+  "status": "filled",
+  "gloss": "Not blue.",
+  "lang_found": "en"
+ },
+ "en:bluely": {
+  "status": "filled",
+  "gloss": "In a blue manner; bluishly.",
+  "lang_found": "en"
+ },
+ "en:bluey": {
+  "status": "filled",
+  "gloss": "Having a colour similar to blue.",
+  "lang_found": "en"
+ },
+ "en:blueism": {
+  "status": "filled",
+  "gloss": "The possession or affectation of learning in a woman.",
+  "lang_found": "en"
+ },
+ "en:blueness": {
+  "status": "filled",
+  "gloss": "The quality or characteristic of being blue in color.",
+  "lang_found": "en"
+ },
+ "en:nonblue": {
+  "status": "filled",
+  "gloss": "Not blue.",
+  "lang_found": "en"
+ },
+ "en:inbring": {
+  "status": "filled",
+  "gloss": "To bring in; introduce; present; usher in; adduce; induce; cause to come in.",
+  "lang_found": "en"
+ },
+ "en:antiblue": {
+  "status": "filled",
+  "gloss": "Describing one of the three possible colours of an antiquark, corresponding to blue in a quark.",
+  "lang_found": "en"
+ },
+ "en:outbring": {
+  "status": "filled",
+  "gloss": "To bring out; deliver; utter; express.",
+  "lang_found": "en"
+ },
+ "en:forebring": {
+  "status": "filled",
+  "gloss": "To bring before; bring beforehand.",
+  "lang_found": "en"
+ },
+ "en:burdener": {
+  "status": "filled",
+  "gloss": "One who burdens; an oppressor.",
+  "lang_found": "en"
+ },
+ "en:interbring": {
+  "status": "filled",
+  "gloss": "To bring mutually; bring between for mutual purposes.",
+  "lang_found": "en"
+ },
+ "en:bioburden": {
+  "status": "filled",
+  "gloss": "A measure of an object's contamination with microorganisms.",
+  "lang_found": "en"
+ },
+ "en:underbring": {
+  "status": "filled",
+  "gloss": "To bring under subjection or control.",
+  "lang_found": "en"
+ },
+ "en:commander": {
+  "status": "filled",
+  "gloss": "One who exercises control and direction of a military or naval organization.",
+  "lang_found": "en"
+ },
+ "en:disburden": {
+  "status": "filled",
+  "gloss": "To rid of a burden; to free from a load carried; to unload.",
+  "lang_found": "en"
+ },
+ "en:commandeer": {
+  "status": "filled",
+  "gloss": "To seize for military use.",
+  "lang_found": "en"
+ },
+ "en:subcommand": {
+  "status": "filled",
+  "gloss": "A command that is subordinate to another.",
+  "lang_found": "en"
+ },
+ "en:overburden": {
+  "status": "filled",
+  "gloss": "To overload or overtax.",
+  "lang_found": "en"
+ },
+ "en:commandment": {
+  "status": "filled",
+  "gloss": "A divinely ordained command, especially one of the Ten Commandments.",
+  "lang_found": "en"
+ },
+ "en:commandery": {
+  "status": "filled",
+  "gloss": "A territory under the control of a commander, particularly: The smallest division of a manor under the control of a commander of an order of knights, originally only the Knights Hospitaller.",
+  "lang_found": "en"
+ },
+ "en:commandable": {
+  "status": "filled",
+  "gloss": "Capable of being commanded.",
+  "lang_found": "en"
+ },
+ "en:commandwide": {
+  "status": "filled",
+  "gloss": "Throughout a military command.",
+  "lang_found": "en"
+ },
+ "en:metacommand": {
+  "status": "filled",
+  "gloss": "A command that is not part of the language being written but serves as a directive to the interpreter or compiler.",
+  "lang_found": "en"
+ },
+ "en:telecommand": {
+  "status": "filled",
+  "gloss": "A command transmitted to a device.",
+  "lang_found": "en"
+ },
+ "en:cybercommand": {
+  "status": "filled",
+  "gloss": "A facility capable of launching attacks in cyberspace.",
+  "lang_found": "en"
+ },
+ "en:multicommand": {
+  "status": "filled",
+  "gloss": "Of or pertaining to more than one command.",
+  "lang_found": "en"
+ },
+ "en:condonable": {
+  "status": "filled",
+  "gloss": "That can be condoned.",
+  "lang_found": "en"
+ },
+ "en:commender": {
+  "status": "filled",
+  "gloss": "One who commends.",
+  "lang_found": "en"
+ },
+ "en:conveyance": {
+  "status": "filled",
+  "gloss": "An act or instance of conveying. A manner of conveying one's thoughts, a style of communication.",
+  "lang_found": "en"
+ },
+ "en:self-command": {
+  "status": "filled",
+  "gloss": "The conscious control of one's own behaviour.",
+  "lang_found": "en"
+ },
+ "en:reconvey": {
+  "status": "filled",
+  "gloss": "To convey again, or back to a former place or owner.",
+  "lang_found": "en"
+ },
+ "en:biodata": {
+  "status": "filled",
+  "gloss": "Biographical data.",
+  "lang_found": "en"
+ },
+ "en:discommend": {
+  "status": "filled",
+  "gloss": "To show disapproval of (something or someone), to find fault with.",
+  "lang_found": "en"
+ },
+ "en:geodata": {
+  "status": "filled",
+  "gloss": "Geographical data.",
+  "lang_found": "en"
+ },
+ "en:dataless": {
+  "status": "filled",
+  "gloss": "Without data.",
+  "lang_found": "en"
+ },
+ "en:dateable": {
+  "status": "filled",
+  "gloss": "That may be ascribed a date or age.",
+  "lang_found": "en"
+ },
+ "en:dataphone": {
+  "status": "filled",
+  "gloss": "A telephone capable of transmitting data as well as voice.",
+  "lang_found": "en"
+ },
+ "en:redate": {
+  "status": "filled",
+  "gloss": "To change the date assigned to (something); to date in a new way",
+  "lang_found": "en"
+ },
+ "en:datewise": {
+  "status": "filled",
+  "gloss": "In terms of dates; chronological.",
+  "lang_found": "en"
+ },
+ "en:misdate": {
+  "status": "filled",
+  "gloss": "A wrong date.",
+  "lang_found": "en"
+ },
+ "en:overdate": {
+  "status": "filled",
+  "gloss": "A coin on which one date is superimposed over traces of another (due to reuse of a die).",
+  "lang_found": "en"
+ },
+ "en:foredate": {
+  "status": "filled",
+  "gloss": "To date in advance",
+  "lang_found": "en"
+ },
+ "en:multidate": {
+  "status": "filled",
+  "gloss": "Of or pertaining to more than one date (point in time).",
+  "lang_found": "en"
+ },
+ "en:despisal": {
+  "status": "filled",
+  "gloss": "Contempt; scornful hatred.",
+  "lang_found": "en"
+ },
+ "en:overdemand": {
+  "status": "filled",
+  "gloss": "excessive demand; demand for more than is available",
+  "lang_found": "en"
+ },
+ "en:despisement": {
+  "status": "filled",
+  "gloss": "contempt, despisal",
+  "lang_found": "en"
+ },
+ "en:nondemand": {
+  "status": "filled",
+  "gloss": "Not being or relating to a demand.",
+  "lang_found": "en"
+ },
+ "en:postdate": {
+  "status": "filled",
+  "gloss": "To occur after an event or time; to exist later on in time.",
+  "lang_found": "en"
+ },
+ "en:datively": {
+  "status": "filled",
+  "gloss": "As a gift.",
+  "lang_found": "en"
+ },
+ "en:donatable": {
+  "status": "filled",
+  "gloss": "Capable of being donated.",
+  "lang_found": "en"
+ },
+ "en:nondonor": {
+  "status": "filled",
+  "gloss": "One who is not a donor.",
+  "lang_found": "en"
+ },
+ "en:predose": {
+  "status": "filled",
+  "gloss": "To dose (a semiconductor etc,) in advance of another process.",
+  "lang_found": "en"
+ },
+ "en:donorship": {
+  "status": "filled",
+  "gloss": "the state of being a donor",
+  "lang_found": "en"
+ },
+ "en:dosology": {
+  "status": "filled",
+  "gloss": "posology; the study of dosages of drugs",
+  "lang_found": "en"
+ },
+ "en:underdose": {
+  "status": "filled",
+  "gloss": "An inadequate dose (of a medication).",
+  "lang_found": "en"
+ },
+ "en:dowryless": {
+  "status": "filled",
+  "gloss": "Without a dowry.",
+  "lang_found": "en"
+ },
+ "en:multidose": {
+  "status": "filled",
+  "gloss": "Containing multiple doses",
+  "lang_found": "en"
+ },
+ "en:emancipatory": {
+  "status": "filled",
+  "gloss": "Of or pertaining to emancipation or to an emancipator.",
+  "lang_found": "en"
+ },
+ "en:postdose": {
+  "status": "filled",
+  "gloss": "Occurring after a dose has been administered.",
+  "lang_found": "en"
+ },
+ "en:reendow": {
+  "status": "filled",
+  "gloss": "To endow again.",
+  "lang_found": "en"
+ },
+ "en:endower": {
+  "status": "filled",
+  "gloss": "One who endows.",
+  "lang_found": "en"
+ },
+ "en:emancipatrix": {
+  "status": "filled",
+  "gloss": "A woman, girl, or any other entity treated as female who emancipates; a female emancipator.",
+  "lang_found": "en"
+ },
+ "en:engenderer": {
+  "status": "filled",
+  "gloss": "One who, or that which, engenders something or someone.",
+  "lang_found": "en"
+ },
+ "en:disendow": {
+  "status": "filled",
+  "gloss": "To deprive of an endowment.",
+  "lang_found": "en"
+ },
+ "en:endowment": {
+  "status": "filled",
+  "gloss": "Something with which a person or thing is endowed.",
+  "lang_found": "en"
+ },
+ "en:expecter": {
+  "status": "filled",
+  "gloss": "One who expects.",
+  "lang_found": "en"
+ },
+ "en:unexpected": {
+  "status": "filled",
+  "gloss": "Not expected, anticipated or foreseen.",
+  "lang_found": "en"
+ },
+ "en:expediter": {
+  "status": "filled",
+  "gloss": "A person who expedites.",
+  "lang_found": "en"
+ },
+ "en:euphorigenic": {
+  "status": "filled",
+  "gloss": "Inducing a state of euphoria.",
+  "lang_found": "en"
+ },
+ "en:expeditely": {
+  "status": "filled",
+  "gloss": "In an expedite manner; promptly.",
+  "lang_found": "en"
+ },
+ "en:expediteness": {
+  "status": "filled",
+  "gloss": "The quality of being expedite.",
+  "lang_found": "en"
+ },
+ "en:expeditionist": {
+  "status": "filled",
+  "gloss": "One who goes on an expedition.",
+  "lang_found": "en"
+ },
+ "en:farthingless": {
+  "status": "filled",
+  "gloss": "Without a farthing; very poor.",
+  "lang_found": "en"
+ },
+ "en:fertilize": {
+  "status": "filled",
+  "gloss": "To make (the soil) more fertile by adding nutrients to it.",
+  "lang_found": "en"
+ },
+ "en:ferrety": {
+  "status": "filled",
+  "gloss": "Ferretlike.",
+  "lang_found": "en"
+ },
+ "en:fertilely": {
+  "status": "filled",
+  "gloss": "In a fertile manner.",
+  "lang_found": "en"
+ },
+ "en:nonfertile": {
+  "status": "filled",
+  "gloss": "Not fertile.",
+  "lang_found": "en"
+ },
+ "en:subfertile": {
+  "status": "filled",
+  "gloss": "Exhibiting subfertility",
+  "lang_found": "en"
+ },
+ "en:postfertile": {
+  "status": "filled",
+  "gloss": "After the end of fertility.",
+  "lang_found": "en"
+ },
+ "en:infertile": {
+  "status": "filled",
+  "gloss": "Not fertile.",
+  "lang_found": "en"
+ },
+ "en:fertileness": {
+  "status": "filled",
+  "gloss": "The state or characteristic of being fertile.",
+  "lang_found": "en"
+ },
+ "en:self-fertile": {
+  "status": "filled",
+  "gloss": "Capable of self-fertilization.",
+  "lang_found": "en"
+ },
+ "en:prefetch": {
+  "status": "filled",
+  "gloss": "To load data or instructions in anticipation of their need",
+  "lang_found": "en"
+ },
+ "en:fetchable": {
+  "status": "filled",
+  "gloss": "Capable of being fetched.",
+  "lang_found": "en"
+ },
+ "en:enfetter": {
+  "status": "filled",
+  "gloss": "To bind in fetters",
+  "lang_found": "en"
+ },
+ "en:fetterer": {
+  "status": "filled",
+  "gloss": "One who fetters.",
+  "lang_found": "en"
+ },
+ "en:unfetter": {
+  "status": "filled",
+  "gloss": "To release from fetters; to unchain; to let loose; to free.",
+  "lang_found": "en"
+ },
+ "en:fetterless": {
+  "status": "filled",
+  "gloss": "Without fetters.",
+  "lang_found": "en"
+ },
+ "en:footage": {
+  "status": "filled",
+  "gloss": "An amount of film or tape that has been used to record something, or the content of the recording.",
+  "lang_found": "en"
+ },
+ "en:fortnightly": {
+  "status": "filled",
+  "gloss": "Occurring once in a fortnight; once every two weeks.",
+  "lang_found": "en"
+ },
+ "en:reflame": {
+  "status": "filled",
+  "gloss": "To kindle into flame again; to relight.",
+  "lang_found": "en"
+ },
+ "en:outfoot": {
+  "status": "filled",
+  "gloss": "To run or travel faster than",
+  "lang_found": "en"
+ },
+ "en:flamage": {
+  "status": "filled",
+  "gloss": "Flame postings considered as a group.",
+  "lang_found": "en"
+ },
+ "en:fourness": {
+  "status": "filled",
+  "gloss": "The property or state of being four in number.",
+  "lang_found": "en"
+ },
+ "en:fourthly": {
+  "status": "filled",
+  "gloss": "In the fourth place; fourth in a row.",
+  "lang_found": "en"
+ },
+ "en:fourteenness": {
+  "status": "filled",
+  "gloss": "The property of being fourteen in age or number.",
+  "lang_found": "en"
+ },
+ "en:fourteener": {
+  "status": "filled",
+  "gloss": "A mountain rising to more than 14,000 feet above mean sea level.",
+  "lang_found": "en"
+ },
+ "en:fourthness": {
+  "status": "filled",
+  "gloss": "The quality of being or coming fourth.",
+  "lang_found": "en"
+ },
+ "en:agender": {
+  "status": "filled",
+  "gloss": "Lacking gender (in any sense) entirely.",
+  "lang_found": "en"
+ },
+ "en:ungender": {
+  "status": "filled",
+  "gloss": "To remove or reverse the gender of.",
+  "lang_found": "en"
+ },
+ "en:bigender": {
+  "status": "filled",
+  "gloss": "Having two genders simultaneously, most commonly male and female.",
+  "lang_found": "en"
+ },
+ "en:cisgender": {
+  "status": "filled",
+  "gloss": "Having a gender identity which matches the sex one was assigned at birth; or, pertaining to such people.",
+  "lang_found": "en"
+ },
+ "en:genderism": {
+  "status": "filled",
+  "gloss": "A belief that gender is rigid, usually a belief that it is binary, comprising male and female, and that the aspects of a person's gender are inherently linked to their sex at birth.",
+  "lang_found": "en"
+ },
+ "en:regender": {
+  "status": "filled",
+  "gloss": "To gender anew (and differently).",
+  "lang_found": "en"
+ },
+ "en:nongender": {
+  "status": "filled",
+  "gloss": "Not of, pertaining to, or having gender.",
+  "lang_found": "en"
+ },
+ "en:genderize": {
+  "status": "filled",
+  "gloss": "To bestow gender upon; to make male or female, or assign masculine or feminine qualities to.",
+  "lang_found": "en"
+ },
+ "en:ambigender": {
+  "status": "filled",
+  "gloss": "Of both male and female genders.",
+  "lang_found": "en"
+ },
+ "en:genderfuck": {
+  "status": "filled",
+  "gloss": "The conscious effort to subvert traditional notions of gender identity and gender roles.",
+  "lang_found": "en"
+ },
+ "en:gendercide": {
+  "status": "filled",
+  "gloss": "The killing of humans or other organisms because of their gender.",
+  "lang_found": "en"
+ },
+ "en:genderfluid": {
+  "status": "filled",
+  "gloss": "Not having a fixed gender; having a gender which changes from time to time.",
+  "lang_found": "en"
+ },
+ "en:antigender": {
+  "status": "filled",
+  "gloss": "Opposing gender roles or gender distinctions.",
+  "lang_found": "en"
+ },
+ "en:crossgender": {
+  "status": "filled",
+  "gloss": "Across multiple genders; taking, or pertaining to, the traditional role of the opposite gender.",
+  "lang_found": "en"
+ },
+ "en:genderqueer": {
+  "status": "filled",
+  "gloss": "Not exclusively male or female; having or pertaining to a gender identity which is not represented by the gender binary.",
+  "lang_found": "en"
+ },
+ "en:intergender": {
+  "status": "filled",
+  "gloss": "Taking place between people of opposite genders.",
+  "lang_found": "en"
+ },
+ "en:intragender": {
+  "status": "filled",
+  "gloss": "Within a single gender.",
+  "lang_found": "en"
+ },
+ "en:transgender": {
+  "status": "filled",
+  "gloss": "Of a person: having a gender (identity) which is different from one's assigned sex; that is, the identity of a trans man, trans woman, or someone non-binary, for example, agender, bigender, or third-gender.",
+  "lang_found": "en"
+ },
+ "en:multigender": {
+  "status": "filled",
+  "gloss": "Of, or pertaining to, more than one gender.",
+  "lang_found": "en"
+ },
+ "en:gender-variant": {
+  "status": "no-entry"
+ },
+ "en:misgendering": {
+  "status": "filled",
+  "gloss": "present participle and gerund of misgender",
+  "lang_found": "en"
+ },
+ "en:postgenderism": {
+  "status": "filled",
+  "gloss": "A sociopolitical and cultural movement which arose from the eroding of the cultural, biological, psychological, and social role of gender, and an argument for why the erosion of the gender binary will be liberatory.",
+  "lang_found": "en"
+ },
+ "en:genomics": {
+  "status": "filled",
+  "gloss": "The study of the complete genome of an organism.",
+  "lang_found": "en"
+ },
+ "en:antigene": {
+  "status": "filled",
+  "gloss": "An oligonucleotide that attaches to a specific gene and suppresses its action.",
+  "lang_found": "en"
+ },
+ "en:genelike": {
+  "status": "filled",
+  "gloss": "Resembling or characteristic of genes.",
+  "lang_found": "en"
+ },
+ "en:genetics": {
+  "status": "filled",
+  "gloss": "The branch of biology that deals with the transmission and variation of inherited characteristics, in particular chromosomes and DNA.",
+  "lang_found": "en"
+ },
+ "en:metagene": {
+  "status": "filled",
+  "gloss": "An aggregate pattern of gene expression",
+  "lang_found": "en"
+ },
+ "en:minigene": {
+  "status": "filled",
+  "gloss": "A gene segment that codes for a variable portion of the protein immunoglobulin.",
+  "lang_found": "en"
+ },
+ "en:genotype": {
+  "status": "filled",
+  "gloss": "The part (DNA sequence) of the genetic makeup of an organism which determines a specific characteristic (phenotype) of that organism.",
+  "lang_found": "en"
+ },
+ "en:oncogene": {
+  "status": "filled",
+  "gloss": "Any gene that contributes to the conversion of a normal cell into a cancerous cell when mutated or expressed at high levels.",
+  "lang_found": "en"
+ },
+ "en:eigengene": {
+  "status": "filled",
+  "gloss": "One of a set of right singular vectors of a genes x samples matrix that tabulates, e.g., the mRNA or gene expression of the genes across the samples.",
+  "lang_found": "en"
+ },
+ "en:geneticist": {
+  "status": "filled",
+  "gloss": "A scientist who studies genes.",
+  "lang_found": "en"
+ },
+ "en:intergene": {
+  "status": "filled",
+  "gloss": "Between genes.",
+  "lang_found": "en"
+ },
+ "en:supergene": {
+  "status": "filled",
+  "gloss": "A group of neighbouring genes on a chromosome that are inherited together because of close genetic linkage and are functionally related in an evolutionary sense.",
+  "lang_found": "en"
+ },
+ "en:immunogene": {
+  "status": "filled",
+  "gloss": "Describing a combination of immunotherapy and gene therapy",
+  "lang_found": "en"
+ },
+ "en:generally": {
+  "status": "filled",
+  "gloss": "Popularly or widely.",
+  "lang_found": "en"
+ },
+ "en:genealogist": {
+  "status": "filled",
+  "gloss": "A person who studies or practises genealogy; an expert in genealogy.",
+  "lang_found": "en"
+ },
+ "en:genealogize": {
+  "status": "filled",
+  "gloss": "To investigate family lineage.",
+  "lang_found": "en"
+ },
+ "en:gene-splicing": {
+  "status": "no-entry"
+ },
+ "en:generalise": {
+  "status": "filled",
+  "gloss": "Non-Oxford British English standard spelling of generalize.",
+  "lang_found": "en"
+ },
+ "en:pseudogene": {
+  "status": "filled",
+  "gloss": "A segment of DNA that is part of the genome of an organism, and which is similar to a gene but does not code for a gene product.",
+  "lang_found": "en"
+ },
+ "en:generality": {
+  "status": "filled",
+  "gloss": "The quality of being general.",
+  "lang_found": "en"
+ },
+ "en:generalism": {
+  "status": "filled",
+  "gloss": "Generalization: lack of specialization.",
+  "lang_found": "en"
+ },
+ "en:outgeneral": {
+  "status": "filled",
+  "gloss": "To outdo or surpass (someone) in military skill or leadership.",
+  "lang_found": "en"
+ },
+ "en:generalization": {
+  "status": "filled",
+  "gloss": "An act or instance of generalizing; concluding that something true of a subclass is true of the entire class.",
+  "lang_found": "en"
+ },
+ "en:generalness": {
+  "status": "filled",
+  "gloss": "The quality of being general, of having wide applicability.",
+  "lang_found": "en"
+ },
+ "en:generalize": {
+  "status": "filled",
+  "gloss": "To speak in generalities, or in vague terms.",
+  "lang_found": "en"
+ },
+ "en:cogenerate": {
+  "status": "filled",
+  "gloss": "To generate two forms of energy simultaneously.",
+  "lang_found": "en"
+ },
+ "en:generalisation": {
+  "status": "filled",
+  "gloss": "The formulation of general concepts from specific instances by abstracting common properties.",
+  "lang_found": "en"
+ },
+ "en:generatable": {
+  "status": "filled",
+  "gloss": "Capable of being generated.",
+  "lang_found": "en"
+ },
+ "en:autogenerate": {
+  "status": "filled",
+  "gloss": "To generate automatically.",
+  "lang_found": "en"
+ },
+ "en:subgeneration": {
+  "status": "filled",
+  "gloss": "A generation that belongs to another generation.",
+  "lang_found": "en"
+ },
+ "en:overgenerate": {
+  "status": "filled",
+  "gloss": "To assign meaning to incorrect sentences.",
+  "lang_found": "en"
+ },
+ "en:autogeneration": {
+  "status": "filled",
+  "gloss": "automatic generation",
+  "lang_found": "en"
+ },
+ "en:generationer": {
+  "status": "filled",
+  "gloss": "A member of a specified generation.",
+  "lang_found": "en"
+ },
+ "en:microgeneration": {
+  "status": "filled",
+  "gloss": "The generation of zero-carbon or low-carbon heat and power by individuals, small businesses and communities to meet their own needs.",
+  "lang_found": "en"
+ },
+ "en:trigeneration": {
+  "status": "filled",
+  "gloss": "The simultaneous production of mechanical power (often converted to electricity), heat, and cooling from a single heat source such as fuel or solar energy.",
+  "lang_found": "en"
+ },
+ "en:generational": {
+  "status": "filled",
+  "gloss": "Of, pertaining to, or changing over generations.",
+  "lang_found": "en"
+ },
+ "en:geneses": {
+  "status": "filled",
+  "gloss": "plural of genesis",
+  "lang_found": "en"
+ },
+ "en:cogenesis": {
+  "status": "filled",
+  "gloss": "The genesis of two entities at the same time",
+  "lang_found": "en"
+ },
+ "en:cisgenesis": {
+  "status": "filled",
+  "gloss": "The process by which genes can be artificially transferred between organisms that could be conventionally bred, as opposed to transgenesis.",
+  "lang_found": "en"
+ },
+ "en:neogenesis": {
+  "status": "filled",
+  "gloss": "The regeneration of tissue.",
+  "lang_found": "en"
+ },
+ "en:progenesis": {
+  "status": "filled",
+  "gloss": "precocious sexual reproduction (especially in nematodes)",
+  "lang_found": "en"
+ },
+ "en:regenesis": {
+  "status": "filled",
+  "gloss": "renewal; rebirth",
+  "lang_found": "en"
+ },
+ "en:endogenesis": {
+  "status": "filled",
+  "gloss": "Synonym of endogeny (\u201cgrowth from within\u201d).",
+  "lang_found": "en"
+ },
+ "en:homogenesis": {
+  "status": "filled",
+  "gloss": "A method of reproduction in which the parents and offspring are alike.",
+  "lang_found": "en"
+ },
+ "en:telogenesis": {
+  "status": "filled",
+  "gloss": "The process of erosion and oxidation that occurs when sedimentary rocks undergo uplift",
+  "lang_found": "en"
+ },
+ "en:telegenesis": {
+  "status": "filled",
+  "gloss": "Reproduction at a distance, especially through artificial insemination",
+  "lang_found": "en"
+ },
+ "en:cosmogenesis": {
+  "status": "filled",
+  "gloss": "The origin and early development of the cosmos (the universe).",
+  "lang_found": "en"
+ },
+ "en:perigenesis": {
+  "status": "filled",
+  "gloss": "A theory put forward by Ernst Haeckel which explains inheritance (of characteristics) by the transmission of the type of so-called \"growth force\", possessed by one generation to another.",
+  "lang_found": "en"
+ },
+ "en:glycogenesis": {
+  "status": "filled",
+  "gloss": "The biosynthesis of a sugar",
+  "lang_found": "en"
+ },
+ "en:androgenesis": {
+  "status": "filled",
+  "gloss": "Male or paternal apomixis, involving fusion of the male and female gametes and replacement of the female nucleus by the male nucleus.",
+  "lang_found": "en"
+ },
+ "en:karyogenesis": {
+  "status": "filled",
+  "gloss": "The formation and development of karyocytes",
+  "lang_found": "en"
+ },
+ "en:hypergenesis": {
+  "status": "filled",
+  "gloss": "hyperplasia",
+  "lang_found": "en"
+ },
+ "en:leptogenesis": {
+  "status": "filled",
+  "gloss": "The differential production of leptons, rather than antileptons, in the early universe",
+  "lang_found": "en"
+ },
+ "en:radiogenesis": {
+  "status": "filled",
+  "gloss": "The production of nuclides by radioactive decay.",
+  "lang_found": "en"
+ },
+ "en:microgenesis": {
+  "status": "filled",
+  "gloss": "The condition of a body part which has developed abnormally small.",
+  "lang_found": "en"
+ },
+ "en:lithogenesis": {
+  "status": "filled",
+  "gloss": "The formation of sedimentary rock.",
+  "lang_found": "en"
+ },
+ "en:retrogenesis": {
+  "status": "filled",
+  "gloss": "The reversal of the order of acquisition of cognitive, functional, or biologic abilities during disease progression, particularly in dementia and Alzheimer's disease.",
+  "lang_found": "en"
+ },
+ "en:kinetogenesis": {
+  "status": "filled",
+  "gloss": "The neo-Lamarckian doctrine or hypothesis that animal structures have been produced, directly or indirectly, by animal movements.",
+  "lang_found": "en"
+ },
+ "en:glottogenesis": {
+  "status": "filled",
+  "gloss": "The development of speech.",
+  "lang_found": "en"
+ },
+ "en:teleogenesis": {
+  "status": "filled",
+  "gloss": "Autonomous setting of goals",
+  "lang_found": "en"
+ },
+ "en:haematogenesis": {
+  "status": "filled",
+  "gloss": "The transformation of venous blood into arterial blood by respiration; hematosis.",
+  "lang_found": "en"
+ },
+ "en:subgenre": {
+  "status": "filled",
+  "gloss": "One of several categories within a particular genre.",
+  "lang_found": "en"
+ },
+ "en:corticogenesis": {
+  "status": "filled",
+  "gloss": "The organization of cells during the development of the cortex of the brain",
+  "lang_found": "en"
+ },
+ "en:genreless": {
+  "status": "filled",
+  "gloss": "Without a genre.",
+  "lang_found": "en"
+ },
+ "en:genric": {
+  "status": "filled",
+  "gloss": "Pertaining to genre.",
+  "lang_found": "en"
+ },
+ "en:minigenre": {
+  "status": "filled",
+  "gloss": "A small, specialist genre.",
+  "lang_found": "en"
+ },
+ "en:multigenre": {
+  "status": "filled",
+  "gloss": "Encompassing multiple styles or genres. Especially in music or literature",
+  "lang_found": "en"
+ },
+ "en:microgenre": {
+  "status": "filled",
+  "gloss": "A hyper-specific or niche genre.",
+  "lang_found": "en"
+ },
+ "en:subgenus": {
+  "status": "filled",
+  "gloss": "A subdivision of a genus.",
+  "lang_found": "en"
+ },
+ "en:genera": {
+  "status": "filled",
+  "gloss": "plural of genus",
+  "lang_found": "en"
+ },
+ "en:nonhypnotic": {
+  "status": "filled",
+  "gloss": "Not hypnotic.",
+  "lang_found": "en"
+ },
+ "en:autohypnosis": {
+  "status": "filled",
+  "gloss": "Hypnosis of oneself.",
+  "lang_found": "en"
+ },
+ "en:unhypnotic": {
+  "status": "filled",
+  "gloss": "Not hypnotic.",
+  "lang_found": "en"
+ },
+ "en:ichnogenus": {
+  "status": "filled",
+  "gloss": "Any genus known only from trace fossils, such as footprints, coprolites or nests.",
+  "lang_found": "en"
+ },
+ "en:antihypnotic": {
+  "status": "filled",
+  "gloss": "Tending to prevent sleep.",
+  "lang_found": "en"
+ },
+ "en:autohypnotic": {
+  "status": "filled",
+  "gloss": "Of or pertaining to autohypnosis; self-hypnotizing.",
+  "lang_found": "en"
+ },
+ "en:immortalist": {
+  "status": "filled",
+  "gloss": "One who holds the doctrine of the immortality of the soul.",
+  "lang_found": "en"
+ },
+ "en:impedible": {
+  "status": "filled",
+  "gloss": "Capable of being impeded or hindered.",
+  "lang_found": "en"
+ },
+ "en:posthypnotic": {
+  "status": "filled",
+  "gloss": "After being hypnotized.",
+  "lang_found": "en"
+ },
+ "en:impedance": {
+  "status": "filled",
+  "gloss": "The act of impeding; that which impedes; a hindrance.",
+  "lang_found": "en"
+ },
+ "en:impeder": {
+  "status": "filled",
+  "gloss": "One who impedes.",
+  "lang_found": "en"
+ },
+ "en:immortality": {
+  "status": "filled",
+  "gloss": "The condition of being immortal. Never dying",
+  "lang_found": "en"
+ },
+ "en:misinfer": {
+  "status": "filled",
+  "gloss": "To infer incorrectly.",
+  "lang_found": "en"
+ },
+ "en:impedimental": {
+  "status": "filled",
+  "gloss": "Of the nature of an impediment; hindering or obstructing.",
+  "lang_found": "en"
+ },
+ "en:inspecter": {
+  "status": "filled",
+  "gloss": "Archaic form of inspector.",
+  "lang_found": "en"
+ },
+ "en:superinspect": {
+  "status": "filled",
+  "gloss": "To oversee; to superintend by inspection.",
+  "lang_found": "en"
+ },
+ "en:inspection": {
+  "status": "filled",
+  "gloss": "The act of examining something, often closely.",
+  "lang_found": "en"
+ },
+ "en:kinless": {
+  "status": "filled",
+  "gloss": "Without kin; familyless.",
+  "lang_found": "en"
+ },
+ "en:kinship": {
+  "status": "filled",
+  "gloss": "Relation or connection by blood, marriage or adoption.",
+  "lang_found": "en"
+ },
+ "en:inspector": {
+  "status": "filled",
+  "gloss": "A person employed to inspect something.",
+  "lang_found": "en"
+ },
+ "en:kindless": {
+  "status": "filled",
+  "gloss": "Unnatural; lacking expected feeling or ability.",
+  "lang_found": "en"
+ },
+ "en:kindness": {
+  "status": "filled",
+  "gloss": "The state of being kind.",
+  "lang_found": "en"
+ },
+ "en:overkind": {
+  "status": "filled",
+  "gloss": "Excessively kind; kind beyond deserts; unnecessarily kind.",
+  "lang_found": "en"
+ },
+ "en:underkind": {
+  "status": "filled",
+  "gloss": "A subordinate or inferior kind or class.",
+  "lang_found": "en"
+ },
+ "en:kindliness": {
+  "status": "filled",
+  "gloss": "The state of feeling kindly towards someone or something, or the actions inspired thereby.",
+  "lang_found": "en"
+ },
+ "en:unkindred": {
+  "status": "filled",
+  "gloss": "Not kindred; not of the same kin.",
+  "lang_found": "en"
+ },
+ "en:nonking": {
+  "status": "filled",
+  "gloss": "One who, or that which, is not a king.",
+  "lang_found": "en"
+ },
+ "en:kingdom": {
+  "status": "filled",
+  "gloss": "A realm having a king or queen as its actual or nominal sovereign.",
+  "lang_found": "en"
+ },
+ "en:antiking": {
+  "status": "filled",
+  "gloss": "One who declares himself king in opposition to a reigning monarch, especially in an electoral monarchy.",
+  "lang_found": "en"
+ },
+ "en:foreking": {
+  "status": "filled",
+  "gloss": "A preceding king.",
+  "lang_found": "en"
+ },
+ "en:overking": {
+  "status": "filled",
+  "gloss": "A king who has sovereignty over inferior kings or ruling princes; a ruler of an overkingdom; a king that is truly superior or supreme; an emperor.",
+  "lang_found": "en"
+ },
+ "en:kingship": {
+  "status": "filled",
+  "gloss": "The dignity, rank, or office of a king; the state of being a king.",
+  "lang_found": "en"
+ },
+ "en:kingless": {
+  "status": "filled",
+  "gloss": "Without a king.",
+  "lang_found": "en"
+ },
+ "en:maintainable": {
+  "status": "filled",
+  "gloss": "Able to be maintained",
+  "lang_found": "en"
+ },
+ "en:undermaintain": {
+  "status": "filled",
+  "gloss": "To maintain inadequately; to allow to fall into disrepair.",
+  "lang_found": "en"
+ },
+ "en:maintainability": {
+  "status": "filled",
+  "gloss": "The ease with which something can be maintained.",
+  "lang_found": "en"
+ },
+ "en:immanacle": {
+  "status": "filled",
+  "gloss": "To manacle",
+  "lang_found": "en"
+ },
+ "en:unmanacle": {
+  "status": "filled",
+  "gloss": "To release from manacles.",
+  "lang_found": "en"
+ },
+ "en:comanage": {
+  "status": "filled",
+  "gloss": "To manage together; to run jointly.",
+  "lang_found": "en"
+ },
+ "en:outmanage": {
+  "status": "filled",
+  "gloss": "To surpass in management; to manage better than.",
+  "lang_found": "en"
+ },
+ "en:manaclelike": {
+  "status": "filled",
+  "gloss": "Resembling or characteristic of manacles.",
+  "lang_found": "en"
+ },
+ "en:manageable": {
+  "status": "filled",
+  "gloss": "Capable of being managed or controlled.",
+  "lang_found": "en"
+ },
+ "en:manageless": {
+  "status": "filled",
+  "gloss": "unmanageable",
+  "lang_found": "en"
+ },
+ "en:management": {
+  "status": "filled",
+  "gloss": "Administration; the use of limited resources combined with forecasting, planning, leadership and execution skills to achieve predetermined specific goals.",
+  "lang_found": "en"
+ },
+ "en:managerial": {
+  "status": "filled",
+  "gloss": "Of or relating to a manager or management; involving management-like duties.",
+  "lang_found": "en"
+ },
+ "en:overmanage": {
+  "status": "filled",
+  "gloss": "To manage excessively; to micromanage.",
+  "lang_found": "en"
+ },
+ "en:unmanageable": {
+  "status": "filled",
+  "gloss": "Not manageable; not readily submitting to handling or management; not easily restrained, governed, or directed.",
+  "lang_found": "en"
+ },
+ "en:micromanage": {
+  "status": "filled",
+  "gloss": "To manage, direct, or control a person, group, or system to an unnecessary level of detail or precision.",
+  "lang_found": "en"
+ },
+ "en:undermanage": {
+  "status": "filled",
+  "gloss": "To manage inadequately.",
+  "lang_found": "en"
+ },
+ "en:comanager": {
+  "status": "filled",
+  "gloss": "One who comanages.",
+  "lang_found": "en"
+ },
+ "en:managerese": {
+  "status": "filled",
+  "gloss": "The business jargon used by managers.",
+  "lang_found": "en"
+ },
+ "en:nonmanager": {
+  "status": "filled",
+  "gloss": "One who is not a manager.",
+  "lang_found": "en"
+ },
+ "en:submanager": {
+  "status": "filled",
+  "gloss": "A manager who is subordinate to another manager.",
+  "lang_found": "en"
+ },
+ "en:managership": {
+  "status": "filled",
+  "gloss": "The office or period of a manager.",
+  "lang_found": "en"
+ },
+ "en:mandator": {
+  "status": "filled",
+  "gloss": "A director; one who gives a mandate or order.",
+  "lang_found": "en"
+ },
+ "en:supermanager": {
+  "status": "filled",
+  "gloss": "A highly skilled and dedicated manager.",
+  "lang_found": "en"
+ },
+ "en:multimanager": {
+  "status": "filled",
+  "gloss": "Having or pertaining to more than one manager.",
+  "lang_found": "en"
+ },
+ "en:mandatary": {
+  "status": "filled",
+  "gloss": "One who receives a mandate.",
+  "lang_found": "en"
+ },
+ "en:maneuverer": {
+  "status": "filled",
+  "gloss": "One who maneuvers.",
+  "lang_found": "en"
+ },
+ "en:outmaneuver": {
+  "status": "filled",
+  "gloss": "American standard spelling of outmanoeuvre.",
+  "lang_found": "en"
+ },
+ "en:manipulatable": {
+  "status": "filled",
+  "gloss": "Synonym of manipulable (\u201csuitable for, or able to be subjected to, manipulation\u201d).",
+  "lang_found": "en"
+ },
+ "en:mannerism": {
+  "status": "filled",
+  "gloss": "A noticeable personal habit, a verbal or other (often, but not necessarily unconscious) habitual behavior peculiar to an individual.",
+  "lang_found": "en"
+ },
+ "en:mannerize": {
+  "status": "filled",
+  "gloss": "To perform or produce according to a certain manner or style.",
+  "lang_found": "en"
+ },
+ "en:mannerly": {
+  "status": "filled",
+  "gloss": "Having good manners; polite.",
+  "lang_found": "en"
+ },
+ "en:mannerpunk": {
+  "status": "filled",
+  "gloss": "A subgenre of fantasy literature that takes place within an elaborate social structure and resembles a comedy of manners.",
+  "lang_found": "en"
+ },
+ "en:telemanipulate": {
+  "status": "filled",
+  "gloss": "To manipulate remotely by means of a telemanipulator.",
+  "lang_found": "en"
+ },
+ "en:overmanipulate": {
+  "status": "filled",
+  "gloss": "To manipulate too much.",
+  "lang_found": "en"
+ },
+ "en:mannerless": {
+  "status": "filled",
+  "gloss": "lacking good manners; impolite; ill-bred",
+  "lang_found": "en"
+ },
+ "en:mannerist": {
+  "status": "filled",
+  "gloss": "Someone especially interested in personal manners.",
+  "lang_found": "en"
+ },
+ "en:overmanner": {
+  "status": "filled",
+  "gloss": "In an excessive manner; excessively.",
+  "lang_found": "other"
+ },
+ "en:bimanual": {
+  "status": "filled",
+  "gloss": "Involving or using both hands",
+  "lang_found": "en"
+ },
+ "en:manumation": {
+  "status": "filled",
+  "gloss": "The application of technology to automate a business process that produces the same results as the manual process before automation.",
+  "lang_found": "en"
+ },
+ "en:unimanual": {
+  "status": "filled",
+  "gloss": "Involving or using only one hand",
+  "lang_found": "en"
+ },
+ "en:manually": {
+  "status": "filled",
+  "gloss": "By hand.",
+  "lang_found": "en"
+ },
+ "en:manualize": {
+  "status": "filled",
+  "gloss": "To make manual",
+  "lang_found": "en"
+ },
+ "en:manufactural": {
+  "status": "filled",
+  "gloss": "Of or relating to manufacture.",
+  "lang_found": "en"
+ },
+ "en:nonmanual": {
+  "status": "filled",
+  "gloss": "Not manual.",
+  "lang_found": "en"
+ },
+ "en:demanufacture": {
+  "status": "filled",
+  "gloss": "A process of recycling that involves the dismantling and/or disassembly of an item to gain the maximum amount of recyclable materials.",
+  "lang_found": "en"
+ },
+ "en:remanufacture": {
+  "status": "filled",
+  "gloss": "To make a system or subsystem that meets the standards of one newly manufactured by disassembling a used one, cleaning, inspecting, replacing worn and defective parts, and reassembling.",
+  "lang_found": "en"
+ },
+ "en:manufacturable": {
+  "status": "filled",
+  "gloss": "Capable of being manufactured.",
+  "lang_found": "en"
+ },
+ "en:manurage": {
+  "status": "filled",
+  "gloss": "Cultivation of land.",
+  "lang_found": "en"
+ },
+ "en:manuscriptal": {
+  "status": "filled",
+  "gloss": "Of or pertaining to a manuscript or manuscripts.",
+  "lang_found": "en"
+ },
+ "en:manurer": {
+  "status": "filled",
+  "gloss": "A person that deals with manure, especially one engaged in natural fertilizers.",
+  "lang_found": "en"
+ },
+ "en:manurey": {
+  "status": "filled",
+  "gloss": "Covered in, or characteristic of, manure.",
+  "lang_found": "en"
+ },
+ "en:manuscription": {
+  "status": "filled",
+  "gloss": "Manuscript; handwriting.",
+  "lang_found": "en"
+ },
+ "en:manurable": {
+  "status": "filled",
+  "gloss": "Able, or suitable, to be manured or cultivated on.",
+  "lang_found": "en"
+ },
+ "en:metaphorist": {
+  "status": "filled",
+  "gloss": "Someone who makes, or uses metaphors.",
+  "lang_found": "en"
+ },
+ "en:comorbid": {
+  "status": "filled",
+  "gloss": "That occurs at the same time as another.",
+  "lang_found": "en"
+ },
+ "en:unmorbid": {
+  "status": "filled",
+  "gloss": "Not morbid.",
+  "lang_found": "en"
+ },
+ "en:morbidity": {
+  "status": "filled",
+  "gloss": "The quality of being unhealthful or diseased, sometimes including the cause.",
+  "lang_found": "en"
+ },
+ "en:metaphoricity": {
+  "status": "filled",
+  "gloss": "The quality of being metaphorical.",
+  "lang_found": "en"
+ },
+ "en:nonmorbid": {
+  "status": "filled",
+  "gloss": "Not morbid.",
+  "lang_found": "en"
+ },
+ "en:multimorbid": {
+  "status": "filled",
+  "gloss": "Suffering from more than one chronic illness at the same time.",
+  "lang_found": "en"
+ },
+ "en:premorbid": {
+  "status": "filled",
+  "gloss": "Approaching a morbid condition, especially of mental functioning shortly prior to the onset of schizophrenia, etc.",
+  "lang_found": "en"
+ },
+ "en:supermorbid": {
+  "status": "filled",
+  "gloss": "Severely morbid.",
+  "lang_found": "en"
+ },
+ "en:mortalize": {
+  "status": "filled",
+  "gloss": "To make mortal.",
+  "lang_found": "en"
+ },
+ "en:nonmortal": {
+  "status": "filled",
+  "gloss": "Not subject to mortality; undying, immortal.",
+  "lang_found": "en"
+ },
+ "en:moribundly": {
+  "status": "filled",
+  "gloss": "In a moribund way.",
+  "lang_found": "en"
+ },
+ "en:moribundness": {
+  "status": "filled",
+  "gloss": "The state or condition of being moribund.",
+  "lang_found": "en"
+ },
+ "en:moribundity": {
+  "status": "filled",
+  "gloss": "the state or condition of being moribund",
+  "lang_found": "en"
+ },
+ "en:mortalness": {
+  "status": "filled",
+  "gloss": "The quality of being mortal; mortality.",
+  "lang_found": "en"
+ },
+ "en:premortal": {
+  "status": "filled",
+  "gloss": "Before the start of life.",
+  "lang_found": "en"
+ },
+ "en:dismortgage": {
+  "status": "filled",
+  "gloss": "To redeem from mortgage.",
+  "lang_found": "en"
+ },
+ "en:nonmortgage": {
+  "status": "filled",
+  "gloss": "Not involving a mortgage",
+  "lang_found": "en"
+ },
+ "en:mortifier": {
+  "status": "filled",
+  "gloss": "One who, or that which, mortifies",
+  "lang_found": "en"
+ },
+ "en:mortification": {
+  "status": "filled",
+  "gloss": "The act of mortifying.",
+  "lang_found": "en"
+ },
+ "en:mortgageless": {
+  "status": "filled",
+  "gloss": "Without a mortgage.",
+  "lang_found": "en"
+ },
+ "en:nonmortuary": {
+  "status": "filled",
+  "gloss": "Not mortuary.",
+  "lang_found": "en"
+ },
+ "en:murderer": {
+  "status": "filled",
+  "gloss": "A person who commits murder.",
+  "lang_found": "en"
+ },
+ "en:nonmurder": {
+  "status": "filled",
+  "gloss": "Not of or pertaining to murder.",
+  "lang_found": "en"
+ },
+ "en:murderous": {
+  "status": "filled",
+  "gloss": "Of, characterized by, or pertaining to murder or murderers.",
+  "lang_found": "en"
+ },
+ "en:antimurder": {
+  "status": "filled",
+  "gloss": "Opposing murder.",
+  "lang_found": "en"
+ },
+ "en:murderable": {
+  "status": "filled",
+  "gloss": "Capable of, or suitable for, being murdered.",
+  "lang_found": "en"
+ },
+ "en:natalism": {
+  "status": "filled",
+  "gloss": "Pronatalism; an ideology in favor of childbearing.",
+  "lang_found": "en"
+ },
+ "en:natalist": {
+  "status": "filled",
+  "gloss": "A supporter of natalism; one who is in favour of childbearing.",
+  "lang_found": "en"
+ },
+ "en:nationism": {
+  "status": "filled",
+  "gloss": "The practical concerns of running a nation, especially seen as divorced from emotional beliefs about national identity.",
+  "lang_found": "en"
+ },
+ "en:nationist": {
+  "status": "filled",
+  "gloss": "A language used for the day-to-day functioning of government \u2013 official forms, intra-government communication.",
+  "lang_found": "en"
+ },
+ "en:nationhood": {
+  "status": "filled",
+  "gloss": "The quality of being a nation.",
+  "lang_found": "en"
+ },
+ "en:multination": {
+  "status": "filled",
+  "gloss": "Of or pertaining to more than one nation.",
+  "lang_found": "en"
+ },
+ "en:natively": {
+  "status": "filled",
+  "gloss": "In the manner of a native, especially a native speaker.",
+  "lang_found": "en"
+ },
+ "en:nationless": {
+  "status": "filled",
+  "gloss": "Without a nation, not belonging to any nation.",
+  "lang_found": "en"
+ },
+ "en:nativism": {
+  "status": "filled",
+  "gloss": "A policy of favoring native-born inhabitants over immigrants.",
+  "lang_found": "en"
+ },
+ "en:supernation": {
+  "status": "filled",
+  "gloss": "An alliance or union of several nations into a nationlike entity.",
+  "lang_found": "en"
+ },
+ "en:naturity": {
+  "status": "filled",
+  "gloss": "The quality or state of being produced by nature; naturalness",
+  "lang_found": "en"
+ },
+ "en:nativeness": {
+  "status": "filled",
+  "gloss": "The state or condition of being native.",
+  "lang_found": "en"
+ },
+ "en:unnature": {
+  "status": "filled",
+  "gloss": "To change the nature of; to invest with a different or contrary nature.",
+  "lang_found": "en"
+ },
+ "en:naturize": {
+  "status": "filled",
+  "gloss": "To endow with nature; to make rural or countryside-like",
+  "lang_found": "en"
+ },
+ "en:nonnature": {
+  "status": "filled",
+  "gloss": "That which is not nature.",
+  "lang_found": "en"
+ },
+ "en:antinature": {
+  "status": "filled",
+  "gloss": "Opposing or destructive to nature, particularly in its sense as the material world and its nonhuman inhabitants.",
+  "lang_found": "en"
+ },
+ "en:natureless": {
+  "status": "filled",
+  "gloss": "Having no nature (set of properties).",
+  "lang_found": "en"
+ },
+ "en:transnature": {
+  "status": "filled",
+  "gloss": "To transfer or transform the nature of.",
+  "lang_found": "en"
+ },
+ "en:unobvious": {
+  "status": "filled",
+  "gloss": "Not obvious.",
+  "lang_found": "en"
+ },
+ "en:obviously": {
+  "status": "filled",
+  "gloss": "In an obvious or clearly apparent manner.",
+  "lang_found": "en"
+ },
+ "en:nonobvious": {
+  "status": "filled",
+  "gloss": "Not obvious.",
+  "lang_found": "en"
+ },
+ "en:obviousness": {
+  "status": "filled",
+  "gloss": "The characteristic of being obvious.",
+  "lang_found": "en"
+ },
+ "en:pardonless": {
+  "status": "filled",
+  "gloss": "unpardonable",
+  "lang_found": "en"
+ },
+ "en:offerable": {
+  "status": "filled",
+  "gloss": "Capable of being offered",
+  "lang_found": "en"
+ },
+ "en:overobvious": {
+  "status": "filled",
+  "gloss": "Excessively obvious.",
+  "lang_found": "en"
+ },
+ "en:counteroffer": {
+  "status": "filled",
+  "gloss": "An offer made in reply to an unacceptable offer.",
+  "lang_found": "en"
+ },
+ "en:pawnable": {
+  "status": "filled",
+  "gloss": "Suitable for being pawned.",
+  "lang_found": "en"
+ },
+ "en:unpardonable": {
+  "status": "filled",
+  "gloss": "impossible to pardon; impossible to excuse or justify",
+  "lang_found": "en"
+ },
+ "en:pawner": {
+  "status": "filled",
+  "gloss": "One who pawns an item.",
+  "lang_found": "en"
+ },
+ "en:pawnless": {
+  "status": "filled",
+  "gloss": "Without pawns.",
+  "lang_found": "en"
+ },
+ "en:backpedal": {
+  "status": "filled",
+  "gloss": "To pedal backwards on a bicycle.",
+  "lang_found": "en"
+ },
+ "en:overpedal": {
+  "status": "filled",
+  "gloss": "To overuse the sustaining pedal of a piano, causing the notes to sound too loud.",
+  "lang_found": "en"
+ },
+ "en:sesquipedal": {
+  "status": "filled",
+  "gloss": "Measuring or containing a foot and a half.",
+  "lang_found": "en"
+ },
+ "en:hydropedal": {
+  "status": "filled",
+  "gloss": "(of a mosasaur) Having limbs in the form of paddles",
+  "lang_found": "en"
+ },
+ "en:suprapedal": {
+  "status": "filled",
+  "gloss": "Situated above the foot of a mollusk.",
+  "lang_found": "en"
+ },
+ "en:quadripedal": {
+  "status": "filled",
+  "gloss": "four-footed",
+  "lang_found": "en"
+ },
+ "en:nonpedestrian": {
+  "status": "filled",
+  "gloss": "One who is not a pedestrian.",
+  "lang_found": "en"
+ },
+ "en:pedestrianize": {
+  "status": "filled",
+  "gloss": "To restrict access to (a street) to pedestrians only, disallowing motor vehicles and sometimes cyclists",
+  "lang_found": "en"
+ },
+ "en:peonage": {
+  "status": "filled",
+  "gloss": "The state of being a peon; the system of paying back debt through servitude and labour; loosely, any system of involuntary servitude.",
+  "lang_found": "en"
+ },
+ "en:perspectival": {
+  "status": "filled",
+  "gloss": "Of or pertaining to perspective.",
+  "lang_found": "en"
+ },
+ "en:peonism": {
+  "status": "filled",
+  "gloss": "peonage",
+  "lang_found": "en"
+ },
+ "en:nonpedigree": {
+  "status": "filled",
+  "gloss": "Without, or not pertaining to, a pedigree.",
+  "lang_found": "en"
+ },
+ "en:perspectively": {
+  "status": "filled",
+  "gloss": "By means of perspective; in perspective.",
+  "lang_found": "en"
+ },
+ "en:metaperspective": {
+  "status": "filled",
+  "gloss": "The perspective that one believes another person to attribute to him or her.",
+  "lang_found": "en"
+ },
+ "en:perspectiveless": {
+  "status": "filled",
+  "gloss": "Without perspective.",
+  "lang_found": "en"
+ },
+ "en:multiperspective": {
+  "status": "filled",
+  "gloss": "Of or pertaining to more than one perspective (geometrical rendering).",
+  "lang_found": "en"
+ },
+ "en:disprefer": {
+  "status": "filled",
+  "gloss": "To favor or prefer (something) less than the alternatives.",
+  "lang_found": "en"
+ },
+ "en:microperspective": {
+  "status": "filled",
+  "gloss": "A microscale perspective or viewpoint.",
+  "lang_found": "en"
+ },
+ "en:dephlegm": {
+  "status": "filled",
+  "gloss": "To rid of phlegm or water; to dephlegmate.",
+  "lang_found": "en"
+ },
+ "en:pheromonic": {
+  "status": "filled",
+  "gloss": "Of or pertaining to pheromones.",
+  "lang_found": "en"
+ },
+ "en:preferrer": {
+  "status": "filled",
+  "gloss": "A person who prefers (a stated person or thing). A person who likes one thing more than another; a person who favours something.",
+  "lang_found": "en"
+ },
+ "en:preference": {
+  "status": "filled",
+  "gloss": "The selection of one thing or person over others (with the main adposition being \"for\" in relation to the thing or person, but possibly also \"of\")",
+  "lang_found": "en"
+ },
+ "en:subquadruple": {
+  "status": "filled",
+  "gloss": "Containing one part of four; in the ratio of one to four.",
+  "lang_found": "en"
+ },
+ "en:prospectless": {
+  "status": "filled",
+  "gloss": "Without prospects; futureless.",
+  "lang_found": "en"
+ },
+ "en:nonquadrilateral": {
+  "status": "filled",
+  "gloss": "Not quadrilateral.",
+  "lang_found": "en"
+ },
+ "en:quadrupedal": {
+  "status": "filled",
+  "gloss": "Having four feet.",
+  "lang_found": "en"
+ },
+ "en:quadrupleness": {
+  "status": "filled",
+  "gloss": "The state of being quadruple or quadrupled.",
+  "lang_found": "en"
+ },
+ "en:nonquarantine": {
+  "status": "filled",
+  "gloss": "Not of or pertaining to quarantine.",
+  "lang_found": "en"
+ },
+ "en:preferential": {
+  "status": "filled",
+  "gloss": "Of or relating to the showing or giving of preference.",
+  "lang_found": "en"
+ },
+ "en:quarterly": {
+  "status": "filled",
+  "gloss": "Occurring once every quarter year (three months); taking place quarter-yearly.",
+  "lang_found": "en"
+ },
+ "en:renderer": {
+  "status": "filled",
+  "gloss": "One who, or that which, renders.",
+  "lang_found": "en"
+ },
+ "en:quarterless": {
+  "status": "filled",
+  "gloss": "Without quarter; merciless.",
+  "lang_found": "en"
+ },
+ "en:multiquarter": {
+  "status": "filled",
+  "gloss": "Of or pertaining to more than one financial quarter.",
+  "lang_found": "en"
+ },
+ "en:tri-quarter": {
+  "status": "filled",
+  "gloss": "three-quarter(s)",
+  "lang_found": "en"
+ },
+ "en:rerender": {
+  "status": "filled",
+  "gloss": "To render again or anew.",
+  "lang_found": "en"
+ },
+ "en:renderable": {
+  "status": "filled",
+  "gloss": "Capable of being rendered.",
+  "lang_found": "en"
+ },
+ "en:misrender": {
+  "status": "filled",
+  "gloss": "To render incorrectly.",
+  "lang_found": "en"
+ },
+ "en:disrespect": {
+  "status": "filled",
+  "gloss": "A lack of respect, esteem or courteous behavior.",
+  "lang_found": "en"
+ },
+ "en:misrespect": {
+  "status": "filled",
+  "gloss": "Lack of respect; improper respect; disrespect.",
+  "lang_found": "en"
+ },
+ "en:unrespect": {
+  "status": "filled",
+  "gloss": "A lack or absence of respect, reverence, or courteous behaviour; disrespect; disesteem.",
+  "lang_found": "en"
+ },
+ "en:respectful": {
+  "status": "filled",
+  "gloss": "Marked or characterized by respect",
+  "lang_found": "en"
+ },
+ "en:respectable": {
+  "status": "filled",
+  "gloss": "Deserving respect.",
+  "lang_found": "en"
+ },
+ "en:self-respect": {
+  "status": "filled",
+  "gloss": "The knowledge of one's own worth.",
+  "lang_found": "en"
+ },
+ "en:respectworthy": {
+  "status": "filled",
+  "gloss": "Worthy of or deserving respect; respectable.",
+  "lang_found": "en"
+ },
+ "en:respectability": {
+  "status": "filled",
+  "gloss": "The quality of being respectable.",
+  "lang_found": "en"
+ },
+ "en:descope": {
+  "status": "filled",
+  "gloss": "To reduce the scope of; to revise objectives downward, sometimes in the context of a funding shortfall.",
+  "lang_found": "en"
+ },
+ "en:rescope": {
+  "status": "filled",
+  "gloss": "To change the scope of.",
+  "lang_found": "en"
+ },
+ "en:subscope": {
+  "status": "filled",
+  "gloss": "An inner scope contained within an outer scope.",
+  "lang_found": "en"
+ },
+ "en:scopeless": {
+  "status": "filled",
+  "gloss": "Without scope.",
+  "lang_found": "en"
+ },
+ "en:superscope": {
+  "status": "filled",
+  "gloss": "An outer scope that contains one or more subscopes.",
+  "lang_found": "en"
+ },
+ "en:laparoscope": {
+  "status": "filled",
+  "gloss": "A thin endoscope that may be inserted through a small incision in the abdominal wall.",
+  "lang_found": "en"
+ },
+ "en:nonskeptic": {
+  "status": "filled",
+  "gloss": "One who is not a skeptic.",
+  "lang_found": "en"
+ },
+ "en:sleepy": {
+  "status": "filled",
+  "gloss": "Tired; feeling the need for sleep.",
+  "lang_found": "en"
+ },
+ "en:besleep": {
+  "status": "filled",
+  "gloss": "To sleep; have a sleep; sleep with.",
+  "lang_found": "en"
+ },
+ "en:skepticist": {
+  "status": "no-definition"
+ },
+ "en:antiskeptic": {
+  "status": "filled",
+  "gloss": "One who opposes a skeptical viewpoint.",
+  "lang_found": "en"
+ },
+ "en:sleeper": {
+  "status": "filled",
+  "gloss": "Someone who sleeps.",
+  "lang_found": "en"
+ },
+ "en:outsleep": {
+  "status": "filled",
+  "gloss": "To sleep longer than or beyond.",
+  "lang_found": "en"
+ },
+ "en:nonsleep": {
+  "status": "filled",
+  "gloss": "That which is not sleep; the time during which one is awake.",
+  "lang_found": "en"
+ },
+ "en:presleep": {
+  "status": "filled",
+  "gloss": "Before a period of sleep.",
+  "lang_found": "en"
+ },
+ "en:sleepable": {
+  "status": "filled",
+  "gloss": "Suitable for sleeping.",
+  "lang_found": "en"
+ },
+ "en:antisleep": {
+  "status": "filled",
+  "gloss": "Countering sleep.",
+  "lang_found": "en"
+ },
+ "en:postsleep": {
+  "status": "filled",
+  "gloss": "Occurring after a period of sleep",
+  "lang_found": "en"
+ },
+ "en:sleepness": {
+  "status": "filled",
+  "gloss": "The state, condition, or instance of sleeping; sleep; sleepfulness.",
+  "lang_found": "en"
+ },
+ "en:sleepless": {
+  "status": "filled",
+  "gloss": "Characterized by an absence of sleep: wakeful.",
+  "lang_found": "en"
+ },
+ "en:sleepwise": {
+  "status": "filled",
+  "gloss": "In terms of sleep.",
+  "lang_found": "en"
+ },
+ "en:undersleep": {
+  "status": "filled",
+  "gloss": "To sleep too little.",
+  "lang_found": "en"
+ },
+ "en:specially": {
+  "status": "filled",
+  "gloss": "For a special purpose, person, or occasion.",
+  "lang_found": "en"
+ },
+ "en:nonsoporific": {
+  "status": "filled",
+  "gloss": "Not soporific.",
+  "lang_found": "en"
+ },
+ "en:specialty": {
+  "status": "filled",
+  "gloss": "That in which one specializes; a chosen expertise or talent; bailiwick.",
+  "lang_found": "en"
+ },
+ "en:specialist": {
+  "status": "filled",
+  "gloss": "Specialised, involving detailed knowledge of a restricted topic.",
+  "lang_found": "en"
+ },
+ "en:specialise": {
+  "status": "filled",
+  "gloss": "Non-Oxford British English standard spelling of specialize.",
+  "lang_found": "en"
+ },
+ "en:specialness": {
+  "status": "filled",
+  "gloss": "The state or quality of being special.",
+  "lang_found": "en"
+ },
+ "en:speciality": {
+  "status": "filled",
+  "gloss": "UK standard form of specialty.",
+  "lang_found": "en"
+ },
+ "en:specialogue": {
+  "status": "filled",
+  "gloss": "A sales catalogue aimed at a particular demographic.",
+  "lang_found": "en"
+ },
+ "en:subspecies": {
+  "status": "filled",
+  "gloss": "A rank in the classification of organisms, below species.",
+  "lang_found": "en"
+ },
+ "en:specialisation": {
+  "status": "filled",
+  "gloss": "Non-Oxford British English standard spelling of specialization.",
+  "lang_found": "en"
+ },
+ "en:monospecies": {
+  "status": "filled",
+  "gloss": "Composed of organisms of a single species",
+  "lang_found": "en"
+ },
+ "en:specieslike": {
+  "status": "filled",
+  "gloss": "Resembling or characteristic of a species or species in general.",
+  "lang_found": "en"
+ },
+ "en:semispecies": {
+  "status": "filled",
+  "gloss": "One of the species in a superspecies.",
+  "lang_found": "en"
+ },
+ "en:specieswide": {
+  "status": "filled",
+  "gloss": "Throughout a species.",
+  "lang_found": "en"
+ },
+ "en:intraspecies": {
+  "status": "filled",
+  "gloss": "Between or among members of a single (taxonomical) species; within a species.",
+  "lang_found": "en"
+ },
+ "en:microspecies": {
+  "status": "filled",
+  "gloss": "(Can we verify this sense?) A genotype that is perpetuated by apomixis.",
+  "lang_found": "en"
+ },
+ "en:phylospecies": {
+  "status": "filled",
+  "gloss": "The smallest unit appropriate for phylogenetic analysis (the unit product of natural selection and descent).",
+  "lang_found": "en"
+ },
+ "en:biospecimen": {
+  "status": "filled",
+  "gloss": "A specimen of biological material, such as urine, blood, tissue, cells, DNA, RNA, and protein, to be stored in a biorepository for future research",
+  "lang_found": "en"
+ },
+ "en:bespectacled": {
+  "status": "filled",
+  "gloss": "Wearing spectacles (glasses).",
+  "lang_found": "en"
+ },
+ "en:specimina": {
+  "status": "filled",
+  "gloss": "plural of specimen",
+  "lang_found": "en"
+ },
+ "en:multispecies": {
+  "status": "filled",
+  "gloss": "Comprising or involving more than one species.",
+  "lang_found": "en"
+ },
+ "en:superspecies": {
+  "status": "filled",
+  "gloss": "A group of at least two more or less distinct species with approximately parapatric distributions.",
+  "lang_found": "en"
+ },
+ "en:minispectacle": {
+  "status": "filled",
+  "gloss": "A minor, small-scale spectacle (impressive event).",
+  "lang_found": "en"
+ },
+ "en:superspectacle": {
+  "status": "filled",
+  "gloss": "A particularly grand and impressive spectacle.",
+  "lang_found": "en"
+ },
+ "en:spectacularly": {
+  "status": "filled",
+  "gloss": "In a spectacular manner, extraordinarily, amazingly.",
+  "lang_found": "en"
+ },
+ "en:spectacularness": {
+  "status": "filled",
+  "gloss": "The state or condition of being spectacular.",
+  "lang_found": "en"
+ },
+ "en:nonspectacular": {
+  "status": "filled",
+  "gloss": "Not spectacular.",
+  "lang_found": "en"
+ },
+ "en:unspectacular": {
+  "status": "filled",
+  "gloss": "Not spectacular.",
+  "lang_found": "en"
+ },
+ "en:superspectacular": {
+  "status": "filled",
+  "gloss": "Exceptionally spectacular; breathtaking.",
+  "lang_found": "en"
+ },
+ "en:spectra": {
+  "status": "filled",
+  "gloss": "plural of spectrum",
+  "lang_found": "en"
+ },
+ "en:spectrumy": {
+  "status": "filled",
+  "gloss": "Having some characteristics of the autism spectrum.",
+  "lang_found": "en"
+ },
+ "en:spectrology": {
+  "status": "filled",
+  "gloss": "spectrometry.",
+  "lang_found": "en"
+ },
+ "en:trispectrum": {
+  "status": "filled",
+  "gloss": "A certain type of statistic used to analyze nonlinear interactions",
+  "lang_found": "en"
+ },
+ "en:polyspectrum": {
+  "status": "filled",
+  "gloss": "A higher-order spectrum of a multivariate stationary time series",
+  "lang_found": "en"
+ },
+ "en:speculatist": {
+  "status": "filled",
+  "gloss": "Someone who makes speculative theories or deals in abstract ideas; a theorist.",
+  "lang_found": "en"
+ },
+ "en:overspeculate": {
+  "status": "filled",
+  "gloss": "To spend too much money in speculation.",
+  "lang_found": "en"
+ },
+ "en:specula": {
+  "status": "filled",
+  "gloss": "plural of speculum",
+  "lang_found": "en"
+ },
+ "en:spydom": {
+  "status": "filled",
+  "gloss": "A group of spies",
+  "lang_found": "en"
+ },
+ "en:spyism": {
+  "status": "filled",
+  "gloss": "spying; espionage",
+  "lang_found": "en"
+ },
+ "en:squarely": {
+  "status": "filled",
+  "gloss": "In the shape of a square; at right angles.",
+  "lang_found": "en"
+ },
+ "en:nonsquare": {
+  "status": "filled",
+  "gloss": "Not square in shape.",
+  "lang_found": "en"
+ },
+ "en:subsquare": {
+  "status": "filled",
+  "gloss": "A square that makes up part of a larger square.",
+  "lang_found": "en"
+ },
+ "en:sufferable": {
+  "status": "filled",
+  "gloss": "Able to suffer, endure, or tolerate.",
+  "lang_found": "en"
+ },
+ "en:sufferation": {
+  "status": "filled",
+  "gloss": "Suffering, especially due to poverty or repression.",
+  "lang_found": "en"
+ },
+ "en:outsuffer": {
+  "status": "filled",
+  "gloss": "To exceed in suffering.",
+  "lang_found": "en"
+ },
+ "en:oversquare": {
+  "status": "filled",
+  "gloss": "having a cylinder with a greater bore than stroke.",
+  "lang_found": "en"
+ },
+ "en:insufferable": {
+  "status": "filled",
+  "gloss": "Not sufferable; very difficult or impossible to endure; intolerable, unbearable.",
+  "lang_found": "en"
+ },
+ "en:squarewise": {
+  "status": "filled",
+  "gloss": "Laid out or moving in a square.",
+  "lang_found": "en"
+ },
+ "en:unsufferable": {
+  "status": "filled",
+  "gloss": "Not able to be suffered, difficult or impossible to endure; insufferable.",
+  "lang_found": "en"
+ },
+ "en:surrenderable": {
+  "status": "filled",
+  "gloss": "Capable of being surrendered; due to be handed over.",
+  "lang_found": "en"
+ },
+ "en:unsurrendering": {
+  "status": "filled",
+  "gloss": "Not surrendering; indomitable",
+  "lang_found": "en"
+ },
+ "en:suspector": {
+  "status": "filled",
+  "gloss": "One who suspects.",
+  "lang_found": "en"
+ },
+ "en:unsuspect": {
+  "status": "filled",
+  "gloss": "Unsuspected; not subject to suspicion.",
+  "lang_found": "en"
+ },
+ "en:nonsuspect": {
+  "status": "filled",
+  "gloss": "One who is not a suspect.",
+  "lang_found": "en"
+ },
+ "en:suspectable": {
+  "status": "filled",
+  "gloss": "That may be suspected.",
+  "lang_found": "en"
+ },
+ "en:suspectful": {
+  "status": "filled",
+  "gloss": "Mistrustful, suspicious.",
+  "lang_found": "en"
+ },
+ "en:suspectless": {
+  "status": "filled",
+  "gloss": "With no criminal suspects.",
+  "lang_found": "en"
+ },
+ "en:transferee": {
+  "status": "filled",
+  "gloss": "A person who is transferred.",
+  "lang_found": "en"
+ },
+ "en:retransfer": {
+  "status": "filled",
+  "gloss": "To transfer back, or again.",
+  "lang_found": "en"
+ },
+ "en:cotransfer": {
+  "status": "filled",
+  "gloss": "The transfer of linked genes.",
+  "lang_found": "en"
+ },
+ "en:transferrer": {
+  "status": "filled",
+  "gloss": "A person who, or thing that transfers",
+  "lang_found": "en"
+ },
+ "en:transferor": {
+  "status": "filled",
+  "gloss": "Someone who transfers his property to another.",
+  "lang_found": "en"
+ },
+ "en:aminotransfer": {
+  "status": "filled",
+  "gloss": "Transamination.",
+  "lang_found": "en"
+ },
+ "en:electrotransfer": {
+  "status": "filled",
+  "gloss": "the use of electroporation to transfer genetic material into cells",
+  "lang_found": "en"
+ },
+ "en:bivector": {
+  "status": "filled",
+  "gloss": "An antisymmetric tensor of second rank.",
+  "lang_found": "en"
+ },
+ "en:vectorize": {
+  "status": "filled",
+  "gloss": "To convert an image into a vector graphics format.",
+  "lang_found": "en"
+ },
+ "en:phosphotransfer": {
+  "status": "filled",
+  "gloss": "A transfer of phosphate groups between two molecules",
+  "lang_found": "en"
+ },
+ "en:vectorwise": {
+  "status": "filled",
+  "gloss": "In terms of vectors.",
+  "lang_found": "en"
+ },
+ "en:vectorially": {
+  "status": "filled",
+  "gloss": "By or in relation to a vector (in any sense).",
+  "lang_found": "en"
+ },
+ "en:vectorcardiography": {
+  "status": "filled",
+  "gloss": "A method of recording the magnitude and direction of the electrical forces generated by the heart by means of a continuous series of vectors that form curving lines around a central point.",
+  "lang_found": "en"
+ },
+ "en:vectorscope": {
+  "status": "filled",
+  "gloss": "A special oscilloscope that displays an X-Y plot of two signals so as to indicate their relationship.",
+  "lang_found": "en"
+ },
+ "en:intervehicle": {
+  "status": "filled",
+  "gloss": "Between vehicles",
+  "lang_found": "en"
+ },
+ "en:vexatious": {
+  "status": "filled",
+  "gloss": "Causing vexation or annoyance; teasing; troublesome.",
+  "lang_found": "en"
+ },
+ "en:multivehicle": {
+  "status": "filled",
+  "gloss": "Involving more than one vehicle.",
+  "lang_found": "en"
+ },
+ "en:bewag": {
+  "status": "filled",
+  "gloss": "To wag about; waggle.",
+  "lang_found": "en"
+ },
+ "en:vexation": {
+  "status": "filled",
+  "gloss": "The action of vexing, annoying, or irritating someone or something; an instance of this.",
+  "lang_found": "en"
+ },
+ "en:wagger": {
+  "status": "filled",
+  "gloss": "One who, or that which, wags.",
+  "lang_found": "en"
+ },
+ "en:wagonage": {
+  "status": "filled",
+  "gloss": "The transport of goods by wagon.",
+  "lang_found": "en"
+ },
+ "en:wagonful": {
+  "status": "filled",
+  "gloss": "The amount that will fit in a wagon.",
+  "lang_found": "en"
+ },
+ "en:wagonless": {
+  "status": "filled",
+  "gloss": "Without a wagon or wagons.",
+  "lang_found": "en"
+ },
+ "en:bewave": {
+  "status": "filled",
+  "gloss": "To shield; hide.",
+  "lang_found": "en"
+ },
+ "en:wavy": {
+  "status": "filled",
+  "gloss": "Rising or swelling in waves.",
+  "lang_found": "en"
+ },
+ "en:waveless": {
+  "status": "filled",
+  "gloss": "Free from waves.",
+  "lang_found": "en"
+ },
+ "en:superwave": {
+  "status": "filled",
+  "gloss": "A particularly large or intense wave.",
+  "lang_found": "en"
+ },
+ "en:interwave": {
+  "status": "filled",
+  "gloss": "Between waves.",
+  "lang_found": "en"
+ },
+ "en:foreway": {
+  "status": "filled",
+  "gloss": "A highroad.",
+  "lang_found": "en"
+ },
+ "en:unwayed": {
+  "status": "filled",
+  "gloss": "Not used to travel.",
+  "lang_found": "en"
+ },
+ "en:wayless": {
+  "status": "filled",
+  "gloss": "Without a way.",
+  "lang_found": "en"
+ },
+ "en:wayward": {
+  "status": "filled",
+  "gloss": "Given to a wilful, perverse deviation from the expected norm; tending to stray.",
+  "lang_found": "en"
+ },
+ "en:wedgy": {
+  "status": "filled",
+  "gloss": "Resembling a wedge, especially in shape",
+  "lang_found": "en"
+ },
+ "en:wedgewise": {
+  "status": "filled",
+  "gloss": "In the manner of a wedge.",
+  "lang_found": "en"
+ },
+ "en:beweigh": {
+  "status": "filled",
+  "gloss": "To determine the weight of; weigh; consider.",
+  "lang_found": "en"
+ },
+ "en:weighage": {
+  "status": "filled",
+  "gloss": "A duty or toll paid for weighing merchandise.",
+  "lang_found": "en"
+ },
+ "en:foreweigh": {
+  "status": "filled",
+  "gloss": "To estimate in advance; to count the cost of beforehand.",
+  "lang_found": "en"
+ },
+ "en:weighty": {
+  "status": "filled",
+  "gloss": "Having a lot of weight; heavy.",
+  "lang_found": "en"
+ },
+ "en:overweigh": {
+  "status": "filled",
+  "gloss": "To exceed in weight, outweigh; to preponderate; to weigh down.",
+  "lang_found": "en"
+ },
+ "en:reweight": {
+  "status": "filled",
+  "gloss": "To replace or adjust weights that are attached to something.",
+  "lang_found": "en"
+ },
+ "en:deweight": {
+  "status": "filled",
+  "gloss": "To reduce the weighting of.",
+  "lang_found": "en"
+ },
+ "en:preweight": {
+  "status": "filled",
+  "gloss": "To supply (an algorithm, etc.) with precalculated weights.",
+  "lang_found": "en"
+ },
+ "en:unweight": {
+  "status": "filled",
+  "gloss": "To temporarily remove the body's weight from a ski when making a turn.",
+  "lang_found": "en"
+ },
+ "en:weightism": {
+  "status": "filled",
+  "gloss": "Prejudice or discrimination based on body weight, usually in the form of bias against high weight (fattism or fatphobia).",
+  "lang_found": "en"
+ },
+ "en:weightless": {
+  "status": "filled",
+  "gloss": "Without weight.",
+  "lang_found": "en"
+ },
+ "en:underweight": {
+  "status": "filled",
+  "gloss": "Of an inappropriately or unusually low weight.",
+  "lang_found": "en"
+ },
+ "en:weightwise": {
+  "status": "filled",
+  "gloss": "In terms of weight.",
+  "lang_found": "en"
+ },
+ "en:pedetentous": {
+  "status": "filled",
+  "gloss": "Proceeding step by step; advancing cautiously.",
+  "lang_found": "en"
+ },
+ "en:pedestrial": {
+  "status": "filled",
+  "gloss": "Of or pertaining to the feet or walking; using or for use by the foot or feet.",
+  "lang_found": "en"
+ },
+ "en:quaternarist": {
+  "status": "filled",
+  "gloss": "A specialist in the Quaternary period.",
+  "lang_found": "en"
+ },
+ "en:alwaysness": {
+  "status": "filled",
+  "gloss": "The state, quality, or condition of being or lasting indefinitely or always; continuity; indefiniteness; eternity.",
+  "lang_found": "en"
+ },
+ "en:anecdotish": {
+  "status": "filled",
+  "gloss": "Resembling, characteristic, or full of anecdotes.",
+  "lang_found": "en"
+ },
+ "en:anecdoter": {
+  "status": "filled",
+  "gloss": "A person who tells anecdotes; a raconteur.",
+  "lang_found": "en"
+ },
+ "en:anecdotard": {
+  "status": "filled",
+  "gloss": "A garrulous old person.",
+  "lang_found": "en"
+ },
+ "en:anecdotage": {
+  "status": "filled",
+  "gloss": "Anecdotes considered as a group",
+  "lang_found": "en"
+ },
+ "en:amphoralike": {
+  "status": "filled",
+  "gloss": "Resembling or characteristic of an amphora.",
+  "lang_found": "en"
+ },
+ "en:amanuenses": {
+  "status": "filled",
+  "gloss": "plural of amanuensis",
+  "lang_found": "en"
+ },
+ "en:anecdotist": {
+  "status": "filled",
+  "gloss": "One who relates anecdotes.",
+  "lang_found": "en"
+ },
+ "en:anecdotical": {
+  "status": "filled",
+  "gloss": "Dated form of anecdotal.",
+  "lang_found": "en"
+ },
+ "en:fadeaway": {
+  "status": "filled",
+  "gloss": "An instance of fading away, of diminishing in proximity or intensity.",
+  "lang_found": "en"
+ },
+ "en:anecdotarian": {
+  "status": "filled",
+  "gloss": "Synonym of anecdoter (\u201ca person who tells anecdotes\u201d).",
+  "lang_found": "en"
+ },
+ "en:faraway": {
+  "status": "filled",
+  "gloss": "Distant or remote in time or space.",
+  "lang_found": "en"
+ },
+ "en:runaway": {
+  "status": "filled",
+  "gloss": "A person or animal that runs away or has run away; a person, animal, or organization that escapes captivity or restrictions.",
+  "lang_found": "en"
+ },
+ "en:foldaway": {
+  "status": "filled",
+  "gloss": "That may be folded away when not in use.",
+  "lang_found": "en"
+ },
+ "en:awayday": {
+  "status": "filled",
+  "gloss": "A business event, such as a team-building exercise, training course or internal meeting, that takes place away from the office without the usual distractions.",
+  "lang_found": "en"
+ },
+ "en:getaway": {
+  "status": "filled",
+  "gloss": "A means of escape.",
+  "lang_found": "en"
+ },
+ "en:giveaway": {
+  "status": "filled",
+  "gloss": "Something that is given away or handed out for free.",
+  "lang_found": "en"
+ },
+ "en:get-away": {
+  "status": "no-definition"
+ },
+ "en:hideaway": {
+  "status": "filled",
+  "gloss": "a hiding place, somewhere one can go to get away from other people",
+  "lang_found": "en"
+ },
+ "en:meltaway": {
+  "status": "filled",
+  "gloss": "Used in the names of various recipes for cakes and cookies that seem to melt in the mouth.",
+  "lang_found": "en"
+ },
+ "en:rollaway": {
+  "status": "filled",
+  "gloss": "Having wheels to allow for storage.",
+  "lang_found": "en"
+ },
+ "en:hereaway": {
+  "status": "filled",
+  "gloss": "Hereabouts, around here.",
+  "lang_found": "en"
+ },
+ "en:run-away": {
+  "status": "no-definition"
+ },
+ "en:soakaway": {
+  "status": "filled",
+  "gloss": "A deep hole used for drainage, where rainwater and other wastewater drains directly into the ground, without connection to any mains drainage or sewerage pipes.",
+  "lang_found": "en"
+ },
+ "en:walkaway": {
+  "status": "filled",
+  "gloss": "A case of a person walking away (e.g. an inmate from a facility, a cult member from a community); a person who walks away.",
+  "lang_found": "en"
+ },
+ "en:takeaway": {
+  "status": "filled",
+  "gloss": "(Of food) intended to be eaten off the premises from which it was bought.",
+  "lang_found": "en"
+ },
+ "en:sleepaway": {
+  "status": "filled",
+  "gloss": "Of a camp or event in which participants sleep away from home.",
+  "lang_found": "en"
+ },
+ "en:keep-away": {
+  "status": "filled",
+  "gloss": "A children's game in which players pass an object, usually a ball, between each other while trying to prevent a selected player from intercepting it, and if said selected player catches the ball, he or she exchanges\u2026",
+  "lang_found": "en"
+ },
+ "en:breakaway": {
+  "status": "filled",
+  "gloss": "Having broken away from a larger unit.",
+  "lang_found": "en"
+ },
+ "en:hoistaway": {
+  "status": "filled",
+  "gloss": "A kind of mechanical lift (elevator).",
+  "lang_found": "en"
+ },
+ "en:take-away": {
+  "status": "filled",
+  "gloss": "Of, or relating to food or drink intended to be consumed off the premises.",
+  "lang_found": "en"
+ },
+ "en:throwaway": {
+  "status": "filled",
+  "gloss": "Disposable; intended for a single use prior to being discarded.",
+  "lang_found": "en"
+ },
+ "en:want-away": {
+  "status": "filled",
+  "gloss": "Who wants to move to another club.",
+  "lang_found": "en"
+ },
+ "en:throw-away": {
+  "status": "no-definition"
+ },
+ "en:handbarrow": {
+  "status": "filled",
+  "gloss": "A frame, supported by poles, used for carrying things; similar to a litter or stretcher.",
+  "lang_found": "en"
+ },
+ "en:sack-barrow": {
+  "status": "no-entry"
+ },
+ "en:barrowlike": {
+  "status": "filled",
+  "gloss": "Resembling or characteristic of a barrow (hand-propelled vehicle).",
+  "lang_found": "en"
+ },
+ "en:bairnlike": {
+  "status": "filled",
+  "gloss": "Like a bairn; childlike.",
+  "lang_found": "en"
+ },
+ "en:wheel-barrow": {
+  "status": "no-definition"
+ },
+ "en:luggage-barrow": {
+  "status": "no-entry"
+ },
+ "en:betrayest": {
+  "status": "filled",
+  "gloss": "second-person singular simple present indicative of betray",
+  "lang_found": "en"
+ },
+ "en:betrayeth": {
+  "status": "filled",
+  "gloss": "third-person singular simple present indicative of betray",
+  "lang_found": "en"
+ },
+ "en:birthmark": {
+  "status": "filled",
+  "gloss": "A mark on the skin formed before birth.",
+  "lang_found": "en"
+ },
+ "en:bierbalk": {
+  "status": "filled",
+  "gloss": "A church road (such as a path across fields) for funerals.",
+  "lang_found": "en"
+ },
+ "en:birthwort": {
+  "status": "filled",
+  "gloss": "Any plant of the genus Aristolochia.",
+  "lang_found": "en"
+ },
+ "en:gainbirth": {
+  "status": "filled",
+  "gloss": "Regeneration; rebirth.",
+  "lang_found": "en"
+ },
+ "en:birthroot": {
+  "status": "filled",
+  "gloss": "Trillium erectum, a perennial plant of North America with deep-red flowers.",
+  "lang_found": "en"
+ },
+ "en:birthnight": {
+  "status": "filled",
+  "gloss": "The night of someone's birth.",
+  "lang_found": "en"
+ },
+ "en:afterbirth": {
+  "status": "filled",
+  "gloss": "The placenta and other material expelled via the birth canal following childbirth or parturition in mammals.",
+  "lang_found": "en"
+ },
+ "en:stillbirth": {
+  "status": "filled",
+  "gloss": "The birth of a dead fetus; the delivery of an infant which is dead at birth.",
+  "lang_found": "en"
+ },
+ "en:birthfather": {
+  "status": "filled",
+  "gloss": "The biological father of an adopted child.",
+  "lang_found": "en"
+ },
+ "en:birthparent": {
+  "status": "filled",
+  "gloss": "A biological parent of an adopted child",
+  "lang_found": "en"
+ },
+ "en:birthmother": {
+  "status": "filled",
+  "gloss": "The biological mother of an adopted child.",
+  "lang_found": "en"
+ },
+ "en:birthweight": {
+  "status": "filled",
+  "gloss": "The amount that a baby weighs at the time of birth.",
+  "lang_found": "en"
+ },
+ "en:bishoplike": {
+  "status": "filled",
+  "gloss": "Resembling, or pertaining to a bishop.",
+  "lang_found": "en"
+ },
+ "en:archbishop": {
+  "status": "filled",
+  "gloss": "A senior bishop who is in charge of an archdiocese, and presides over a group of dioceses called a province (in Catholicism, Eastern Orthodoxy, Anglicanism, etc.)",
+  "lang_found": "en"
+ },
+ "en:blacken": {
+  "status": "filled",
+  "gloss": "To cause to be or become black.",
+  "lang_found": "en"
+ },
+ "en:blacker": {
+  "status": "filled",
+  "gloss": "One who blacks (in various senses).",
+  "lang_found": "en"
+ },
+ "en:blackly": {
+  "status": "filled",
+  "gloss": "With a black appearance.",
+  "lang_found": "en"
+ },
+ "en:blaccent": {
+  "status": "filled",
+  "gloss": "An accent characteristic of African-Americans (black Americans).",
+  "lang_found": "en"
+ },
+ "en:blackfin": {
+  "status": "filled",
+  "gloss": "bluefin tuna",
+  "lang_found": "en"
+ },
+ "en:blackest": {
+  "status": "filled",
+  "gloss": "superlative form of black: most black",
+  "lang_found": "en"
+ },
+ "en:blackeye": {
+  "status": "filled",
+  "gloss": "A drink of coffee with two shots of espresso added.",
+  "lang_found": "en"
+ },
+ "en:blackfly": {
+  "status": "filled",
+  "gloss": "A black or dark green aphid (Aphis fabae) that is a common pest of agricultural crops.",
+  "lang_found": "en"
+ },
+ "en:blackish": {
+  "status": "filled",
+  "gloss": "somewhat black",
+  "lang_found": "en"
+ },
+ "en:blacklip": {
+  "status": "filled",
+  "gloss": "Any of various marine creatures whose shell has a black edge.",
+  "lang_found": "en"
+ },
+ "en:blackout": {
+  "status": "filled",
+  "gloss": "A temporary loss of consciousness.",
+  "lang_found": "en"
+ },
+ "en:blipster": {
+  "status": "filled",
+  "gloss": "An ethnically black (African-American) hipster.",
+  "lang_found": "en"
+ },
+ "en:blackback": {
+  "status": "filled",
+  "gloss": "An adolescent male gorilla or chimpanzee.",
+  "lang_found": "en"
+ },
+ "en:blackball": {
+  "status": "filled",
+  "gloss": "A rejection; a vote against admitting someone.",
+  "lang_found": "en"
+ },
+ "en:blackband": {
+  "status": "filled",
+  "gloss": "An earthy carbonate of iron containing considerable carbonaceous matter, valuable as an iron ore.",
+  "lang_found": "en"
+ },
+ "en:blackbird": {
+  "status": "filled",
+  "gloss": "A common true thrush, Turdus merula, found in woods and gardens over much of Eurasia, and introduced elsewhere.",
+  "lang_found": "en"
+ },
+ "en:blackbuck": {
+  "status": "filled",
+  "gloss": "An Indian antelope, Antilope cervicapra; a sasin.",
+  "lang_found": "en"
+ },
+ "en:blackbutt": {
+  "status": "filled",
+  "gloss": "Any of several Australian eucalyptus trees with a dark fibrous bark towards the base of the trunk, especially Eucalyptus pilularis, but also Eucalyptus zopherophloia and Eucalyptus todtiana.",
+  "lang_found": "en"
+ },
+ "en:blackface": {
+  "status": "filled",
+  "gloss": "The practice in which a person, typically nonblack, blackens their face using theatrical makeup in order to portray a caricature of a black person.",
+  "lang_found": "en"
+ },
+ "en:blackdamp": {
+  "status": "filled",
+  "gloss": "Choke damp.",
+  "lang_found": "en"
+ },
+ "en:blackgame": {
+  "status": "filled",
+  "gloss": "black grouse, Tetrao tetrix.",
+  "lang_found": "en"
+ },
+ "en:blackhead": {
+  "status": "filled",
+  "gloss": "A type of comedo, a skin blemish, a type of acne vulgaris, where a pore becomes clogged with a dark, hard, cheesy keratin-filled substance forming a hard black \"head\" on the skin's surface.",
+  "lang_found": "en"
+ },
+ "en:blackjack": {
+  "status": "filled",
+  "gloss": "A common gambling card game in casinos, where the object is to get as close to 21 without going over.",
+  "lang_found": "en"
+ },
+ "en:blackhole": {
+  "status": "no-definition"
+ },
+ "en:blackpoll": {
+  "status": "filled",
+  "gloss": "A North American warbler, Setophaga striata, the male of which has a black patch on its head",
+  "lang_found": "en"
+ },
+ "en:blackmail": {
+  "status": "filled",
+  "gloss": "The extortion of money or favors by threats of public accusation, critique, or exposure.",
+  "lang_found": "en"
+ },
+ "en:blacklist": {
+  "status": "filled",
+  "gloss": "A list or set of people or entities to be shunned or banned, disallowed or blocked.",
+  "lang_found": "en"
+ },
+ "en:blacktail": {
+  "status": "filled",
+  "gloss": "A fish: the ruffe or pope (Gymnocephalus cernua)",
+  "lang_found": "en"
+ },
+ "en:blackroot": {
+  "status": "filled",
+  "gloss": "Several North American plants with black roots of: genus Pterocaulon, such as Pterocaulon pycnostachyum (dense-spike blackroot) and Pterocaulon virgatum (wand blackroot) species Veronicastrum virginicum (Culver's root)\u2026",
+  "lang_found": "en"
+ },
+ "en:blanker": {
+  "status": "filled",
+  "gloss": "An early form of screensaver that blanked out the screen display when it was not in use.",
+  "lang_found": "en"
+ },
+ "en:blackware": {
+  "status": "filled",
+  "gloss": "Any pottery of a black or nearly black colour.",
+  "lang_found": "en"
+ },
+ "en:blankest": {
+  "status": "filled",
+  "gloss": "superlative form of blank: most blank",
+  "lang_found": "en"
+ },
+ "en:blanky": {
+  "status": "filled",
+  "gloss": "A mild intensifier, expressing irritation.",
+  "lang_found": "en"
+ },
+ "en:blanketlike": {
+  "status": "filled",
+  "gloss": "Resembling or characteristic of a blanket.",
+  "lang_found": "en"
+ },
+ "en:blankie": {
+  "status": "filled",
+  "gloss": "A blanket, especially one used as a security blanket.",
+  "lang_found": "en"
+ },
+ "en:blanketweed": {
+  "status": "filled",
+  "gloss": "a filamentous alga often found in ponds",
+  "lang_found": "en"
+ },
+ "en:bleachorexia": {
+  "status": "filled",
+  "gloss": "An unhealthy obsession with whitening one's teeth.",
+  "lang_found": "en"
+ },
+ "en:bleachery": {
+  "status": "filled",
+  "gloss": "A place, building or an establishment where bleaching of textiles is done.",
+  "lang_found": "en"
+ },
+ "en:bleachfield": {
+  "status": "filled",
+  "gloss": "A field where cloth or clothing is laid out to be bleached by the sun or water.",
+  "lang_found": "en"
+ },
+ "en:bleachlike": {
+  "status": "filled",
+  "gloss": "Resembling or characteristic of bleach.",
+  "lang_found": "en"
+ },
+ "en:bleaker": {
+  "status": "filled",
+  "gloss": "comparative form of bleak: more bleak",
+  "lang_found": "en"
+ },
+ "en:bleakest": {
+  "status": "filled",
+  "gloss": "superlative form of bleak: most bleak",
+  "lang_found": "en"
+ },
+ "en:blinder": {
+  "status": "filled",
+  "gloss": "comparative form of blind: more blind",
+  "lang_found": "en"
+ },
+ "en:blinders": {
+  "status": "filled",
+  "gloss": "plural of blinder",
+  "lang_found": "en"
+ },
+ "en:blindfish": {
+  "status": "filled",
+  "gloss": "Any of various fish, having only rudimentary eyes, that inhabit underground waters.",
+  "lang_found": "en"
+ },
+ "en:blindfold": {
+  "status": "filled",
+  "gloss": "A covering, usually a bandage, for the eyes, blocking light to the eyes.",
+  "lang_found": "en"
+ },
+ "en:blindest": {
+  "status": "filled",
+  "gloss": "superlative form of blind: most blind",
+  "lang_found": "en"
+ },
+ "en:purblind": {
+  "status": "filled",
+  "gloss": "Of a person: having impaired vision; partially blind; dim-sighted.",
+  "lang_found": "en"
+ },
+ "en:blindness": {
+  "status": "filled",
+  "gloss": "The condition of being blind; unable to see.",
+  "lang_found": "en"
+ },
+ "en:blindside": {
+  "status": "filled",
+  "gloss": "A driver's field of blindness around an automobile; the side areas behind the driver.",
+  "lang_found": "en"
+ },
+ "en:miniblind": {
+  "status": "filled",
+  "gloss": "A Venetian blind with very narrow slats.",
+  "lang_found": "en"
+ },
+ "en:blindworm": {
+  "status": "filled",
+  "gloss": "Anguis fragilis (slowworm), a small species of legless lizard.",
+  "lang_found": "en"
+ },
+ "en:blindspot": {
+  "status": "no-definition"
+ },
+ "en:blindsight": {
+  "status": "filled",
+  "gloss": "The responsivity shown by some blind or partially blind people to visual stimuli of which they are not consciously aware.",
+  "lang_found": "en"
+ },
+ "en:moon-blind": {
+  "status": "filled",
+  "gloss": "Sight-impaired by the equine eye-disease moon blindness.",
+  "lang_found": "en"
+ },
+ "en:word-blind": {
+  "status": "filled",
+  "gloss": "Describes a person who suffers from word blindness or alexia.",
+  "lang_found": "en"
+ },
+ "en:night-blind": {
+  "status": "filled",
+  "gloss": "Unable to see clearly in low light; suffering from night blindness.",
+  "lang_found": "en"
+ },
+ "en:snow-blind": {
+  "status": "filled",
+  "gloss": "Affected by snow blindness; temporarily blinded by light reflected off snow.",
+  "lang_found": "en"
+ },
+ "en:stereoblind": {
+  "status": "filled",
+  "gloss": "Unable to use stereopsis for depth perception.",
+  "lang_found": "en"
+ },
+ "en:blonder": {
+  "status": "filled",
+  "gloss": "comparative form of blond: more blond",
+  "lang_found": "en"
+ },
+ "en:double-blind": {
+  "status": "filled",
+  "gloss": "Describing an experiment (usually medical) in which some information which might influence the experiment is withheld from two parties.",
+  "lang_found": "en"
+ },
+ "en:blondest": {
+  "status": "filled",
+  "gloss": "superlative form of blond: most blond",
+  "lang_found": "en"
+ },
+ "en:blondish": {
+  "status": "filled",
+  "gloss": "Somewhat blond in colour.",
+  "lang_found": "en"
+ },
+ "en:ash-blonde": {
+  "status": "no-definition"
+ },
+ "en:dirty-blond": {
+  "status": "no-entry"
+ },
+ "en:ash-blond": {
+  "status": "no-definition"
+ },
+ "en:dumb-blond": {
+  "status": "no-entry"
+ },
+ "en:ultrablond": {
+  "status": "filled",
+  "gloss": "Very strikingly blond.",
+  "lang_found": "en"
+ },
+ "en:dumb-blonde": {
+  "status": "no-entry"
+ },
+ "en:white-blond": {
+  "status": "no-entry"
+ },
+ "en:bottle-blond": {
+  "status": "filled",
+  "gloss": "Having bleached hair in a shade of blond",
+  "lang_found": "en"
+ },
+ "en:dirty-blonde": {
+  "status": "no-entry"
+ },
+ "en:bottle-blonde": {
+  "status": "no-entry"
+ },
+ "en:white-blonde": {
+  "status": "no-entry"
+ },
+ "en:peroxide-blond": {
+  "status": "no-entry"
+ },
+ "en:platinum-blond": {
+  "status": "no-entry"
+ },
+ "en:peroxide-blonde": {
+  "status": "no-entry"
+ },
+ "en:platinum-blonde": {
+  "status": "no-entry"
+ },
+ "en:dishwater-blond": {
+  "status": "no-entry"
+ },
+ "en:dishwater-blonde": {
+  "status": "no-entry"
+ },
+ "en:strawberry-blond": {
+  "status": "no-entry"
+ },
+ "en:grue": {
+  "status": "filled",
+  "gloss": "To be frightened; also, to shudder with fear; to quake, to tremble.",
+  "lang_found": "en"
+ },
+ "en:strawberry-blonde": {
+  "status": "no-entry"
+ },
+ "en:bleen": {
+  "status": "filled",
+  "gloss": "Of an object, blue when first observed before a specified time or green when first observed after that time.",
+  "lang_found": "en"
+ },
+ "en:bluer": {
+  "status": "filled",
+  "gloss": "comparative form of blue: more blue",
+  "lang_found": "en"
+ },
+ "en:bluest": {
+  "status": "filled",
+  "gloss": "superlative form of blue: most blue",
+  "lang_found": "en"
+ },
+ "en:bluet": {
+  "status": "filled",
+  "gloss": "Any of several different plants, from several genera, having bluish flowers. Centaurea, a plant genus in the family Asteraceae Several plant genera in the family Rubiaceae, notably Houstonia and Oldenlandiopsis.",
+  "lang_found": "en"
+ },
+ "en:bluesy": {
+  "status": "filled",
+  "gloss": "Characteristic of, or similar to, blues music.",
+  "lang_found": "en"
+ },
+ "en:bluish": {
+  "status": "filled",
+  "gloss": "Having a tint or hue similar to the colour blue.",
+  "lang_found": "en"
+ },
+ "en:bluecap": {
+  "status": "filled",
+  "gloss": "A bird, the blue titmouse.",
+  "lang_found": "en"
+ },
+ "en:blueish": {
+  "status": "no-definition"
+ },
+ "en:bluefin": {
+  "status": "filled",
+  "gloss": "bluefin tuna, any of a number of types of tuna characterised by their blue fins.",
+  "lang_found": "en"
+ },
+ "en:blue-red": {
+  "status": "filled",
+  "gloss": "Of a colour between blue and red; purple or crimson.",
+  "lang_found": "en"
+ },
+ "en:bluetit": {
+  "status": "no-definition"
+ },
+ "en:blue-sky": {
+  "status": "filled",
+  "gloss": "Involving or relating to fake stocks and bonds.",
+  "lang_found": "en"
+ },
+ "en:blueback": {
+  "status": "filled",
+  "gloss": "Any of several fish: A lake trout (Salmo oquassa).",
+  "lang_found": "en"
+ },
+ "en:bluebell": {
+  "status": "filled",
+  "gloss": "Various flowering plants with blue, usually pendulous, flowers.",
+  "lang_found": "en"
+ },
+ "en:bluebeat": {
+  "status": "filled",
+  "gloss": "Any of various styles of Jamaican music, popular in the United Kingdom in the 1960s, precursor of reggae.",
+  "lang_found": "en"
+ },
+ "en:bluebill": {
+  "status": "filled",
+  "gloss": "Any member of the genus Aythya of scaups.",
+  "lang_found": "en"
+ },
+ "en:bluebird": {
+  "status": "filled",
+  "gloss": "Any of various North American birds of the genus Sialia in the thrush family. Their plumage is blue or blue and red.",
+  "lang_found": "en"
+ },
+ "en:bluefish": {
+  "status": "filled",
+  "gloss": "A voracious fish (Pomatomus saltatrix) found in waters of the Atlantic and Indian Ocean.",
+  "lang_found": "en"
+ },
+ "en:bluecoat": {
+  "status": "filled",
+  "gloss": "A pupil attending any of certain prestigious British schools having a traditional dress code.",
+  "lang_found": "en"
+ },
+ "en:bluegill": {
+  "status": "filled",
+  "gloss": "Any member of the species Lepomis macrochirus of North American sunfish.",
+  "lang_found": "en"
+ },
+ "en:bluehead": {
+  "status": "filled",
+  "gloss": "The blunt-headed wrasse or blue-headed wrasse, a fish of the species Thalassoma amblycephalum or Thalassoma bifasciatum.",
+  "lang_found": "en"
+ },
+ "en:blueline": {
+  "status": "filled",
+  "gloss": "A reproduction of the material submitted for printing, computer-generated or printed from film, provided to the customer for approval before the material is printed.",
+  "lang_found": "en"
+ },
+ "en:bluenose": {
+  "status": "filled",
+  "gloss": "A prude.",
+  "lang_found": "en"
+ },
+ "en:bluesman": {
+  "status": "filled",
+  "gloss": "a male blues musician",
+  "lang_found": "en"
+ },
+ "en:bluewash": {
+  "status": "filled",
+  "gloss": "To use a blue paint or glaze.",
+  "lang_found": "en"
+ },
+ "en:bluetail": {
+  "status": "filled",
+  "gloss": "Either of two species of passerine bird in the genus Tarsiger.",
+  "lang_found": "en"
+ },
+ "en:blueweed": {
+  "status": "filled",
+  "gloss": "Any member of any of several species of plants with blue flowers: Chicory (Cichorium intybus).",
+  "lang_found": "en"
+ },
+ "en:bluewing": {
+  "status": "filled",
+  "gloss": "A blue-winged teal (Spatula discors, syn. Anas discors)",
+  "lang_found": "en"
+ },
+ "en:blue-chip": {
+  "status": "no-definition"
+ },
+ "en:bluebeard": {
+  "status": "filled",
+  "gloss": "Any member of the genus Caryopteris of plants native to eastern Asia, now cultivated in gardens.",
+  "lang_found": "en"
+ },
+ "en:brought": {
+  "status": "filled",
+  "gloss": "simple past and past participle of bring",
+  "lang_found": "en"
+ },
+ "en:upbring": {
+  "status": "filled",
+  "gloss": "To bring up.",
+  "lang_found": "en"
+ },
+ "en:burdenest": {
+  "status": "filled",
+  "gloss": "second-person singular simple present indicative of burden",
+  "lang_found": "en"
+ },
+ "en:burdensome": {
+  "status": "filled",
+  "gloss": "Characteristic of a burden; arduous or demanding.",
+  "lang_found": "en"
+ },
+ "en:burdeneth": {
+  "status": "filled",
+  "gloss": "third-person singular simple present indicative of burden",
+  "lang_found": "en"
+ },
+ "en:commendatory": {
+  "status": "filled",
+  "gloss": "Serving to commend or compliment; complimentary.",
+  "lang_found": "en"
+ },
+ "en:commendest": {
+  "status": "filled",
+  "gloss": "second-person singular simple present indicative of commend",
+  "lang_found": "en"
+ },
+ "en:conveyer": {
+  "status": "no-definition"
+ },
+ "en:conveyee": {
+  "status": "filled",
+  "gloss": "One to whom a title is transferred by conveyance.",
+  "lang_found": "en"
+ },
+ "en:conveyable": {
+  "status": "filled",
+  "gloss": "Able to be conveyed, especially from one owner to another.",
+  "lang_found": "en"
+ },
+ "en:conveyor": {
+  "status": "filled",
+  "gloss": "A person that conveys, transports or delivers.",
+  "lang_found": "en"
+ },
+ "en:conveyest": {
+  "status": "filled",
+  "gloss": "second-person singular simple present indicative of convey",
+  "lang_found": "en"
+ },
+ "en:conveyeth": {
+  "status": "filled",
+  "gloss": "third-person singular simple present indicative of convey",
+  "lang_found": "en"
+ },
+ "en:databox": {
+  "status": "filled",
+  "gloss": "A sidebox within a book or article, containing illustrative data.",
+  "lang_found": "en"
+ },
+ "en:databank": {
+  "status": "filled",
+  "gloss": "A database (collection of organized information in a regular structure).",
+  "lang_found": "en"
+ },
+ "en:database": {
+  "status": "filled",
+  "gloss": "A collection of (usually) organized information in a regular structure, usually but not necessarily in a machine-readable format accessible by a computer.",
+  "lang_found": "en"
+ },
+ "en:datapath": {
+  "status": "no-definition"
+ },
+ "en:databook": {
+  "status": "filled",
+  "gloss": "A handbook containing data or statistics.",
+  "lang_found": "en"
+ },
+ "en:datalike": {
+  "status": "filled",
+  "gloss": "Resembling or characteristic of data.",
+  "lang_found": "en"
+ },
+ "en:viewdata": {
+  "status": "filled",
+  "gloss": "An information retrieval service of the 1970s and 1980s permitting subscribers to access a remote database and receive requested data on a video display.",
+  "lang_found": "en"
+ },
+ "en:metadata": {
+  "status": "filled",
+  "gloss": "Data that describes other data, serving as an informative label.",
+  "lang_found": "en"
+ },
+ "en:microdata": {
+  "status": "filled",
+  "gloss": "Data concerning individuals in a trial, survey etc.",
+  "lang_found": "en"
+ },
+ "en:datasheet": {
+  "status": "filled",
+  "gloss": "A document summarizing the performance and other technical characteristics of a product.",
+  "lang_found": "en"
+ },
+ "en:pseudodata": {
+  "status": "filled",
+  "gloss": "Data that is artificially generated in order to test a program; test data.",
+  "lang_found": "en"
+ },
+ "en:datebook": {
+  "status": "filled",
+  "gloss": "A book in which appointments are kept, each listed beside the day when it occurs.",
+  "lang_found": "en"
+ },
+ "en:update": {
+  "status": "filled",
+  "gloss": "An additional piece of information, an addition to existing information.",
+  "lang_found": "en"
+ },
+ "en:datacentric": {
+  "status": "filled",
+  "gloss": "Having a focus on data.",
+  "lang_found": "en"
+ },
+ "en:dateline": {
+  "status": "filled",
+  "gloss": "A line at the beginning of a document (such as a newspaper article) stating the place of origin and typically the date, and often written in capital letters.",
+  "lang_found": "en"
+ },
+ "en:datelike": {
+  "status": "filled",
+  "gloss": "Resembling or characteristic of a date (the fruit).",
+  "lang_found": "en"
+ },
+ "en:stardate": {
+  "status": "filled",
+  "gloss": "A date according to the fictional system of time measurement developed for Star Trek.",
+  "lang_found": "en"
+ },
+ "en:cyberdate": {
+  "status": "filled",
+  "gloss": "A person who takes part in cyberdating.",
+  "lang_found": "en"
+ },
+ "en:metadatum": {
+  "status": "filled",
+  "gloss": "One piece of metadata; a piece of information describing a piece of data.",
+  "lang_found": "en"
+ },
+ "en:datestone": {
+  "status": "filled",
+  "gloss": "An embedded stone with a date carved into it.",
+  "lang_found": "en"
+ },
+ "en:demand-driven": {
+  "status": "filled",
+  "gloss": "Referring to a manufacturer tailoring one's production according to actual orders and changing customer demand rather than forecasting sales.",
+  "lang_found": "en"
+ },
+ "en:despiseth": {
+  "status": "filled",
+  "gloss": "third-person singular simple present indicative of despise",
+  "lang_found": "en"
+ },
+ "en:despicable": {
+  "status": "filled",
+  "gloss": "Fit or deserving to be despised; contemptible; mean.",
+  "lang_found": "en"
+ },
+ "en:deviator": {
+  "status": "filled",
+  "gloss": "That which deviates, or causes deviation",
+  "lang_found": "en"
+ },
+ "en:donatee": {
+  "status": "filled",
+  "gloss": "Someone who has received a donation or someone who needs a donation.",
+  "lang_found": "en"
+ },
+ "en:donationware": {
+  "status": "filled",
+  "gloss": "A variant of freeware that offers an option to its user to donate money to the program's author.",
+  "lang_found": "en"
+ },
+ "en:microdonation": {
+  "status": "filled",
+  "gloss": "A donation of a very small amount.",
+  "lang_found": "en"
+ },
+ "en:hemodonation": {
+  "status": "filled",
+  "gloss": "Donation of blood.",
+  "lang_found": "en"
+ },
+ "en:megadose": {
+  "status": "filled",
+  "gloss": "A dose of drug or vitamin far exceeding the normal or recommended amount, and usually given intentionally. Compare overdose.",
+  "lang_found": "en"
+ },
+ "en:donator": {
+  "status": "filled",
+  "gloss": "Donor, one who donates.",
+  "lang_found": "en"
+ },
+ "en:euphoric": {
+  "status": "filled",
+  "gloss": "Feeling great well-being or elation or intense happiness; characterized by euphoria.",
+  "lang_found": "en"
+ },
+ "en:microdose": {
+  "status": "filled",
+  "gloss": "A very low dose of a substance.",
+  "lang_found": "en"
+ },
+ "en:euphoriant": {
+  "status": "filled",
+  "gloss": "A drug, stimulus, or other agent that produces feelings of euphoria.",
+  "lang_found": "en"
+ },
+ "en:expectest": {
+  "status": "filled",
+  "gloss": "second-person singular simple present indicative of expect",
+  "lang_found": "en"
+ },
+ "en:euphorically": {
+  "status": "filled",
+  "gloss": "In a euphoric manner.",
+  "lang_found": "en"
+ },
+ "en:penny-farthing": {
+  "status": "no-definition"
+ },
+ "en:ferretlike": {
+  "status": "filled",
+  "gloss": "Resembling or characteristic of a ferret.",
+  "lang_found": "en"
+ },
+ "en:farfetch": {
+  "status": "filled",
+  "gloss": "Anything brought from afar, or brought about with studious care; a deep stratagem.",
+  "lang_found": "en"
+ },
+ "en:flamer": {
+  "status": "filled",
+  "gloss": "A very flamboyant (\"flaming\"), effeminate gay male.",
+  "lang_found": "en"
+ },
+ "en:aflame": {
+  "status": "filled",
+  "gloss": "Often preceded by set: in or into flames; so as to be burned by fire.",
+  "lang_found": "en"
+ },
+ "en:flamelet": {
+  "status": "filled",
+  "gloss": "A small flame.",
+  "lang_found": "en"
+ },
+ "en:midflame": {
+  "status": "filled",
+  "gloss": "At half the height of a flame.",
+  "lang_found": "en"
+ },
+ "en:flameout": {
+  "status": "filled",
+  "gloss": "The act of flaming out or burning out; extinguishing.",
+  "lang_found": "en"
+ },
+ "en:flame-out": {
+  "status": "no-definition"
+ },
+ "en:hearthflame": {
+  "status": "filled",
+  "gloss": "The fire that burns in a hearth.",
+  "lang_found": "en"
+ },
+ "en:flameproof": {
+  "status": "filled",
+  "gloss": "Resistant to catching fire.",
+  "lang_found": "en"
+ },
+ "en:flamekeeper": {
+  "status": "filled",
+  "gloss": "One who tends a fire that must be kept burning (in various pagan practices).",
+  "lang_found": "en"
+ },
+ "en:flamelike": {
+  "status": "filled",
+  "gloss": "Resembling a flame or its colour.",
+  "lang_found": "en"
+ },
+ "en:flame-thrower": {
+  "status": "no-definition"
+ },
+ "en:afoot": {
+  "status": "filled",
+  "gloss": "On foot. (means of locomotion, walking)",
+  "lang_found": "en"
+ },
+ "en:flame-retardant": {
+  "status": "filled",
+  "gloss": "Hard to ignite; not supporting or conveying flame; tending to curtail flames' spread.",
+  "lang_found": "en"
+ },
+ "en:flamethrowing": {
+  "status": "filled",
+  "gloss": "Throwing out flames.",
+  "lang_found": "en"
+ },
+ "en:finfoot": {
+  "status": "filled",
+  "gloss": "Three species in three monospecific genera of aquatic bird in the family Heliornithidae.",
+  "lang_found": "en"
+ },
+ "en:footly": {
+  "status": "filled",
+  "gloss": "Of, pertaining to, or characteristic of the foot or feet.",
+  "lang_found": "en"
+ },
+ "en:footbag": {
+  "status": "filled",
+  "gloss": "A small beanbag or sandbag used as a ball in a number of sports and games. It is typically controlled by the feet, but in some sports every part of the body except the hands and arms may be used.",
+  "lang_found": "en"
+ },
+ "en:footboy": {
+  "status": "filled",
+  "gloss": "A serving boy, attendant, page with similar duties to those of an adult footman.",
+  "lang_found": "en"
+ },
+ "en:foothot": {
+  "status": "filled",
+  "gloss": "Without stopping or slowing down; immediately, at once.",
+  "lang_found": "en"
+ },
+ "en:footman": {
+  "status": "filled",
+  "gloss": "A soldier who marches and fights on foot; a foot soldier.",
+  "lang_found": "en"
+ },
+ "en:footlog": {
+  "status": "filled",
+  "gloss": "A log used as a footbridge.",
+  "lang_found": "en"
+ },
+ "en:footpad": {
+  "status": "filled",
+  "gloss": "The soft underside of an animal's paw.",
+  "lang_found": "en"
+ },
+ "en:footpeg": {
+  "status": "filled",
+  "gloss": "Part of a motorbike, kayak, etc. to be pushed against with the foot.",
+  "lang_found": "en"
+ },
+ "en:footway": {
+  "status": "filled",
+  "gloss": "A passage reserved only for pedestrians.",
+  "lang_found": "en"
+ },
+ "en:footsie": {
+  "status": "filled",
+  "gloss": "A flirting game where two people touch their feet together, under a table or otherwise concealed, as a romantic prelude.",
+  "lang_found": "en"
+ },
+ "en:footrot": {
+  "status": "filled",
+  "gloss": "A hoof infection, infectious pododermatitis, that is commonly found in sheep, goat, and cattle.",
+  "lang_found": "en"
+ },
+ "en:midfoot": {
+  "status": "filled",
+  "gloss": "In the middle of one's foot; between the heel and the toes",
+  "lang_found": "en"
+ },
+ "en:pigfoot": {
+  "status": "filled",
+  "gloss": "A marine fish (Scorpaena porcus), native to Europe.",
+  "lang_found": "en"
+ },
+ "en:webfoot": {
+  "status": "filled",
+  "gloss": "A foot that has toes connected by folds of skin.",
+  "lang_found": "en"
+ },
+ "en:backfoot": {
+  "status": "filled",
+  "gloss": "To put on the defensive; to put off balance.",
+  "lang_found": "en"
+ },
+ "en:clubfoot": {
+  "status": "filled",
+  "gloss": "A congenital deformity of the foot in which the ankle, heel and toes are twisted.",
+  "lang_found": "en"
+ },
+ "en:crowfoot": {
+  "status": "filled",
+  "gloss": "Any of many plants, mostly of subgenus Ranunculus subg. Batrachium, that have a leaf shaped somewhat like a bird's foot; especially the buttercups.",
+  "lang_found": "en"
+ },
+ "en:barefoot": {
+  "status": "filled",
+  "gloss": "Wearing nothing on the feet.",
+  "lang_found": "en"
+ },
+ "en:clawfoot": {
+  "status": "filled",
+  "gloss": "A condition of the human foot in which the sole of the foot is distinctly hollow when bearing weight, i.e. it has a fixed plantar flexion.",
+  "lang_found": "en"
+ },
+ "en:dry-foot": {
+  "status": "filled",
+  "gloss": "With dry feet; without getting the feet wet.",
+  "lang_found": "en"
+ },
+ "en:foalfoot": {
+  "status": "filled",
+  "gloss": "coltsfoot",
+  "lang_found": "en"
+ },
+ "en:footband": {
+  "status": "filled",
+  "gloss": "A group of foot soldiers.",
+  "lang_found": "en"
+ },
+ "en:flatfoot": {
+  "status": "filled",
+  "gloss": "A condition in which the arch of the foot makes contact with the ground.",
+  "lang_found": "en"
+ },
+ "en:football": {
+  "status": "filled",
+  "gloss": "A sport played on foot in which teams attempt to get a ball into a goal or zone defended by the other team.",
+  "lang_found": "en"
+ },
+ "en:footbath": {
+  "status": "filled",
+  "gloss": "The act of soaking or washing the feet.",
+  "lang_found": "en"
+ },
+ "en:footfall": {
+  "status": "filled",
+  "gloss": "The sound made by a footstep; also, the footstep or step itself.",
+  "lang_found": "en"
+ },
+ "en:footcare": {
+  "status": "filled",
+  "gloss": "The care of the feet.",
+  "lang_found": "en"
+ },
+ "en:footfuck": {
+  "status": "filled",
+  "gloss": "The act of sexual penetration with the feet or toes.",
+  "lang_found": "en"
+ },
+ "en:foothold": {
+  "status": "filled",
+  "gloss": "A solid grip with the feet.",
+  "lang_found": "en"
+ },
+ "en:footgear": {
+  "status": "filled",
+  "gloss": "Sturdy footwear.",
+  "lang_found": "en"
+ },
+ "en:foothalt": {
+  "status": "filled",
+  "gloss": "footrot (disease affecting the feet of animals e.g. sheep).",
+  "lang_found": "en"
+ },
+ "en:foothill": {
+  "status": "filled",
+  "gloss": "A hill at the base of a mountain or mountain range.",
+  "lang_found": "en"
+ },
+ "en:footlike": {
+  "status": "filled",
+  "gloss": "Resembling a foot.",
+  "lang_found": "en"
+ },
+ "en:footling": {
+  "status": "filled",
+  "gloss": "trivial, silly and irritating.",
+  "lang_found": "en"
+ },
+ "en:footnote": {
+  "status": "filled",
+  "gloss": "A short piece of text, often numbered, placed at the bottom of a printed page, that adds a comment, citation, reference etc, to a designated part of the main text.",
+  "lang_found": "en"
+ },
+ "en:fortyfold": {
+  "status": "filled",
+  "gloss": "By a multiple of forty; by forty times as much or as many.",
+  "lang_found": "en"
+ },
+ "en:fortypenny": {
+  "status": "filled",
+  "gloss": "Having a value or cost of forty pence.",
+  "lang_found": "en"
+ },
+ "en:microfortnight": {
+  "status": "filled",
+  "gloss": "A period of time equal to one millionth of a fortnight, or exactly 1.2096 seconds.",
+  "lang_found": "en"
+ },
+ "en:forty-leven": {
+  "status": "filled",
+  "gloss": "Pronunciation spelling of forty-eleven, quite a lot.",
+  "lang_found": "en"
+ },
+ "en:fortyish": {
+  "status": "filled",
+  "gloss": "Close to the number forty",
+  "lang_found": "en"
+ },
+ "en:fourgie": {
+  "status": "filled",
+  "gloss": "An act of group sex between four people; a foursome.",
+  "lang_found": "en"
+ },
+ "en:fourball": {
+  "status": "filled",
+  "gloss": "A match between two teams of two golfers, each playing his or her own ball throughout the round rather than alternating shots, and each hole won by the team whose individual golfer has the lowest score.",
+  "lang_found": "en"
+ },
+ "en:fourish": {
+  "status": "filled",
+  "gloss": "Any time close to four o'clock.",
+  "lang_found": "en"
+ },
+ "en:fourpeat": {
+  "status": "filled",
+  "gloss": "To win something four times consecutively.",
+  "lang_found": "en"
+ },
+ "en:fourfold": {
+  "status": "filled",
+  "gloss": "Four times as great; quadruple.",
+  "lang_found": "en"
+ },
+ "en:fourling": {
+  "status": "filled",
+  "gloss": "One of four children born at the same birth; a quadruplet.",
+  "lang_found": "en"
+ },
+ "en:fourplex": {
+  "status": "filled",
+  "gloss": "A quadplex.",
+  "lang_found": "en"
+ },
+ "en:foursome": {
+  "status": "filled",
+  "gloss": "A group of four, a quartet or a game (such as golf) played by four players, especially by two teams of two.",
+  "lang_found": "en"
+ },
+ "en:four-ball": {
+  "status": "no-definition"
+ },
+ "en:four-peat": {
+  "status": "filled",
+  "gloss": "To win something four times consecutively.",
+  "lang_found": "en"
+ },
+ "en:four-eyes": {
+  "status": "filled",
+  "gloss": "A person who wears spectacles/eyeglasses.",
+  "lang_found": "en"
+ },
+ "en:four-star": {
+  "status": "no-entry"
+ },
+ "en:fourpence": {
+  "status": "filled",
+  "gloss": "A monetary amount of four pence.",
+  "lang_found": "en"
+ },
+ "en:fourpenny": {
+  "status": "filled",
+  "gloss": "Costing fourpence.",
+  "lang_found": "en"
+ },
+ "en:fourscore": {
+  "status": "filled",
+  "gloss": "Eighty.",
+  "lang_found": "en"
+ },
+ "en:four-color": {
+  "status": "no-entry"
+ },
+ "en:four-flush": {
+  "status": "filled",
+  "gloss": "Four cards of the same suit.",
+  "lang_found": "en"
+ },
+ "en:fourfooted": {
+  "status": "no-definition"
+ },
+ "en:fourhanded": {
+  "status": "filled",
+  "gloss": "Having four hands; quadrumanous.",
+  "lang_found": "en"
+ },
+ "en:foursquare": {
+  "status": "filled",
+  "gloss": "Having four equal sides; square.",
+  "lang_found": "en"
+ },
+ "en:four-handed": {
+  "status": "no-definition"
+ },
+ "en:four-poster": {
+  "status": "filled",
+  "gloss": "Having four vertical columns, one in each corner, that support a tester, so that curtains can be hung to exclude draughts from the sleeper.",
+  "lang_found": "en"
+ },
+ "en:two-by-four": {
+  "status": "filled",
+  "gloss": "Measuring two inches by four inches.",
+  "lang_found": "en"
+ },
+ "en:four-bagger": {
+  "status": "filled",
+  "gloss": "A home run.",
+  "lang_found": "en"
+ },
+ "en:four-in-hand": {
+  "status": "filled",
+  "gloss": "A carriage drawn by four horses controlled by one driver.",
+  "lang_found": "en"
+ },
+ "en:four-by-four": {
+  "status": "filled",
+  "gloss": "A four-wheel-drive vehicle with a four-speed transmission.",
+  "lang_found": "en"
+ },
+ "en:four-pounder": {
+  "status": "filled",
+  "gloss": "A cannon capable of firing shot weighing four pounds.",
+  "lang_found": "en"
+ },
+ "en:four-on-the-floor": {
+  "status": "filled",
+  "gloss": "A four-speed manual transmission whose gearshift lever is mounted beside the driver on the floor of the vehicle.",
+  "lang_found": "en"
+ },
+ "en:fourteenish": {
+  "status": "filled",
+  "gloss": "Of about fourteen years of age.",
+  "lang_found": "en"
+ },
+ "en:four-dimensional": {
+  "status": "filled",
+  "gloss": "Having four dimensions; being measurable along four mutually perpendicular axes.",
+  "lang_found": "en"
+ },
+ "en:fourteenpence": {
+  "status": "filled",
+  "gloss": "The monetary amount of fourteen pence.",
+  "lang_found": "en"
+ },
+ "en:fourteenpenny": {
+  "status": "filled",
+  "gloss": "Having a value or cost of fourteenpence.",
+  "lang_found": "en"
+ },
+ "en:hypnoses": {
+  "status": "filled",
+  "gloss": "plural of hypnosis",
+  "lang_found": "en"
+ },
+ "en:fourteenfold": {
+  "status": "filled",
+  "gloss": "By a factor of fourteen.",
+  "lang_found": "en"
+ },
+ "en:narcohypnosis": {
+  "status": "filled",
+  "gloss": "A hypnotic state induced by narcotics.",
+  "lang_found": "en"
+ },
+ "en:hypnotically": {
+  "status": "filled",
+  "gloss": "In a hypnotic manner.",
+  "lang_found": "en"
+ },
+ "en:inferrest": {
+  "status": "filled",
+  "gloss": "second-person singular simple present indicative of infer",
+  "lang_found": "en"
+ },
+ "en:akin": {
+  "status": "filled",
+  "gloss": "Of persons, of the same kin; related by blood.",
+  "lang_found": "en"
+ },
+ "en:inferreth": {
+  "status": "filled",
+  "gloss": "third-person singular simple present indicative of infer",
+  "lang_found": "en"
+ },
+ "en:kinfolk": {
+  "status": "filled",
+  "gloss": "Relatives, relations.",
+  "lang_found": "en"
+ },
+ "en:kinsman": {
+  "status": "filled",
+  "gloss": "A male relative.",
+  "lang_found": "en"
+ },
+ "en:kinslayer": {
+  "status": "filled",
+  "gloss": "One who slays his or her own kin; a parricide.",
+  "lang_found": "en"
+ },
+ "en:kinswoman": {
+  "status": "filled",
+  "gloss": "A female relative.",
+  "lang_found": "en"
+ },
+ "en:kinda": {
+  "status": "filled",
+  "gloss": "Kind of; somewhat.",
+  "lang_found": "en"
+ },
+ "en:kinder": {
+  "status": "filled",
+  "gloss": "comparative form of kind: more kind",
+  "lang_found": "en"
+ },
+ "en:kindly": {
+  "status": "filled",
+  "gloss": "Having a kind personality; kind, warm-hearted, sympathetic.",
+  "lang_found": "en"
+ },
+ "en:kindest": {
+  "status": "filled",
+  "gloss": "superlative form of kind: most kind",
+  "lang_found": "en"
+ },
+ "en:kinglet": {
+  "status": "filled",
+  "gloss": "A petty king; a king ruling over a small or unimportant territory.",
+  "lang_found": "en"
+ },
+ "en:kindhearted": {
+  "status": "filled",
+  "gloss": "Having an innately kind disposition or character.",
+  "lang_found": "en"
+ },
+ "en:kingly": {
+  "status": "filled",
+  "gloss": "Of or belonging to a king or kings; exercised by a king.",
+  "lang_found": "en"
+ },
+ "en:merking": {
+  "status": "filled",
+  "gloss": "A mermaid king; the king of the merfolk.",
+  "lang_found": "en"
+ },
+ "en:kingbird": {
+  "status": "filled",
+  "gloss": "Any of various large insectivorous tyrant-flycatchers of the genus Tyrannus.",
+  "lang_found": "en"
+ },
+ "en:kinglike": {
+  "status": "filled",
+  "gloss": "Resembling or characteristic of a king.",
+  "lang_found": "en"
+ },
+ "en:kingbolt": {
+  "status": "filled",
+  "gloss": "The main bolt of a structure, especially the bolt in a vehicle that links the chassis to the axle, providing the steering pivot.",
+  "lang_found": "en"
+ },
+ "en:kingling": {
+  "status": "filled",
+  "gloss": "A kinglet; a petty king or ruler.",
+  "lang_found": "en"
+ },
+ "en:make-king": {
+  "status": "filled",
+  "gloss": "A king-maker.",
+  "lang_found": "en"
+ },
+ "en:kingmaker": {
+  "status": "filled",
+  "gloss": "Someone who has strong influence over the choice of a leader.",
+  "lang_found": "en"
+ },
+ "en:kingcraft": {
+  "status": "filled",
+  "gloss": "The skills needed to rule effectively as a king.",
+  "lang_found": "en"
+ },
+ "en:kingfisher": {
+  "status": "filled",
+  "gloss": "Any of various birds of the suborder Alcedines (or the family Alcedinidae sensu lato), having a large head, short tail and brilliant colouration; they feed mostly on fish. common kingfisher (Alcedo atthis)",
+  "lang_found": "en"
+ },
+ "en:kingmaking": {
+  "status": "filled",
+  "gloss": "The ceremony of crowning a king, or any similar ceremony of endowing a person with high office.",
+  "lang_found": "en"
+ },
+ "en:kingmanship": {
+  "status": "no-entry"
+ },
+ "en:maintainest": {
+  "status": "filled",
+  "gloss": "second-person singular simple present indicative of maintain",
+  "lang_found": "en"
+ },
+ "en:humanure": {
+  "status": "filled",
+  "gloss": "Human excrement that is recycled via composting for agricultural or other purposes.",
+  "lang_found": "en"
+ },
+ "en:macromanage": {
+  "status": "filled",
+  "gloss": "To manage using macro-management.",
+  "lang_found": "en"
+ },
+ "en:momager": {
+  "status": "filled",
+  "gloss": "A showbusiness manager who is also the performer's mother.",
+  "lang_found": "en"
+ },
+ "en:manurelike": {
+  "status": "filled",
+  "gloss": "Resembling or characteristic of manure.",
+  "lang_found": "en"
+ },
+ "en:metaphorical": {
+  "status": "filled",
+  "gloss": "Pertaining to or characterized by a metaphor; figurative; symbolic.",
+  "lang_found": "en"
+ },
+ "en:malaphor": {
+  "status": "filled",
+  "gloss": "An idiom blend: an error in which two similar figures of speech are merged, producing an often nonsensical result.",
+  "lang_found": "en"
+ },
+ "en:morbidness": {
+  "status": "filled",
+  "gloss": "The property of being morbid.",
+  "lang_found": "en"
+ },
+ "en:morselization": {
+  "status": "filled",
+  "gloss": "The process of division into small pieces.",
+  "lang_found": "en"
+ },
+ "en:morbidly": {
+  "status": "filled",
+  "gloss": "In a morbid manner, or to a morbid degree.",
+  "lang_found": "en"
+ },
+ "en:morselize": {
+  "status": "filled",
+  "gloss": "To divide into small pieces",
+  "lang_found": "en"
+ },
+ "en:abortuary": {
+  "status": "filled",
+  "gloss": "A place where abortions are performed.",
+  "lang_found": "en"
+ },
+ "en:murderee": {
+  "status": "filled",
+  "gloss": "A murder victim.",
+  "lang_found": "en"
+ },
+ "en:murderest": {
+  "status": "filled",
+  "gloss": "second-person singular simple present indicative of murder",
+  "lang_found": "en"
+ },
+ "en:murdersome": {
+  "status": "filled",
+  "gloss": "murderous",
+  "lang_found": "en"
+ },
+ "en:murderess": {
+  "status": "filled",
+  "gloss": "Female equivalent of murderer: a woman who commits murder.",
+  "lang_found": "en"
+ },
+ "en:murdereth": {
+  "status": "filled",
+  "gloss": "third-person singular simple present indicative of murder",
+  "lang_found": "en"
+ },
+ "en:murderball": {
+  "status": "filled",
+  "gloss": "A team sport resembling dodgeball in which players are eliminated (\"murdered\") by being struck with the ball.",
+  "lang_found": "en"
+ },
+ "en:murderize": {
+  "status": "filled",
+  "gloss": "To murder.",
+  "lang_found": "en"
+ },
+ "en:conatal": {
+  "status": "filled",
+  "gloss": "Occurring at the same time as birth.",
+  "lang_found": "en"
+ },
+ "en:nationlike": {
+  "status": "filled",
+  "gloss": "Resembling or characteristic of a nation.",
+  "lang_found": "en"
+ },
+ "en:nation-state": {
+  "status": "filled",
+  "gloss": "A political entity (a state) associated with a common national identity (historically, culturally, or ethnically; as with a nation) and a sovereign territorial unit.",
+  "lang_found": "en"
+ },
+ "en:neonatal": {
+  "status": "filled",
+  "gloss": "Of or pertaining to the period of time immediately following birth, or to the newborn.",
+  "lang_found": "en"
+ },
+ "en:nationwide": {
+  "status": "filled",
+  "gloss": "Extending throughout an entire nation.",
+  "lang_found": "en"
+ },
+ "en:nonnative": {
+  "status": "no-definition"
+ },
+ "en:octopussy": {
+  "status": "filled",
+  "gloss": "An octopus.",
+  "lang_found": "en"
+ },
+ "en:octopush": {
+  "status": "filled",
+  "gloss": "The sport of underwater hockey.",
+  "lang_found": "en"
+ },
+ "en:octopuslike": {
+  "status": "filled",
+  "gloss": "Resembling or characteristic of an octopus, for example in having eight (or many) arms.",
+  "lang_found": "en"
+ },
+ "en:offereth": {
+  "status": "filled",
+  "gloss": "third-person singular simple present indicative of offer",
+  "lang_found": "en"
+ },
+ "en:pardoner": {
+  "status": "filled",
+  "gloss": "One who pardons.",
+  "lang_found": "en"
+ },
+ "en:pawnshop": {
+  "status": "filled",
+  "gloss": "The business premises of a pawnbroker; where loans are made, with personal property as security.",
+  "lang_found": "en"
+ },
+ "en:pardonable": {
+  "status": "filled",
+  "gloss": "Capable of being pardoned; worthy of pardon.",
+  "lang_found": "en"
+ },
+ "en:pawnee": {
+  "status": "filled",
+  "gloss": "One or to whom a pledge is delivered as security one who takes anything in pawn.",
+  "lang_found": "en"
+ },
+ "en:pedlock": {
+  "status": "filled",
+  "gloss": "The condition of an area being so crowded that it impedes the flow of pedestrian traffic.",
+  "lang_found": "en"
+ },
+ "en:podia": {
+  "status": "filled",
+  "gloss": "plural of podium",
+  "lang_found": "en"
+ },
+ "en:cyberpioneer": {
+  "status": "filled",
+  "gloss": "A pioneer of cyberspace.",
+  "lang_found": "en"
+ },
+ "en:pheromonal": {
+  "status": "filled",
+  "gloss": "Of or pertaining to a pheromone",
+  "lang_found": "en"
+ },
+ "en:preferrest": {
+  "status": "filled",
+  "gloss": "second-person singular simple present indicative of prefer",
+  "lang_found": "en"
+ },
+ "en:quarterboy": {
+  "status": "filled",
+  "gloss": "A male figure that strikes a bell every quarter of an hour as part of the mechanism of a public clock.",
+  "lang_found": "en"
+ },
+ "en:midquarter": {
+  "status": "filled",
+  "gloss": "Occurring in the middle of a financial quarter.",
+  "lang_found": "en"
+ },
+ "en:quarantinable": {
+  "status": "filled",
+  "gloss": "Subject to quarantine; under quarantine.",
+  "lang_found": "en"
+ },
+ "en:quartersaw": {
+  "status": "filled",
+  "gloss": "Cut radially (towards the heart of the log), at right angles to the growth rings, for stability or the production of decorative patterns.",
+  "lang_found": "en"
+ },
+ "en:quarterstaff": {
+  "status": "filled",
+  "gloss": "A wooden staff with an approximate length between 2 and 2.5 meters, sometimes tipped with iron, used as a weapon in rural England during the Early Modern period.",
+  "lang_found": "en"
+ },
+ "en:hindquarter": {
+  "status": "filled",
+  "gloss": "Either rear half of a side of beef, mutton, veal, lamb or by extension from another edible mammal.",
+  "lang_found": "en"
+ },
+ "en:quarterpace": {
+  "status": "filled",
+  "gloss": "A platform of a staircase where the stair turns at a right angle only.",
+  "lang_found": "en"
+ },
+ "en:quartermistress": {
+  "status": "filled",
+  "gloss": "A female quartermaster.",
+  "lang_found": "en"
+ },
+ "en:recommender": {
+  "status": "filled",
+  "gloss": "One who recommends.",
+  "lang_found": "en"
+ },
+ "en:renderest": {
+  "status": "filled",
+  "gloss": "second-person singular simple present indicative of render",
+  "lang_found": "en"
+ },
+ "en:recommendable": {
+  "status": "filled",
+  "gloss": "Capable of being recommended.",
+  "lang_found": "en"
+ },
+ "en:recommendatory": {
+  "status": "filled",
+  "gloss": "Of or pertaining to a recommendation",
+  "lang_found": "en"
+ },
+ "en:skeptimist": {
+  "status": "filled",
+  "gloss": "One who is both skeptical and optimistic.",
+  "lang_found": "en"
+ },
+ "en:slept": {
+  "status": "filled",
+  "gloss": "simple past and past participle of sleep",
+  "lang_found": "en"
+ },
+ "en:asleep": {
+  "status": "filled",
+  "gloss": "In a state of sleep; also, broadly, resting.",
+  "lang_found": "en"
+ },
+ "en:sleepest": {
+  "status": "filled",
+  "gloss": "second-person singular simple present indicative of sleep",
+  "lang_found": "en"
+ },
+ "en:sleepeth": {
+  "status": "filled",
+  "gloss": "third-person singular simple present indicative of sleep",
+  "lang_found": "en"
+ },
+ "en:forsleep": {
+  "status": "filled",
+  "gloss": "To be overcome with sleep.",
+  "lang_found": "en"
+ },
+ "en:sleepful": {
+  "status": "filled",
+  "gloss": "very sleepy; strongly wanting or needing to sleep",
+  "lang_found": "en"
+ },
+ "en:cryosleep": {
+  "status": "filled",
+  "gloss": "A deep sleep during which the body is stored at very cold temperature, to preserve it; cryogenic sleep.",
+  "lang_found": "en"
+ },
+ "en:coldsleep": {
+  "status": "filled",
+  "gloss": "A deep sleep during which the body is stored at very cold temperature, to preserve it; cryogenic sleep.",
+  "lang_found": "en"
+ },
+ "en:sleepish": {
+  "status": "filled",
+  "gloss": "sleepy; drowsy",
+  "lang_found": "en"
+ },
+ "en:sleeplike": {
+  "status": "filled",
+  "gloss": "Resembling or characteristic of sleep.",
+  "lang_found": "en"
+ },
+ "en:sleepsack": {
+  "status": "filled",
+  "gloss": "A kind of wearable blanket for a baby.",
+  "lang_found": "en"
+ },
+ "en:sleepover": {
+  "status": "filled",
+  "gloss": "The act of spending the night as a guest in another's house, especially when the participants are children.",
+  "lang_found": "en"
+ },
+ "en:sleepwalk": {
+  "status": "filled",
+  "gloss": "To walk or perform other actions while sleeping; to somnambulate.",
+  "lang_found": "en"
+ },
+ "en:sleeptalk": {
+  "status": "filled",
+  "gloss": "To talk unconsciously in one's sleep.",
+  "lang_found": "en"
+ },
+ "en:hypersleep": {
+  "status": "filled",
+  "gloss": "A form of suspended animation in which the body's functions are not merely slowed down but halted entirely.",
+  "lang_found": "en"
+ },
+ "en:sleepwaker": {
+  "status": "filled",
+  "gloss": "One in a state of magnetic or mesmeric sleep; someone in a hypnotic trance.",
+  "lang_found": "en"
+ },
+ "en:sleepwaking": {
+  "status": "filled",
+  "gloss": "The state of one who is mesmerized, or in a trance",
+  "lang_found": "en"
+ },
+ "en:sleeptalker": {
+  "status": "filled",
+  "gloss": "A person who talks unconsciously in their sleep.",
+  "lang_found": "en"
+ },
+ "en:electrosleep": {
+  "status": "filled",
+  "gloss": "sleep induced by cranial electrotherapy stimulation",
+  "lang_found": "en"
+ },
+ "en:sleepdriving": {
+  "status": "filled",
+  "gloss": "The act of driving a vehicle while asleep and unaware of one's actions.",
+  "lang_found": "en"
+ },
+ "en:sleep-at-noon": {
+  "status": "filled",
+  "gloss": "A plant (Tragopogon pratensis) which closes its flowers at midday; Jack-go-to-bed-at-noon.",
+  "lang_found": "en"
+ },
+ "en:sleep-charged": {
+  "status": "no-entry"
+ },
+ "en:hypersomnolence": {
+  "status": "filled",
+  "gloss": "Excessive sleepiness",
+  "lang_found": "en"
+ },
+ "en:sucktacular": {
+  "status": "filled",
+  "gloss": "Extremely bad.",
+  "lang_found": "en"
+ },
+ "en:craptacular": {
+  "status": "filled",
+  "gloss": "Spectacularly awful; so poor in quality as to become a spectacle.",
+  "lang_found": "en"
+ },
+ "en:spooktacular": {
+  "status": "filled",
+  "gloss": "Spooky and spectacular; wonderfully frightening.",
+  "lang_found": "en"
+ },
+ "en:spy-fi": {
+  "status": "filled",
+  "gloss": "A genre of science fiction involving secret agents.",
+  "lang_found": "en"
+ },
+ "en:spyboat": {
+  "status": "filled",
+  "gloss": "A boat sent to make discoveries and bring intelligence.",
+  "lang_found": "en"
+ },
+ "en:spyhole": {
+  "status": "filled",
+  "gloss": "Synonym of peephole.",
+  "lang_found": "en"
+ },
+ "en:cyberspy": {
+  "status": "filled",
+  "gloss": "One who carries out cyberespionage.",
+  "lang_found": "en"
+ },
+ "en:spylike": {
+  "status": "filled",
+  "gloss": "Resembling or characteristic of a spy.",
+  "lang_found": "en"
+ },
+ "en:spyproof": {
+  "status": "filled",
+  "gloss": "Safe from being overcome or compromised by spies.",
+  "lang_found": "en"
+ },
+ "en:spyglass": {
+  "status": "filled",
+  "gloss": "A small portable telescope.",
+  "lang_found": "en"
+ },
+ "en:spyplane": {
+  "status": "filled",
+  "gloss": "A military aircraft used for surveillance.",
+  "lang_found": "en"
+ },
+ "en:intrasquad": {
+  "status": "filled",
+  "gloss": "Within a team",
+  "lang_found": "en"
+ },
+ "en:counterspy": {
+  "status": "filled",
+  "gloss": "A spy working in counterintelligence.",
+  "lang_found": "en"
+ },
+ "en:squarer": {
+  "status": "filled",
+  "gloss": "comparative form of square: more square",
+  "lang_found": "en"
+ },
+ "en:squarest": {
+  "status": "filled",
+  "gloss": "superlative form of square: most square",
+  "lang_found": "en"
+ },
+ "en:squarial": {
+  "status": "no-definition"
+ },
+ "en:squircle": {
+  "status": "filled",
+  "gloss": "A closed quartic curve having properties intermediate between those of a square and a circle.",
+  "lang_found": "en"
+ },
+ "en:squaroid": {
+  "status": "filled",
+  "gloss": "Roughly a square; a square-like shape",
+  "lang_found": "en"
+ },
+ "en:squarish": {
+  "status": "filled",
+  "gloss": "Approximately square.",
+  "lang_found": "en"
+ },
+ "en:capsquare": {
+  "status": "filled",
+  "gloss": "A metal plate that covers the trunnions of a cannon and holds it in place.",
+  "lang_found": "en"
+ },
+ "en:chi-square": {
+  "status": "filled",
+  "gloss": "A test statistic used in the chi-square test.",
+  "lang_found": "en"
+ },
+ "en:trysquare": {
+  "status": "no-definition"
+ },
+ "en:goalsquare": {
+  "status": "filled",
+  "gloss": "One of the squares, measuring 9 by 6.4 metres, marked at either end of the ground in front of the goalpost, and from which the ball is kicked after a behind.",
+  "lang_found": "en"
+ },
+ "en:squarehead": {
+  "status": "filled",
+  "gloss": "An honest person; a non-criminal.",
+  "lang_found": "en"
+ },
+ "en:squareness": {
+  "status": "filled",
+  "gloss": "The condition of being square",
+  "lang_found": "en"
+ },
+ "en:squareless": {
+  "status": "filled",
+  "gloss": "Without a square or squares (in various senses).",
+  "lang_found": "en"
+ },
+ "en:squarefree": {
+  "status": "filled",
+  "gloss": "Not divisible by a nontrivial square.",
+  "lang_found": "en"
+ },
+ "en:squaretail": {
+  "status": "filled",
+  "gloss": "A perciform fish of the genus Tetragonurus, found in tropical and subtropical oceans.",
+  "lang_found": "en"
+ },
+ "en:heterosquare": {
+  "status": "filled",
+  "gloss": "An n-by-n arrangement of n numbers such that the numbers in each row, in each column and along both diagonals all have different sums.",
+  "lang_found": "en"
+ },
+ "en:squaretoes": {
+  "status": "filled",
+  "gloss": "A stuffy or precise person.",
+  "lang_found": "en"
+ },
+ "en:square-toed": {
+  "status": "filled",
+  "gloss": "stuffy; precise",
+  "lang_found": "en"
+ },
+ "en:three-square": {
+  "status": "filled",
+  "gloss": "An object having a cross section in the form of an equilateral triangle Such a file.",
+  "lang_found": "en"
+ },
+ "en:surrenderee": {
+  "status": "filled",
+  "gloss": "The person to whom a surrender is made.",
+  "lang_found": "en"
+ },
+ "en:square-shouldered": {
+  "status": "no-entry"
+ },
+ "en:square-pushing": {
+  "status": "filled",
+  "gloss": "The act of going out with a girl; flirting, lovemaking.",
+  "lang_found": "en"
+ },
+ "en:surrenderor": {
+  "status": "filled",
+  "gloss": "One who makes a surrender, as of an estate.",
+  "lang_found": "en"
+ },
+ "en:tetradic": {
+  "status": "filled",
+  "gloss": "Of or relating to a tetrad.",
+  "lang_found": "en"
+ },
+ "en:covector": {
+  "status": "filled",
+  "gloss": "A linear map from a vector space to its field of scalars",
+  "lang_found": "en"
+ },
+ "en:phasor": {
+  "status": "filled",
+  "gloss": "A representation of a complex number in terms of a complex exponential.",
+  "lang_found": "en"
+ },
+ "en:vectorial": {
+  "status": "filled",
+  "gloss": "Of or pertaining to a vector.",
+  "lang_found": "en"
+ },
+ "en:eigenvector": {
+  "status": "filled",
+  "gloss": "A vector that is only scaled (not rotated out of its span) under a particular linear transformation; a left or right eigenvector depending on context; given a linear transformation A, a vector x such that Ax=\u03bbx [or\u2026",
+  "lang_found": "en"
+ },
+ "en:paravector": {
+  "status": "filled",
+  "gloss": "A sum (in some algebras) of a scalar and a vector.",
+  "lang_found": "en"
+ },
+ "en:pseudovector": {
+  "status": "filled",
+  "gloss": "A quantity that transforms like a vector under a proper rotation but gains an additional change of sign under an improper rotation",
+  "lang_found": "en"
+ },
+ "en:vector-borne": {
+  "status": "filled",
+  "gloss": "Transmitted by a vector, such as mosquitos.",
+  "lang_found": "en"
+ },
+ "en:vectorcardiogram": {
+  "status": "filled",
+  "gloss": "An image produced by vectorcardiography.",
+  "lang_found": "en"
+ },
+ "en:vehicular": {
+  "status": "filled",
+  "gloss": "Of or pertaining to a vehicle or vehicles, usually specifically cars and trucks; involving a vehicle.",
+  "lang_found": "en"
+ },
+ "en:vehiclelike": {
+  "status": "filled",
+  "gloss": "Resembling or characteristic of a vehicle.",
+  "lang_found": "en"
+ },
+ "en:vestalian": {
+  "status": "no-entry"
+ },
+ "en:vexer": {
+  "status": "filled",
+  "gloss": "One who vexes; one who annoys",
+  "lang_found": "en"
+ },
+ "en:vexest": {
+  "status": "filled",
+  "gloss": "second-person singular simple present indicative of vex",
+  "lang_found": "en"
+ },
+ "en:vendee": {
+  "status": "filled",
+  "gloss": "The person to whom something is sold; a buyer; a purchaser.",
+  "lang_found": "en"
+ },
+ "en:vexingly": {
+  "status": "filled",
+  "gloss": "In a vexing manner.",
+  "lang_found": "en"
+ },
+ "en:vexeth": {
+  "status": "filled",
+  "gloss": "third-person singular simple present indicative of vex",
+  "lang_found": "en"
+ },
+ "en:wangle": {
+  "status": "filled",
+  "gloss": "To obtain through deceitful or manipulative methods.",
+  "lang_found": "en"
+ },
+ "en:waggish": {
+  "status": "filled",
+  "gloss": "witty, jocular, like a wag",
+  "lang_found": "en"
+ },
+ "en:firewagon": {
+  "status": "filled",
+  "gloss": "A fire engine.",
+  "lang_found": "en"
+ },
+ "en:wagonry": {
+  "status": "filled",
+  "gloss": "Conveyance by means of a wagon or wagons.",
+  "lang_found": "en"
+ },
+ "en:wagtail": {
+  "status": "filled",
+  "gloss": "Any of various small passerine birds, principally of genus Motacilla, of the Old World, notable for their long tails.",
+  "lang_found": "en"
+ },
+ "en:waggoner": {
+  "status": "no-definition"
+ },
+ "en:miniwagon": {
+  "status": "filled",
+  "gloss": "A small station wagon, having a shorter extended rear section than a full-size station wagon and back seats that fold down to extend the space in the rear section.",
+  "lang_found": "en"
+ },
+ "en:wagonlike": {
+  "status": "filled",
+  "gloss": "Resembling or characteristic of a wagon.",
+  "lang_found": "en"
+ },
+ "en:wagonload": {
+  "status": "filled",
+  "gloss": "The amount that can be loaded onto a wagon.",
+  "lang_found": "en"
+ },
+ "en:wagonmaker": {
+  "status": "filled",
+  "gloss": "A craftsman who makes wagons or a manufacturer of wagons.",
+  "lang_found": "en"
+ },
+ "en:wagonworks": {
+  "status": "filled",
+  "gloss": "A place where wagons are constructed.",
+  "lang_found": "en"
+ },
+ "en:battlewagon": {
+  "status": "filled",
+  "gloss": "A heavily armed combat vehicle; a tank.",
+  "lang_found": "en"
+ },
+ "en:wagonbuilder": {
+  "status": "filled",
+  "gloss": "A craftsman who builds wagons or a manufacturer of wagons.",
+  "lang_found": "en"
+ },
+ "en:wagonmaking": {
+  "status": "filled",
+  "gloss": "The construction of wagons.",
+  "lang_found": "en"
+ },
+ "en:freightwagon": {
+  "status": "filled",
+  "gloss": "Any vehicle, such as a cart, wagon, lorry, truck, or boxcar, used for carrying or transporting goods; a cargo truck.",
+  "lang_found": "en"
+ },
+ "en:wagonwright": {
+  "status": "filled",
+  "gloss": "A builder of wagons.",
+  "lang_found": "en"
+ },
+ "en:wagonbuilding": {
+  "status": "filled",
+  "gloss": "The construction of wagons.",
+  "lang_found": "en"
+ },
+ "en:wasnae": {
+  "status": "filled",
+  "gloss": "Contraction of was +\u200e not.",
+  "lang_found": "en"
+ },
+ "en:wasband": {
+  "status": "filled",
+  "gloss": "An ex-husband, a former husband.",
+  "lang_found": "en"
+ },
+ "en:skywave": {
+  "status": "filled",
+  "gloss": "An electromagnetic wave refracted back to the Earth by the ionosphere.",
+  "lang_found": "en"
+ },
+ "en:wasbian": {
+  "status": "filled",
+  "gloss": "A former lesbian who is now heterosexual.",
+  "lang_found": "en"
+ },
+ "en:wavelet": {
+  "status": "filled",
+  "gloss": "A small wave; a ripple.",
+  "lang_found": "en"
+ },
+ "en:waver": {
+  "status": "filled",
+  "gloss": "To swing or wave, especially in the air, wind, etc.; to flutter.",
+  "lang_found": "en"
+ },
+ "en:wavicle": {
+  "status": "filled",
+  "gloss": "A wave-particle; an entity which simultaneously has the properties of a wave and a particle.",
+  "lang_found": "en"
+ },
+ "en:darkwave": {
+  "status": "filled",
+  "gloss": "A musical movement that originated in the late 1970s, combining elements of new wave and gothic rock with dark, thoughtful lyrics and an undertone of sorrow.",
+  "lang_found": "en"
+ },
+ "en:airwaves": {
+  "status": "filled",
+  "gloss": "Radio-frequency electromagnetic waves, usually used in the context of wireless communication; radio waves.",
+  "lang_found": "en"
+ },
+ "en:timewave": {
+  "status": "filled",
+  "gloss": "In novelty theory, a graph of novelty plotted against time.",
+  "lang_found": "en"
+ },
+ "en:heatwave": {
+  "status": "filled",
+  "gloss": "A heat haze.",
+  "lang_found": "en"
+ },
+ "en:waveform": {
+  "status": "filled",
+  "gloss": "The shape of a wave function represented by a graph showing some dependent variable as function of an independent variable.",
+  "lang_found": "en"
+ },
+ "en:wavelike": {
+  "status": "filled",
+  "gloss": "Having some properties or characteristics of a wave; used especially of physical particles.",
+  "lang_found": "en"
+ },
+ "en:waveband": {
+  "status": "filled",
+  "gloss": "A range of electromagnetic wavelengths or frequencies; for example shortwave or mediumwave radio.",
+  "lang_found": "en"
+ },
+ "en:microwave": {
+  "status": "filled",
+  "gloss": "An electromagnetic wave with wavelength between that of infrared light and radio waves.",
+  "lang_found": "en"
+ },
+ "en:shortwave": {
+  "status": "filled",
+  "gloss": "An electromagnetic wave with a relatively short wavelength; specifically, one with a wavelength generally between 10 and 100 metres, corresponding to a frequency between 3 and 30 megahertz.",
+  "lang_found": "en"
+ },
+ "en:crimewave": {
+  "status": "filled",
+  "gloss": "A large increased incidence of crimes within a relatively short period of time.",
+  "lang_found": "en"
+ },
+ "en:lightwave": {
+  "status": "no-definition"
+ },
+ "en:soundwave": {
+  "status": "no-definition"
+ },
+ "en:waveguide": {
+  "status": "filled",
+  "gloss": "A structure which guides waves, such as electromagnetic waves, light, or sound waves.",
+  "lang_found": "en"
+ },
+ "en:waveshape": {
+  "status": "filled",
+  "gloss": "The shape of a waveform.",
+  "lang_found": "en"
+ },
+ "en:wavetable": {
+  "status": "filled",
+  "gloss": "A collection of many single-cycle waveforms with subtly changing harmonic contents, sometimes based on a sample of a real musical instrument, used in sound synthesis.",
+  "lang_found": "en"
+ },
+ "en:waveshaper": {
+  "status": "filled",
+  "gloss": "An audio effect that performs waveshaping.",
+  "lang_found": "en"
+ },
+ "en:wavelength": {
+  "status": "filled",
+  "gloss": "The length of a single cycle of a wave, as measured by the distance between one peak or trough of a wave and the next; it is often designated in physics as \u03bb, and corresponds to the velocity of the wave divided by its\u2026",
+  "lang_found": "en"
+ },
+ "en:waveshaping": {
+  "status": "filled",
+  "gloss": "A type of distortion synthesis in which complex spectra are produced from simple tones by altering the shape of the waveform.",
+  "lang_found": "en"
+ },
+ "en:counterwave": {
+  "status": "filled",
+  "gloss": "A wave (as of public opinion) going against an earlier wave.",
+  "lang_found": "en"
+ },
+ "en:wavefunction": {
+  "status": "filled",
+  "gloss": "A mathematical function that describes the propagation of the quantum mechanical wave associated with a particle (or system of particles), related to the probability of finding the particle in a particular region of\u2026",
+  "lang_found": "en"
+ },
+ "en:barway": {
+  "status": "filled",
+  "gloss": "A passage into a field or yard between a fence or wall, closed by bars that can be lifted out of the posts.",
+  "lang_found": "en"
+ },
+ "en:noway": {
+  "status": "filled",
+  "gloss": "In no manner or degree; not at all; nowise; no way.",
+  "lang_found": "en"
+ },
+ "en:iceway": {
+  "status": "filled",
+  "gloss": "A linear channel eroded through bedrock by the passage of glacial ice.",
+  "lang_found": "en"
+ },
+ "en:dugway": {
+  "status": "filled",
+  "gloss": "A way or road dug through a hill, or sunk below the surface of the land.",
+  "lang_found": "en"
+ },
+ "en:leeway": {
+  "status": "filled",
+  "gloss": "The drift of a ship or aeroplane in a leeward direction.",
+  "lang_found": "en"
+ },
+ "en:jetway": {
+  "status": "filled",
+  "gloss": "Synonym of jet bridge: an elevated corridor connecting an airport to a plane.",
+  "lang_found": "en"
+ },
+ "en:flyway": {
+  "status": "filled",
+  "gloss": "A migratory route used by birds between breeding areas.",
+  "lang_found": "en"
+ },
+ "en:manway": {
+  "status": "filled",
+  "gloss": "A hole or duct giving access to a utility area for maintenance purposes.",
+  "lang_found": "en"
+ },
+ "en:misway": {
+  "status": "no-entry"
+ },
+ "en:runway": {
+  "status": "filled",
+  "gloss": "A defined, narrow section of land or an artificial structure used for access.",
+  "lang_found": "en"
+ },
+ "en:waylay": {
+  "status": "filled",
+  "gloss": "To lie in wait for and attack from ambush.",
+  "lang_found": "en"
+ },
+ "en:areaway": {
+  "status": "filled",
+  "gloss": "An outdoor passage offering access to a basement.",
+  "lang_found": "en"
+ },
+ "en:fuseway": {
+  "status": "filled",
+  "gloss": "Any of a group of fused connectors in a fusebox",
+  "lang_found": "en"
+ },
+ "en:fiveway": {
+  "status": "filled",
+  "gloss": "Something occurring between five; something with quintuple features.",
+  "lang_found": "en"
+ },
+ "en:fallway": {
+  "status": "filled",
+  "gloss": "A well or opening, through the successive floors of a factory or warehouse or the decks of a ship, providing access for goods, material, or people.",
+  "lang_found": "en"
+ },
+ "en:cartway": {
+  "status": "filled",
+  "gloss": "A way or road for carts.",
+  "lang_found": "en"
+ },
+ "en:gateway": {
+  "status": "filled",
+  "gloss": "A passage that can be closed by use of a gate.",
+  "lang_found": "en"
+ },
+ "en:laneway": {
+  "status": "filled",
+  "gloss": "A narrow roadway; a lane",
+  "lang_found": "en"
+ },
+ "en:packway": {
+  "status": "filled",
+  "gloss": "A path, as over mountains, followed by pack animals.",
+  "lang_found": "en"
+ },
+ "en:rollway": {
+  "status": "filled",
+  "gloss": "An inclined slope or chute prepared for rolling logs into a stream or into a mill.",
+  "lang_found": "en"
+ },
+ "en:ropeway": {
+  "status": "filled",
+  "gloss": "A system of cables, slung from towers, from which carriers are suspended to transport materials.",
+  "lang_found": "en"
+ },
+ "en:railway": {
+  "status": "filled",
+  "gloss": "A transport system using rails used to move passengers or goods.",
+  "lang_found": "en"
+ },
+ "en:shopway": {
+  "status": "filled",
+  "gloss": "The way that leads to a shop.",
+  "lang_found": "en"
+ },
+ "en:slipway": {
+  "status": "filled",
+  "gloss": "A sloping surface, leading down to the shore or to a river, on which ships are built, repaired or stored and from which they are launched.",
+  "lang_found": "en"
+ },
+ "en:someway": {
+  "status": "filled",
+  "gloss": "Somehow.",
+  "lang_found": "en"
+ },
+ "en:taxiway": {
+  "status": "filled",
+  "gloss": "A road or path within an airport designated for the taxiing of aircraft connecting the runways with ramps, hangars, terminals and other facilities.",
+  "lang_found": "en"
+ },
+ "en:tramway": {
+  "status": "filled",
+  "gloss": "The track on which a tram (streetcar) runs.",
+  "lang_found": "en"
+ },
+ "en:tideway": {
+  "status": "filled",
+  "gloss": "A channel in which the tide sets, especially in the tidal part of a river.",
+  "lang_found": "en"
+ },
+ "en:two-way": {
+  "status": "filled",
+  "gloss": "Of a highway, allowing traffic in two directions.",
+  "lang_found": "en"
+ },
+ "en:waybill": {
+  "status": "filled",
+  "gloss": "A document that lists the final destination (and other details) of each part of a cargo.",
+  "lang_found": "en"
+ },
+ "en:thruway": {
+  "status": "filled",
+  "gloss": "Standard form of throughway.",
+  "lang_found": "en"
+ },
+ "en:waygate": {
+  "status": "filled",
+  "gloss": "The tailrace of a mill.",
+  "lang_found": "en"
+ },
+ "en:clearway": {
+  "status": "filled",
+  "gloss": "A road or other path that is kept free of obstructions, or on which stopping is strictly regulated, in order to maintain free flow of movement.",
+  "lang_found": "en"
+ },
+ "en:wedgie": {
+  "status": "filled",
+  "gloss": "A wedge-heeled shoe.",
+  "lang_found": "en"
+ },
+ "en:wayworn": {
+  "status": "filled",
+  "gloss": "Weary from travelling.",
+  "lang_found": "en"
+ },
+ "en:downweigh": {
+  "status": "filled",
+  "gloss": "To weigh or press down; depress; cause to sink or prevent from rising.",
+  "lang_found": "en"
+ },
+ "en:weighbeam": {
+  "status": "filled",
+  "gloss": "A kind of large steelyard or scale that works by balance, as opposed to a spring.",
+  "lang_found": "en"
+ },
+ "en:wedgelike": {
+  "status": "filled",
+  "gloss": "Shaped like a wedge.",
+  "lang_found": "en"
+ },
+ "en:weighlock": {
+  "status": "filled",
+  "gloss": "A canal lock in which boats were weighed, and their tonnage settled.",
+  "lang_found": "en"
+ },
+ "en:counterweigh": {
+  "status": "filled",
+  "gloss": "To act as counterbalance (against something).",
+  "lang_found": "en"
+ },
+ "en:flyweight": {
+  "status": "filled",
+  "gloss": "A weight that moves outward depending on centrifugal force.",
+  "lang_found": "en"
+ },
+ "en:midweight": {
+  "status": "filled",
+  "gloss": "Of medium weight; neither light nor heavy.",
+  "lang_found": "en"
+ },
+ "en:topweight": {
+  "status": "filled",
+  "gloss": "The horse, in a particular race, carrying the heaviest weight",
+  "lang_found": "en"
+ },
+ "en:weightful": {
+  "status": "filled",
+  "gloss": "Full of, possessing, or characterized by weight; weighty.",
+  "lang_found": "en"
+ },
+ "en:backweight": {
+  "status": "filled",
+  "gloss": "A weight attached to the back of a golf club to give it a lower centre of gravity.",
+  "lang_found": "en"
+ },
+ "en:deadweight": {
+  "status": "filled",
+  "gloss": "deadweight",
+  "lang_found": "ro"
+ },
+ "en:weighhouse": {
+  "status": "no-definition"
+ },
+ "en:makeweight": {
+  "status": "filled",
+  "gloss": "Something of inferior quality which is included in a shipment to make up the weight.",
+  "lang_found": "en"
+ },
+ "en:weightlike": {
+  "status": "filled",
+  "gloss": "Resembling or characteristic of weight.",
+  "lang_found": "en"
+ },
+ "en:heavyweight": {
+  "status": "filled",
+  "gloss": "A very large, heavy, or impressive person.",
+  "lang_found": "en"
+ },
+ "en:laceweight": {
+  "status": "filled",
+  "gloss": "Of a light weight designed to be used with 1.5\u20132.25 mm needles.",
+  "lang_found": "en"
+ },
+ "en:weightfully": {
+  "status": "filled",
+  "gloss": "In a weightful way or manner.",
+  "lang_found": "en"
+ },
+ "en:strawweight": {
+  "status": "filled",
+  "gloss": "minimumweight",
+  "lang_found": "en"
+ },
+ "en:doubleweight": {
+  "status": "filled",
+  "gloss": "Being or relating to a paper of twice the ordinary weight.",
+  "lang_found": "en"
+ },
+ "en:lightweight": {
+  "status": "filled",
+  "gloss": "A particular weight class, or member of such, as prescribed by the rules, between that of the heavier welterweight and the lighter featherweight. See Wikipedia for the specifics of each sport.",
+  "lang_found": "en"
+ },
+ "en:weightlifter": {
+  "status": "filled",
+  "gloss": "A person who competes for maximum weight lifted in a series of specific lifts.",
+  "lang_found": "en"
+ },
+ "en:mediumweight": {
+  "status": "filled",
+  "gloss": "Of a middling weight, between lightweight and heavyweight.",
+  "lang_found": "en"
+ },
+ "en:pseudoweight": {
+  "status": "filled",
+  "gloss": "The weight of a pseudocodeword",
+  "lang_found": "en"
+ },
+ "en:welterweight": {
+  "status": "no-definition"
+ },
+ "en:minimumweight": {
+  "status": "filled",
+  "gloss": "The lowest weight class in professional boxing, where boxers may weigh no more than 105 pounds (48 kg).",
+  "lang_found": "en"
+ },
+ "en:counterweight": {
+  "status": "filled",
+  "gloss": "A heavy mass of often iron or concrete, mechanically linked in opposition to a load which is to be raised and lowered, with the intent of reducing the amount of work which must be done to effect the raising and lowering.",
+  "lang_found": "en"
+ },
+ "en:witherweight": {
+  "status": "filled",
+  "gloss": "A counterbalancing weight; counterweight.",
+  "lang_found": "en"
+ },
+ "en:weightfulness": {
+  "status": "filled",
+  "gloss": "The quality or state of being weightful; heaviness; gravity.",
+  "lang_found": "en"
+ },
+ "en:werenae": {
+  "status": "filled",
+  "gloss": "were not",
+  "lang_found": "en"
+ },
+ "en:weightlifting": {
+  "status": "filled",
+  "gloss": "A form of exercise in which weights are lifted.",
+  "lang_found": "en"
+ },
+ "la:data": {
+  "status": "filled",
+  "gloss": "inflection of datus: nominative/vocative feminine singular nominative/accusative/vocative neuter plural",
+  "lang_found": "la"
+ },
+ "la:dati": {
+  "status": "filled",
+  "gloss": "inflection of datus: nominative/vocative masculine plural genitive masculine/neuter singular",
+  "lang_found": "la"
+ },
+ "la:datu": {
+  "status": "filled",
+  "gloss": "ablative singular of datus",
+  "lang_found": "la"
+ },
+ "la:date": {
+  "status": "filled",
+  "gloss": "second-person plural present active imperative of d\u014d",
+  "lang_found": "la"
+ },
+ "la:datae": {
+  "status": "filled",
+  "gloss": "inflection of datus: nominative/vocative feminine plural genitive/dative feminine singular",
+  "lang_found": "la"
+ },
+ "la:dato": {
+  "status": "filled",
+  "gloss": "to give frequently, hand over often",
+  "lang_found": "la"
+ },
+ "la:datam": {
+  "status": "filled",
+  "gloss": "accusative feminine singular of datus",
+  "lang_found": "la"
+ },
+ "la:datis": {
+  "status": "filled",
+  "gloss": "second-person plural present active indicative of d\u014d",
+  "lang_found": "la"
+ },
+ "la:datas": {
+  "status": "filled",
+  "gloss": "accusative feminine plural of datus",
+  "lang_found": "la"
+ },
+ "la:datui": {
+  "status": "filled",
+  "gloss": "dative singular of datus",
+  "lang_found": "la"
+ },
+ "la:datos": {
+  "status": "filled",
+  "gloss": "accusative masculine plural of datus",
+  "lang_found": "la"
+ },
+ "la:datuum": {
+  "status": "filled",
+  "gloss": "genitive plural of datus",
+  "lang_found": "la"
+ },
+ "la:datarum": {
+  "status": "filled",
+  "gloss": "genitive feminine plural of datus",
+  "lang_found": "la"
+ },
+ "la:datum": {
+  "status": "filled",
+  "gloss": "gift, present",
+  "lang_found": "la"
+ },
+ "la:datibus": {
+  "status": "filled",
+  "gloss": "dative/ablative plural of datus",
+  "lang_found": "la"
+ },
+ "la:datorum": {
+  "status": "filled",
+  "gloss": "genitive masculine/neuter plural of datus",
+  "lang_found": "la"
+ },
+ "la:donis": {
+  "status": "filled",
+  "gloss": "dative/ablative plural of d\u014dnum",
+  "lang_found": "la"
+ },
+ "la:doni": {
+  "status": "filled",
+  "gloss": "genitive singular of d\u014dnum",
+  "lang_found": "la"
+ },
+ "la:dona": {
+  "status": "filled",
+  "gloss": "nominative/accusative/vocative plural of d\u014dnum",
+  "lang_found": "la"
+ },
+ "la:donorum": {
+  "status": "filled",
+  "gloss": "genitive plural of d\u014dnum",
+  "lang_found": "la"
+ },
+ "la:dote": {
+  "status": "filled",
+  "gloss": "ablative singular of d\u014ds",
+  "lang_found": "la"
+ },
+ "la:dotem": {
+  "status": "filled",
+  "gloss": "accusative singular of d\u014ds",
+  "lang_found": "la"
+ },
+ "la:doti": {
+  "status": "filled",
+  "gloss": "dative singular of d\u014ds",
+  "lang_found": "la"
+ },
+ "la:dotum": {
+  "status": "filled",
+  "gloss": "genitive plural of d\u014ds",
+  "lang_found": "la"
+ },
+ "la:dotis": {
+  "status": "filled",
+  "gloss": "genitive singular of d\u014ds",
+  "lang_found": "la"
+ },
+ "la:dotes": {
+  "status": "filled",
+  "gloss": "nominative/accusative/vocative plural of d\u014ds",
+  "lang_found": "la"
+ },
+ "la:dotibus": {
+  "status": "filled",
+  "gloss": "dative/ablative plural of d\u014ds",
+  "lang_found": "la"
+ },
+ "la:flammae": {
+  "status": "filled",
+  "gloss": "inflection of flamma: nominative/vocative plural genitive/dative singular",
+  "lang_found": "la"
+ },
+ "la:flammis": {
+  "status": "filled",
+  "gloss": "dative/ablative plural of flamma",
+  "lang_found": "la"
+ },
+ "la:flammarum": {
+  "status": "filled",
+  "gloss": "genitive plural of flamma",
+  "lang_found": "la"
+ },
+ "la:flammam": {
+  "status": "filled",
+  "gloss": "accusative singular of flamma",
+  "lang_found": "la"
+ },
+ "la:generatio": {
+  "status": "filled",
+  "gloss": "a generation",
+  "lang_found": "la"
+ },
+ "la:genere": {
+  "status": "filled",
+  "gloss": "ablative singular of genus (\u201cbirth, descent, kind, race\u201d)",
+  "lang_found": "la"
+ },
+ "la:generi": {
+  "status": "filled",
+  "gloss": "dative singular of genus",
+  "lang_found": "la"
+ },
+ "la:genera": {
+  "status": "filled",
+  "gloss": "nominative/accusative/vocative plural of genus",
+  "lang_found": "la"
+ },
+ "la:generum": {
+  "status": "filled",
+  "gloss": "genitive plural of genus (\u201ctype, kind\u201d)",
+  "lang_found": "la"
+ },
+ "la:genero": {
+  "status": "filled",
+  "gloss": "to bring to life, to confer life upon: to beget, to breed, to father, to impregnate, to procreate, to sire",
+  "lang_found": "la"
+ },
+ "la:generatim": {
+  "status": "filled",
+  "gloss": "by kinds, species, tribes, classes or divisions",
+  "lang_found": "la"
+ },
+ "la:generis": {
+  "status": "filled",
+  "gloss": "genitive singular of genus (\u201corigin, kind, sort\u201d)",
+  "lang_found": "la"
+ },
+ "la:generibus": {
+  "status": "filled",
+  "gloss": "dative/ablative plural of genus",
+  "lang_found": "la"
+ },
+ "la:genuinus": {
+  "status": "filled",
+  "gloss": "innate, native, natural",
+  "lang_found": "la"
+ },
+ "la:generosus": {
+  "status": "filled",
+  "gloss": "well-born, well-bred, noble",
+  "lang_found": "la"
+ },
+ "la:immortale": {
+  "status": "filled",
+  "gloss": "nominative/accusative/vocative neuter singular of immort\u0101lis",
+  "lang_found": "la"
+ },
+ "la:immortales": {
+  "status": "filled",
+  "gloss": "nominative/accusative/vocative masculine/feminine plural of immort\u0101lis",
+  "lang_found": "la"
+ },
+ "la:immortalem": {
+  "status": "filled",
+  "gloss": "accusative masculine/feminine singular of immort\u0101lis",
+  "lang_found": "la"
+ },
+ "la:immortali": {
+  "status": "filled",
+  "gloss": "dative/ablative masculine/feminine/neuter singular of immort\u0101lis",
+  "lang_found": "la"
+ },
+ "la:immortalia": {
+  "status": "filled",
+  "gloss": "nominative/accusative/vocative neuter plural of immort\u0101lis",
+  "lang_found": "la"
+ },
+ "la:immortalium": {
+  "status": "filled",
+  "gloss": "genitive masculine/feminine/neuter plural of immort\u0101lis",
+  "lang_found": "la"
+ },
+ "la:immortalarum": {
+  "status": "no-entry"
+ },
+ "la:mancipia": {
+  "status": "filled",
+  "gloss": "nominative/accusative/vocative plural of mancipium",
+  "lang_found": "la"
+ },
+ "la:mancipii": {
+  "status": "filled",
+  "gloss": "genitive singular of mancipium",
+  "lang_found": "la"
+ },
+ "la:mancipio": {
+  "status": "filled",
+  "gloss": "dative/ablative singular of mancipium",
+  "lang_found": "la"
+ },
+ "la:immortalibus": {
+  "status": "filled",
+  "gloss": "dative/ablative masculine/feminine/neuter plural of immort\u0101lis",
+  "lang_found": "la"
+ },
+ "la:mancipiis": {
+  "status": "filled",
+  "gloss": "dative/ablative plural of mancipium",
+  "lang_found": "la"
+ },
+ "la:mancipiorum": {
+  "status": "filled",
+  "gloss": "genitive plural of mancipium",
+  "lang_found": "la"
+ },
+ "la:manipule": {
+  "status": "filled",
+  "gloss": "vocative singular of manipulus",
+  "lang_found": "la"
+ },
+ "la:manipuli": {
+  "status": "filled",
+  "gloss": "inflection of manipulus: nominative/vocative plural genitive singular",
+  "lang_found": "la"
+ },
+ "la:manipulo": {
+  "status": "filled",
+  "gloss": "dative/ablative singular of manipulus",
+  "lang_found": "la"
+ },
+ "la:manipulos": {
+  "status": "filled",
+  "gloss": "accusative plural of manipulus",
+  "lang_found": "la"
+ },
+ "la:manipulum": {
+  "status": "filled",
+  "gloss": "accusative singular of manipulus",
+  "lang_found": "la"
+ },
+ "la:manipulorum": {
+  "status": "filled",
+  "gloss": "genitive plural of manipulus",
+  "lang_found": "la"
+ },
+ "la:manipulis": {
+  "status": "filled",
+  "gloss": "dative/ablative plural of manipulus",
+  "lang_found": "la"
+ },
+ "la:manuale": {
+  "status": "filled",
+  "gloss": "nominative/accusative/vocative neuter singular of manu\u0101lis",
+  "lang_found": "la"
+ },
+ "la:manuali": {
+  "status": "filled",
+  "gloss": "dative/ablative masculine/feminine/neuter singular of manu\u0101lis",
+  "lang_found": "la"
+ },
+ "la:manualem": {
+  "status": "filled",
+  "gloss": "accusative masculine/feminine singular of manu\u0101lis",
+  "lang_found": "la"
+ },
+ "la:manuales": {
+  "status": "filled",
+  "gloss": "nominative/accusative/vocative masculine/feminine plural of manu\u0101lis",
+  "lang_found": "la"
+ },
+ "la:manualia": {
+  "status": "filled",
+  "gloss": "nominative/accusative/vocative neuter plural of manu\u0101lis",
+  "lang_found": "la"
+ },
+ "la:manualibus": {
+  "status": "filled",
+  "gloss": "dative/ablative masculine/feminine/neuter plural of manu\u0101lis",
+  "lang_found": "la"
+ },
+ "la:manualium": {
+  "status": "filled",
+  "gloss": "genitive masculine/feminine/neuter plural of manu\u0101lis",
+  "lang_found": "la"
+ },
+ "la:manualarum": {
+  "status": "no-entry"
+ },
+ "la:manui": {
+  "status": "filled",
+  "gloss": "dative singular of manus",
+  "lang_found": "la"
+ },
+ "la:manum": {
+  "status": "filled",
+  "gloss": "accusative singular of manus",
+  "lang_found": "la"
+ },
+ "la:manu": {
+  "status": "filled",
+  "gloss": "ablative singular of manus",
+  "lang_found": "la"
+ },
+ "la:manuum": {
+  "status": "filled",
+  "gloss": "genitive plural of manus",
+  "lang_found": "la"
+ },
+ "la:manica": {
+  "status": "filled",
+  "gloss": "long sleeve of a tunic, covering up to the hand",
+  "lang_found": "la"
+ },
+ "la:manibus": {
+  "status": "filled",
+  "gloss": "dative/ablative plural of manus",
+  "lang_found": "la"
+ },
+ "la:mantica": {
+  "status": "filled",
+  "gloss": "small bag (for the hand); wallet",
+  "lang_found": "la"
+ },
+ "la:manuata": {
+  "status": "filled",
+  "gloss": "inflection of manu\u0101tus: nominative/vocative feminine singular nominative/accusative/vocative neuter plural",
+  "lang_found": "la"
+ },
+ "la:manuarius": {
+  "status": "filled",
+  "gloss": "of or pertaining to the hand",
+  "lang_found": "la"
+ },
+ "la:manubrium": {
+  "status": "filled",
+  "gloss": "handle, haft",
+  "lang_found": "la"
+ },
+ "la:morbi": {
+  "status": "filled",
+  "gloss": "inflection of morbus: nominative/vocative plural genitive singular",
+  "lang_found": "la"
+ },
+ "la:morbe": {
+  "status": "filled",
+  "gloss": "vocative singular of morbus",
+  "lang_found": "la"
+ },
+ "la:morbis": {
+  "status": "filled",
+  "gloss": "dative/ablative plural of morbus",
+  "lang_found": "la"
+ },
+ "la:morbum": {
+  "status": "filled",
+  "gloss": "accusative singular of morbus",
+  "lang_found": "la"
+ },
+ "la:morbos": {
+  "status": "filled",
+  "gloss": "accusative plural of morbus",
+  "lang_found": "la"
+ },
+ "la:morbo": {
+  "status": "filled",
+  "gloss": "dative/ablative singular of morbus",
+  "lang_found": "la"
+ },
+ "la:morbidus": {
+  "status": "filled",
+  "gloss": "sick, diseased",
+  "lang_found": "la"
+ },
+ "la:morborum": {
+  "status": "filled",
+  "gloss": "genitive plural of morbus",
+  "lang_found": "la"
+ },
+ "la:mortis": {
+  "status": "filled",
+  "gloss": "genitive singular of mors",
+  "lang_found": "la"
+ },
+ "la:morbifer": {
+  "status": "filled",
+  "gloss": "That brings disease",
+  "lang_found": "la"
+ },
+ "la:morbosus": {
+  "status": "filled",
+  "gloss": "diseased, sick, ill",
+  "lang_found": "la"
+ },
+ "la:mortali": {
+  "status": "filled",
+  "gloss": "dative/ablative masculine/feminine/neuter singular of mort\u0101lis",
+  "lang_found": "la"
+ },
+ "la:mortale": {
+  "status": "filled",
+  "gloss": "nominative/accusative/vocative neuter singular of mort\u0101lis",
+  "lang_found": "la"
+ },
+ "la:mortalem": {
+  "status": "filled",
+  "gloss": "accusative masculine/feminine singular of mort\u0101lis",
+  "lang_found": "la"
+ },
+ "la:mortales": {
+  "status": "filled",
+  "gloss": "nominative/accusative/vocative masculine/feminine plural of mort\u0101lis",
+  "lang_found": "la"
+ },
+ "la:mortalium": {
+  "status": "filled",
+  "gloss": "genitive masculine/feminine/neuter plural of mort\u0101lis",
+  "lang_found": "la"
+ },
+ "la:mortalarum": {
+  "status": "no-entry"
+ },
+ "la:mortalia": {
+  "status": "filled",
+  "gloss": "nominative/accusative/vocative neuter plural of mort\u0101lis",
+  "lang_found": "la"
+ },
+ "la:inmortalis": {
+  "status": "no-definition"
+ },
+ "la:mortalibus": {
+  "status": "filled",
+  "gloss": "dative/ablative masculine/feminine/neuter plural of mort\u0101lis",
+  "lang_found": "la"
+ },
+ "la:mortua": {
+  "status": "filled",
+  "gloss": "inflection of mortuus: nominative/vocative feminine singular nominative/accusative/vocative neuter plural",
+  "lang_found": "la"
+ },
+ "la:mortue": {
+  "status": "filled",
+  "gloss": "vocative masculine singular of mortuus",
+  "lang_found": "la"
+ },
+ "la:mortuo": {
+  "status": "filled",
+  "gloss": "dative/ablative masculine/neuter singular of mortuus",
+  "lang_found": "la"
+ },
+ "la:mortuas": {
+  "status": "filled",
+  "gloss": "accusative feminine plural of mortuus",
+  "lang_found": "la"
+ },
+ "la:mortui": {
+  "status": "filled",
+  "gloss": "inflection of mortuus: genitive masculine/neuter singular nominative/vocative masculine plural",
+  "lang_found": "la"
+ },
+ "la:mortuam": {
+  "status": "filled",
+  "gloss": "accusative feminine singular of mortuus",
+  "lang_found": "la"
+ },
+ "la:mortuae": {
+  "status": "filled",
+  "gloss": "inflection of mortuus: genitive/dative feminine singular nominative/vocative feminine plural",
+  "lang_found": "la"
+ },
+ "la:mortuis": {
+  "status": "filled",
+  "gloss": "dative/ablative masculine/feminine/neuter plural of mortuus",
+  "lang_found": "la"
+ },
+ "la:mortuos": {
+  "status": "filled",
+  "gloss": "accusative masculine plural of mortuus",
+  "lang_found": "la"
+ },
+ "la:mortuarum": {
+  "status": "filled",
+  "gloss": "genitive feminine plural of mortuus",
+  "lang_found": "la"
+ },
+ "la:mortuum": {
+  "status": "filled",
+  "gloss": "accusative supine of morior",
+  "lang_found": "la"
+ },
+ "la:natura": {
+  "status": "filled",
+  "gloss": "the nature, quality, substance or essence of a thing",
+  "lang_found": "la"
+ },
+ "la:mortuorum": {
+  "status": "filled",
+  "gloss": "genitive masculine/neuter plural of mortuus",
+  "lang_found": "la"
+ },
+ "la:natalis": {
+  "status": "filled",
+  "gloss": "natal (of one's birth)",
+  "lang_found": "la"
+ },
+ "la:nato": {
+  "status": "filled",
+  "gloss": "to swim or float",
+  "lang_found": "la"
+ },
+ "la:natui": {
+  "status": "filled",
+  "gloss": "dative singular of n\u0101tus (\u201cbirth; age; growth\u201d)",
+  "lang_found": "la"
+ },
+ "la:natu": {
+  "status": "filled",
+  "gloss": "ablative singular of n\u0101tus (\u201cbirth; age; growth\u201d)",
+  "lang_found": "la"
+ },
+ "la:nativus": {
+  "status": "filled",
+  "gloss": "created, made",
+  "lang_found": "la"
+ },
+ "la:natibus": {
+  "status": "filled",
+  "gloss": "dative/ablative plural of natis (\u201crump; buttocks\u201d)",
+  "lang_found": "la"
+ },
+ "la:nativitas": {
+  "status": "filled",
+  "gloss": "birth, nativity",
+  "lang_found": "la"
+ },
+ "la:cognatus": {
+  "status": "filled",
+  "gloss": "related by blood, kindred",
+  "lang_found": "la"
+ },
+ "la:natuum": {
+  "status": "filled",
+  "gloss": "genitive plural of n\u0101tus (\u201cbirth; age; growth\u201d)",
+  "lang_found": "la"
+ },
+ "la:pedale": {
+  "status": "filled",
+  "gloss": "nominative/accusative/vocative neuter singular of ped\u0101lis",
+  "lang_found": "la"
+ },
+ "la:pedalem": {
+  "status": "filled",
+  "gloss": "accusative masculine/feminine singular of ped\u0101lis",
+  "lang_found": "la"
+ },
+ "la:pedali": {
+  "status": "filled",
+  "gloss": "dative/ablative masculine/feminine/neuter singular of ped\u0101lis",
+  "lang_found": "la"
+ },
+ "la:pedales": {
+  "status": "filled",
+  "gloss": "nominative/accusative/vocative masculine/feminine plural of ped\u0101lis",
+  "lang_found": "la"
+ },
+ "la:pedalium": {
+  "status": "filled",
+  "gloss": "genitive masculine/feminine/neuter plural of ped\u0101lis",
+  "lang_found": "la"
+ },
+ "la:pedalarum": {
+  "status": "no-entry"
+ },
+ "la:pedalia": {
+  "status": "filled",
+  "gloss": "nominative/accusative/vocative neuter plural of ped\u0101lis",
+  "lang_found": "la"
+ },
+ "la:pedestre": {
+  "status": "filled",
+  "gloss": "nominative/accusative/vocative neuter singular of pedester",
+  "lang_found": "la"
+ },
+ "la:pedalibus": {
+  "status": "filled",
+  "gloss": "dative/ablative masculine/feminine/neuter plural of ped\u0101lis",
+  "lang_found": "la"
+ },
+ "la:pedestri": {
+  "status": "filled",
+  "gloss": "dative/ablative masculine/feminine/neuter singular of pedester",
+  "lang_found": "la"
+ },
+ "la:pedestrem": {
+  "status": "filled",
+  "gloss": "accusative masculine/feminine singular of pedester",
+  "lang_found": "la"
+ },
+ "la:pedestres": {
+  "status": "filled",
+  "gloss": "nominative/accusative/vocative masculine/feminine plural of pedester",
+  "lang_found": "la"
+ },
+ "la:pedestrium": {
+  "status": "filled",
+  "gloss": "genitive masculine/feminine/neuter plural of pedester",
+  "lang_found": "la"
+ },
+ "la:pedestris": {
+  "status": "filled",
+  "gloss": "inflection of pedester: nominative/vocative feminine singular genitive masculine/feminine/neuter singular",
+  "lang_found": "la"
+ },
+ "la:pedestribus": {
+  "status": "filled",
+  "gloss": "dative/ablative masculine/feminine/neuter plural of pedester",
+  "lang_found": "la"
+ },
+ "la:pedestria": {
+  "status": "filled",
+  "gloss": "genitive/accusative/vocative neuter plural of pedester",
+  "lang_found": "la"
+ },
+ "la:pedicae": {
+  "status": "filled",
+  "gloss": "inflection of pedica: nominative/vocative plural genitive/dative singular",
+  "lang_found": "la"
+ },
+ "la:pedicarum": {
+  "status": "filled",
+  "gloss": "genitive plural of pedica",
+  "lang_found": "la"
+ },
+ "la:pedicis": {
+  "status": "filled",
+  "gloss": "dative/ablative plural of pedica",
+  "lang_found": "la"
+ },
+ "la:pedicam": {
+  "status": "filled",
+  "gloss": "accusative singular of pedica",
+  "lang_found": "la"
+ },
+ "la:peda": {
+  "status": "filled",
+  "gloss": "second-person singular present active imperative of ped\u014d",
+  "lang_found": "la"
+ },
+ "la:pedam": {
+  "status": "filled",
+  "gloss": "inflection of p\u0113d\u014d: first-person singular future active indicative first-person singular present active subjunctive",
+  "lang_found": "la"
+ },
+ "la:pedat": {
+  "status": "filled",
+  "gloss": "third-person singular present active indicative of ped\u014d",
+  "lang_found": "la"
+ },
+ "la:pedas": {
+  "status": "filled",
+  "gloss": "second-person singular present active indicative of ped\u014d",
+  "lang_found": "la"
+ },
+ "la:pedem": {
+  "status": "filled",
+  "gloss": "accusative singular of p\u0113s (\u201cfoot\u201d)",
+  "lang_found": "la"
+ },
+ "la:pedet": {
+  "status": "filled",
+  "gloss": "third-person singular present active subjunctive of ped\u014d",
+  "lang_found": "la"
+ },
+ "la:peder": {
+  "status": "filled",
+  "gloss": "first-person singular present passive subjunctive of ped\u014d",
+  "lang_found": "la"
+ },
+ "la:pedit": {
+  "status": "filled",
+  "gloss": "third-person singular present active indicative of p\u0113d\u014d",
+  "lang_found": "la"
+ },
+ "la:pedor": {
+  "status": "filled",
+  "gloss": "first-person singular present passive indicative of ped\u014d",
+  "lang_found": "la"
+ },
+ "la:pedabo": {
+  "status": "filled",
+  "gloss": "first-person singular future active indicative of ped\u014d",
+  "lang_found": "la"
+ },
+ "la:pedaro": {
+  "status": "filled",
+  "gloss": "first-person singular future perfect active indicative of ped\u014d",
+  "lang_found": "la"
+ },
+ "la:pedari": {
+  "status": "filled",
+  "gloss": "present passive infinitive of ped\u014d",
+  "lang_found": "la"
+ },
+ "la:pedant": {
+  "status": "filled",
+  "gloss": "third-person plural present active indicative of ped\u014d",
+  "lang_found": "la"
+ },
+ "la:pedate": {
+  "status": "filled",
+  "gloss": "second-person plural present active imperative of ped\u014d",
+  "lang_found": "la"
+ },
+ "la:pedato": {
+  "status": "filled",
+  "gloss": "second/third-person singular future active imperative of ped\u014d",
+  "lang_found": "la"
+ },
+ "la:pedavi": {
+  "status": "filled",
+  "gloss": "first-person singular perfect active indicative of ped\u014d",
+  "lang_found": "la"
+ },
+ "la:pedite": {
+  "status": "filled",
+  "gloss": "second-person plural present active imperative of p\u0113d\u014d",
+  "lang_found": "la"
+ },
+ "la:pedent": {
+  "status": "filled",
+  "gloss": "third-person plural present active subjunctive of ped\u014d",
+  "lang_found": "la"
+ },
+ "la:pedunt": {
+  "status": "filled",
+  "gloss": "third-person plural present active indicative of p\u0113d\u014d",
+  "lang_found": "la"
+ },
+ "la:pedabar": {
+  "status": "filled",
+  "gloss": "first-person singular imperfect passive indicative of ped\u014d",
+  "lang_found": "la"
+ },
+ "la:pedabas": {
+  "status": "filled",
+  "gloss": "second-person singular imperfect active indicative of ped\u014d",
+  "lang_found": "la"
+ },
+ "la:pedabam": {
+  "status": "filled",
+  "gloss": "first-person singular imperfect active indicative of ped\u014d",
+  "lang_found": "la"
+ },
+ "la:pepedi": {
+  "status": "filled",
+  "gloss": "first-person singular perfect active indicative of p\u0113d\u014d",
+  "lang_found": "la"
+ },
+ "la:pedabat": {
+  "status": "filled",
+  "gloss": "third-person singular imperfect active indicative of ped\u014d",
+  "lang_found": "la"
+ },
+ "la:pedabit": {
+  "status": "filled",
+  "gloss": "third-person singular future active indicative of ped\u014d",
+  "lang_found": "la"
+ },
+ "la:pedabis": {
+  "status": "filled",
+  "gloss": "second-person singular future active indicative of ped\u014d",
+  "lang_found": "la"
+ },
+ "la:pedabor": {
+  "status": "filled",
+  "gloss": "first-person singular future passive indicative of ped\u014d",
+  "lang_found": "la"
+ },
+ "la:pedamur": {
+  "status": "filled",
+  "gloss": "first-person plural present passive indicative of ped\u014d",
+  "lang_found": "la"
+ },
+ "la:pedamus": {
+  "status": "filled",
+  "gloss": "first-person plural present active indicative of ped\u014d",
+  "lang_found": "la"
+ },
+ "la:pedanto": {
+  "status": "filled",
+  "gloss": "third-person plural future active imperative of ped\u014d",
+  "lang_found": "la"
+ },
+ "la:pedaram": {
+  "status": "no-entry"
+ },
+ "la:pedaras": {
+  "status": "filled",
+  "gloss": "second-person singular pluperfect active indicative of ped\u014d",
+  "lang_found": "la"
+ },
+ "la:pedares": {
+  "status": "filled",
+  "gloss": "second-person singular imperfect active subjunctive of ped\u014d",
+  "lang_found": "la"
+ },
+ "la:pedarer": {
+  "status": "filled",
+  "gloss": "first-person singular imperfect passive subjunctive of ped\u014d",
+  "lang_found": "la"
+ },
+ "la:pedarat": {
+  "status": "filled",
+  "gloss": "third-person singular pluperfect active indicative of ped\u014d",
+  "lang_found": "la"
+ },
+ "la:pedarem": {
+  "status": "filled",
+  "gloss": "first-person singular imperfect active subjunctive of ped\u014d",
+  "lang_found": "la"
+ },
+ "la:pedaris": {
+  "status": "filled",
+  "gloss": "second-person singular present passive indicative of ped\u014d",
+  "lang_found": "la"
+ },
+ "la:pedarim": {
+  "status": "filled",
+  "gloss": "first-person singular perfect active subjunctive of ped\u014d",
+  "lang_found": "la"
+ },
+ "la:pedaret": {
+  "status": "filled",
+  "gloss": "third-person singular imperfect active subjunctive of ped\u014d",
+  "lang_found": "la"
+ },
+ "la:pedarit": {
+  "status": "filled",
+  "gloss": "inflection of ped\u014d: third-person singular future perfect active indicative third-person singular perfect active subjunctive",
+  "lang_found": "la"
+ },
+ "la:pedi": {
+  "status": "filled",
+  "gloss": "dative singular of p\u0113s",
+  "lang_found": "la"
+ },
+ "la:pedes": {
+  "status": "filled",
+  "gloss": "walker (one who walks)",
+  "lang_found": "la"
+ },
+ "la:pede": {
+  "status": "filled",
+  "gloss": "ablative singular of p\u0113s",
+  "lang_found": "la"
+ },
+ "la:pedo": {
+  "status": "filled",
+  "gloss": "to furnish with feet",
+  "lang_found": "la"
+ },
+ "la:pedum": {
+  "status": "filled",
+  "gloss": "a shepherd's crook, sheephook.",
+  "lang_found": "la"
+ },
+ "la:stapes": {
+  "status": "filled",
+  "gloss": "stirrup",
+  "lang_found": "la"
+ },
+ "la:impedio": {
+  "status": "filled",
+  "gloss": "to hinder, impede, prevent, obstruct, hamper, thwart",
+  "lang_found": "la"
+ },
+ "la:pedica": {
+  "status": "filled",
+  "gloss": "shackle, fetter",
+  "lang_found": "la"
+ },
+ "la:impedire": {
+  "status": "filled",
+  "gloss": "inflection of impedi\u014d: present active infinitive second-person singular present passive imperative/indicative",
+  "lang_found": "la"
+ },
+ "la:pedibus": {
+  "status": "filled",
+  "gloss": "dative/ablative plural of p\u0113s",
+  "lang_found": "la"
+ },
+ "la:undequadraginta": {
+  "status": "filled",
+  "gloss": "thirty-nine; 39",
+  "lang_found": "la"
+ },
+ "la:mollipes": {
+  "status": "filled",
+  "gloss": "soft-footed",
+  "lang_found": "la"
+ },
+ "la:quadragesimus": {
+  "status": "filled",
+  "gloss": "fortieth",
+  "lang_found": "la"
+ },
+ "la:celeripes": {
+  "status": "filled",
+  "gloss": "swift-footed",
+  "lang_found": "la"
+ },
+ "la:duodequadraginta": {
+  "status": "filled",
+  "gloss": "thirty-eight; 38",
+  "lang_found": "la"
+ },
+ "la:quadri": {
+  "status": "filled",
+  "gloss": "genitive singular of quadrum",
+  "lang_found": "la"
+ },
+ "la:quadrorum": {
+  "status": "filled",
+  "gloss": "genitive plural of quadrum",
+  "lang_found": "la"
+ },
+ "la:quarta": {
+  "status": "filled",
+  "gloss": "inflection of qu\u0101rtus: nominative/vocative feminine singular nominative/accusative/vocative neuter plural",
+  "lang_found": "la"
+ },
+ "la:quarto": {
+  "status": "filled",
+  "gloss": "dative/ablative masculine/neuter singular of qu\u0101rtus",
+  "lang_found": "la"
+ },
+ "la:quarti": {
+  "status": "filled",
+  "gloss": "inflection of qu\u0101rtus: nominative/vocative masculine plural genitive masculine/neuter singular",
+  "lang_found": "la"
+ },
+ "la:quarte": {
+  "status": "filled",
+  "gloss": "vocative masculine singular of qu\u0101rtus",
+  "lang_found": "la"
+ },
+ "la:quartae": {
+  "status": "filled",
+  "gloss": "inflection of qu\u0101rtus: nominative/vocative feminine plural genitive/dative feminine singular",
+  "lang_found": "la"
+ },
+ "la:quartam": {
+  "status": "filled",
+  "gloss": "accusative feminine singular of qu\u0101rtus",
+  "lang_found": "la"
+ },
+ "la:quartas": {
+  "status": "filled",
+  "gloss": "accusative feminine plural of qu\u0101rtus",
+  "lang_found": "la"
+ },
+ "la:quartos": {
+  "status": "filled",
+  "gloss": "accusative masculine plural of qu\u0101rtus",
+  "lang_found": "la"
+ },
+ "la:quartis": {
+  "status": "filled",
+  "gloss": "dative/ablative masculine/feminine/neuter plural of qu\u0101rtus",
+  "lang_found": "la"
+ },
+ "la:quartum": {
+  "status": "filled",
+  "gloss": "for the fourth time",
+  "lang_found": "la"
+ },
+ "la:quartarum": {
+  "status": "filled",
+  "gloss": "genitive feminine plural of qu\u0101rtus",
+  "lang_found": "la"
+ },
+ "en:quartine": {
+  "status": "filled",
+  "gloss": "A supposed fourth integument of an ovule, counting from the outside.",
+  "lang_found": "en"
+ },
+ "en:quartane": {
+  "status": "filled",
+  "gloss": "butane",
+  "lang_found": "en"
+ },
+ "la:quartorum": {
+  "status": "filled",
+  "gloss": "genitive masculine/neuter plural of qu\u0101rtus",
+  "lang_found": "la"
+ },
+ "la:quadra": {
+  "status": "filled",
+  "gloss": "square",
+  "lang_found": "la"
+ },
+ "la:quadro": {
+  "status": "filled",
+  "gloss": "dative/ablative singular of quadrum",
+  "lang_found": "la"
+ },
+ "en:quartation": {
+  "status": "filled",
+  "gloss": "The act, process, or result (in the process of parting) of alloying a button of nearly pure gold with enough silver to reduce the fineness so as to allow acids to attack and remove all metals except the gold.",
+  "lang_found": "en"
+ },
+ "la:quadrus": {
+  "status": "filled",
+  "gloss": "square",
+  "lang_found": "la"
+ },
+ "la:quartus": {
+  "status": "filled",
+  "gloss": "fourth",
+  "lang_found": "la"
+ },
+ "la:quadrans": {
+  "status": "filled",
+  "gloss": "A fourth part of something, quarter, farthing.",
+  "lang_found": "la"
+ },
+ "la:quadrate": {
+  "status": "filled",
+  "gloss": "fourfold (four times)",
+  "lang_found": "la"
+ },
+ "la:quadratio": {
+  "status": "filled",
+  "gloss": "square, quadrate",
+  "lang_found": "la"
+ },
+ "la:quadratus": {
+  "status": "filled",
+  "gloss": "square, squared, having been made square, made into a square shape",
+  "lang_found": "la"
+ },
+ "la:quadrini": {
+  "status": "filled",
+  "gloss": "inflection of quadr\u012bnus: nominative/vocative masculine plural genitive masculine/neuter singular",
+  "lang_found": "la"
+ },
+ "la:quadratum": {
+  "status": "filled",
+  "gloss": "a square, quadrate",
+  "lang_found": "la"
+ },
+ "la:quadrimus": {
+  "status": "filled",
+  "gloss": "four-year-old",
+  "lang_found": "la"
+ },
+ "la:quadrantal": {
+  "status": "filled",
+  "gloss": "quadrantal (a unit of volume for liquids; one quadrantal is 8 congi\u012b or approximately 26 litres)",
+  "lang_found": "la"
+ },
+ "la:quadrigae": {
+  "status": "filled",
+  "gloss": "A four horse team, especially used for chariot racing.",
+  "lang_found": "la"
+ },
+ "la:quadratura": {
+  "status": "filled",
+  "gloss": "a squaring, making square, quadrature",
+  "lang_found": "la"
+ },
+ "la:quadridens": {
+  "status": "filled",
+  "gloss": "Having four teeth or tusks",
+  "lang_found": "la"
+ },
+ "en:quadriceps": {
+  "status": "filled",
+  "gloss": "A muscle having four heads, especially the large extensor at the front of the thigh.",
+  "lang_found": "en"
+ },
+ "la:quadrieris": {
+  "status": "filled",
+  "gloss": "quadrireme (a vessel having four men per bank of oars)",
+  "lang_found": "la"
+ },
+ "la:quadriduum": {
+  "status": "filled",
+  "gloss": "four days",
+  "lang_found": "la"
+ },
+ "la:quadriennis": {
+  "status": "filled",
+  "gloss": "four-year-old",
+  "lang_found": "la"
+ },
+ "la:quadruplus": {
+  "status": "filled",
+  "gloss": "fourfold, quadruple",
+  "lang_found": "la"
+ },
+ "la:quadrivium": {
+  "status": "filled",
+  "gloss": "a crossroads; place where four ways meet.",
+  "lang_found": "la"
+ },
+ "la:quadrifidus": {
+  "status": "filled",
+  "gloss": "quadrifid, split into four parts",
+  "lang_found": "la"
+ },
+ "la:quadrifrons": {
+  "status": "filled",
+  "gloss": "Synonym of tetrapylon.",
+  "lang_found": "en"
+ },
+ "la:quadriforis": {
+  "status": "filled",
+  "gloss": "four-door",
+  "lang_found": "la"
+ },
+ "la:quadrifluus": {
+  "status": "filled",
+  "gloss": "split into four streams",
+  "lang_found": "la"
+ },
+ "la:quadrigalis": {
+  "status": "filled",
+  "gloss": "of or pertaining to a quadriga (four horse team)",
+  "lang_found": "la"
+ },
+ "la:quadrigamus": {
+  "status": "filled",
+  "gloss": "a man who has married four times; a husband for the fourth time",
+  "lang_found": "la"
+ },
+ "la:quadrigulae": {
+  "status": "filled",
+  "gloss": "a little quadriga (four horse team)",
+  "lang_found": "la"
+ },
+ "la:quadrigonus": {
+  "status": "filled",
+  "gloss": "tetragonal; four-angled; having four angles",
+  "lang_found": "la"
+ },
+ "la:quadrigatus": {
+  "status": "filled",
+  "gloss": "bearing the stamped image of a quadriga",
+  "lang_found": "la"
+ },
+ "la:quadriiugus": {
+  "status": "filled",
+  "gloss": "of or pertaining to a quadriga (four horse team, or racing chariot)",
+  "lang_found": "la"
+ },
+ "la:quadrimanus": {
+  "status": "no-entry"
+ },
+ "la:quadriiugis": {
+  "status": "filled",
+  "gloss": "of or pertaining to a quadriga (four horse team, or racing chariot)",
+  "lang_found": "la"
+ },
+ "la:quadrimatus": {
+  "status": "no-entry"
+ },
+ "la:quadrantalis": {
+  "status": "filled",
+  "gloss": "quarter",
+  "lang_found": "la"
+ },
+ "la:quadrisemus": {
+  "status": "no-entry"
+ },
+ "la:quadrimulus": {
+  "status": "filled",
+  "gloss": "diminutive of quadr\u012bmus, only/merely four-year-old",
+  "lang_found": "la"
+ },
+ "la:quadriremis": {
+  "status": "filled",
+  "gloss": "quadrireme (a vessel having four men per bank of oars)",
+  "lang_found": "la"
+ },
+ "la:quadriduanus": {
+  "status": "filled",
+  "gloss": "four days",
+  "lang_found": "la"
+ },
+ "la:quadratarius": {
+  "status": "filled",
+  "gloss": "stonecutter, mason (relating to the use of the square (tool))",
+  "lang_found": "la"
+ },
+ "la:somnia": {
+  "status": "filled",
+  "gloss": "nominative/accusative/vocative plural of somnium",
+  "lang_found": "la"
+ },
+ "la:somnii": {
+  "status": "filled",
+  "gloss": "genitive singular of somnium",
+  "lang_found": "la"
+ },
+ "la:somniis": {
+  "status": "filled",
+  "gloss": "dative/ablative plural of somnium",
+  "lang_found": "la"
+ },
+ "la:somnialis": {
+  "status": "no-entry"
+ },
+ "la:somnio": {
+  "status": "filled",
+  "gloss": "ablative/dative singular of somnium",
+  "lang_found": "la"
+ },
+ "la:somniator": {
+  "status": "filled",
+  "gloss": "dreamer; person who puts faith in dreams",
+  "lang_found": "la"
+ },
+ "la:somnialiter": {
+  "status": "filled",
+  "gloss": "in a dream",
+  "lang_found": "la"
+ },
+ "la:somniorum": {
+  "status": "filled",
+  "gloss": "genitive plural of somnium",
+  "lang_found": "la"
+ },
+ "la:somne": {
+  "status": "filled",
+  "gloss": "vocative singular of somnus",
+  "lang_found": "la"
+ },
+ "la:somni": {
+  "status": "filled",
+  "gloss": "inflection of somnus: nominative/vocative plural genitive singular",
+  "lang_found": "la"
+ },
+ "la:somnis": {
+  "status": "filled",
+  "gloss": "dative/ablative plural of somnus",
+  "lang_found": "la"
+ },
+ "la:somno": {
+  "status": "filled",
+  "gloss": "dative/ablative singular of somnus",
+  "lang_found": "la"
+ },
+ "la:somnos": {
+  "status": "filled",
+  "gloss": "accusative plural of somnus",
+  "lang_found": "la"
+ },
+ "la:somnifer": {
+  "status": "filled",
+  "gloss": "somniferous",
+  "lang_found": "la"
+ },
+ "la:somnium": {
+  "status": "filled",
+  "gloss": "dream, vision",
+  "lang_found": "la"
+ },
+ "la:somnum": {
+  "status": "filled",
+  "gloss": "accusative singular of somnus",
+  "lang_found": "la"
+ },
+ "la:somniger": {
+  "status": "filled",
+  "gloss": "sleep-bringing",
+  "lang_found": "la"
+ },
+ "la:somnorum": {
+  "status": "filled",
+  "gloss": "genitive plural of somnus",
+  "lang_found": "la"
+ },
+ "la:somniculose": {
+  "status": "filled",
+  "gloss": "sleepily, drowsily",
+  "lang_found": "la"
+ },
+ "la:somniosus": {
+  "status": "no-entry"
+ },
+ "la:somnificus": {
+  "status": "filled",
+  "gloss": "inducing sleep",
+  "lang_found": "la"
+ },
+ "la:somniculosus": {
+  "status": "filled",
+  "gloss": "sleepy, drowsy",
+  "lang_found": "la"
+ },
+ "la:sopore": {
+  "status": "filled",
+  "gloss": "ablative singular of sopor",
+  "lang_found": "la"
+ },
+ "la:somnulentia": {
+  "status": "filled",
+  "gloss": "sleepiness, drowsiness, somnolence",
+  "lang_found": "la"
+ },
+ "la:somnulentus": {
+  "status": "filled",
+  "gloss": "heavy with sleep, sleepy, drowsy, dozy, somnolent",
+  "lang_found": "la"
+ },
+ "la:sopio": {
+  "status": "filled",
+  "gloss": "to deprive of feeling",
+  "lang_found": "la"
+ },
+ "la:sopori": {
+  "status": "filled",
+  "gloss": "dative singular of sopor",
+  "lang_found": "la"
+ },
+ "la:soporis": {
+  "status": "filled",
+  "gloss": "genitive singular of sopor",
+  "lang_found": "la"
+ },
+ "la:soporem": {
+  "status": "filled",
+  "gloss": "accusative singular of sopor",
+  "lang_found": "la"
+ },
+ "la:soporum": {
+  "status": "filled",
+  "gloss": "genitive plural of sopor",
+  "lang_found": "la"
+ },
+ "la:soporibus": {
+  "status": "filled",
+  "gloss": "dative/ablative plural of sopor",
+  "lang_found": "la"
+ },
+ "la:specie": {
+  "status": "filled",
+  "gloss": "ablative singular of speci\u0113s",
+  "lang_found": "la"
+ },
+ "la:speciei": {
+  "status": "filled",
+  "gloss": "genitive/dative singular of speci\u0113s",
+  "lang_found": "la"
+ },
+ "la:speciatim": {
+  "status": "filled",
+  "gloss": "in particular, specially",
+  "lang_found": "la"
+ },
+ "la:specierum": {
+  "status": "filled",
+  "gloss": "genitive plural of speci\u0113s",
+  "lang_found": "la"
+ },
+ "la:speciem": {
+  "status": "filled",
+  "gloss": "accusative singular of speci\u0113s",
+  "lang_found": "la"
+ },
+ "la:speciebus": {
+  "status": "filled",
+  "gloss": "dative/ablative plural of speci\u0113s",
+  "lang_found": "la"
+ },
+ "la:speciosus": {
+  "status": "filled",
+  "gloss": "good-looking, handsome, beautiful",
+  "lang_found": "la"
+ },
+ "en:traditive": {
+  "status": "filled",
+  "gloss": "Transmitted or transmissible from parent to child, or from older to younger generations, by oral communication; traditional.",
+  "lang_found": "en"
+ },
+ "la:vehiculum": {
+  "status": "filled",
+  "gloss": "A means of transport; vehicle, conveyance, carriage; wagon, cart; ship.",
+  "lang_found": "la"
+ },
+ "la:vehicula": {
+  "status": "filled",
+  "gloss": "nominative/accusative/vocative plural of vehiculum",
+  "lang_found": "la"
+ },
+ "la:vehiculo": {
+  "status": "filled",
+  "gloss": "dative/ablative singular of vehiculum",
+  "lang_found": "la"
+ },
+ "la:vehiculis": {
+  "status": "filled",
+  "gloss": "dative/ablative plural of vehiculum",
+  "lang_found": "la"
+ },
+ "la:vehiculi": {
+  "status": "filled",
+  "gloss": "genitive singular of vehiculum",
+  "lang_found": "la"
+ },
+ "la:vehiculorum": {
+  "status": "filled",
+  "gloss": "genitive plural of vehiculum",
+  "lang_found": "la"
+ },
+ "la:vio": {
+  "status": "filled",
+  "gloss": "to travel, to journey",
+  "lang_found": "la"
+ },
+ "la:viae": {
+  "status": "filled",
+  "gloss": "inflection of via: nominative/vocative plural genitive/dative singular",
+  "lang_found": "la"
+ },
+ "la:viam": {
+  "status": "filled",
+  "gloss": "accusative singular of via",
+  "lang_found": "la"
+ },
+ "la:viis": {
+  "status": "filled",
+  "gloss": "dative/ablative plural of via",
+  "lang_found": "la"
+ },
+ "la:bivius": {
+  "status": "filled",
+  "gloss": "two-way",
+  "lang_found": "la"
+ },
+ "la:avius": {
+  "status": "filled",
+  "gloss": "remote, out of the way",
+  "lang_found": "la"
+ },
+ "la:convio": {
+  "status": "no-entry"
+ },
+ "la:obvio": {
+  "status": "filled",
+  "gloss": "to meet",
+  "lang_found": "la"
+ },
+ "la:obvius": {
+  "status": "filled",
+  "gloss": "in the way, who goes or comes to meet",
+  "lang_found": "la"
+ },
+ "la:vialis": {
+  "status": "no-entry"
+ },
+ "la:devius": {
+  "status": "filled",
+  "gloss": "out of the way",
+  "lang_found": "la"
+ },
+ "la:viarum": {
+  "status": "filled",
+  "gloss": "genitive plural of via",
+  "lang_found": "la"
+ },
+ "la:viarius": {
+  "status": "filled",
+  "gloss": "of or belonging to the highways or roads",
+  "lang_found": "la"
+ },
+ "la:trivium": {
+  "status": "filled",
+  "gloss": "inflection of trivius: nominative/accusative/vocative neuter singular accusative masculine singular",
+  "lang_found": "la"
+ },
+ "la:viaticum": {
+  "status": "filled",
+  "gloss": "travelling-money; provision for a journey",
+  "lang_found": "la"
+ },
+ "en:vestoid": {
+  "status": "filled",
+  "gloss": "V-type asteroid",
+  "lang_found": "en"
+ },
+ "la:viaticus": {
+  "status": "filled",
+  "gloss": "Pertaining to traveling or a journey.",
+  "lang_found": "la"
+ },
+ "en:unkind": {
+  "status": "filled",
+  "gloss": "Lacking kindness, sympathy, benevolence, gratitude, or similar; cruel, harsh or unjust; ungrateful.",
+  "lang_found": "en"
+ },
+ "en:expeditious": {
+  "status": "filled",
+  "gloss": "Fast, prompt, speedy.",
+  "lang_found": "en"
+ },
+ "en:generalship": {
+  "status": "filled",
+  "gloss": "The position or office of a general.",
+  "lang_found": "en"
+ },
+ "en:genetic": {
+  "status": "filled",
+  "gloss": "Relating to genetics or genes.",
+  "lang_found": "en"
+ },
+ "en:genome": {
+  "status": "filled",
+  "gloss": "The complete genetic information (either DNA or, in some viruses, RNA) of an organism.",
+  "lang_found": "en"
+ },
+ "en:preferment": {
+  "status": "filled",
+  "gloss": "Prior claim (on payment, or on purchasing something); the first rights to obtain a particular payment or product.",
+  "lang_found": "en"
+ },
+ "en:oversleep": {
+  "status": "filled",
+  "gloss": "To sleep for longer than intended.",
+  "lang_found": "en"
+ },
+ "en:blackcap": {
+  "status": "filled",
+  "gloss": "A small Old World warbler, Eurasian blackcap (Sylvia atricapilla), which is mainly grey with a black crown.",
+  "lang_found": "en"
+ },
+ "en:blackleg": {
+  "status": "filled",
+  "gloss": "A fatal cattle disease caused by the soil-borne bacterium Clostridium chauvoei; symptomatic anthrax.",
+  "lang_found": "en"
+ },
+ "en:blacktop": {
+  "status": "filled",
+  "gloss": "Asphalt concrete or similar bituminous black paving material used for the surface of roads (e.g., tarmacadam, tarmac).",
+  "lang_found": "en"
+ },
+ "en:blackfish": {
+  "status": "filled",
+  "gloss": "An Atlantic salmon, Salmo salar, especially a female after spawning.",
+  "lang_found": "en"
+ },
+ "en:ablaze": {
+  "status": "filled",
+  "gloss": "Burning fiercely; in a blaze; on fire.",
+  "lang_found": "en"
+ },
+ "en:bluehair": {
+  "status": "filled",
+  "gloss": "An elderly person, especially a woman or one viewed as senile, old-fashioned, or out of touch.",
+  "lang_found": "en"
+ },
+ "en:bluestem": {
+  "status": "filled",
+  "gloss": "Any of various grasses having bluish stems, including little bluestem and big bluestem, principally in tribe Andropogoneae.",
+  "lang_found": "en"
+ },
+ "en:anecdata": {
+  "status": "filled",
+  "gloss": "Anecdotal evidence.",
+  "lang_found": "en"
+ },
+ "en:fanfoot": {
+  "status": "filled",
+  "gloss": "A gecko of the genus Ptyodactylus, having toes expanded into large lobes for additional adhesion.",
+  "lang_found": "en"
+ },
+ "en:four-wheeler": {
+  "status": "filled",
+  "gloss": "A horse-drawn hackney cab with four wheels, as opposed to a hansom or dogcart .",
+  "lang_found": "en"
+ },
+ "en:preternature": {
+  "status": "filled",
+  "gloss": "The realm beyond the natural; the preternatural.",
+  "lang_found": "en"
+ },
+ "en:cosleep": {
+  "status": "filled",
+  "gloss": "To sleep in the same bed (with someone), especially of a family member, parent, child, etc.",
+  "lang_found": "en"
+ },
+ "en:dogsleep": {
+  "status": "filled",
+  "gloss": "Light or fitful sleep; a nap that is easily interrupted.",
+  "lang_found": "en"
+ },
+ "en:microsleep": {
+  "status": "filled",
+  "gloss": "A brief period of sleep, usually of a few seconds, that may result from sleep deprivation or various medical conditions.",
+  "lang_found": "en"
+ },
+ "en:spyware": {
+  "status": "filled",
+  "gloss": "Programs that surreptitiously monitor and report the actions of a computer user.",
+  "lang_found": "en"
+ },
+ "en:bandwagon": {
+  "status": "filled",
+  "gloss": "A large wagon used to carry a band of musicians in a parade.",
+  "lang_found": "en"
+ },
+ "en:anyway": {
+  "status": "filled",
+  "gloss": "Regardless; anyhow.",
+  "lang_found": "en"
+ },
+ "la:dono": {
+  "status": "filled",
+  "gloss": "to give [with dative \u2018to someone (indirect object)\u2019 and accusative \u2018something (direct object)\u2019]",
+  "lang_found": "la"
+ },
+ "en:morbific": {
+  "status": "filled",
+  "gloss": "That causes disease; sickening, pathogenic.",
+  "lang_found": "en"
+ }
+}

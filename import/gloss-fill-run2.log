@@ -1,0 +1,18 @@
+empty total 1476; piece-using 569; rest 907
+  piece-using: 100/569 looked up
+  piece-using: 200/569 looked up
+  piece-using: 300/569 looked up
+  piece-using: 400/569 looked up
+  piece-using: 500/569 looked up
+  rest: 100/907 looked up
+  rest: 200/907 looked up
+  rest: 300/907 looked up
+  rest: 400/907 looked up
+  rest: 500/907 looked up
+  rest: 600/907 looked up
+  rest: 700/907 looked up
+  rest: 800/907 looked up
+  rest: 900/907 looked up
+piece-using {'filled': 566, 'blank': 3, 'reasons': {'no-entry': 2, 'no-definition': 1}}
+rest {'filled': 843, 'blank': 64, 'reasons': {'no-definition': 28, 'no-entry': 36}}
+wrote data.json; results in import/gloss-fill-01-results.json

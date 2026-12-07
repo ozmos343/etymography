@@ -224,6 +224,42 @@ swaps in the batch: `*h₃neh₂-` "to swim" → `*nebh-` "cloud" (the swim root
 
 one merge fix: `en-become` was claimed by both `bhuh` (be- + cuman) and `gwem` (be- + come); `gwem` keeps it, since the cuman half is *gʷem- "come" and the bhuh be- prefix link was already disputed. the bhuh fragment lost one node and one edge at merge (28 nodes, 27 edges). this is the first cross-fragment collision in the batches — the etymwn derived-forms import means common English words increasingly already exist in another family, and the rule is: skip, do not duplicate, do not reassign.
 
+## gloss fill 01, 2026-12-07
+
+oz found words with no meaning in pieces mode (e.g. vexation) and
+asked for them to be filled. the 1,476 empty-gloss nodes were all
+etymwn derived forms — etymwn gives a form and a link, not a
+meaning, and none had been invented. script
+`import/fill-glosses.py`, cache `import/gloss-fill-cache.json`,
+results `import/gloss-fill-01-results.json`. source: Wiktionary
+REST definition API, first / most common sense only, one line.
+nothing invented: no entry or no definition means the gloss stays
+`""`. the etymwn source is kept on every node, a Wiktionary source
+is added next to it, the note stays "etymwn derived form, imported,
+unreviewed".
+
+- piece-using words first (targets of component edges): **566
+  filled, 3 blank** (2 no Wiktionary entry, 1 no definition).
+- remaining empty-gloss nodes: **843 filled, 64 blank**
+  (36 no entry, 28 no definition).
+- total: **1,409 filled, 67 left blank** out of 1,476.
+  empty gloss is now 67 nodes, down from 1,476.
+- e.g. vexation: "The action of vexing, annoying, or irritating
+  someone or something; an instance of this."
+- the 67 left blank are mostly hyphenated compounds and
+  latin genitive plurals with no Wiktionary entry (strawberry-blond,
+  dishwater-blonde, peroxide-blond, wheel-barrow, sack-barrow,
+  four-star, *-blond(e)* in general; latin *-arum* forms like
+  immortalarum, mortalarum, pedalarum, quadrimanus, somniosus,
+  vialis). they are pruning candidates, not deleted in this pass.
+- fixes during the run: first version crashed mid-run on a cache
+  race (dict mutated during dump, torn cache file — salvaged 312
+  entries, rest re-fetched); 26 glosses shipped with a
+  `.mw-parser-output .defdate` CSS fragment from Wiktionary
+  `<style>` blocks — cleaner fixed to strip style/script blocks
+  first, all 26 re-fetched and clean. final scan: 0 markup
+  artifacts in filled glosses.
+
 open questions carried over from draft 01, still open:
 
 - is `bring` in or out, and is `ferret` worth keeping as the probable case?
