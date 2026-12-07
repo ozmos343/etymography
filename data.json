@@ -29973,6 +29973,230 @@
           "url": "https://www.etymonline.com/word/*sta-"
         }
       ]
+    },
+    {
+      "id": "aff-tend--lat-tendere--component",
+      "from": "aff-tend",
+      "to": "lat-tendere",
+      "type": "component",
+      "confidence": "probable",
+      "note": "tend- is the present stem of tendere; kept as probable, the stem is not a separate word.",
+      "sources": [
+        {
+          "name": "Etymonline tend",
+          "url": "https://www.etymonline.com/word/tend"
+        }
+      ]
+    },
+    {
+      "id": "aff-tend--lat-intendere--component",
+      "from": "aff-tend",
+      "to": "lat-intendere",
+      "type": "component",
+      "confidence": "attested",
+      "note": "in- + tend-.",
+      "sources": [
+        {
+          "name": "Etymonline tend",
+          "url": "https://www.etymonline.com/word/tend"
+        }
+      ]
+    },
+    {
+      "id": "aff-tend--lat-attendere--component",
+      "from": "aff-tend",
+      "to": "lat-attendere",
+      "type": "component",
+      "confidence": "attested",
+      "note": "ad- + tend-.",
+      "sources": [
+        {
+          "name": "Etymonline tend",
+          "url": "https://www.etymonline.com/word/tend"
+        }
+      ]
+    },
+    {
+      "id": "aff-tend--lat-contendere--component",
+      "from": "aff-tend",
+      "to": "lat-contendere",
+      "type": "component",
+      "confidence": "attested",
+      "note": "con- + tend-.",
+      "sources": [
+        {
+          "name": "Etymonline tend",
+          "url": "https://www.etymonline.com/word/tend"
+        }
+      ]
+    },
+    {
+      "id": "aff-in--en-intend--component",
+      "from": "aff-in",
+      "to": "en-intend",
+      "type": "component",
+      "confidence": "attested",
+      "note": "intend = in- + tend-.",
+      "sources": [
+        {
+          "name": "Etymonline tend",
+          "url": "https://www.etymonline.com/word/tend"
+        }
+      ]
+    },
+    {
+      "id": "aff-tend--en-intend--component",
+      "from": "aff-tend",
+      "to": "en-intend",
+      "type": "component",
+      "confidence": "attested",
+      "note": "intend = in- + tend-.",
+      "sources": [
+        {
+          "name": "Etymonline tend",
+          "url": "https://www.etymonline.com/word/tend"
+        }
+      ]
+    },
+    {
+      "id": "aff-ad--en-attend--component",
+      "from": "aff-ad",
+      "to": "en-attend",
+      "type": "component",
+      "confidence": "attested",
+      "note": "attend = ad- + tend-.",
+      "sources": [
+        {
+          "name": "Etymonline tend",
+          "url": "https://www.etymonline.com/word/tend"
+        }
+      ]
+    },
+    {
+      "id": "aff-tend--en-attend--component",
+      "from": "aff-tend",
+      "to": "en-attend",
+      "type": "component",
+      "confidence": "attested",
+      "note": "attend = ad- + tend-.",
+      "sources": [
+        {
+          "name": "Etymonline tend",
+          "url": "https://www.etymonline.com/word/tend"
+        }
+      ]
+    },
+    {
+      "id": "aff-con--en-contend--component",
+      "from": "aff-con",
+      "to": "en-contend",
+      "type": "component",
+      "confidence": "attested",
+      "note": "contend = con- + tend-.",
+      "sources": [
+        {
+          "name": "Etymonline tend",
+          "url": "https://www.etymonline.com/word/tend"
+        }
+      ]
+    },
+    {
+      "id": "aff-tend--en-contend--component",
+      "from": "aff-tend",
+      "to": "en-contend",
+      "type": "component",
+      "confidence": "attested",
+      "note": "contend = con- + tend-.",
+      "sources": [
+        {
+          "name": "Etymonline tend",
+          "url": "https://www.etymonline.com/word/tend"
+        }
+      ]
+    },
+    {
+      "id": "aff-in--en-insist--component",
+      "from": "aff-in",
+      "to": "en-insist",
+      "type": "component",
+      "confidence": "attested",
+      "note": "insist = in- + sist-.",
+      "sources": [
+        {
+          "name": "Etymonline *sta-",
+          "url": "https://www.etymonline.com/word/*sta-"
+        }
+      ]
+    },
+    {
+      "id": "aff-sist--en-insist--component",
+      "from": "aff-sist",
+      "to": "en-insist",
+      "type": "component",
+      "confidence": "attested",
+      "note": "insist = in- + sist-.",
+      "sources": [
+        {
+          "name": "Etymonline *sta-",
+          "url": "https://www.etymonline.com/word/*sta-"
+        }
+      ]
+    },
+    {
+      "id": "aff-per--en-persist--component",
+      "from": "aff-per",
+      "to": "en-persist",
+      "type": "component",
+      "confidence": "attested",
+      "note": "persist = per- + sist-.",
+      "sources": [
+        {
+          "name": "Etymonline *sta-",
+          "url": "https://www.etymonline.com/word/*sta-"
+        }
+      ]
+    },
+    {
+      "id": "aff-sist--en-persist--component",
+      "from": "aff-sist",
+      "to": "en-persist",
+      "type": "component",
+      "confidence": "attested",
+      "note": "persist = per- + sist-.",
+      "sources": [
+        {
+          "name": "Etymonline *sta-",
+          "url": "https://www.etymonline.com/word/*sta-"
+        }
+      ]
+    },
+    {
+      "id": "aff-con--en-consist--component",
+      "from": "aff-con",
+      "to": "en-consist",
+      "type": "component",
+      "confidence": "attested",
+      "note": "consist = con- + sist-.",
+      "sources": [
+        {
+          "name": "Etymonline *sta-",
+          "url": "https://www.etymonline.com/word/*sta-"
+        }
+      ]
+    },
+    {
+      "id": "aff-sist--en-consist--component",
+      "from": "aff-sist",
+      "to": "en-consist",
+      "type": "component",
+      "confidence": "attested",
+      "note": "consist = con- + sist-.",
+      "sources": [
+        {
+          "name": "Etymonline *sta-",
+          "url": "https://www.etymonline.com/word/*sta-"
+        }
+      ]
     }
   ],
   "families": [
@@ -67599,6 +67823,24 @@
         }
       ],
       "frequency": 2
+    },
+    {
+      "id": "aff-tend",
+      "form": "tend-",
+      "display": "tend-",
+      "language": "la",
+      "gloss": "stretch (present stem of tendere)",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "Stem piece, from Latin tendere. Distinct from tent-, the past participle stem in intention/attention/contention.",
+      "sources": [
+        {
+          "name": "Etymonline tend",
+          "url": "https://www.etymonline.com/word/tend"
+        }
+      ],
+      "affix_role": "stem"
     }
   ],
   "schema_version": "2"
