@@ -1,0 +1,1349 @@
+{
+  "schema_version": "2-draft",
+  "meta": {
+    "name": "etymology explorer affix test",
+    "updated": "2026-12-06",
+    "note": "schema 02 draft test cluster, not merged into data.json"
+  },
+  "languages": [
+    {
+      "id": "pie",
+      "name": "Proto-Indo-European",
+      "family": "indo-european",
+      "reconstructed": true
+    },
+    {
+      "id": "la",
+      "name": "Latin",
+      "family": "italic",
+      "reconstructed": false
+    },
+    {
+      "id": "en",
+      "name": "English",
+      "family": "germanic",
+      "reconstructed": false
+    }
+  ],
+  "families": [
+    {
+      "id": "tend",
+      "root_id": "pie-ten",
+      "name": "*ten-",
+      "gloss": "to stretch",
+      "status": "curated"
+    },
+    {
+      "id": "sta",
+      "root_id": "pie-sta",
+      "name": "*stā-",
+      "gloss": "to stand",
+      "status": "curated"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "pie-ten",
+      "form": "*ten-",
+      "display": "*ten-",
+      "language": "pie",
+      "gloss": "to stretch",
+      "attested": false,
+      "kind": "root",
+      "family_id": "tend",
+      "note": "PIE root behind Latin tendere.",
+      "sources": [
+        {
+          "name": "Etymonline tend",
+          "url": "https://www.etymonline.com/word/tend"
+        }
+      ]
+    },
+    {
+      "id": "pie-sta",
+      "form": "*stā-",
+      "display": "*stā-",
+      "language": "pie",
+      "gloss": "to stand, set down, make firm",
+      "attested": false,
+      "kind": "root",
+      "family_id": "sta",
+      "note": "PIE root behind Latin sistere and stare.",
+      "sources": [
+        {
+          "name": "Etymonline *sta-",
+          "url": "https://www.etymonline.com/word/*sta-"
+        }
+      ]
+    },
+    {
+      "id": "lat-tendere",
+      "form": "tendere",
+      "display": "tendere",
+      "language": "la",
+      "gloss": "to stretch, extend, make tense; aim, direct",
+      "attested": true,
+      "kind": "form",
+      "family_id": "tend",
+      "note": "Latin verb, from PIE *ten-.",
+      "sources": [
+        {
+          "name": "Etymonline tend",
+          "url": "https://www.etymonline.com/word/tend"
+        }
+      ]
+    },
+    {
+      "id": "lat-sistere",
+      "form": "sistere",
+      "display": "sistere",
+      "language": "la",
+      "gloss": "to stand still, stop, make stand, place",
+      "attested": true,
+      "kind": "form",
+      "family_id": "sta",
+      "note": "Latin verb, causative of stare, from PIE *stā-.",
+      "sources": [
+        {
+          "name": "Etymonline *sta-",
+          "url": "https://www.etymonline.com/word/*sta-"
+        }
+      ]
+    },
+    {
+      "id": "lat-stare",
+      "form": "stare",
+      "display": "stare",
+      "language": "la",
+      "gloss": "to stand",
+      "attested": true,
+      "kind": "form",
+      "family_id": "sta",
+      "note": "Latin verb, from PIE *stā-.",
+      "sources": [
+        {
+          "name": "Etymonline *sta-",
+          "url": "https://www.etymonline.com/word/*sta-"
+        }
+      ]
+    },
+    {
+      "id": "lat-intendere",
+      "form": "intendere",
+      "display": "intendere",
+      "language": "la",
+      "gloss": "to stretch out, extend; turn one's attention",
+      "attested": true,
+      "kind": "form",
+      "family_id": "tend",
+      "note": "Latin, in- + tendere.",
+      "sources": [
+        {
+          "name": "Etymonline tend",
+          "url": "https://www.etymonline.com/word/tend"
+        }
+      ]
+    },
+    {
+      "id": "lat-attendere",
+      "form": "attendere",
+      "display": "attendere",
+      "language": "la",
+      "gloss": "to stretch toward, give heed to",
+      "attested": true,
+      "kind": "form",
+      "family_id": "tend",
+      "note": "Latin, ad- + tendere.",
+      "sources": [
+        {
+          "name": "Etymonline tend",
+          "url": "https://www.etymonline.com/word/tend"
+        }
+      ]
+    },
+    {
+      "id": "lat-contendere",
+      "form": "contendere",
+      "display": "contendere",
+      "language": "la",
+      "gloss": "to stretch against, contend",
+      "attested": true,
+      "kind": "form",
+      "family_id": "tend",
+      "note": "Latin, con- + tendere.",
+      "sources": [
+        {
+          "name": "Etymonline tend",
+          "url": "https://www.etymonline.com/word/tend"
+        }
+      ]
+    },
+    {
+      "id": "lat-insistere",
+      "form": "insistere",
+      "display": "insistere",
+      "language": "la",
+      "gloss": "to stand upon, persist",
+      "attested": true,
+      "kind": "form",
+      "family_id": "sta",
+      "note": "Latin, in- + sistere.",
+      "sources": [
+        {
+          "name": "Etymonline *sta-",
+          "url": "https://www.etymonline.com/word/*sta-"
+        }
+      ]
+    },
+    {
+      "id": "lat-persistere",
+      "form": "persistere",
+      "display": "persistere",
+      "language": "la",
+      "gloss": "to stand through, persist",
+      "attested": true,
+      "kind": "form",
+      "family_id": "sta",
+      "note": "Latin, per- + sistere.",
+      "sources": [
+        {
+          "name": "Etymonline *sta-",
+          "url": "https://www.etymonline.com/word/*sta-"
+        }
+      ]
+    },
+    {
+      "id": "lat-consistere",
+      "form": "consistere",
+      "display": "consistere",
+      "language": "la",
+      "gloss": "to stand together, consist",
+      "attested": true,
+      "kind": "form",
+      "family_id": "sta",
+      "note": "Latin, con- + sistere.",
+      "sources": [
+        {
+          "name": "Etymonline *sta-",
+          "url": "https://www.etymonline.com/word/*sta-"
+        }
+      ]
+    },
+    {
+      "id": "aff-in",
+      "form": "in-",
+      "display": "in-",
+      "language": "la",
+      "gloss": "in, into, toward; on, upon",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "Latin prefix, shared by tend- and sist- words.",
+      "sources": [
+        {
+          "name": "Etymonline tend",
+          "url": "https://www.etymonline.com/word/tend"
+        }
+      ],
+      "affix_role": "prefix"
+    },
+    {
+      "id": "aff-ad",
+      "form": "ad-",
+      "display": "ad-",
+      "language": "la",
+      "gloss": "to, toward",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "Latin prefix; d assimilates to t before tendere, giving at- in attend.",
+      "sources": [
+        {
+          "name": "Etymonline tend",
+          "url": "https://www.etymonline.com/word/tend"
+        }
+      ],
+      "affix_role": "prefix"
+    },
+    {
+      "id": "aff-con",
+      "form": "con-",
+      "display": "con-",
+      "language": "la",
+      "gloss": "together, with",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "Latin prefix, shared by contend and consist.",
+      "sources": [
+        {
+          "name": "Etymonline tend",
+          "url": "https://www.etymonline.com/word/tend"
+        }
+      ],
+      "affix_role": "prefix"
+    },
+    {
+      "id": "aff-per",
+      "form": "per-",
+      "display": "per-",
+      "language": "la",
+      "gloss": "through, thoroughly",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "Latin prefix in persist.",
+      "sources": [
+        {
+          "name": "Etymonline *sta-",
+          "url": "https://www.etymonline.com/word/*sta-"
+        }
+      ],
+      "affix_role": "prefix"
+    },
+    {
+      "id": "aff-tent",
+      "form": "tent-",
+      "display": "tent-",
+      "language": "la",
+      "gloss": "stretch (past participle stem of tendere)",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "Stem piece, from Latin tentus, past participle of tendere.",
+      "sources": [
+        {
+          "name": "Etymonline tend",
+          "url": "https://www.etymonline.com/word/tend"
+        }
+      ],
+      "affix_role": "stem"
+    },
+    {
+      "id": "aff-sist",
+      "form": "sist-",
+      "display": "sist-",
+      "language": "la",
+      "gloss": "stand (stem of sistere)",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "Stem piece, from Latin sistere.",
+      "sources": [
+        {
+          "name": "Etymonline *sta-",
+          "url": "https://www.etymonline.com/word/*sta-"
+        }
+      ],
+      "affix_role": "stem"
+    },
+    {
+      "id": "aff-ion",
+      "form": "-ion",
+      "display": "-ion",
+      "language": "la",
+      "gloss": "action, state, or condition of",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "Suffix forming abstract nouns from verbs, from Latin -ionem.",
+      "sources": [
+        {
+          "name": "Etymonline -ion",
+          "url": "https://www.etymonline.com/word/-ion"
+        }
+      ],
+      "affix_role": "suffix"
+    },
+    {
+      "id": "aff-ent",
+      "form": "-ent",
+      "display": "-ent",
+      "language": "la",
+      "gloss": "forming adjectives, one who does / is",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "Suffix forming adjectives from present participles; semantic, not just inflection, in this test.",
+      "sources": [
+        {
+          "name": "Etymonline *sta-",
+          "url": "https://www.etymonline.com/word/*sta-"
+        }
+      ],
+      "affix_role": "suffix"
+    },
+    {
+      "id": "en-intend",
+      "form": "intend",
+      "display": "intend",
+      "language": "en",
+      "gloss": "to direct one's attention to, to plan",
+      "attested": true,
+      "kind": "lemma",
+      "family_id": "tend",
+      "note": "Lemma; from Latin intendere via Old French entendre.",
+      "sources": [
+        {
+          "name": "Etymonline tend",
+          "url": "https://www.etymonline.com/word/tend"
+        }
+      ],
+      "frequency": 3
+    },
+    {
+      "id": "en-attend",
+      "form": "attend",
+      "display": "attend",
+      "language": "en",
+      "gloss": "to give heed to, to be present",
+      "attested": true,
+      "kind": "lemma",
+      "family_id": "tend",
+      "note": "Lemma; from Latin attendere.",
+      "sources": [
+        {
+          "name": "Etymonline tend",
+          "url": "https://www.etymonline.com/word/tend"
+        }
+      ],
+      "frequency": 3
+    },
+    {
+      "id": "en-contend",
+      "form": "contend",
+      "display": "contend",
+      "language": "en",
+      "gloss": "to struggle, to assert",
+      "attested": true,
+      "kind": "lemma",
+      "family_id": "tend",
+      "note": "Lemma; from Latin contendere.",
+      "sources": [
+        {
+          "name": "Etymonline tend",
+          "url": "https://www.etymonline.com/word/tend"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-insist",
+      "form": "insist",
+      "display": "insist",
+      "language": "en",
+      "gloss": "to demand firmly, to stand upon",
+      "attested": true,
+      "kind": "lemma",
+      "family_id": "sta",
+      "note": "Lemma; from Latin insistere via Middle French insister.",
+      "sources": [
+        {
+          "name": "Etymonline *sta-",
+          "url": "https://www.etymonline.com/word/*sta-"
+        }
+      ],
+      "frequency": 3
+    },
+    {
+      "id": "en-persist",
+      "form": "persist",
+      "display": "persist",
+      "language": "en",
+      "gloss": "to continue firmly, to stand through",
+      "attested": true,
+      "kind": "lemma",
+      "family_id": "sta",
+      "note": "Lemma; from Latin persistere.",
+      "sources": [
+        {
+          "name": "Etymonline *sta-",
+          "url": "https://www.etymonline.com/word/*sta-"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-consist",
+      "form": "consist",
+      "display": "consist",
+      "language": "en",
+      "gloss": "to be composed of, to stand together",
+      "attested": true,
+      "kind": "lemma",
+      "family_id": "sta",
+      "note": "Lemma; from Latin consistere.",
+      "sources": [
+        {
+          "name": "Etymonline *sta-",
+          "url": "https://www.etymonline.com/word/*sta-"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-intention",
+      "form": "intention",
+      "display": "intention",
+      "language": "en",
+      "gloss": "the act of intending; a plan",
+      "attested": true,
+      "kind": "word",
+      "family_id": "tend",
+      "note": "Form of intend; in- + tent- + -ion.",
+      "sources": [
+        {
+          "name": "Etymonline tend",
+          "url": "https://www.etymonline.com/word/tend"
+        },
+        {
+          "name": "Etymonline -ion",
+          "url": "https://www.etymonline.com/word/-ion"
+        }
+      ],
+      "frequency": 3
+    },
+    {
+      "id": "en-attention",
+      "form": "attention",
+      "display": "attention",
+      "language": "en",
+      "gloss": "the act of attending; heed",
+      "attested": true,
+      "kind": "word",
+      "family_id": "tend",
+      "note": "Form of attend; at- (ad-) + tent- + -ion.",
+      "sources": [
+        {
+          "name": "Etymonline tend",
+          "url": "https://www.etymonline.com/word/tend"
+        },
+        {
+          "name": "Etymonline -ion",
+          "url": "https://www.etymonline.com/word/-ion"
+        }
+      ],
+      "frequency": 3
+    },
+    {
+      "id": "en-contention",
+      "form": "contention",
+      "display": "contention",
+      "language": "en",
+      "gloss": "struggle, dispute",
+      "attested": true,
+      "kind": "word",
+      "family_id": "tend",
+      "note": "Form of contend; con- + tent- + -ion.",
+      "sources": [
+        {
+          "name": "Etymonline tend",
+          "url": "https://www.etymonline.com/word/tend"
+        },
+        {
+          "name": "Etymonline -ion",
+          "url": "https://www.etymonline.com/word/-ion"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-intent",
+      "form": "intent",
+      "display": "intent",
+      "language": "en",
+      "gloss": "intention, purpose",
+      "attested": true,
+      "kind": "word",
+      "family_id": "tend",
+      "note": "Form of intend; in- + tent-.",
+      "sources": [
+        {
+          "name": "Etymonline tend",
+          "url": "https://www.etymonline.com/word/tend"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-insistent",
+      "form": "insistent",
+      "display": "insistent",
+      "language": "en",
+      "gloss": "demanding firmly",
+      "attested": true,
+      "kind": "word",
+      "family_id": "sta",
+      "note": "Form of insist; in- + sist- + -ent.",
+      "sources": [
+        {
+          "name": "Etymonline *sta-",
+          "url": "https://www.etymonline.com/word/*sta-"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-persistent",
+      "form": "persistent",
+      "display": "persistent",
+      "language": "en",
+      "gloss": "continuing firmly",
+      "attested": true,
+      "kind": "word",
+      "family_id": "sta",
+      "note": "Form of persist; per- + sist- + -ent.",
+      "sources": [
+        {
+          "name": "Etymonline *sta-",
+          "url": "https://www.etymonline.com/word/*sta-"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-consistent",
+      "form": "consistent",
+      "display": "consistent",
+      "language": "en",
+      "gloss": "in agreement, reliable",
+      "attested": true,
+      "kind": "word",
+      "family_id": "sta",
+      "note": "Form of consist; con- + sist- + -ent.",
+      "sources": [
+        {
+          "name": "Etymonline *sta-",
+          "url": "https://www.etymonline.com/word/*sta-"
+        }
+      ],
+      "frequency": 2
+    }
+  ],
+  "edges": [
+    {
+      "id": "pie-ten--lat-tendere--inherited",
+      "from": "pie-ten",
+      "to": "lat-tendere",
+      "type": "inherited",
+      "confidence": "reconstructed",
+      "note": "PIE *ten- to Latin tendere.",
+      "sources": [
+        {
+          "name": "Etymonline tend",
+          "url": "https://www.etymonline.com/word/tend"
+        }
+      ]
+    },
+    {
+      "id": "pie-sta--lat-sistere--inherited",
+      "from": "pie-sta",
+      "to": "lat-sistere",
+      "type": "inherited",
+      "confidence": "reconstructed",
+      "note": "PIE *stā- to Latin sistere.",
+      "sources": [
+        {
+          "name": "Etymonline *sta-",
+          "url": "https://www.etymonline.com/word/*sta-"
+        }
+      ]
+    },
+    {
+      "id": "pie-sta--lat-stare--inherited",
+      "from": "pie-sta",
+      "to": "lat-stare",
+      "type": "inherited",
+      "confidence": "reconstructed",
+      "note": "PIE *stā- to Latin stare.",
+      "sources": [
+        {
+          "name": "Etymonline *sta-",
+          "url": "https://www.etymonline.com/word/*sta-"
+        }
+      ]
+    },
+    {
+      "id": "aff-in--lat-intendere--component",
+      "from": "aff-in",
+      "to": "lat-intendere",
+      "type": "component",
+      "confidence": "attested",
+      "note": "in- + tendere.",
+      "sources": [
+        {
+          "name": "Etymonline tend",
+          "url": "https://www.etymonline.com/word/tend"
+        }
+      ]
+    },
+    {
+      "id": "lat-tendere--lat-intendere--derived",
+      "from": "lat-tendere",
+      "to": "lat-intendere",
+      "type": "derived",
+      "confidence": "attested",
+      "note": "tendere with in-.",
+      "sources": [
+        {
+          "name": "Etymonline tend",
+          "url": "https://www.etymonline.com/word/tend"
+        }
+      ]
+    },
+    {
+      "id": "aff-ad--lat-attendere--component",
+      "from": "aff-ad",
+      "to": "lat-attendere",
+      "type": "component",
+      "confidence": "attested",
+      "note": "ad- + tendere, d assimilates to t.",
+      "sources": [
+        {
+          "name": "Etymonline tend",
+          "url": "https://www.etymonline.com/word/tend"
+        }
+      ]
+    },
+    {
+      "id": "lat-tendere--lat-attendere--derived",
+      "from": "lat-tendere",
+      "to": "lat-attendere",
+      "type": "derived",
+      "confidence": "attested",
+      "note": "tendere with ad-.",
+      "sources": [
+        {
+          "name": "Etymonline tend",
+          "url": "https://www.etymonline.com/word/tend"
+        }
+      ]
+    },
+    {
+      "id": "aff-con--lat-contendere--component",
+      "from": "aff-con",
+      "to": "lat-contendere",
+      "type": "component",
+      "confidence": "attested",
+      "note": "con- + tendere.",
+      "sources": [
+        {
+          "name": "Etymonline tend",
+          "url": "https://www.etymonline.com/word/tend"
+        }
+      ]
+    },
+    {
+      "id": "lat-tendere--lat-contendere--derived",
+      "from": "lat-tendere",
+      "to": "lat-contendere",
+      "type": "derived",
+      "confidence": "attested",
+      "note": "tendere with con-.",
+      "sources": [
+        {
+          "name": "Etymonline tend",
+          "url": "https://www.etymonline.com/word/tend"
+        }
+      ]
+    },
+    {
+      "id": "aff-in--lat-insistere--component",
+      "from": "aff-in",
+      "to": "lat-insistere",
+      "type": "component",
+      "confidence": "attested",
+      "note": "in- + sistere.",
+      "sources": [
+        {
+          "name": "Etymonline *sta-",
+          "url": "https://www.etymonline.com/word/*sta-"
+        }
+      ]
+    },
+    {
+      "id": "lat-sistere--lat-insistere--derived",
+      "from": "lat-sistere",
+      "to": "lat-insistere",
+      "type": "derived",
+      "confidence": "attested",
+      "note": "sistere with in-.",
+      "sources": [
+        {
+          "name": "Etymonline *sta-",
+          "url": "https://www.etymonline.com/word/*sta-"
+        }
+      ]
+    },
+    {
+      "id": "aff-per--lat-persistere--component",
+      "from": "aff-per",
+      "to": "lat-persistere",
+      "type": "component",
+      "confidence": "attested",
+      "note": "per- + sistere.",
+      "sources": [
+        {
+          "name": "Etymonline *sta-",
+          "url": "https://www.etymonline.com/word/*sta-"
+        }
+      ]
+    },
+    {
+      "id": "lat-sistere--lat-persistere--derived",
+      "from": "lat-sistere",
+      "to": "lat-persistere",
+      "type": "derived",
+      "confidence": "attested",
+      "note": "sistere with per-.",
+      "sources": [
+        {
+          "name": "Etymonline *sta-",
+          "url": "https://www.etymonline.com/word/*sta-"
+        }
+      ]
+    },
+    {
+      "id": "aff-con--lat-consistere--component",
+      "from": "aff-con",
+      "to": "lat-consistere",
+      "type": "component",
+      "confidence": "attested",
+      "note": "con- + sistere.",
+      "sources": [
+        {
+          "name": "Etymonline *sta-",
+          "url": "https://www.etymonline.com/word/*sta-"
+        }
+      ]
+    },
+    {
+      "id": "lat-sistere--lat-consistere--derived",
+      "from": "lat-sistere",
+      "to": "lat-consistere",
+      "type": "derived",
+      "confidence": "attested",
+      "note": "sistere with con-.",
+      "sources": [
+        {
+          "name": "Etymonline *sta-",
+          "url": "https://www.etymonline.com/word/*sta-"
+        }
+      ]
+    },
+    {
+      "id": "lat-intendere--en-intend--borrowed",
+      "from": "lat-intendere",
+      "to": "en-intend",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Latin intendere via Old French.",
+      "sources": [
+        {
+          "name": "Etymonline tend",
+          "url": "https://www.etymonline.com/word/tend"
+        }
+      ]
+    },
+    {
+      "id": "lat-attendere--en-attend--borrowed",
+      "from": "lat-attendere",
+      "to": "en-attend",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Latin attendere.",
+      "sources": [
+        {
+          "name": "Etymonline tend",
+          "url": "https://www.etymonline.com/word/tend"
+        }
+      ]
+    },
+    {
+      "id": "lat-contendere--en-contend--borrowed",
+      "from": "lat-contendere",
+      "to": "en-contend",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Latin contendere.",
+      "sources": [
+        {
+          "name": "Etymonline tend",
+          "url": "https://www.etymonline.com/word/tend"
+        }
+      ]
+    },
+    {
+      "id": "lat-insistere--en-insist--borrowed",
+      "from": "lat-insistere",
+      "to": "en-insist",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Latin insistere via Middle French.",
+      "sources": [
+        {
+          "name": "Etymonline *sta-",
+          "url": "https://www.etymonline.com/word/*sta-"
+        }
+      ]
+    },
+    {
+      "id": "lat-persistere--en-persist--borrowed",
+      "from": "lat-persistere",
+      "to": "en-persist",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Latin persistere.",
+      "sources": [
+        {
+          "name": "Etymonline *sta-",
+          "url": "https://www.etymonline.com/word/*sta-"
+        }
+      ]
+    },
+    {
+      "id": "lat-consistere--en-consist--borrowed",
+      "from": "lat-consistere",
+      "to": "en-consist",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Latin consistere.",
+      "sources": [
+        {
+          "name": "Etymonline *sta-",
+          "url": "https://www.etymonline.com/word/*sta-"
+        }
+      ]
+    },
+    {
+      "id": "en-intend--en-intention--form_of",
+      "from": "en-intend",
+      "to": "en-intention",
+      "type": "form_of",
+      "confidence": "attested",
+      "note": "intention is the noun form of intend.",
+      "sources": [
+        {
+          "name": "Etymonline tend",
+          "url": "https://www.etymonline.com/word/tend"
+        },
+        {
+          "name": "Etymonline -ion",
+          "url": "https://www.etymonline.com/word/-ion"
+        }
+      ]
+    },
+    {
+      "id": "en-attend--en-attention--form_of",
+      "from": "en-attend",
+      "to": "en-attention",
+      "type": "form_of",
+      "confidence": "attested",
+      "note": "attention is the noun form of attend.",
+      "sources": [
+        {
+          "name": "Etymonline tend",
+          "url": "https://www.etymonline.com/word/tend"
+        },
+        {
+          "name": "Etymonline -ion",
+          "url": "https://www.etymonline.com/word/-ion"
+        }
+      ]
+    },
+    {
+      "id": "en-contend--en-contention--form_of",
+      "from": "en-contend",
+      "to": "en-contention",
+      "type": "form_of",
+      "confidence": "attested",
+      "note": "contention is the noun form of contend.",
+      "sources": [
+        {
+          "name": "Etymonline tend",
+          "url": "https://www.etymonline.com/word/tend"
+        },
+        {
+          "name": "Etymonline -ion",
+          "url": "https://www.etymonline.com/word/-ion"
+        }
+      ]
+    },
+    {
+      "id": "en-intend--en-intent--form_of",
+      "from": "en-intend",
+      "to": "en-intent",
+      "type": "form_of",
+      "confidence": "attested",
+      "note": "intent is a form of intend.",
+      "sources": [
+        {
+          "name": "Etymonline tend",
+          "url": "https://www.etymonline.com/word/tend"
+        }
+      ]
+    },
+    {
+      "id": "en-insist--en-insistent--form_of",
+      "from": "en-insist",
+      "to": "en-insistent",
+      "type": "form_of",
+      "confidence": "attested",
+      "note": "insistent is the adjective form of insist.",
+      "sources": [
+        {
+          "name": "Etymonline *sta-",
+          "url": "https://www.etymonline.com/word/*sta-"
+        }
+      ]
+    },
+    {
+      "id": "en-persist--en-persistent--form_of",
+      "from": "en-persist",
+      "to": "en-persistent",
+      "type": "form_of",
+      "confidence": "attested",
+      "note": "persistent is the adjective form of persist.",
+      "sources": [
+        {
+          "name": "Etymonline *sta-",
+          "url": "https://www.etymonline.com/word/*sta-"
+        }
+      ]
+    },
+    {
+      "id": "en-consist--en-consistent--form_of",
+      "from": "en-consist",
+      "to": "en-consistent",
+      "type": "form_of",
+      "confidence": "attested",
+      "note": "consistent is the adjective form of consist.",
+      "sources": [
+        {
+          "name": "Etymonline *sta-",
+          "url": "https://www.etymonline.com/word/*sta-"
+        }
+      ]
+    },
+    {
+      "id": "aff-in--en-intention--component",
+      "from": "aff-in",
+      "to": "en-intention",
+      "type": "component",
+      "confidence": "attested",
+      "note": "in- + tent- + -ion.",
+      "sources": [
+        {
+          "name": "Etymonline tend",
+          "url": "https://www.etymonline.com/word/tend"
+        },
+        {
+          "name": "Etymonline -ion",
+          "url": "https://www.etymonline.com/word/-ion"
+        }
+      ]
+    },
+    {
+      "id": "aff-tent--en-intention--component",
+      "from": "aff-tent",
+      "to": "en-intention",
+      "type": "component",
+      "confidence": "attested",
+      "note": "tent- stem.",
+      "sources": [
+        {
+          "name": "Etymonline tend",
+          "url": "https://www.etymonline.com/word/tend"
+        }
+      ]
+    },
+    {
+      "id": "aff-ion--en-intention--component",
+      "from": "aff-ion",
+      "to": "en-intention",
+      "type": "component",
+      "confidence": "attested",
+      "note": "-ion suffix.",
+      "sources": [
+        {
+          "name": "Etymonline -ion",
+          "url": "https://www.etymonline.com/word/-ion"
+        }
+      ]
+    },
+    {
+      "id": "aff-ad--en-attention--component",
+      "from": "aff-ad",
+      "to": "en-attention",
+      "type": "component",
+      "confidence": "attested",
+      "note": "ad- (as at-) + tent- + -ion.",
+      "sources": [
+        {
+          "name": "Etymonline tend",
+          "url": "https://www.etymonline.com/word/tend"
+        },
+        {
+          "name": "Etymonline -ion",
+          "url": "https://www.etymonline.com/word/-ion"
+        }
+      ]
+    },
+    {
+      "id": "aff-tent--en-attention--component",
+      "from": "aff-tent",
+      "to": "en-attention",
+      "type": "component",
+      "confidence": "attested",
+      "note": "tent- stem.",
+      "sources": [
+        {
+          "name": "Etymonline tend",
+          "url": "https://www.etymonline.com/word/tend"
+        }
+      ]
+    },
+    {
+      "id": "aff-ion--en-attention--component",
+      "from": "aff-ion",
+      "to": "en-attention",
+      "type": "component",
+      "confidence": "attested",
+      "note": "-ion suffix.",
+      "sources": [
+        {
+          "name": "Etymonline -ion",
+          "url": "https://www.etymonline.com/word/-ion"
+        }
+      ]
+    },
+    {
+      "id": "aff-con--en-contention--component",
+      "from": "aff-con",
+      "to": "en-contention",
+      "type": "component",
+      "confidence": "attested",
+      "note": "con- + tent- + -ion.",
+      "sources": [
+        {
+          "name": "Etymonline tend",
+          "url": "https://www.etymonline.com/word/tend"
+        },
+        {
+          "name": "Etymonline -ion",
+          "url": "https://www.etymonline.com/word/-ion"
+        }
+      ]
+    },
+    {
+      "id": "aff-tent--en-contention--component",
+      "from": "aff-tent",
+      "to": "en-contention",
+      "type": "component",
+      "confidence": "attested",
+      "note": "tent- stem.",
+      "sources": [
+        {
+          "name": "Etymonline tend",
+          "url": "https://www.etymonline.com/word/tend"
+        }
+      ]
+    },
+    {
+      "id": "aff-ion--en-contention--component",
+      "from": "aff-ion",
+      "to": "en-contention",
+      "type": "component",
+      "confidence": "attested",
+      "note": "-ion suffix.",
+      "sources": [
+        {
+          "name": "Etymonline -ion",
+          "url": "https://www.etymonline.com/word/-ion"
+        }
+      ]
+    },
+    {
+      "id": "aff-in--en-intent--component",
+      "from": "aff-in",
+      "to": "en-intent",
+      "type": "component",
+      "confidence": "attested",
+      "note": "in- + tent-.",
+      "sources": [
+        {
+          "name": "Etymonline tend",
+          "url": "https://www.etymonline.com/word/tend"
+        }
+      ]
+    },
+    {
+      "id": "aff-tent--en-intent--component",
+      "from": "aff-tent",
+      "to": "en-intent",
+      "type": "component",
+      "confidence": "attested",
+      "note": "tent- stem.",
+      "sources": [
+        {
+          "name": "Etymonline tend",
+          "url": "https://www.etymonline.com/word/tend"
+        }
+      ]
+    },
+    {
+      "id": "aff-in--en-insistent--component",
+      "from": "aff-in",
+      "to": "en-insistent",
+      "type": "component",
+      "confidence": "attested",
+      "note": "in- + sist- + -ent.",
+      "sources": [
+        {
+          "name": "Etymonline *sta-",
+          "url": "https://www.etymonline.com/word/*sta-"
+        }
+      ]
+    },
+    {
+      "id": "aff-sist--en-insistent--component",
+      "from": "aff-sist",
+      "to": "en-insistent",
+      "type": "component",
+      "confidence": "attested",
+      "note": "sist- stem.",
+      "sources": [
+        {
+          "name": "Etymonline *sta-",
+          "url": "https://www.etymonline.com/word/*sta-"
+        }
+      ]
+    },
+    {
+      "id": "aff-ent--en-insistent--component",
+      "from": "aff-ent",
+      "to": "en-insistent",
+      "type": "component",
+      "confidence": "attested",
+      "note": "-ent suffix.",
+      "sources": [
+        {
+          "name": "Etymonline *sta-",
+          "url": "https://www.etymonline.com/word/*sta-"
+        }
+      ]
+    },
+    {
+      "id": "aff-per--en-persistent--component",
+      "from": "aff-per",
+      "to": "en-persistent",
+      "type": "component",
+      "confidence": "attested",
+      "note": "per- + sist- + -ent.",
+      "sources": [
+        {
+          "name": "Etymonline *sta-",
+          "url": "https://www.etymonline.com/word/*sta-"
+        }
+      ]
+    },
+    {
+      "id": "aff-sist--en-persistent--component",
+      "from": "aff-sist",
+      "to": "en-persistent",
+      "type": "component",
+      "confidence": "attested",
+      "note": "sist- stem.",
+      "sources": [
+        {
+          "name": "Etymonline *sta-",
+          "url": "https://www.etymonline.com/word/*sta-"
+        }
+      ]
+    },
+    {
+      "id": "aff-ent--en-persistent--component",
+      "from": "aff-ent",
+      "to": "en-persistent",
+      "type": "component",
+      "confidence": "attested",
+      "note": "-ent suffix.",
+      "sources": [
+        {
+          "name": "Etymonline *sta-",
+          "url": "https://www.etymonline.com/word/*sta-"
+        }
+      ]
+    },
+    {
+      "id": "aff-con--en-consistent--component",
+      "from": "aff-con",
+      "to": "en-consistent",
+      "type": "component",
+      "confidence": "attested",
+      "note": "con- + sist- + -ent.",
+      "sources": [
+        {
+          "name": "Etymonline *sta-",
+          "url": "https://www.etymonline.com/word/*sta-"
+        }
+      ]
+    },
+    {
+      "id": "aff-sist--en-consistent--component",
+      "from": "aff-sist",
+      "to": "en-consistent",
+      "type": "component",
+      "confidence": "attested",
+      "note": "sist- stem.",
+      "sources": [
+        {
+          "name": "Etymonline *sta-",
+          "url": "https://www.etymonline.com/word/*sta-"
+        }
+      ]
+    },
+    {
+      "id": "aff-ent--en-consistent--component",
+      "from": "aff-ent",
+      "to": "en-consistent",
+      "type": "component",
+      "confidence": "attested",
+      "note": "-ent suffix.",
+      "sources": [
+        {
+          "name": "Etymonline *sta-",
+          "url": "https://www.etymonline.com/word/*sta-"
+        }
+      ]
+    },
+    {
+      "id": "aff-tent--lat-tendere--component",
+      "from": "aff-tent",
+      "to": "lat-tendere",
+      "type": "component",
+      "confidence": "probable",
+      "note": "tent- is the past participle stem of tendere; kept as probable, the stem is not a separate word.",
+      "sources": [
+        {
+          "name": "Etymonline tend",
+          "url": "https://www.etymonline.com/word/tend"
+        }
+      ]
+    },
+    {
+      "id": "aff-sist--lat-sistere--component",
+      "from": "aff-sist",
+      "to": "lat-sistere",
+      "type": "component",
+      "confidence": "probable",
+      "note": "sist- is the stem of sistere; kept as probable, same caveat.",
+      "sources": [
+        {
+          "name": "Etymonline *sta-",
+          "url": "https://www.etymonline.com/word/*sta-"
+        }
+      ]
+    }
+  ]
+}
