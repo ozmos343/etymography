@@ -214,6 +214,16 @@ cross-family edges were skipped. new nodes have `gloss: ""` — etymwn
 gives a form and a link, not a meaning; validator rule 10 allows an
 empty gloss only for these nodes.
 
+## bulk batch 02, 2026-12-06
+
+messy on purpose, no hand-checking by oz. 10 new families, all `status: imported`, built in parallel from Etymonline PIE root pages and Wiktionary PIE reconstruction pages. fragments in `import/`, merge script `import/merge-batch-02.py`.
+
+after the batch: **2,096 nodes, 2,083 edges, 23 families, 11 languages**, `validate.py` passes (before: 1,814 / 1,811 / 13 / 10). added 282 nodes, 272 edges. new families: `leuk`, `dheh1`, `sekw`, `gwem`, `bhuh`, `dhghem`, `h2ent`, `h1ei`, `nebh`, `gwhen`. new language: Proto-Italic (`pit`).
+
+swaps in the batch: `*h₃neh₂-` "to swim" → `*nebh-` "cloud" (the swim root has almost no English leaves — English swim is from *swem(bʰ)-, not *h₃neh₂-). no other swaps: *h₂ekʷ-, *kʷel-, *gʷʰer-, *teuḱ- fallbacks were not needed.
+
+one merge fix: `en-become` was claimed by both `bhuh` (be- + cuman) and `gwem` (be- + come); `gwem` keeps it, since the cuman half is *gʷem- "come" and the bhuh be- prefix link was already disputed. the bhuh fragment lost one node and one edge at merge (28 nodes, 27 edges). this is the first cross-fragment collision in the batches — the etymwn derived-forms import means common English words increasingly already exist in another family, and the rule is: skip, do not duplicate, do not reassign.
+
 open questions carried over from draft 01, still open:
 
 - is `bring` in or out, and is `ferret` worth keeping as the probable case?
