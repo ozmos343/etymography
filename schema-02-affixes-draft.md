@@ -1,8 +1,9 @@
 # etymology explorer — schema 02, affixes draft
 
-draft, 2026-12-06. not merged into data.json yet. this is the test
-cluster to see if the affix idea feels right, before it becomes the
-schema.
+draft, 2026-12-06. approved by oz 2026-12-06 ~23:30 CST
+("your defaults are sane i think") and merged the same night:
+test cluster merged into data.json, schema_version 1 -> 2,
+2,128 nodes, 2,133 edges, 25 families. validator updated to v2.
 
 ## the idea, in oz's words, restated
 
