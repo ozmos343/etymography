@@ -2,8 +2,9 @@
 """Merge the batch-02 fragments into data.json, preserving existing data exactly.
 Batch-02 files only (batch-01 fragments are already merged and must not be re-read)."""
 import json, pathlib, sys
-base_p = pathlib.Path("/home/hatch/workspace/etymology-explorer/import")
-data_p = pathlib.Path("/home/hatch/workspace/etymology-explorer/data.json")
+_HERE = pathlib.Path(__file__).resolve().parent
+base_p = _HERE
+data_p = _HERE.parent / "data.json"
 files = [
     "family-leuk-dheh1.json",
     "family-sekw-gwem.json",

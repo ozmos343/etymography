@@ -25,7 +25,12 @@ def save_cache(cache):
     os.replace(tmp, CACHE_PATH)
 
 UA = {"User-Agent": "etymography-gloss-fill/1.0 (contact: ozmos343; bulk gloss fill, respectful rate)"}
-API = "https://en.wiktionary.org/api/rest_v1/page/definition/{}"
+# wiktionary endpoints: env vars win, defaults are the live service.
+# (the per-entry etymonline / wiktionary source urls in the one-off
+# import scripts are citation data, not app config — left as-is.)
+API_BASE = os.environ.get("WIKTIONARY_API_BASE", "https://en.wiktionary.org/api/rest_v1")
+API = API_BASE + "/page/definition/{}"
+WIKI_PAGE_URL = os.environ.get("WIKTIONARY_PAGE_URL", "https://en.wiktionary.org/wiki/")
 CACHE_PATH = "import/gloss-fill-cache.json"
 DATA_PATH = "data.json"
 
@@ -149,7 +154,7 @@ def main():
                 n["gloss"] = res["gloss"]
                 word = n["form"]
                 src = {"name": f"Wiktionary: {word}",
-                       "url": f"https://en.wiktionary.org/wiki/{urllib.parse.quote(word)}"}
+                       "url": f"{WIKI_PAGE_URL}{urllib.parse.quote(word)}"}
                 if src not in n.get("sources", []):
                     n.setdefault("sources", []).append(src)
                 filled += 1

@@ -1,5 +1,5 @@
 import json, pathlib
-p = pathlib.Path("/home/hatch/workspace/etymology-explorer/data.json")
+p = pathlib.Path(__file__).resolve().parent / "data.json"
 d = json.loads(p.read_text())
 GENE = {"name": "Etymonline *gene-", "url": "https://www.etymonline.com/word/*gene-"}
 WIK = {"name": "Wiktionary: *ǵenh₁-", "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/%C7%B5enh%E2%82%81-"}

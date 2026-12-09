@@ -49,6 +49,7 @@ title/description come from the page's own copy, never invented:
 import argparse
 import base64
 import json
+import os
 import re
 import sys
 from pathlib import Path
@@ -60,7 +61,8 @@ BUILD_DIR = Path(__file__).resolve().parent
 DATA_JSON = REPO / "data.json"
 DEFAULT_OUT = Path.home() / "workspace" / "vercel-apps" / "wordspace"
 
-SITE_URL = "https://wordspace.casuconsulto.click/"
+SITE_URL = os.environ.get(
+    "ETYMOGRAPHY_SITE_URL", "https://wordspace.casuconsulto.click/")
 TITLE = "Etymology Explorer"
 DESCRIPTION = (
     "Start at a modern word, work back to its roots, and explore laterally "
@@ -380,7 +382,7 @@ def main():
     assert again == patched, "second run changed the page - not idempotent"
     print("  idempotency check passed: second run is a no-op")
     print("done. deploy with: cd ~/workspace/vercel-apps/wordspace && "
-          "vercel deploy --prod --yes --scope ozmos")
+          "vercel deploy --prod --yes --scope ${VERCEL_SCOPE:-ozmos}")
 
 
 if __name__ == "__main__":

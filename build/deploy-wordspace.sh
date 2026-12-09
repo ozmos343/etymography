@@ -20,7 +20,10 @@ set -euo pipefail
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 DEPLOY_DIR="$HOME/workspace/vercel-apps/wordspace"
 VERCEL="$HOME/workspace/vercel-cli/node_modules/.bin/vercel"
-SITE="https://wordspace.casuconsulto.click"
+# site url: ETYMOGRAPHY_SITE_URL env wins, else the live default. exported
+# so build-wordspace.py (which reads the same var) stamps the same url.
+SITE="${ETYMOGRAPHY_SITE_URL:-https://wordspace.casuconsulto.click}"
+export ETYMOGRAPHY_SITE_URL="$SITE"
 EXPORT="${1:-}"
 
 # 1. build
@@ -32,7 +35,7 @@ fi
 
 # 2. deploy
 cd "$DEPLOY_DIR"
-"$VERCEL" deploy --prod --yes --scope ozmos
+"$VERCEL" deploy --prod --yes --scope "${VERCEL_SCOPE:-ozmos}"
 
 # 3. curl-verify live. print pass/fail per check, exit non-zero on any fail.
 fail=0
