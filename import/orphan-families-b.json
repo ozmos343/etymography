@@ -1,0 +1,2591 @@
+{
+  "families": [
+    {
+      "id": "wekw",
+      "root_id": "pie-wekw",
+      "name": "*wekw-",
+      "gloss": "to speak",
+      "status": "curated"
+    },
+    {
+      "id": "au",
+      "root_id": "pie-au",
+      "name": "*au-",
+      "gloss": "to perceive",
+      "status": "curated"
+    },
+    {
+      "id": "weid",
+      "root_id": "pie-weid",
+      "name": "*weid-",
+      "gloss": "to see",
+      "status": "curated"
+    },
+    {
+      "id": "gwei",
+      "root_id": "pie-gwei",
+      "name": "*gwei-",
+      "gloss": "to live",
+      "status": "curated"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "pie-wekw",
+      "form": "*wekw-",
+      "display": "*wekw-",
+      "language": "pie",
+      "gloss": "to speak",
+      "attested": false,
+      "kind": "root",
+      "family_id": "wekw",
+      "note": "PIE root behind Latin vox and vocare. Modern notation *wekʷ-; Etymonline writes *wekw-.",
+      "sources": [
+        {
+          "name": "Etymonline *wekw-",
+          "url": "https://www.etymonline.com/word/*wekw-"
+        }
+      ]
+    },
+    {
+      "id": "lat-vox",
+      "form": "vox",
+      "display": "vox",
+      "language": "la",
+      "gloss": "voice, sound, utterance",
+      "attested": true,
+      "kind": "form",
+      "family_id": "wekw",
+      "note": "Latin noun, genitive vocis, from PIE *wekw-.",
+      "sources": [
+        {
+          "name": "Etymonline voice",
+          "url": "https://www.etymonline.com/word/voice"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "lat-vocare",
+      "form": "vocare",
+      "display": "vocare",
+      "language": "la",
+      "gloss": "to call",
+      "attested": true,
+      "kind": "form",
+      "family_id": "wekw",
+      "note": "Latin verb, related to vox 'voice'.",
+      "sources": [
+        {
+          "name": "Etymonline vocation",
+          "url": "https://www.etymonline.com/word/vocation"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "lat-vocalis",
+      "form": "vocalis",
+      "display": "vocalis",
+      "language": "la",
+      "gloss": "sounding, sonorous, speaking",
+      "attested": true,
+      "kind": "form",
+      "family_id": "wekw",
+      "note": "Latin adjective from vox; as a noun, a vowel.",
+      "sources": [
+        {
+          "name": "Etymonline vocal",
+          "url": "https://www.etymonline.com/word/vocal"
+        }
+      ]
+    },
+    {
+      "id": "lat-advocare",
+      "form": "advocare",
+      "display": "advocare",
+      "language": "la",
+      "gloss": "to call to aid, summon, invite",
+      "attested": true,
+      "kind": "form",
+      "family_id": "wekw",
+      "note": "Latin, ad- 'to' + vocare 'to call'.",
+      "sources": [
+        {
+          "name": "Etymonline advocate",
+          "url": "https://www.etymonline.com/word/advocate"
+        }
+      ]
+    },
+    {
+      "id": "lat-invocare",
+      "form": "invocare",
+      "display": "invocare",
+      "language": "la",
+      "gloss": "to call upon, implore",
+      "attested": true,
+      "kind": "form",
+      "family_id": "wekw",
+      "note": "Latin, in- 'upon' + vocare 'to call'.",
+      "sources": [
+        {
+          "name": "Etymonline invoke",
+          "url": "https://www.etymonline.com/word/invoke"
+        }
+      ]
+    },
+    {
+      "id": "en-vocal",
+      "form": "vocal",
+      "display": "vocal",
+      "language": "en",
+      "gloss": "spoken, oral; relating to the voice",
+      "attested": true,
+      "kind": "word",
+      "family_id": "wekw",
+      "note": "From Old French vocal and directly from Latin vocalis.",
+      "sources": [
+        {
+          "name": "Etymonline vocal",
+          "url": "https://www.etymonline.com/word/vocal"
+        }
+      ],
+      "frequency": 3
+    },
+    {
+      "id": "en-voice",
+      "form": "voice",
+      "display": "voice",
+      "language": "en",
+      "gloss": "sound made by the vocal organs",
+      "attested": true,
+      "kind": "word",
+      "family_id": "wekw",
+      "note": "From Old French voiz, from Latin vocem (nominative vox). The voc- stem eroded to voi- in French, so no voc- component edge.",
+      "sources": [
+        {
+          "name": "Etymonline voice",
+          "url": "https://www.etymonline.com/word/voice"
+        }
+      ],
+      "frequency": 3
+    },
+    {
+      "id": "en-advocate",
+      "form": "advocate",
+      "display": "advocate",
+      "language": "en",
+      "gloss": "one who pleads another's cause",
+      "attested": true,
+      "kind": "word",
+      "family_id": "wekw",
+      "note": "From Old French avocat, from Latin advocatus, past participle of advocare.",
+      "sources": [
+        {
+          "name": "Etymonline advocate",
+          "url": "https://www.etymonline.com/word/advocate"
+        }
+      ],
+      "frequency": 3
+    },
+    {
+      "id": "en-invoke",
+      "form": "invoke",
+      "display": "invoke",
+      "language": "en",
+      "gloss": "to call upon for help or support",
+      "attested": true,
+      "kind": "word",
+      "family_id": "wekw",
+      "note": "From Old French envoquer, from Latin invocare. The stem shows as the vok- allomorph of voc-.",
+      "sources": [
+        {
+          "name": "Etymonline invoke",
+          "url": "https://www.etymonline.com/word/invoke"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-evoke",
+      "form": "evoke",
+      "display": "evoke",
+      "language": "en",
+      "gloss": "to call or summon forth",
+      "attested": true,
+      "kind": "word",
+      "family_id": "wekw",
+      "note": "From French évoquer or directly from Latin evocare, ex- 'out' + vocare. Stem as vok- allomorph.",
+      "sources": [
+        {
+          "name": "Etymonline evoke",
+          "url": "https://www.etymonline.com/word/evoke"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-vocation",
+      "form": "vocation",
+      "display": "vocation",
+      "language": "en",
+      "gloss": "a calling; a profession",
+      "attested": true,
+      "kind": "word",
+      "family_id": "wekw",
+      "note": "From Old French vocacion or directly from Latin vocationem, from vocatus, past participle of vocare.",
+      "sources": [
+        {
+          "name": "Etymonline vocation",
+          "url": "https://www.etymonline.com/word/vocation"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-vowel",
+      "form": "vowel",
+      "display": "vowel",
+      "language": "en",
+      "gloss": "a speech sound made with an open vocal tract",
+      "attested": true,
+      "kind": "word",
+      "family_id": "wekw",
+      "note": "From Old French voieul, from Latin vocalis in littera vocalis 'vocal letter'. The voc- stem eroded in French, so no voc- component edge.",
+      "sources": [
+        {
+          "name": "Etymonline vowel",
+          "url": "https://www.etymonline.com/word/vowel"
+        }
+      ],
+      "frequency": 3
+    },
+    {
+      "id": "en-provoke",
+      "form": "provoke",
+      "display": "provoke",
+      "language": "en",
+      "gloss": "to call forth; to incite",
+      "attested": true,
+      "kind": "word",
+      "family_id": "wekw",
+      "note": "From Old French provoker and directly from Latin provocare, pro- 'forth' + vocare. Stem as vok- allomorph.",
+      "sources": [
+        {
+          "name": "Etymonline provoke",
+          "url": "https://www.etymonline.com/word/provoke"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-revoke",
+      "form": "revoke",
+      "display": "revoke",
+      "language": "en",
+      "gloss": "to call back; to annul",
+      "attested": true,
+      "kind": "word",
+      "family_id": "wekw",
+      "note": "From Old French revoquer, from Latin revocare, re- 'back' + vocare. Stem as vok- allomorph.",
+      "sources": [
+        {
+          "name": "Etymonline revoke",
+          "url": "https://www.etymonline.com/word/revoke"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-equivocal",
+      "form": "equivocal",
+      "display": "equivocal",
+      "language": "en",
+      "gloss": "ambiguous, open to more than one interpretation",
+      "attested": true,
+      "kind": "word",
+      "family_id": "wekw",
+      "note": "From Late Latin aequivocus, aequus 'equal' + vox 'voice': 'of equal voice', hence ambiguous.",
+      "sources": [
+        {
+          "name": "Etymonline equivocal",
+          "url": "https://www.etymonline.com/word/equivocal"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "pie-au",
+      "form": "*au-",
+      "display": "*au-",
+      "language": "pie",
+      "gloss": "to perceive",
+      "attested": false,
+      "kind": "root",
+      "family_id": "au",
+      "note": "PIE root behind Latin audire 'to hear'. Modern notation *h₂ew-; Latin audire is from the compound *au-dh- 'to perceive physically, grasp'. Etymonline writes *au-.",
+      "sources": [
+        {
+          "name": "Etymonline *au-",
+          "url": "https://www.etymonline.com/word/*au-"
+        }
+      ]
+    },
+    {
+      "id": "lat-audire",
+      "form": "audire",
+      "display": "audire",
+      "language": "la",
+      "gloss": "to hear, listen",
+      "attested": true,
+      "kind": "form",
+      "family_id": "au",
+      "note": "Latin verb, from PIE *au- 'to perceive' (compound *au-dh-).",
+      "sources": [
+        {
+          "name": "Etymonline audio",
+          "url": "https://www.etymonline.com/word/audio"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "lat-auditus",
+      "form": "auditus",
+      "display": "auditus",
+      "language": "la",
+      "gloss": "a hearing, a listening",
+      "attested": true,
+      "kind": "form",
+      "family_id": "au",
+      "note": "Latin noun, past participle of audire.",
+      "sources": [
+        {
+          "name": "Etymonline audit",
+          "url": "https://www.etymonline.com/word/audit"
+        }
+      ]
+    },
+    {
+      "id": "lat-oboedire",
+      "form": "oboedire",
+      "display": "oboedire",
+      "language": "la",
+      "gloss": "to obey, be subject, serve; pay attention to, give ear",
+      "attested": true,
+      "kind": "form",
+      "family_id": "au",
+      "note": "Latin, literally 'listen to', from ob 'to' + audire 'listen, hear'. The -oe- vocalism is irregular and debated; the audire connection is the standard account.",
+      "sources": [
+        {
+          "name": "Etymonline obey",
+          "url": "https://www.etymonline.com/word/obey"
+        }
+      ]
+    },
+    {
+      "id": "grc-aisthanesthai",
+      "form": "aisthanesthai",
+      "display": "aisthanesthai",
+      "language": "grc",
+      "gloss": "to perceive by the senses or the mind, to feel",
+      "attested": true,
+      "kind": "form",
+      "family_id": "au",
+      "note": "Greek verb, from PIE *awis-dh-yo-, from root *au- 'to perceive'. Greek cousin of Latin audire, not its parent.",
+      "sources": [
+        {
+          "name": "Etymonline *au-",
+          "url": "https://www.etymonline.com/word/*au-"
+        }
+      ]
+    },
+    {
+      "id": "en-audio",
+      "form": "audio",
+      "display": "audio",
+      "language": "en",
+      "gloss": "sound, especially recorded or transmitted sound",
+      "attested": true,
+      "kind": "word",
+      "family_id": "au",
+      "note": "Abstracted from the word-forming element audio-, from Latin audire 'to hear'.",
+      "sources": [
+        {
+          "name": "Etymonline audio",
+          "url": "https://www.etymonline.com/word/audio"
+        }
+      ],
+      "frequency": 3
+    },
+    {
+      "id": "en-audience",
+      "form": "audience",
+      "display": "audience",
+      "language": "en",
+      "gloss": "the act of hearing; the people listening",
+      "attested": true,
+      "kind": "word",
+      "family_id": "au",
+      "note": "From Old French audience, from Latin audentia 'a hearing, listening', from audire.",
+      "sources": [
+        {
+          "name": "Etymonline audience",
+          "url": "https://www.etymonline.com/word/audience"
+        }
+      ],
+      "frequency": 3
+    },
+    {
+      "id": "en-audible",
+      "form": "audible",
+      "display": "audible",
+      "language": "en",
+      "gloss": "able to be heard",
+      "attested": true,
+      "kind": "word",
+      "family_id": "au",
+      "note": "From French audible and directly from Medieval Latin audibilis, from Latin audire.",
+      "sources": [
+        {
+          "name": "Etymonline audible",
+          "url": "https://www.etymonline.com/word/audible"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-audition",
+      "form": "audition",
+      "display": "audition",
+      "language": "en",
+      "gloss": "a hearing; a trial performance",
+      "attested": true,
+      "kind": "word",
+      "family_id": "au",
+      "note": "From Latin auditionem (nominative auditio) 'a hearing, listening', from auditus, past participle of audire.",
+      "sources": [
+        {
+          "name": "Etymonline audition",
+          "url": "https://www.etymonline.com/word/audition"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-audit",
+      "form": "audit",
+      "display": "audit",
+      "language": "en",
+      "gloss": "official examination of accounts",
+      "attested": true,
+      "kind": "word",
+      "family_id": "au",
+      "note": "From Latin auditus 'a hearing, a listening'; account examination was originally an oral procedure.",
+      "sources": [
+        {
+          "name": "Etymonline audit",
+          "url": "https://www.etymonline.com/word/audit"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-auditor",
+      "form": "auditor",
+      "display": "auditor",
+      "language": "en",
+      "gloss": "one who hears; one who examines accounts",
+      "attested": true,
+      "kind": "word",
+      "family_id": "au",
+      "note": "From Anglo-French auditour, from Latin auditor 'a hearer', from auditus.",
+      "sources": [
+        {
+          "name": "Etymonline auditor",
+          "url": "https://www.etymonline.com/word/auditor"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-auditorium",
+      "form": "auditorium",
+      "display": "auditorium",
+      "language": "en",
+      "gloss": "place where people gather to hear",
+      "attested": true,
+      "kind": "word",
+      "family_id": "au",
+      "note": "From Latin auditorium 'a lecture-room', literally 'place where something is heard', from auditus.",
+      "sources": [
+        {
+          "name": "Etymonline auditorium",
+          "url": "https://www.etymonline.com/word/auditorium"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-obey",
+      "form": "obey",
+      "display": "obey",
+      "language": "en",
+      "gloss": "to carry out the commands of; submit to",
+      "attested": true,
+      "kind": "word",
+      "family_id": "au",
+      "note": "From Old French obeir, from Latin obedire/oboedire, literally 'listen to'. The aud- stem eroded to -oed-/-ey-, so no aud- component edge.",
+      "sources": [
+        {
+          "name": "Etymonline obey",
+          "url": "https://www.etymonline.com/word/obey"
+        }
+      ],
+      "frequency": 3
+    },
+    {
+      "id": "en-obedient",
+      "form": "obedient",
+      "display": "obedient",
+      "language": "en",
+      "gloss": "submissive to command or restraint",
+      "attested": true,
+      "kind": "word",
+      "family_id": "au",
+      "note": "From Old French obedient, from Latin oboedientem, present participle of oboedire. No aud- surface stem, so no aud- component edge.",
+      "sources": [
+        {
+          "name": "Etymonline obedient",
+          "url": "https://www.etymonline.com/word/obedient"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-aesthetic",
+      "form": "aesthetic",
+      "display": "aesthetic",
+      "language": "en",
+      "gloss": "relating to perception by the senses; relating to beauty",
+      "attested": true,
+      "kind": "word",
+      "family_id": "au",
+      "note": "From Greek aisthetikos 'of sense perception', from aisthanesthai 'to perceive, feel'. Greek branch of the root; no Latin aud- in it, so no aud- component edge.",
+      "sources": [
+        {
+          "name": "Etymonline aesthetic",
+          "url": "https://www.etymonline.com/word/aesthetic"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "pie-weid",
+      "form": "*weid-",
+      "display": "*weid-",
+      "language": "pie",
+      "gloss": "to see",
+      "attested": false,
+      "kind": "root",
+      "family_id": "weid",
+      "note": "PIE root 'to see', hence 'to know' (I have seen, so I know). Latin kept the seeing (videre), Greek gave idea and history, Germanic kept the knowing (wise, wit). Modern notation *weyd-; Etymonline writes *weid-.",
+      "sources": [
+        {
+          "name": "Etymonline *weid-",
+          "url": "https://www.etymonline.com/word/*weid-"
+        }
+      ]
+    },
+    {
+      "id": "lat-videre",
+      "form": "videre",
+      "display": "videre",
+      "language": "la",
+      "gloss": "to see",
+      "attested": true,
+      "kind": "form",
+      "family_id": "weid",
+      "note": "Latin verb, from PIE *weid- 'to see'. Present stem vid-, past participle stem vis-.",
+      "sources": [
+        {
+          "name": "Etymonline vision",
+          "url": "https://www.etymonline.com/word/vision"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "lat-visus",
+      "form": "visus",
+      "display": "visus",
+      "language": "la",
+      "gloss": "seen; a look, vision",
+      "attested": true,
+      "kind": "form",
+      "family_id": "weid",
+      "note": "Latin past participle of videre; vis- is its stem.",
+      "sources": [
+        {
+          "name": "Etymonline visage",
+          "url": "https://www.etymonline.com/word/visage"
+        }
+      ]
+    },
+    {
+      "id": "lat-providere",
+      "form": "providere",
+      "display": "providere",
+      "language": "la",
+      "gloss": "to look ahead, prepare, supply, act with foresight",
+      "attested": true,
+      "kind": "form",
+      "family_id": "weid",
+      "note": "Latin, pro- 'ahead' + videre 'to see'.",
+      "sources": [
+        {
+          "name": "Etymonline prudent",
+          "url": "https://www.etymonline.com/word/prudent"
+        }
+      ]
+    },
+    {
+      "id": "grc-idein",
+      "form": "idein",
+      "display": "idein",
+      "language": "grc",
+      "gloss": "to see",
+      "attested": true,
+      "kind": "form",
+      "family_id": "weid",
+      "note": "Greek aorist infinitive 'to see', from PIE *weid-. Source of idea, 'the look of a thing'.",
+      "sources": [
+        {
+          "name": "Etymonline history",
+          "url": "https://www.etymonline.com/word/history"
+        }
+      ]
+    },
+    {
+      "id": "grc-histor",
+      "form": "histor",
+      "display": "histor",
+      "language": "grc",
+      "gloss": "knowing, expert; witness",
+      "attested": true,
+      "kind": "form",
+      "family_id": "weid",
+      "note": "Greek noun, reconstructed from PIE *wid-tor-, from *weid- 'to see', hence 'to know'. Source of historia.",
+      "sources": [
+        {
+          "name": "Etymonline history",
+          "url": "https://www.etymonline.com/word/history"
+        }
+      ]
+    },
+    {
+      "id": "en-vision",
+      "form": "vision",
+      "display": "vision",
+      "language": "en",
+      "gloss": "that which is seen; sight",
+      "attested": true,
+      "kind": "word",
+      "family_id": "weid",
+      "note": "From Old French vision, from Latin visionem (nominative visio) 'act of seeing, sight', from the past-participle stem of videre.",
+      "sources": [
+        {
+          "name": "Etymonline vision",
+          "url": "https://www.etymonline.com/word/vision"
+        }
+      ],
+      "frequency": 3
+    },
+    {
+      "id": "en-visible",
+      "form": "visible",
+      "display": "visible",
+      "language": "en",
+      "gloss": "able to be seen",
+      "attested": true,
+      "kind": "word",
+      "family_id": "weid",
+      "note": "From Old French visible, from Latin visibilis 'that may be seen', from visus, past participle of videre.",
+      "sources": [
+        {
+          "name": "Etymonline visible",
+          "url": "https://www.etymonline.com/word/visible"
+        }
+      ],
+      "frequency": 3
+    },
+    {
+      "id": "en-visit",
+      "form": "visit",
+      "display": "visit",
+      "language": "en",
+      "gloss": "to go to see",
+      "attested": true,
+      "kind": "word",
+      "family_id": "weid",
+      "note": "From Old French visiter, from Latin visitare 'to go to see, visit often', frequentative of visere, from visus.",
+      "sources": [
+        {
+          "name": "Etymonline visit",
+          "url": "https://www.etymonline.com/word/visit"
+        }
+      ],
+      "frequency": 3
+    },
+    {
+      "id": "en-supervise",
+      "form": "supervise",
+      "display": "supervise",
+      "language": "en",
+      "gloss": "to look over; to oversee",
+      "attested": true,
+      "kind": "word",
+      "family_id": "weid",
+      "note": "From Medieval Latin supervisus, past participle of supervidere 'oversee, inspect', super- 'over' + videre.",
+      "sources": [
+        {
+          "name": "Etymonline supervise",
+          "url": "https://www.etymonline.com/word/supervise"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-revise",
+      "form": "revise",
+      "display": "revise",
+      "language": "en",
+      "gloss": "to look at again",
+      "attested": true,
+      "kind": "word",
+      "family_id": "weid",
+      "note": "From French reviser / Latin revisere 'to look at again', re- 'again' + videre; the vis- stem is from visus.",
+      "sources": [
+        {
+          "name": "Etymonline revise",
+          "url": "https://www.etymonline.com/word/revise"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-provide",
+      "form": "provide",
+      "display": "provide",
+      "language": "en",
+      "gloss": "to prepare, supply; to look ahead",
+      "attested": true,
+      "kind": "word",
+      "family_id": "weid",
+      "note": "From Latin providere 'look ahead, prepare, supply', pro- 'ahead' + videre. Stem as the vid- allomorph of vis-.",
+      "sources": [
+        {
+          "name": "Etymonline provide",
+          "url": "https://www.etymonline.com/word/provide"
+        }
+      ],
+      "frequency": 3
+    },
+    {
+      "id": "en-prudent",
+      "form": "prudent",
+      "display": "prudent",
+      "language": "en",
+      "gloss": "wise, discerning, judicious",
+      "attested": true,
+      "kind": "word",
+      "family_id": "weid",
+      "note": "From Old French prudent and directly from Latin prudentem, contraction of providens, present participle of providere. The vid- stem contracted away, so no vis- component edge.",
+      "sources": [
+        {
+          "name": "Etymonline prudent",
+          "url": "https://www.etymonline.com/word/prudent"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-evidence",
+      "form": "evidence",
+      "display": "evidence",
+      "language": "en",
+      "gloss": "that which is plain to see; ground for belief",
+      "attested": true,
+      "kind": "word",
+      "family_id": "weid",
+      "note": "From Old French evidence, from Latin evidentia, from evidens 'clear, plain', e- 'out' + videre 'to see'. Stem as vid- allomorph.",
+      "sources": [
+        {
+          "name": "Etymonline evidence",
+          "url": "https://www.etymonline.com/word/evidence"
+        }
+      ],
+      "frequency": 3
+    },
+    {
+      "id": "en-video",
+      "form": "video",
+      "display": "video",
+      "language": "en",
+      "gloss": "moving pictures; visual recording",
+      "attested": true,
+      "kind": "word",
+      "family_id": "weid",
+      "note": "Coined 1935 as the visual equivalent of audio, from Latin video 'I see', first person of videre. Stem as vid- allomorph.",
+      "sources": [
+        {
+          "name": "Etymonline video",
+          "url": "https://www.etymonline.com/word/video"
+        }
+      ],
+      "frequency": 3
+    },
+    {
+      "id": "en-view",
+      "form": "view",
+      "display": "view",
+      "language": "en",
+      "gloss": "visual perception; that which is seen",
+      "attested": true,
+      "kind": "word",
+      "family_id": "weid",
+      "note": "From Anglo-French vewe, Old French veue 'look, appearance; eyesight, vision', from veoir 'to see', from Latin videre. The vis-/vid- stem eroded in French, so no vis- component edge.",
+      "sources": [
+        {
+          "name": "Etymonline view",
+          "url": "https://www.etymonline.com/word/view"
+        }
+      ],
+      "frequency": 3
+    },
+    {
+      "id": "en-idea",
+      "form": "idea",
+      "display": "idea",
+      "language": "en",
+      "gloss": "form, pattern; a concept in the mind",
+      "attested": true,
+      "kind": "word",
+      "family_id": "weid",
+      "note": "From Latin idea, from Greek idea 'form; the look of a thing', from idein 'to see'. Greek branch; no Latin vis- in it, so no vis- component edge.",
+      "sources": [
+        {
+          "name": "Etymonline idea",
+          "url": "https://www.etymonline.com/word/idea"
+        }
+      ],
+      "frequency": 3
+    },
+    {
+      "id": "en-history",
+      "form": "history",
+      "display": "history",
+      "language": "en",
+      "gloss": "relation of incidents; account of the past",
+      "attested": true,
+      "kind": "word",
+      "family_id": "weid",
+      "note": "From Old French estoire, from Latin historia, from Greek historia 'a learning or knowing by inquiry', from histor 'knowing, expert; witness'. Greek branch; no vis- component edge.",
+      "sources": [
+        {
+          "name": "Etymonline history",
+          "url": "https://www.etymonline.com/word/history"
+        }
+      ],
+      "frequency": 3
+    },
+    {
+      "id": "en-wise",
+      "form": "wise",
+      "display": "wise",
+      "language": "en",
+      "gloss": "learned, sagacious, cunning",
+      "attested": true,
+      "kind": "word",
+      "family_id": "weid",
+      "note": "Old English wis 'wise, learned', from Proto-Germanic *wissaz, from PIE *weid- 'to see', hence 'to know'. Germanic cognate, not a borrowing from Latin; no vis- component edge.",
+      "sources": [
+        {
+          "name": "Etymonline *weid-",
+          "url": "https://www.etymonline.com/word/*weid-"
+        }
+      ],
+      "frequency": 3
+    },
+    {
+      "id": "en-wit",
+      "form": "wit",
+      "display": "wit",
+      "language": "en",
+      "gloss": "mental capacity; knowledge",
+      "attested": true,
+      "kind": "word",
+      "family_id": "weid",
+      "note": "Old English witan 'to know', from Proto-Germanic *witanan 'to have seen', hence 'to know', from PIE *weid-. Germanic cognate; no vis- component edge.",
+      "sources": [
+        {
+          "name": "Etymonline *weid-",
+          "url": "https://www.etymonline.com/word/*weid-"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "pie-gwei",
+      "form": "*gwei-",
+      "display": "*gwei-",
+      "language": "pie",
+      "gloss": "to live",
+      "attested": false,
+      "kind": "root",
+      "family_id": "gwei",
+      "note": "PIE root 'to live' (also *gweie-). Modern notation *gʷeyh₃- / *gʷih₃w-. Latin vita/vivere, Greek bios and zoon, English quick are all this root. Etymonline writes *gwei-.",
+      "sources": [
+        {
+          "name": "Etymonline *gwei-",
+          "url": "https://www.etymonline.com/word/*gwei-"
+        }
+      ]
+    },
+    {
+      "id": "lat-vita",
+      "form": "vita",
+      "display": "vita",
+      "language": "la",
+      "gloss": "life",
+      "attested": true,
+      "kind": "form",
+      "family_id": "gwei",
+      "note": "Latin noun 'life', from PIE *gwei- 'to live'.",
+      "sources": [
+        {
+          "name": "Etymonline vita",
+          "url": "https://www.etymonline.com/word/vita"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "lat-vivere",
+      "form": "vivere",
+      "display": "vivere",
+      "language": "la",
+      "gloss": "to live",
+      "attested": true,
+      "kind": "form",
+      "family_id": "gwei",
+      "note": "Latin verb 'to live', from PIE *gwei-.",
+      "sources": [
+        {
+          "name": "Etymonline vivid",
+          "url": "https://www.etymonline.com/word/vivid"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "lat-vivus",
+      "form": "vivus",
+      "display": "vivus",
+      "language": "la",
+      "gloss": "living, alive",
+      "attested": true,
+      "kind": "form",
+      "family_id": "gwei",
+      "note": "Latin adjective 'living, alive', from PIE *gwei-.",
+      "sources": [
+        {
+          "name": "Etymonline *gwei-",
+          "url": "https://www.etymonline.com/word/*gwei-"
+        }
+      ]
+    },
+    {
+      "id": "grc-bios",
+      "form": "bios",
+      "display": "bios",
+      "language": "grc",
+      "gloss": "one's life, course or way of living, lifetime",
+      "attested": true,
+      "kind": "form",
+      "family_id": "gwei",
+      "note": "Greek noun 'life', from PIE *gwei- 'to live'. Source of bio- compounds.",
+      "sources": [
+        {
+          "name": "Etymonline biota",
+          "url": "https://www.etymonline.com/word/biota"
+        }
+      ]
+    },
+    {
+      "id": "grc-zoion",
+      "form": "zoion",
+      "display": "zoion",
+      "language": "grc",
+      "gloss": "animal, living being",
+      "attested": true,
+      "kind": "form",
+      "family_id": "gwei",
+      "note": "Greek noun 'animal', from PIE *gwei- 'to live'. Source of zoo- compounds.",
+      "sources": [
+        {
+          "name": "Etymonline zoic",
+          "url": "https://www.etymonline.com/word/zoic"
+        }
+      ]
+    },
+    {
+      "id": "en-vital",
+      "form": "vital",
+      "display": "vital",
+      "language": "en",
+      "gloss": "of or belonging to life; essential",
+      "attested": true,
+      "kind": "word",
+      "family_id": "gwei",
+      "note": "From Latin vitalis 'of or belonging to life', from vita 'life'.",
+      "sources": [
+        {
+          "name": "Etymonline vital",
+          "url": "https://www.etymonline.com/word/vital"
+        }
+      ],
+      "frequency": 3
+    },
+    {
+      "id": "en-vitamin",
+      "form": "vitamin",
+      "display": "vitamin",
+      "language": "en",
+      "gloss": "organic compound essential to life",
+      "attested": true,
+      "kind": "word",
+      "family_id": "gwei",
+      "note": "Coined 1912 as vitamine by Casimir Funk, from Latin vita 'life' + amine.",
+      "sources": [
+        {
+          "name": "Etymonline vitamin",
+          "url": "https://www.etymonline.com/word/vitamin"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-viable",
+      "form": "viable",
+      "display": "viable",
+      "language": "en",
+      "gloss": "capable of living; capable of continued existence",
+      "attested": true,
+      "kind": "word",
+      "family_id": "gwei",
+      "note": "From French viable 'capable of life', from vie 'life', from Latin vita, + -able. The vit- stem eroded to vi- in French, so no vit- component edge.",
+      "sources": [
+        {
+          "name": "Etymonline viable",
+          "url": "https://www.etymonline.com/word/viable"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-vivid",
+      "form": "vivid",
+      "display": "vivid",
+      "language": "en",
+      "gloss": "spirited, animated, lively; producing a strong impression",
+      "attested": true,
+      "kind": "word",
+      "family_id": "gwei",
+      "note": "From French vivide and perhaps directly from Latin vividus 'spirited, animated, lively, full of life', from vivus 'alive'. Stem as the viv- allomorph of vit-.",
+      "sources": [
+        {
+          "name": "Etymonline vivid",
+          "url": "https://www.etymonline.com/word/vivid"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-vivacious",
+      "form": "vivacious",
+      "display": "vivacious",
+      "language": "en",
+      "gloss": "lively, animated",
+      "attested": true,
+      "kind": "word",
+      "family_id": "gwei",
+      "note": "From Latin vivax (genitive vivacis) 'lively, long-lived', from vivere/vivus. Stem as viv- allomorph.",
+      "sources": [
+        {
+          "name": "Etymonline vivacious",
+          "url": "https://www.etymonline.com/word/vivacious"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "en-revive",
+      "form": "revive",
+      "display": "revive",
+      "language": "en",
+      "gloss": "to live again; to restore to life",
+      "attested": true,
+      "kind": "word",
+      "family_id": "gwei",
+      "note": "From Middle French revivre, from Latin revivere 'to live again', re- 'again' + vivere. Stem as viv- allomorph.",
+      "sources": [
+        {
+          "name": "Etymonline revive",
+          "url": "https://www.etymonline.com/word/revive"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-survive",
+      "form": "survive",
+      "display": "survive",
+      "language": "en",
+      "gloss": "to outlive; to continue in existence",
+      "attested": true,
+      "kind": "word",
+      "family_id": "gwei",
+      "note": "From Anglo-French survivre, from Latin supervivere 'to outlive', super- 'over' + vivere. Stem as viv- allomorph.",
+      "sources": [
+        {
+          "name": "Etymonline survive",
+          "url": "https://www.etymonline.com/word/survive"
+        }
+      ],
+      "frequency": 3
+    },
+    {
+      "id": "en-convivial",
+      "form": "convivial",
+      "display": "convivial",
+      "language": "en",
+      "gloss": "pertaining to a feast; sociable",
+      "attested": true,
+      "kind": "word",
+      "family_id": "gwei",
+      "note": "From Late Latin convivialis, from Latin convivium 'a feast', from convivere 'to carouse together', com- 'together' + vivere. Stem as viv- allomorph.",
+      "sources": [
+        {
+          "name": "Etymonline convivial",
+          "url": "https://www.etymonline.com/word/convivial"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "en-biology",
+      "form": "biology",
+      "display": "biology",
+      "language": "en",
+      "gloss": "the science of life and living things",
+      "attested": true,
+      "kind": "word",
+      "family_id": "gwei",
+      "note": "From Greek bios 'life' + -logy 'study of'. Greek branch; no Latin vit- in it, so no vit- component edge.",
+      "sources": [
+        {
+          "name": "Etymonline biology",
+          "url": "https://www.etymonline.com/word/biology"
+        }
+      ],
+      "frequency": 3
+    },
+    {
+      "id": "en-zoology",
+      "form": "zoology",
+      "display": "zoology",
+      "language": "en",
+      "gloss": "the science of animals",
+      "attested": true,
+      "kind": "word",
+      "family_id": "gwei",
+      "note": "From Greek zoion 'animal' + -logy 'study of'. Greek branch; no vit- component edge.",
+      "sources": [
+        {
+          "name": "Etymonline zoology",
+          "url": "https://www.etymonline.com/word/zoology"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-zoo",
+      "form": "zoo",
+      "display": "zoo",
+      "language": "en",
+      "gloss": "a park where animals are kept for exhibition",
+      "attested": true,
+      "kind": "word",
+      "family_id": "gwei",
+      "note": "Shortened from zoological garden; ultimately from Greek zoion 'animal'. Greek branch; no vit- component edge.",
+      "sources": [
+        {
+          "name": "Etymonline zoo",
+          "url": "https://www.etymonline.com/word/zoo"
+        }
+      ],
+      "frequency": 3
+    },
+    {
+      "id": "en-quick",
+      "form": "quick",
+      "display": "quick",
+      "language": "en",
+      "gloss": "moving fast; (originally) living, alive",
+      "attested": true,
+      "kind": "word",
+      "family_id": "gwei",
+      "note": "Old English cwic, cwicu 'living, alive', from Proto-Germanic *kwikwaz, from PIE *gwei- 'to live'; the 'fast' sense developed from 'lively'. Germanic cognate of Latin vivus and Greek bios; no vit- component edge.",
+      "sources": [
+        {
+          "name": "Etymonline *gwei-",
+          "url": "https://www.etymonline.com/word/*gwei-"
+        }
+      ],
+      "frequency": 3
+    }
+  ],
+  "edges": [
+    {
+      "id": "pie-wekw--lat-vox--inherited",
+      "from": "pie-wekw",
+      "to": "lat-vox",
+      "type": "inherited",
+      "confidence": "reconstructed",
+      "note": "PIE *wekw- to Latin vox.",
+      "sources": [
+        {
+          "name": "Etymonline *wekw-",
+          "url": "https://www.etymonline.com/word/*wekw-"
+        }
+      ]
+    },
+    {
+      "id": "lat-vox--lat-vocare--derived",
+      "from": "lat-vox",
+      "to": "lat-vocare",
+      "type": "derived",
+      "confidence": "attested",
+      "note": "vocare 'to call' is related to / from vox 'voice'.",
+      "sources": [
+        {
+          "name": "Etymonline vox",
+          "url": "https://www.etymonline.com/word/vox"
+        }
+      ]
+    },
+    {
+      "id": "lat-vox--lat-vocalis--derived",
+      "from": "lat-vox",
+      "to": "lat-vocalis",
+      "type": "derived",
+      "confidence": "attested",
+      "note": "vocalis from vox (genitive vocis).",
+      "sources": [
+        {
+          "name": "Etymonline vocal",
+          "url": "https://www.etymonline.com/word/vocal"
+        }
+      ]
+    },
+    {
+      "id": "lat-vocare--lat-advocare--derived",
+      "from": "lat-vocare",
+      "to": "lat-advocare",
+      "type": "derived",
+      "confidence": "attested",
+      "note": "advocare is ad- + vocare.",
+      "sources": [
+        {
+          "name": "Etymonline advocate",
+          "url": "https://www.etymonline.com/word/advocate"
+        }
+      ]
+    },
+    {
+      "id": "lat-vocare--lat-invocare--derived",
+      "from": "lat-vocare",
+      "to": "lat-invocare",
+      "type": "derived",
+      "confidence": "attested",
+      "note": "invocare is in- + vocare.",
+      "sources": [
+        {
+          "name": "Etymonline invoke",
+          "url": "https://www.etymonline.com/word/invoke"
+        }
+      ]
+    },
+    {
+      "id": "lat-vocalis--en-vocal--borrowed",
+      "from": "lat-vocalis",
+      "to": "en-vocal",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Old French vocal and directly from Latin vocalis.",
+      "sources": [
+        {
+          "name": "Etymonline vocal",
+          "url": "https://www.etymonline.com/word/vocal"
+        }
+      ]
+    },
+    {
+      "id": "aff-voc--en-vocal--component",
+      "from": "aff-voc",
+      "to": "en-vocal",
+      "type": "component",
+      "confidence": "attested",
+      "note": "voc- (vok- allomorph where spelled with k) is the stem of Latin vox/vocare in vocal.",
+      "sources": [
+        {
+          "name": "Etymonline vocal",
+          "url": "https://www.etymonline.com/word/vocal"
+        }
+      ]
+    },
+    {
+      "id": "lat-vox--en-voice--borrowed",
+      "from": "lat-vox",
+      "to": "en-voice",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Old French voiz, from Latin vocem (nominative vox). The voc- stem eroded to voi- in French, so no voc- component edge.",
+      "sources": [
+        {
+          "name": "Etymonline voice",
+          "url": "https://www.etymonline.com/word/voice"
+        }
+      ]
+    },
+    {
+      "id": "lat-advocare--en-advocate--borrowed",
+      "from": "lat-advocare",
+      "to": "en-advocate",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Old French avocat, from Latin advocatus, past participle of advocare.",
+      "sources": [
+        {
+          "name": "Etymonline advocate",
+          "url": "https://www.etymonline.com/word/advocate"
+        }
+      ]
+    },
+    {
+      "id": "aff-voc--en-advocate--component",
+      "from": "aff-voc",
+      "to": "en-advocate",
+      "type": "component",
+      "confidence": "attested",
+      "note": "voc- (vok- allomorph where spelled with k) is the stem of Latin vox/vocare in advocate.",
+      "sources": [
+        {
+          "name": "Etymonline advocate",
+          "url": "https://www.etymonline.com/word/advocate"
+        }
+      ]
+    },
+    {
+      "id": "lat-invocare--en-invoke--borrowed",
+      "from": "lat-invocare",
+      "to": "en-invoke",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Old French envoquer, from Latin invocare. The stem shows as the vok- allomorph of voc-.",
+      "sources": [
+        {
+          "name": "Etymonline invoke",
+          "url": "https://www.etymonline.com/word/invoke"
+        }
+      ]
+    },
+    {
+      "id": "aff-voc--en-invoke--component",
+      "from": "aff-voc",
+      "to": "en-invoke",
+      "type": "component",
+      "confidence": "attested",
+      "note": "voc- (vok- allomorph where spelled with k) is the stem of Latin vox/vocare in invoke.",
+      "sources": [
+        {
+          "name": "Etymonline invoke",
+          "url": "https://www.etymonline.com/word/invoke"
+        }
+      ]
+    },
+    {
+      "id": "lat-vocare--en-evoke--borrowed",
+      "from": "lat-vocare",
+      "to": "en-evoke",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From French évoquer or directly from Latin evocare, ex- 'out' + vocare. Stem as vok- allomorph.",
+      "sources": [
+        {
+          "name": "Etymonline evoke",
+          "url": "https://www.etymonline.com/word/evoke"
+        }
+      ]
+    },
+    {
+      "id": "aff-voc--en-evoke--component",
+      "from": "aff-voc",
+      "to": "en-evoke",
+      "type": "component",
+      "confidence": "attested",
+      "note": "voc- (vok- allomorph where spelled with k) is the stem of Latin vox/vocare in evoke.",
+      "sources": [
+        {
+          "name": "Etymonline evoke",
+          "url": "https://www.etymonline.com/word/evoke"
+        }
+      ]
+    },
+    {
+      "id": "lat-vocare--en-vocation--borrowed",
+      "from": "lat-vocare",
+      "to": "en-vocation",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Old French vocacion or directly from Latin vocationem, from vocatus, past participle of vocare.",
+      "sources": [
+        {
+          "name": "Etymonline vocation",
+          "url": "https://www.etymonline.com/word/vocation"
+        }
+      ]
+    },
+    {
+      "id": "aff-voc--en-vocation--component",
+      "from": "aff-voc",
+      "to": "en-vocation",
+      "type": "component",
+      "confidence": "attested",
+      "note": "voc- (vok- allomorph where spelled with k) is the stem of Latin vox/vocare in vocation.",
+      "sources": [
+        {
+          "name": "Etymonline vocation",
+          "url": "https://www.etymonline.com/word/vocation"
+        }
+      ]
+    },
+    {
+      "id": "lat-vocalis--en-vowel--borrowed",
+      "from": "lat-vocalis",
+      "to": "en-vowel",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Old French voieul, from Latin vocalis in littera vocalis 'vocal letter'. The voc- stem eroded in French, so no voc- component edge.",
+      "sources": [
+        {
+          "name": "Etymonline vowel",
+          "url": "https://www.etymonline.com/word/vowel"
+        }
+      ]
+    },
+    {
+      "id": "lat-vocare--en-provoke--borrowed",
+      "from": "lat-vocare",
+      "to": "en-provoke",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Old French provoker and directly from Latin provocare, pro- 'forth' + vocare. Stem as vok- allomorph.",
+      "sources": [
+        {
+          "name": "Etymonline provoke",
+          "url": "https://www.etymonline.com/word/provoke"
+        }
+      ]
+    },
+    {
+      "id": "aff-voc--en-provoke--component",
+      "from": "aff-voc",
+      "to": "en-provoke",
+      "type": "component",
+      "confidence": "attested",
+      "note": "voc- (vok- allomorph where spelled with k) is the stem of Latin vox/vocare in provoke.",
+      "sources": [
+        {
+          "name": "Etymonline provoke",
+          "url": "https://www.etymonline.com/word/provoke"
+        }
+      ]
+    },
+    {
+      "id": "lat-vocare--en-revoke--borrowed",
+      "from": "lat-vocare",
+      "to": "en-revoke",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Old French revoquer, from Latin revocare, re- 'back' + vocare. Stem as vok- allomorph.",
+      "sources": [
+        {
+          "name": "Etymonline revoke",
+          "url": "https://www.etymonline.com/word/revoke"
+        }
+      ]
+    },
+    {
+      "id": "aff-voc--en-revoke--component",
+      "from": "aff-voc",
+      "to": "en-revoke",
+      "type": "component",
+      "confidence": "attested",
+      "note": "voc- (vok- allomorph where spelled with k) is the stem of Latin vox/vocare in revoke.",
+      "sources": [
+        {
+          "name": "Etymonline revoke",
+          "url": "https://www.etymonline.com/word/revoke"
+        }
+      ]
+    },
+    {
+      "id": "lat-vox--en-equivocal--borrowed",
+      "from": "lat-vox",
+      "to": "en-equivocal",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Late Latin aequivocus, aequus 'equal' + vox 'voice': 'of equal voice', hence ambiguous.",
+      "sources": [
+        {
+          "name": "Etymonline equivocal",
+          "url": "https://www.etymonline.com/word/equivocal"
+        }
+      ]
+    },
+    {
+      "id": "aff-voc--en-equivocal--component",
+      "from": "aff-voc",
+      "to": "en-equivocal",
+      "type": "component",
+      "confidence": "attested",
+      "note": "voc- (vok- allomorph where spelled with k) is the stem of Latin vox/vocare in equivocal.",
+      "sources": [
+        {
+          "name": "Etymonline equivocal",
+          "url": "https://www.etymonline.com/word/equivocal"
+        }
+      ]
+    },
+    {
+      "id": "pie-au--lat-audire--inherited",
+      "from": "pie-au",
+      "to": "lat-audire",
+      "type": "inherited",
+      "confidence": "reconstructed",
+      "note": "PIE *au- (compound *au-dh-) to Latin audire.",
+      "sources": [
+        {
+          "name": "Etymonline *au-",
+          "url": "https://www.etymonline.com/word/*au-"
+        }
+      ]
+    },
+    {
+      "id": "lat-audire--lat-auditus--derived",
+      "from": "lat-audire",
+      "to": "lat-auditus",
+      "type": "derived",
+      "confidence": "attested",
+      "note": "auditus is the past participle of audire.",
+      "sources": [
+        {
+          "name": "Etymonline audit",
+          "url": "https://www.etymonline.com/word/audit"
+        }
+      ]
+    },
+    {
+      "id": "lat-audire--lat-oboedire--derived",
+      "from": "lat-audire",
+      "to": "lat-oboedire",
+      "type": "derived",
+      "confidence": "probable",
+      "note": "oboedire is ob + audire, literally 'listen to'; the -oe- for expected -u- is irregular, hence probable.",
+      "sources": [
+        {
+          "name": "Etymonline obey",
+          "url": "https://www.etymonline.com/word/obey"
+        }
+      ]
+    },
+    {
+      "id": "pie-au--grc-aisthanesthai--inherited",
+      "from": "pie-au",
+      "to": "grc-aisthanesthai",
+      "type": "inherited",
+      "confidence": "reconstructed",
+      "note": "PIE *au- to Greek aisthanesthai, via *awis-dh-yo-.",
+      "sources": [
+        {
+          "name": "Etymonline *au-",
+          "url": "https://www.etymonline.com/word/*au-"
+        }
+      ]
+    },
+    {
+      "id": "lat-audire--en-audio--borrowed",
+      "from": "lat-audire",
+      "to": "en-audio",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Abstracted from the word-forming element audio-, from Latin audire 'to hear'.",
+      "sources": [
+        {
+          "name": "Etymonline audio",
+          "url": "https://www.etymonline.com/word/audio"
+        }
+      ]
+    },
+    {
+      "id": "aff-aud--en-audio--component",
+      "from": "aff-aud",
+      "to": "en-audio",
+      "type": "component",
+      "confidence": "attested",
+      "note": "aud- is the stem of Latin audire 'to hear' in audio.",
+      "sources": [
+        {
+          "name": "Etymonline audio",
+          "url": "https://www.etymonline.com/word/audio"
+        }
+      ]
+    },
+    {
+      "id": "lat-audire--en-audience--borrowed",
+      "from": "lat-audire",
+      "to": "en-audience",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Old French audience, from Latin audentia 'a hearing, listening', from audire.",
+      "sources": [
+        {
+          "name": "Etymonline audience",
+          "url": "https://www.etymonline.com/word/audience"
+        }
+      ]
+    },
+    {
+      "id": "aff-aud--en-audience--component",
+      "from": "aff-aud",
+      "to": "en-audience",
+      "type": "component",
+      "confidence": "attested",
+      "note": "aud- is the stem of Latin audire 'to hear' in audience.",
+      "sources": [
+        {
+          "name": "Etymonline audience",
+          "url": "https://www.etymonline.com/word/audience"
+        }
+      ]
+    },
+    {
+      "id": "lat-audire--en-audible--borrowed",
+      "from": "lat-audire",
+      "to": "en-audible",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From French audible and directly from Medieval Latin audibilis, from Latin audire.",
+      "sources": [
+        {
+          "name": "Etymonline audible",
+          "url": "https://www.etymonline.com/word/audible"
+        }
+      ]
+    },
+    {
+      "id": "aff-aud--en-audible--component",
+      "from": "aff-aud",
+      "to": "en-audible",
+      "type": "component",
+      "confidence": "attested",
+      "note": "aud- is the stem of Latin audire 'to hear' in audible.",
+      "sources": [
+        {
+          "name": "Etymonline audible",
+          "url": "https://www.etymonline.com/word/audible"
+        }
+      ]
+    },
+    {
+      "id": "lat-auditus--en-audition--borrowed",
+      "from": "lat-auditus",
+      "to": "en-audition",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Latin auditionem (nominative auditio) 'a hearing, listening', from auditus, past participle of audire.",
+      "sources": [
+        {
+          "name": "Etymonline audition",
+          "url": "https://www.etymonline.com/word/audition"
+        }
+      ]
+    },
+    {
+      "id": "aff-aud--en-audition--component",
+      "from": "aff-aud",
+      "to": "en-audition",
+      "type": "component",
+      "confidence": "attested",
+      "note": "aud- is the stem of Latin audire 'to hear' in audition.",
+      "sources": [
+        {
+          "name": "Etymonline audition",
+          "url": "https://www.etymonline.com/word/audition"
+        }
+      ]
+    },
+    {
+      "id": "lat-auditus--en-audit--borrowed",
+      "from": "lat-auditus",
+      "to": "en-audit",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Latin auditus 'a hearing, a listening'; account examination was originally an oral procedure.",
+      "sources": [
+        {
+          "name": "Etymonline audit",
+          "url": "https://www.etymonline.com/word/audit"
+        }
+      ]
+    },
+    {
+      "id": "aff-aud--en-audit--component",
+      "from": "aff-aud",
+      "to": "en-audit",
+      "type": "component",
+      "confidence": "attested",
+      "note": "aud- is the stem of Latin audire 'to hear' in audit.",
+      "sources": [
+        {
+          "name": "Etymonline audit",
+          "url": "https://www.etymonline.com/word/audit"
+        }
+      ]
+    },
+    {
+      "id": "lat-auditus--en-auditor--borrowed",
+      "from": "lat-auditus",
+      "to": "en-auditor",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Anglo-French auditour, from Latin auditor 'a hearer', from auditus.",
+      "sources": [
+        {
+          "name": "Etymonline auditor",
+          "url": "https://www.etymonline.com/word/auditor"
+        }
+      ]
+    },
+    {
+      "id": "aff-aud--en-auditor--component",
+      "from": "aff-aud",
+      "to": "en-auditor",
+      "type": "component",
+      "confidence": "attested",
+      "note": "aud- is the stem of Latin audire 'to hear' in auditor.",
+      "sources": [
+        {
+          "name": "Etymonline auditor",
+          "url": "https://www.etymonline.com/word/auditor"
+        }
+      ]
+    },
+    {
+      "id": "lat-auditus--en-auditorium--borrowed",
+      "from": "lat-auditus",
+      "to": "en-auditorium",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Latin auditorium 'a lecture-room', literally 'place where something is heard', from auditus.",
+      "sources": [
+        {
+          "name": "Etymonline auditorium",
+          "url": "https://www.etymonline.com/word/auditorium"
+        }
+      ]
+    },
+    {
+      "id": "aff-aud--en-auditorium--component",
+      "from": "aff-aud",
+      "to": "en-auditorium",
+      "type": "component",
+      "confidence": "attested",
+      "note": "aud- is the stem of Latin audire 'to hear' in auditorium.",
+      "sources": [
+        {
+          "name": "Etymonline auditorium",
+          "url": "https://www.etymonline.com/word/auditorium"
+        }
+      ]
+    },
+    {
+      "id": "lat-oboedire--en-obey--borrowed",
+      "from": "lat-oboedire",
+      "to": "en-obey",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Old French obeir, from Latin obedire/oboedire, literally 'listen to'. The aud- stem eroded to -oed-/-ey-, so no aud- component edge.",
+      "sources": [
+        {
+          "name": "Etymonline obey",
+          "url": "https://www.etymonline.com/word/obey"
+        }
+      ]
+    },
+    {
+      "id": "lat-oboedire--en-obedient--borrowed",
+      "from": "lat-oboedire",
+      "to": "en-obedient",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Old French obedient, from Latin oboedientem, present participle of oboedire. No aud- surface stem, so no aud- component edge.",
+      "sources": [
+        {
+          "name": "Etymonline obedient",
+          "url": "https://www.etymonline.com/word/obedient"
+        }
+      ]
+    },
+    {
+      "id": "grc-aisthanesthai--en-aesthetic--borrowed",
+      "from": "grc-aisthanesthai",
+      "to": "en-aesthetic",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Greek aisthetikos 'of sense perception', from aisthanesthai 'to perceive, feel'. Greek branch of the root; no Latin aud- in it, so no aud- component edge.",
+      "sources": [
+        {
+          "name": "Etymonline aesthetic",
+          "url": "https://www.etymonline.com/word/aesthetic"
+        }
+      ]
+    },
+    {
+      "id": "pie-weid--lat-videre--inherited",
+      "from": "pie-weid",
+      "to": "lat-videre",
+      "type": "inherited",
+      "confidence": "reconstructed",
+      "note": "PIE *weid- to Latin videre.",
+      "sources": [
+        {
+          "name": "Etymonline *weid-",
+          "url": "https://www.etymonline.com/word/*weid-"
+        }
+      ]
+    },
+    {
+      "id": "lat-videre--lat-visus--derived",
+      "from": "lat-videre",
+      "to": "lat-visus",
+      "type": "derived",
+      "confidence": "attested",
+      "note": "visus is the past participle of videre.",
+      "sources": [
+        {
+          "name": "Etymonline visage",
+          "url": "https://www.etymonline.com/word/visage"
+        }
+      ]
+    },
+    {
+      "id": "lat-videre--lat-providere--derived",
+      "from": "lat-videre",
+      "to": "lat-providere",
+      "type": "derived",
+      "confidence": "attested",
+      "note": "providere is pro- + videre.",
+      "sources": [
+        {
+          "name": "Etymonline prudent",
+          "url": "https://www.etymonline.com/word/prudent"
+        }
+      ]
+    },
+    {
+      "id": "pie-weid--grc-idein--inherited",
+      "from": "pie-weid",
+      "to": "grc-idein",
+      "type": "inherited",
+      "confidence": "reconstructed",
+      "note": "PIE *weid- to Greek idein 'to see'.",
+      "sources": [
+        {
+          "name": "Etymonline *weid-",
+          "url": "https://www.etymonline.com/word/*weid-"
+        }
+      ]
+    },
+    {
+      "id": "pie-weid--grc-histor--inherited",
+      "from": "pie-weid",
+      "to": "grc-histor",
+      "type": "inherited",
+      "confidence": "reconstructed",
+      "note": "PIE *wid-tor-, from *weid-, to Greek histor 'knowing, expert; witness'.",
+      "sources": [
+        {
+          "name": "Etymonline history",
+          "url": "https://www.etymonline.com/word/history"
+        }
+      ]
+    },
+    {
+      "id": "lat-visus--en-vision--borrowed",
+      "from": "lat-visus",
+      "to": "en-vision",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Old French vision, from Latin visionem (nominative visio) 'act of seeing, sight', from the past-participle stem of videre.",
+      "sources": [
+        {
+          "name": "Etymonline vision",
+          "url": "https://www.etymonline.com/word/vision"
+        }
+      ]
+    },
+    {
+      "id": "aff-vis--en-vision--component",
+      "from": "aff-vis",
+      "to": "en-vision",
+      "type": "component",
+      "confidence": "attested",
+      "note": "vis- (vid- allomorph where spelled with d) is the stem of Latin videre 'to see' in vision.",
+      "sources": [
+        {
+          "name": "Etymonline vision",
+          "url": "https://www.etymonline.com/word/vision"
+        }
+      ]
+    },
+    {
+      "id": "lat-visus--en-visible--borrowed",
+      "from": "lat-visus",
+      "to": "en-visible",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Old French visible, from Latin visibilis 'that may be seen', from visus, past participle of videre.",
+      "sources": [
+        {
+          "name": "Etymonline visible",
+          "url": "https://www.etymonline.com/word/visible"
+        }
+      ]
+    },
+    {
+      "id": "aff-vis--en-visible--component",
+      "from": "aff-vis",
+      "to": "en-visible",
+      "type": "component",
+      "confidence": "attested",
+      "note": "vis- (vid- allomorph where spelled with d) is the stem of Latin videre 'to see' in visible.",
+      "sources": [
+        {
+          "name": "Etymonline visible",
+          "url": "https://www.etymonline.com/word/visible"
+        }
+      ]
+    },
+    {
+      "id": "lat-visus--en-visit--borrowed",
+      "from": "lat-visus",
+      "to": "en-visit",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Old French visiter, from Latin visitare 'to go to see, visit often', frequentative of visere, from visus.",
+      "sources": [
+        {
+          "name": "Etymonline visit",
+          "url": "https://www.etymonline.com/word/visit"
+        }
+      ]
+    },
+    {
+      "id": "aff-vis--en-visit--component",
+      "from": "aff-vis",
+      "to": "en-visit",
+      "type": "component",
+      "confidence": "attested",
+      "note": "vis- (vid- allomorph where spelled with d) is the stem of Latin videre 'to see' in visit.",
+      "sources": [
+        {
+          "name": "Etymonline visit",
+          "url": "https://www.etymonline.com/word/visit"
+        }
+      ]
+    },
+    {
+      "id": "lat-visus--en-supervise--borrowed",
+      "from": "lat-visus",
+      "to": "en-supervise",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Medieval Latin supervisus, past participle of supervidere 'oversee, inspect', super- 'over' + videre.",
+      "sources": [
+        {
+          "name": "Etymonline supervise",
+          "url": "https://www.etymonline.com/word/supervise"
+        }
+      ]
+    },
+    {
+      "id": "aff-vis--en-supervise--component",
+      "from": "aff-vis",
+      "to": "en-supervise",
+      "type": "component",
+      "confidence": "attested",
+      "note": "vis- (vid- allomorph where spelled with d) is the stem of Latin videre 'to see' in supervise.",
+      "sources": [
+        {
+          "name": "Etymonline supervise",
+          "url": "https://www.etymonline.com/word/supervise"
+        }
+      ]
+    },
+    {
+      "id": "lat-visus--en-revise--borrowed",
+      "from": "lat-visus",
+      "to": "en-revise",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From French reviser / Latin revisere 'to look at again', re- 'again' + videre; the vis- stem is from visus.",
+      "sources": [
+        {
+          "name": "Etymonline revise",
+          "url": "https://www.etymonline.com/word/revise"
+        }
+      ]
+    },
+    {
+      "id": "aff-vis--en-revise--component",
+      "from": "aff-vis",
+      "to": "en-revise",
+      "type": "component",
+      "confidence": "attested",
+      "note": "vis- (vid- allomorph where spelled with d) is the stem of Latin videre 'to see' in revise.",
+      "sources": [
+        {
+          "name": "Etymonline revise",
+          "url": "https://www.etymonline.com/word/revise"
+        }
+      ]
+    },
+    {
+      "id": "lat-providere--en-provide--borrowed",
+      "from": "lat-providere",
+      "to": "en-provide",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Latin providere 'look ahead, prepare, supply', pro- 'ahead' + videre. Stem as the vid- allomorph of vis-.",
+      "sources": [
+        {
+          "name": "Etymonline provide",
+          "url": "https://www.etymonline.com/word/provide"
+        }
+      ]
+    },
+    {
+      "id": "aff-vis--en-provide--component",
+      "from": "aff-vis",
+      "to": "en-provide",
+      "type": "component",
+      "confidence": "attested",
+      "note": "vis- (vid- allomorph where spelled with d) is the stem of Latin videre 'to see' in provide.",
+      "sources": [
+        {
+          "name": "Etymonline provide",
+          "url": "https://www.etymonline.com/word/provide"
+        }
+      ]
+    },
+    {
+      "id": "lat-providere--en-prudent--borrowed",
+      "from": "lat-providere",
+      "to": "en-prudent",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Old French prudent and directly from Latin prudentem, contraction of providens, present participle of providere. The vid- stem contracted away, so no vis- component edge.",
+      "sources": [
+        {
+          "name": "Etymonline prudent",
+          "url": "https://www.etymonline.com/word/prudent"
+        }
+      ]
+    },
+    {
+      "id": "lat-videre--en-evidence--borrowed",
+      "from": "lat-videre",
+      "to": "en-evidence",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Old French evidence, from Latin evidentia, from evidens 'clear, plain', e- 'out' + videre 'to see'. Stem as vid- allomorph.",
+      "sources": [
+        {
+          "name": "Etymonline evidence",
+          "url": "https://www.etymonline.com/word/evidence"
+        }
+      ]
+    },
+    {
+      "id": "aff-vis--en-evidence--component",
+      "from": "aff-vis",
+      "to": "en-evidence",
+      "type": "component",
+      "confidence": "attested",
+      "note": "vis- (vid- allomorph where spelled with d) is the stem of Latin videre 'to see' in evidence.",
+      "sources": [
+        {
+          "name": "Etymonline evidence",
+          "url": "https://www.etymonline.com/word/evidence"
+        }
+      ]
+    },
+    {
+      "id": "lat-videre--en-video--borrowed",
+      "from": "lat-videre",
+      "to": "en-video",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Coined 1935 as the visual equivalent of audio, from Latin video 'I see', first person of videre. Stem as vid- allomorph.",
+      "sources": [
+        {
+          "name": "Etymonline video",
+          "url": "https://www.etymonline.com/word/video"
+        }
+      ]
+    },
+    {
+      "id": "aff-vis--en-video--component",
+      "from": "aff-vis",
+      "to": "en-video",
+      "type": "component",
+      "confidence": "attested",
+      "note": "vis- (vid- allomorph where spelled with d) is the stem of Latin videre 'to see' in video.",
+      "sources": [
+        {
+          "name": "Etymonline video",
+          "url": "https://www.etymonline.com/word/video"
+        }
+      ]
+    },
+    {
+      "id": "lat-videre--en-view--borrowed",
+      "from": "lat-videre",
+      "to": "en-view",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Anglo-French vewe, Old French veue 'look, appearance; eyesight, vision', from veoir 'to see', from Latin videre. The vis-/vid- stem eroded in French, so no vis- component edge.",
+      "sources": [
+        {
+          "name": "Etymonline view",
+          "url": "https://www.etymonline.com/word/view"
+        }
+      ]
+    },
+    {
+      "id": "grc-idein--en-idea--borrowed",
+      "from": "grc-idein",
+      "to": "en-idea",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Latin idea, from Greek idea 'form; the look of a thing', from idein 'to see'. Greek branch; no Latin vis- in it, so no vis- component edge.",
+      "sources": [
+        {
+          "name": "Etymonline idea",
+          "url": "https://www.etymonline.com/word/idea"
+        }
+      ]
+    },
+    {
+      "id": "grc-histor--en-history--borrowed",
+      "from": "grc-histor",
+      "to": "en-history",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Old French estoire, from Latin historia, from Greek historia 'a learning or knowing by inquiry', from histor 'knowing, expert; witness'. Greek branch; no vis- component edge.",
+      "sources": [
+        {
+          "name": "Etymonline history",
+          "url": "https://www.etymonline.com/word/history"
+        }
+      ]
+    },
+    {
+      "id": "pie-weid--en-wise--cognate",
+      "from": "pie-weid",
+      "to": "en-wise",
+      "type": "cognate",
+      "confidence": "reconstructed",
+      "note": "Cognate, not a derivation from Latin: English wise is the Germanic reflex of *weid-, 'having seen' hence 'knowing'.",
+      "sources": [
+        {
+          "name": "Etymonline *weid-",
+          "url": "https://www.etymonline.com/word/*weid-"
+        }
+      ]
+    },
+    {
+      "id": "pie-weid--en-wit--cognate",
+      "from": "pie-weid",
+      "to": "en-wit",
+      "type": "cognate",
+      "confidence": "reconstructed",
+      "note": "Cognate, not a derivation from Latin: wit is from Old English witan 'to know', Proto-Germanic *witanan 'to have seen'.",
+      "sources": [
+        {
+          "name": "Etymonline witting",
+          "url": "https://www.etymonline.com/word/witting"
+        }
+      ]
+    },
+    {
+      "id": "pie-gwei--lat-vita--inherited",
+      "from": "pie-gwei",
+      "to": "lat-vita",
+      "type": "inherited",
+      "confidence": "reconstructed",
+      "note": "PIE *gwei- to Latin vita.",
+      "sources": [
+        {
+          "name": "Etymonline *gwei-",
+          "url": "https://www.etymonline.com/word/*gwei-"
+        }
+      ]
+    },
+    {
+      "id": "pie-gwei--lat-vivere--inherited",
+      "from": "pie-gwei",
+      "to": "lat-vivere",
+      "type": "inherited",
+      "confidence": "reconstructed",
+      "note": "PIE *gwei- to Latin vivere.",
+      "sources": [
+        {
+          "name": "Etymonline *gwei-",
+          "url": "https://www.etymonline.com/word/*gwei-"
+        }
+      ]
+    },
+    {
+      "id": "pie-gwei--lat-vivus--inherited",
+      "from": "pie-gwei",
+      "to": "lat-vivus",
+      "type": "inherited",
+      "confidence": "reconstructed",
+      "note": "PIE *gwei- to Latin vivus 'living, alive'.",
+      "sources": [
+        {
+          "name": "Etymonline *gwei-",
+          "url": "https://www.etymonline.com/word/*gwei-"
+        }
+      ]
+    },
+    {
+      "id": "pie-gwei--grc-bios--inherited",
+      "from": "pie-gwei",
+      "to": "grc-bios",
+      "type": "inherited",
+      "confidence": "reconstructed",
+      "note": "PIE *gwei- to Greek bios 'life'.",
+      "sources": [
+        {
+          "name": "Etymonline biota",
+          "url": "https://www.etymonline.com/word/biota"
+        }
+      ]
+    },
+    {
+      "id": "pie-gwei--grc-zoion--inherited",
+      "from": "pie-gwei",
+      "to": "grc-zoion",
+      "type": "inherited",
+      "confidence": "reconstructed",
+      "note": "PIE *gwei- to Greek zoion 'animal'.",
+      "sources": [
+        {
+          "name": "Etymonline zoic",
+          "url": "https://www.etymonline.com/word/zoic"
+        }
+      ]
+    },
+    {
+      "id": "lat-vita--en-vital--borrowed",
+      "from": "lat-vita",
+      "to": "en-vital",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Latin vitalis 'of or belonging to life', from vita 'life'.",
+      "sources": [
+        {
+          "name": "Etymonline vital",
+          "url": "https://www.etymonline.com/word/vital"
+        }
+      ]
+    },
+    {
+      "id": "aff-vit--en-vital--component",
+      "from": "aff-vit",
+      "to": "en-vital",
+      "type": "component",
+      "confidence": "attested",
+      "note": "vit- (viv- allomorph where spelled with v) is the stem of Latin vita/vivere 'life, to live' in vital.",
+      "sources": [
+        {
+          "name": "Etymonline vital",
+          "url": "https://www.etymonline.com/word/vital"
+        }
+      ]
+    },
+    {
+      "id": "lat-vita--en-vitamin--borrowed",
+      "from": "lat-vita",
+      "to": "en-vitamin",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Coined 1912 as vitamine by Casimir Funk, from Latin vita 'life' + amine.",
+      "sources": [
+        {
+          "name": "Etymonline vitamin",
+          "url": "https://www.etymonline.com/word/vitamin"
+        }
+      ]
+    },
+    {
+      "id": "aff-vit--en-vitamin--component",
+      "from": "aff-vit",
+      "to": "en-vitamin",
+      "type": "component",
+      "confidence": "attested",
+      "note": "vit- (viv- allomorph where spelled with v) is the stem of Latin vita/vivere 'life, to live' in vitamin.",
+      "sources": [
+        {
+          "name": "Etymonline vitamin",
+          "url": "https://www.etymonline.com/word/vitamin"
+        }
+      ]
+    },
+    {
+      "id": "lat-vita--en-viable--borrowed",
+      "from": "lat-vita",
+      "to": "en-viable",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From French viable 'capable of life', from vie 'life', from Latin vita, + -able. The vit- stem eroded to vi- in French, so no vit- component edge.",
+      "sources": [
+        {
+          "name": "Etymonline viable",
+          "url": "https://www.etymonline.com/word/viable"
+        }
+      ]
+    },
+    {
+      "id": "lat-vivus--en-vivid--borrowed",
+      "from": "lat-vivus",
+      "to": "en-vivid",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From French vivide and perhaps directly from Latin vividus 'spirited, animated, lively, full of life', from vivus 'alive'. Stem as the viv- allomorph of vit-.",
+      "sources": [
+        {
+          "name": "Etymonline vivid",
+          "url": "https://www.etymonline.com/word/vivid"
+        }
+      ]
+    },
+    {
+      "id": "aff-vit--en-vivid--component",
+      "from": "aff-vit",
+      "to": "en-vivid",
+      "type": "component",
+      "confidence": "attested",
+      "note": "vit- (viv- allomorph where spelled with v) is the stem of Latin vita/vivere 'life, to live' in vivid.",
+      "sources": [
+        {
+          "name": "Etymonline vivid",
+          "url": "https://www.etymonline.com/word/vivid"
+        }
+      ]
+    },
+    {
+      "id": "lat-vivus--en-vivacious--borrowed",
+      "from": "lat-vivus",
+      "to": "en-vivacious",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Latin vivax (genitive vivacis) 'lively, long-lived', from vivere/vivus. Stem as viv- allomorph.",
+      "sources": [
+        {
+          "name": "Etymonline vivacious",
+          "url": "https://www.etymonline.com/word/vivacious"
+        }
+      ]
+    },
+    {
+      "id": "aff-vit--en-vivacious--component",
+      "from": "aff-vit",
+      "to": "en-vivacious",
+      "type": "component",
+      "confidence": "attested",
+      "note": "vit- (viv- allomorph where spelled with v) is the stem of Latin vita/vivere 'life, to live' in vivacious.",
+      "sources": [
+        {
+          "name": "Etymonline vivacious",
+          "url": "https://www.etymonline.com/word/vivacious"
+        }
+      ]
+    },
+    {
+      "id": "lat-vivere--en-revive--borrowed",
+      "from": "lat-vivere",
+      "to": "en-revive",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Middle French revivre, from Latin revivere 'to live again', re- 'again' + vivere. Stem as viv- allomorph.",
+      "sources": [
+        {
+          "name": "Etymonline revive",
+          "url": "https://www.etymonline.com/word/revive"
+        }
+      ]
+    },
+    {
+      "id": "aff-vit--en-revive--component",
+      "from": "aff-vit",
+      "to": "en-revive",
+      "type": "component",
+      "confidence": "attested",
+      "note": "vit- (viv- allomorph where spelled with v) is the stem of Latin vita/vivere 'life, to live' in revive.",
+      "sources": [
+        {
+          "name": "Etymonline revive",
+          "url": "https://www.etymonline.com/word/revive"
+        }
+      ]
+    },
+    {
+      "id": "lat-vivere--en-survive--borrowed",
+      "from": "lat-vivere",
+      "to": "en-survive",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Anglo-French survivre, from Latin supervivere 'to outlive', super- 'over' + vivere. Stem as viv- allomorph.",
+      "sources": [
+        {
+          "name": "Etymonline survive",
+          "url": "https://www.etymonline.com/word/survive"
+        }
+      ]
+    },
+    {
+      "id": "aff-vit--en-survive--component",
+      "from": "aff-vit",
+      "to": "en-survive",
+      "type": "component",
+      "confidence": "attested",
+      "note": "vit- (viv- allomorph where spelled with v) is the stem of Latin vita/vivere 'life, to live' in survive.",
+      "sources": [
+        {
+          "name": "Etymonline survive",
+          "url": "https://www.etymonline.com/word/survive"
+        }
+      ]
+    },
+    {
+      "id": "lat-vivere--en-convivial--borrowed",
+      "from": "lat-vivere",
+      "to": "en-convivial",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Late Latin convivialis, from Latin convivium 'a feast', from convivere 'to carouse together', com- 'together' + vivere. Stem as viv- allomorph.",
+      "sources": [
+        {
+          "name": "Etymonline convivial",
+          "url": "https://www.etymonline.com/word/convivial"
+        }
+      ]
+    },
+    {
+      "id": "aff-vit--en-convivial--component",
+      "from": "aff-vit",
+      "to": "en-convivial",
+      "type": "component",
+      "confidence": "attested",
+      "note": "vit- (viv- allomorph where spelled with v) is the stem of Latin vita/vivere 'life, to live' in convivial.",
+      "sources": [
+        {
+          "name": "Etymonline convivial",
+          "url": "https://www.etymonline.com/word/convivial"
+        }
+      ]
+    },
+    {
+      "id": "grc-bios--en-biology--borrowed",
+      "from": "grc-bios",
+      "to": "en-biology",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Greek bios 'life' + -logy 'study of'. Greek branch; no Latin vit- in it, so no vit- component edge.",
+      "sources": [
+        {
+          "name": "Etymonline biology",
+          "url": "https://www.etymonline.com/word/biology"
+        }
+      ]
+    },
+    {
+      "id": "grc-zoion--en-zoology--borrowed",
+      "from": "grc-zoion",
+      "to": "en-zoology",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Greek zoion 'animal' + -logy 'study of'. Greek branch; no vit- component edge.",
+      "sources": [
+        {
+          "name": "Etymonline zoology",
+          "url": "https://www.etymonline.com/word/zoology"
+        }
+      ]
+    },
+    {
+      "id": "grc-zoion--en-zoo--borrowed",
+      "from": "grc-zoion",
+      "to": "en-zoo",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Shortened from zoological garden; ultimately from Greek zoion 'animal'. Greek branch; no vit- component edge.",
+      "sources": [
+        {
+          "name": "Etymonline zoo",
+          "url": "https://www.etymonline.com/word/zoo"
+        }
+      ]
+    },
+    {
+      "id": "pie-gwei--en-quick--cognate",
+      "from": "pie-gwei",
+      "to": "en-quick",
+      "type": "cognate",
+      "confidence": "reconstructed",
+      "note": "Cognate, not a derivation from Latin: quick is the Germanic reflex of *gwei-, Old English cwic 'living, alive'.",
+      "sources": [
+        {
+          "name": "Etymonline *gwei-",
+          "url": "https://www.etymonline.com/word/*gwei-"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3362 @@
+{
+  "families": [
+    {
+      "id": "deik",
+      "root_id": "pie-deik",
+      "name": "*deik-",
+      "gloss": "to show, pronounce solemnly",
+      "status": "curated"
+    },
+    {
+      "id": "per-2",
+      "root_id": "pie-per-2",
+      "name": "*per- (2)",
+      "gloss": "to lead, pass over",
+      "status": "curated"
+    },
+    {
+      "id": "ye",
+      "root_id": "pie-ye",
+      "name": "*ye-",
+      "gloss": "to throw, impel",
+      "status": "curated"
+    },
+    {
+      "id": "mit",
+      "root_id": "lat-mittere",
+      "name": "mittere",
+      "gloss": "to send, let go",
+      "status": "curated"
+    },
+    {
+      "id": "deuk",
+      "root_id": "pie-deuk",
+      "name": "*deuk-",
+      "gloss": "to lead",
+      "status": "curated"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "pie-deik",
+      "form": "*deik-",
+      "display": "*deik-",
+      "language": "pie",
+      "gloss": "to show, also pronounce solemnly",
+      "attested": false,
+      "kind": "root",
+      "family_id": "deik",
+      "note": "PIE root behind Latin dicere 'speak, tell, say' and dicare 'proclaim'.",
+      "sources": [
+        {
+          "name": "Etymonline *deik-",
+          "url": "https://www.etymonline.com/word/*deik-"
+        }
+      ]
+    },
+    {
+      "id": "lat-dicere",
+      "form": "dicere",
+      "display": "dicere",
+      "language": "la",
+      "gloss": "to say, speak, tell",
+      "attested": true,
+      "kind": "form",
+      "family_id": "deik",
+      "note": "Latin verb, from PIE *deik-; past participle dictus gives the dict- stem.",
+      "sources": [
+        {
+          "name": "Etymonline *deik-",
+          "url": "https://www.etymonline.com/word/*deik-"
+        }
+      ]
+    },
+    {
+      "id": "lat-dictare",
+      "form": "dictare",
+      "display": "dictare",
+      "language": "la",
+      "gloss": "to say often, prescribe, dictate",
+      "attested": true,
+      "kind": "form",
+      "family_id": "deik",
+      "note": "Frequentative of dicere.",
+      "sources": [
+        {
+          "name": "Etymonline *deik-",
+          "url": "https://www.etymonline.com/word/*deik-"
+        }
+      ]
+    },
+    {
+      "id": "lat-dictio",
+      "form": "dictio",
+      "display": "dictio",
+      "language": "la",
+      "gloss": "a saying, expression; a word",
+      "attested": true,
+      "kind": "form",
+      "family_id": "deik",
+      "note": "Noun of action from the past-participle stem of dicere.",
+      "sources": [
+        {
+          "name": "Etymonline *deik-",
+          "url": "https://www.etymonline.com/word/*deik-"
+        }
+      ]
+    },
+    {
+      "id": "lat-praedicere",
+      "form": "praedicere",
+      "display": "praedicere",
+      "language": "la",
+      "gloss": "to say beforehand, foretell",
+      "attested": true,
+      "kind": "form",
+      "family_id": "deik",
+      "note": "Latin prae- 'before' + dicere.",
+      "sources": [
+        {
+          "name": "Etymonline *deik-",
+          "url": "https://www.etymonline.com/word/*deik-"
+        }
+      ]
+    },
+    {
+      "id": "lat-indicare",
+      "form": "indicare",
+      "display": "indicare",
+      "language": "la",
+      "gloss": "to point out, show",
+      "attested": true,
+      "kind": "form",
+      "family_id": "deik",
+      "note": "Latin in- + dicare 'proclaim'; dicare is the related doublet of dicere, both from *deik-. Note: indic- here, not the dict- stem.",
+      "sources": [
+        {
+          "name": "Etymonline *deik-",
+          "url": "https://www.etymonline.com/word/*deik-"
+        }
+      ]
+    },
+    {
+      "id": "en-dictate",
+      "form": "dictate",
+      "display": "dictate",
+      "language": "en",
+      "gloss": "to say aloud for another to write down; to prescribe with authority",
+      "attested": true,
+      "kind": "word",
+      "family_id": "deik",
+      "note": "From Latin dictatus, past participle of dictare, frequentative of dicere.",
+      "sources": [
+        {
+          "name": "Etymonline *deik-",
+          "url": "https://www.etymonline.com/word/*deik-"
+        }
+      ]
+    },
+    {
+      "id": "en-dictionary",
+      "form": "dictionary",
+      "display": "dictionary",
+      "language": "en",
+      "gloss": "a book of words and their meanings",
+      "attested": true,
+      "kind": "word",
+      "family_id": "deik",
+      "note": "From Medieval Latin dictionarium, from dictio 'a saying, a word'.",
+      "sources": [
+        {
+          "name": "Etymonline *deik-",
+          "url": "https://www.etymonline.com/word/*deik-"
+        }
+      ]
+    },
+    {
+      "id": "en-diction",
+      "form": "diction",
+      "display": "diction",
+      "language": "en",
+      "gloss": "choice and use of words in speech or writing",
+      "attested": true,
+      "kind": "word",
+      "family_id": "deik",
+      "note": "From Late Latin dictionem, nominative dictio.",
+      "sources": [
+        {
+          "name": "Etymonline *deik-",
+          "url": "https://www.etymonline.com/word/*deik-"
+        }
+      ]
+    },
+    {
+      "id": "en-predict",
+      "form": "predict",
+      "display": "predict",
+      "language": "en",
+      "gloss": "to say beforehand what will happen",
+      "attested": true,
+      "kind": "word",
+      "family_id": "deik",
+      "note": "From Latin praedicere, prae- 'before' + dicere.",
+      "sources": [
+        {
+          "name": "Etymonline *deik-",
+          "url": "https://www.etymonline.com/word/*deik-"
+        }
+      ]
+    },
+    {
+      "id": "en-verdict",
+      "form": "verdict",
+      "display": "verdict",
+      "language": "en",
+      "gloss": "a jury's decision; a judgment",
+      "attested": true,
+      "kind": "word",
+      "family_id": "deik",
+      "note": "Via Anglo-French verdit, literally 'a true saying' (ver 'true' + dit, past participle of dire 'to say', from dicere); spelling influenced by Medieval Latin verdictum.",
+      "sources": [
+        {
+          "name": "Etymonline *deik-",
+          "url": "https://www.etymonline.com/word/*deik-"
+        }
+      ]
+    },
+    {
+      "id": "en-indicate",
+      "form": "indicate",
+      "display": "indicate",
+      "language": "en",
+      "gloss": "to point out, show",
+      "attested": true,
+      "kind": "word",
+      "family_id": "deik",
+      "note": "From Latin indicatus, past participle of indicare 'to point out'. No dict- piece: the stem is dic- (dicare), not dict-.",
+      "sources": [
+        {
+          "name": "Etymonline *deik-",
+          "url": "https://www.etymonline.com/word/*deik-"
+        }
+      ]
+    },
+    {
+      "id": "en-index",
+      "form": "index",
+      "display": "index",
+      "language": "en",
+      "gloss": "a pointer or sign; an alphabetical list; the forefinger",
+      "attested": true,
+      "kind": "word",
+      "family_id": "deik",
+      "note": "From Latin index 'one who points out; forefinger; pointer, list', from indicare. No dict- piece: indic-, not dict-.",
+      "sources": [
+        {
+          "name": "Etymonline *deik-",
+          "url": "https://www.etymonline.com/word/*deik-"
+        }
+      ]
+    },
+    {
+      "id": "en-contradict",
+      "form": "contradict",
+      "display": "contradict",
+      "language": "en",
+      "gloss": "to say the opposite, deny",
+      "attested": true,
+      "kind": "word",
+      "family_id": "deik",
+      "note": "From Latin contradicere, contra- 'against' + dicere.",
+      "sources": [
+        {
+          "name": "Etymonline *deik-",
+          "url": "https://www.etymonline.com/word/*deik-"
+        }
+      ]
+    },
+    {
+      "id": "en-edict",
+      "form": "edict",
+      "display": "edict",
+      "language": "en",
+      "gloss": "an official order or proclamation",
+      "attested": true,
+      "kind": "word",
+      "family_id": "deik",
+      "note": "From Latin edictum, from edicere 'to proclaim', e- + dicere.",
+      "sources": [
+        {
+          "name": "Etymonline *deik-",
+          "url": "https://www.etymonline.com/word/*deik-"
+        }
+      ]
+    },
+    {
+      "id": "en-addict",
+      "form": "addict",
+      "display": "addict",
+      "language": "en",
+      "gloss": "a person devoted to a habit; to devote oneself",
+      "attested": true,
+      "kind": "word",
+      "family_id": "deik",
+      "note": "From Latin addictus, past participle of addicere 'to assign, devote', ad- + dicere.",
+      "sources": [
+        {
+          "name": "Etymonline *deik-",
+          "url": "https://www.etymonline.com/word/*deik-"
+        }
+      ]
+    },
+    {
+      "id": "en-jurisdiction",
+      "form": "jurisdiction",
+      "display": "jurisdiction",
+      "language": "en",
+      "gloss": "the authority to administer justice",
+      "attested": true,
+      "kind": "word",
+      "family_id": "deik",
+      "note": "From Latin iurisdictio, ius 'law' + dictio 'a saying'.",
+      "sources": [
+        {
+          "name": "Etymonline *deik-",
+          "url": "https://www.etymonline.com/word/*deik-"
+        }
+      ]
+    },
+    {
+      "id": "pie-per-2",
+      "form": "*per-",
+      "display": "*per-",
+      "language": "pie",
+      "gloss": "to lead, pass over",
+      "attested": false,
+      "kind": "root",
+      "family_id": "per-2",
+      "note": "PIE verbal root *per- (2), distinct from *per- (1) 'forward' and *per- (3) 'to try'. Latin portare 'to carry' and portus/porta 'harbor/gate' both come from it.",
+      "sources": [
+        {
+          "name": "Etymonline *per- (2)",
+          "url": "https://www.etymonline.com/word/*per-#etymonline_v_52579"
+        }
+      ]
+    },
+    {
+      "id": "lat-portare",
+      "form": "portare",
+      "display": "portare",
+      "language": "la",
+      "gloss": "to carry",
+      "attested": true,
+      "kind": "form",
+      "family_id": "per-2",
+      "note": "Latin verb, from PIE *per- (2); gives the port- 'carry' stem.",
+      "sources": [
+        {
+          "name": "Etymonline *per- (2)",
+          "url": "https://www.etymonline.com/word/*per-#etymonline_v_52579"
+        }
+      ]
+    },
+    {
+      "id": "lat-portus",
+      "form": "portus",
+      "display": "portus",
+      "language": "la",
+      "gloss": "a harbor, port; originally an entrance, a passage",
+      "attested": true,
+      "kind": "form",
+      "family_id": "per-2",
+      "note": "Latin noun from PIE *prtu- 'a going, a passage', suffixed form of *per- (2). The harbor word, not the carrying verb.",
+      "sources": [
+        {
+          "name": "Etymonline *per- (2)",
+          "url": "https://www.etymonline.com/word/*per-#etymonline_v_52579"
+        }
+      ]
+    },
+    {
+      "id": "lat-porta",
+      "form": "porta",
+      "display": "porta",
+      "language": "la",
+      "gloss": "a gate, door, entrance",
+      "attested": true,
+      "kind": "form",
+      "family_id": "per-2",
+      "note": "Latin noun akin to portus, from PIE *per- (2).",
+      "sources": [
+        {
+          "name": "Etymonline *per- (2)",
+          "url": "https://www.etymonline.com/word/*per-#etymonline_v_52579"
+        }
+      ]
+    },
+    {
+      "id": "en-transport",
+      "form": "transport",
+      "display": "transport",
+      "language": "en",
+      "gloss": "to carry from one place to another",
+      "attested": true,
+      "kind": "word",
+      "family_id": "per-2",
+      "note": "From Latin transportare, trans- 'across' + portare.",
+      "sources": [
+        {
+          "name": "Etymonline *per- (2)",
+          "url": "https://www.etymonline.com/word/*per-#etymonline_v_52579"
+        }
+      ]
+    },
+    {
+      "id": "en-import",
+      "form": "import",
+      "display": "import",
+      "language": "en",
+      "gloss": "to bring in goods from another country",
+      "attested": true,
+      "kind": "word",
+      "family_id": "per-2",
+      "note": "From Latin importare, in- 'in' + portare.",
+      "sources": [
+        {
+          "name": "Etymonline *per- (2)",
+          "url": "https://www.etymonline.com/word/*per-#etymonline_v_52579"
+        }
+      ]
+    },
+    {
+      "id": "en-export",
+      "form": "export",
+      "display": "export",
+      "language": "en",
+      "gloss": "to carry out, send goods abroad",
+      "attested": true,
+      "kind": "word",
+      "family_id": "per-2",
+      "note": "From Latin exportare, ex- 'out' + portare.",
+      "sources": [
+        {
+          "name": "Etymonline *per- (2)",
+          "url": "https://www.etymonline.com/word/*per-#etymonline_v_52579"
+        }
+      ]
+    },
+    {
+      "id": "en-support",
+      "form": "support",
+      "display": "support",
+      "language": "en",
+      "gloss": "to hold up, bear the weight of; to help",
+      "attested": true,
+      "kind": "word",
+      "family_id": "per-2",
+      "note": "Via Old French supporter, from Latin supportare, sub- 'under' + portare: carry from below.",
+      "sources": [
+        {
+          "name": "Etymonline *per- (2)",
+          "url": "https://www.etymonline.com/word/*per-#etymonline_v_52579"
+        }
+      ]
+    },
+    {
+      "id": "en-report",
+      "form": "report",
+      "display": "report",
+      "language": "en",
+      "gloss": "to carry back news; an account",
+      "attested": true,
+      "kind": "word",
+      "family_id": "per-2",
+      "note": "Via Old French reporter, from Latin reportare, re- 'back' + portare.",
+      "sources": [
+        {
+          "name": "Etymonline *per- (2)",
+          "url": "https://www.etymonline.com/word/*per-#etymonline_v_52579"
+        }
+      ]
+    },
+    {
+      "id": "en-deport",
+      "form": "deport",
+      "display": "deport",
+      "language": "en",
+      "gloss": "to send away, expel from a country",
+      "attested": true,
+      "kind": "word",
+      "family_id": "per-2",
+      "note": "Via Old French deporter, from Latin deportare, de- 'away' + portare.",
+      "sources": [
+        {
+          "name": "Etymonline *per- (2)",
+          "url": "https://www.etymonline.com/word/*per-#etymonline_v_52579"
+        }
+      ]
+    },
+    {
+      "id": "en-portable",
+      "form": "portable",
+      "display": "portable",
+      "language": "en",
+      "gloss": "able to be carried",
+      "attested": true,
+      "kind": "word",
+      "family_id": "per-2",
+      "note": "From Late Latin portabilis, from portare 'to carry'.",
+      "sources": [
+        {
+          "name": "Etymonline *per- (2)",
+          "url": "https://www.etymonline.com/word/*per-#etymonline_v_52579"
+        }
+      ]
+    },
+    {
+      "id": "en-important",
+      "form": "important",
+      "display": "important",
+      "language": "en",
+      "gloss": "of great significance",
+      "attested": true,
+      "kind": "word",
+      "family_id": "per-2",
+      "note": "From Medieval Latin importantem, present participle of importare 'to bring in', in the sense 'be significant'.",
+      "sources": [
+        {
+          "name": "Etymonline *per- (2)",
+          "url": "https://www.etymonline.com/word/*per-#etymonline_v_52579"
+        }
+      ]
+    },
+    {
+      "id": "en-portfolio",
+      "form": "portfolio",
+      "display": "portfolio",
+      "language": "en",
+      "gloss": "a case for carrying papers; a collection of investments",
+      "attested": true,
+      "kind": "word",
+      "family_id": "per-2",
+      "note": "From Italian portafoglio, porta 'carry!' (imperative of portare) + foglio 'sheet, leaf'.",
+      "sources": [
+        {
+          "name": "Etymonline *per- (2)",
+          "url": "https://www.etymonline.com/word/*per-#etymonline_v_52579"
+        }
+      ]
+    },
+    {
+      "id": "en-opportunity",
+      "form": "opportunity",
+      "display": "opportunity",
+      "language": "en",
+      "gloss": "a favorable time or chance",
+      "attested": true,
+      "kind": "word",
+      "family_id": "per-2",
+      "note": "Via Old French opportunite, from Latin opportunitas, from opportunus 'fit, favorable', from ob portum veniens 'coming toward a port' (of wind). The port here is portus 'harbor', not portare 'carry', so no port- component edge.",
+      "sources": [
+        {
+          "name": "Etymonline *per- (2)",
+          "url": "https://www.etymonline.com/word/*per-#etymonline_v_52579"
+        }
+      ]
+    },
+    {
+      "id": "en-passport",
+      "form": "passport",
+      "display": "passport",
+      "language": "en",
+      "gloss": "a document allowing travel through ports and borders",
+      "attested": true,
+      "kind": "word",
+      "family_id": "per-2",
+      "note": "Via French passeport, passer 'to pass' + port 'harbor, gate', from Latin portus/porta. The port is the harbor/gate word, not portare 'carry', so no port- component edge.",
+      "sources": [
+        {
+          "name": "Etymonline *per- (2)",
+          "url": "https://www.etymonline.com/word/*per-#etymonline_v_52579"
+        }
+      ]
+    },
+    {
+      "id": "en-portal",
+      "form": "portal",
+      "display": "portal",
+      "language": "en",
+      "gloss": "a gate, doorway, entrance",
+      "attested": true,
+      "kind": "word",
+      "family_id": "per-2",
+      "note": "Via Old French portal, from Medieval Latin portale 'city gate', from porta 'gate'. No port- 'carry' piece.",
+      "sources": [
+        {
+          "name": "Etymonline *per- (2)",
+          "url": "https://www.etymonline.com/word/*per-#etymonline_v_52579"
+        }
+      ]
+    },
+    {
+      "id": "pie-ye",
+      "form": "*ye-",
+      "display": "*ye-",
+      "language": "pie",
+      "gloss": "to throw, impel",
+      "attested": false,
+      "kind": "root",
+      "family_id": "ye",
+      "note": "PIE root (also written *yeh1-) behind Latin iacere 'to throw, cast'.",
+      "sources": [
+        {
+          "name": "Etymonline *ye-",
+          "url": "https://www.etymonline.com/word/*ye-?ref=chriscal.com"
+        }
+      ]
+    },
+    {
+      "id": "lat-iacere",
+      "form": "iacere",
+      "display": "iacere",
+      "language": "la",
+      "gloss": "to throw, cast",
+      "attested": true,
+      "kind": "form",
+      "family_id": "ye",
+      "note": "Latin verb, from PIE *ye-; in compounds -icere, past participle -iectus, giving the ject- stem.",
+      "sources": [
+        {
+          "name": "Etymonline *ye-",
+          "url": "https://www.etymonline.com/word/*ye-?ref=chriscal.com"
+        }
+      ]
+    },
+    {
+      "id": "lat-iactare",
+      "form": "iactare",
+      "display": "iactare",
+      "language": "la",
+      "gloss": "to toss about, throw repeatedly",
+      "attested": true,
+      "kind": "form",
+      "family_id": "ye",
+      "note": "Frequentative of iacere; Late Latin iectare is abstracted from compounds like deiectare, proiectare.",
+      "sources": [
+        {
+          "name": "Etymonline *ye-",
+          "url": "https://www.etymonline.com/word/*ye-?ref=chriscal.com"
+        }
+      ]
+    },
+    {
+      "id": "lat-iectus",
+      "form": "iectus",
+      "display": "iectus",
+      "language": "la",
+      "gloss": "thrown, cast",
+      "attested": true,
+      "kind": "form",
+      "family_id": "ye",
+      "note": "Past participle stem seen in compounds: reiectus, proiectus, subiectus.",
+      "sources": [
+        {
+          "name": "Etymonline *ye-",
+          "url": "https://www.etymonline.com/word/*ye-?ref=chriscal.com"
+        }
+      ]
+    },
+    {
+      "id": "en-reject",
+      "form": "reject",
+      "display": "reject",
+      "language": "en",
+      "gloss": "to throw back; to refuse",
+      "attested": true,
+      "kind": "word",
+      "family_id": "ye",
+      "note": "From Latin reicere, re- 'back' + iacere, past participle reiectus.",
+      "sources": [
+        {
+          "name": "Etymonline *ye-",
+          "url": "https://www.etymonline.com/word/*ye-?ref=chriscal.com"
+        }
+      ]
+    },
+    {
+      "id": "en-inject",
+      "form": "inject",
+      "display": "inject",
+      "language": "en",
+      "gloss": "to throw or drive in",
+      "attested": true,
+      "kind": "word",
+      "family_id": "ye",
+      "note": "From Latin inicere, in- 'in' + iacere, past participle iniectus.",
+      "sources": [
+        {
+          "name": "Etymonline *ye-",
+          "url": "https://www.etymonline.com/word/*ye-?ref=chriscal.com"
+        }
+      ]
+    },
+    {
+      "id": "en-project",
+      "form": "project",
+      "display": "project",
+      "language": "en",
+      "gloss": "to throw forward; a plan",
+      "attested": true,
+      "kind": "word",
+      "family_id": "ye",
+      "note": "From Latin proicere, pro- 'forward' + iacere, past participle proiectus.",
+      "sources": [
+        {
+          "name": "Etymonline *ye-",
+          "url": "https://www.etymonline.com/word/*ye-?ref=chriscal.com"
+        }
+      ]
+    },
+    {
+      "id": "en-subject",
+      "form": "subject",
+      "display": "subject",
+      "language": "en",
+      "gloss": "thrown under; a topic; one under authority",
+      "attested": true,
+      "kind": "word",
+      "family_id": "ye",
+      "note": "From Latin subiectus, past participle of subicere, sub- 'under' + iacere.",
+      "sources": [
+        {
+          "name": "Etymonline *ye-",
+          "url": "https://www.etymonline.com/word/*ye-?ref=chriscal.com"
+        }
+      ]
+    },
+    {
+      "id": "en-object",
+      "form": "object",
+      "display": "object",
+      "language": "en",
+      "gloss": "a thing; to throw against, oppose",
+      "attested": true,
+      "kind": "word",
+      "family_id": "ye",
+      "note": "From Medieval Latin obiectum, from obicere, ob- 'against' + iacere.",
+      "sources": [
+        {
+          "name": "Etymonline *ye-",
+          "url": "https://www.etymonline.com/word/*ye-?ref=chriscal.com"
+        }
+      ]
+    },
+    {
+      "id": "en-eject",
+      "form": "eject",
+      "display": "eject",
+      "language": "en",
+      "gloss": "to throw out",
+      "attested": true,
+      "kind": "word",
+      "family_id": "ye",
+      "note": "From Latin eiectus, past participle of eicere, ex- 'out' + iacere.",
+      "sources": [
+        {
+          "name": "Etymonline *ye-",
+          "url": "https://www.etymonline.com/word/*ye-?ref=chriscal.com"
+        }
+      ]
+    },
+    {
+      "id": "en-trajectory",
+      "form": "trajectory",
+      "display": "trajectory",
+      "language": "en",
+      "gloss": "the path of a thrown or moving body",
+      "attested": true,
+      "kind": "word",
+      "family_id": "ye",
+      "note": "From Modern Latin trajectorius, from Latin traiectus, past participle of traicere 'throw across', trans- + iacere.",
+      "sources": [
+        {
+          "name": "Etymonline *ye-",
+          "url": "https://www.etymonline.com/word/*ye-?ref=chriscal.com"
+        }
+      ]
+    },
+    {
+      "id": "en-adjective",
+      "form": "adjective",
+      "display": "adjective",
+      "language": "en",
+      "gloss": "a word qualifying a noun, literally thrown to it",
+      "attested": true,
+      "kind": "word",
+      "family_id": "ye",
+      "note": "Via Old French adjectif, from Latin adiectivum, from adicere, ad- 'to' + iacere.",
+      "sources": [
+        {
+          "name": "Etymonline *ye-",
+          "url": "https://www.etymonline.com/word/*ye-?ref=chriscal.com"
+        }
+      ]
+    },
+    {
+      "id": "en-conjecture",
+      "form": "conjecture",
+      "display": "conjecture",
+      "language": "en",
+      "gloss": "an inference, literally a throwing together",
+      "attested": true,
+      "kind": "word",
+      "family_id": "ye",
+      "note": "Via Old French conjecture, from Latin coniectura, from conicere, con- 'together' + iacere.",
+      "sources": [
+        {
+          "name": "Etymonline *ye-",
+          "url": "https://www.etymonline.com/word/*ye-?ref=chriscal.com"
+        }
+      ]
+    },
+    {
+      "id": "en-abject",
+      "form": "abject",
+      "display": "abject",
+      "language": "en",
+      "gloss": "cast down, wretched",
+      "attested": true,
+      "kind": "word",
+      "family_id": "ye",
+      "note": "From Latin abiectus, past participle of abicere, ab- 'away' + iacere.",
+      "sources": [
+        {
+          "name": "Etymonline *ye-",
+          "url": "https://www.etymonline.com/word/*ye-?ref=chriscal.com"
+        }
+      ]
+    },
+    {
+      "id": "en-interject",
+      "form": "interject",
+      "display": "interject",
+      "language": "en",
+      "gloss": "to throw in between, as a remark",
+      "attested": true,
+      "kind": "word",
+      "family_id": "ye",
+      "note": "From Latin intericere, inter- 'between' + iacere, past participle interiectus.",
+      "sources": [
+        {
+          "name": "Etymonline *ye-",
+          "url": "https://www.etymonline.com/word/*ye-?ref=chriscal.com"
+        }
+      ]
+    },
+    {
+      "id": "en-jet",
+      "form": "jet",
+      "display": "jet",
+      "language": "en",
+      "gloss": "a stream thrown out; to spurt forth",
+      "attested": true,
+      "kind": "word",
+      "family_id": "ye",
+      "note": "Via French jeter 'to throw', from Late Latin iectare, abstracted from compounds of iacere, replacing iactare. The French outcome jet- is not the ject- spelling, so no ject- component edge.",
+      "sources": [
+        {
+          "name": "Etymonline *ye-",
+          "url": "https://www.etymonline.com/word/*ye-?ref=chriscal.com"
+        }
+      ]
+    },
+    {
+      "id": "lat-mittere",
+      "form": "mittere",
+      "display": "mittere",
+      "language": "la",
+      "gloss": "to send, dispatch, let go, release",
+      "attested": true,
+      "kind": "root",
+      "family_id": "mit",
+      "note": "Latin verb, family root. The deeper origin is debated: de Vaan/Wiktionary trace it via Proto-Italic *meito- to PIE *meyth2- 'to exchange, remove', an extension of *mey- 'change'; an alternative reconstruction with initial *s- (connecting to Germanic *smitan 'to throw') rests on a single hapax and is not secure. No PIE root is asserted here; the family is rooted at the Latin form.",
+      "sources": [
+        {
+          "name": "Wiktionary mitto",
+          "url": "https://en.wiktionary.org/wiki/mitto"
+        },
+        {
+          "name": "Etymonline mission",
+          "url": "https://www.etymonline.com/word/mission"
+        }
+      ]
+    },
+    {
+      "id": "lat-missio",
+      "form": "missio",
+      "display": "missio",
+      "language": "la",
+      "gloss": "a sending, a letting go",
+      "attested": true,
+      "kind": "form",
+      "family_id": "mit",
+      "note": "Noun of action from missus, past participle of mittere; the miss- stem.",
+      "sources": [
+        {
+          "name": "Wiktionary mitto",
+          "url": "https://en.wiktionary.org/wiki/mitto"
+        },
+        {
+          "name": "Etymonline mission",
+          "url": "https://www.etymonline.com/word/mission"
+        }
+      ]
+    },
+    {
+      "id": "lat-promissum",
+      "form": "promissum",
+      "display": "promissum",
+      "language": "la",
+      "gloss": "a promise, a thing promised",
+      "attested": true,
+      "kind": "form",
+      "family_id": "mit",
+      "note": "Neuter past participle of promittere, pro- 'forth' + mittere.",
+      "sources": [
+        {
+          "name": "Wiktionary mitto",
+          "url": "https://en.wiktionary.org/wiki/mitto"
+        },
+        {
+          "name": "Etymonline mission",
+          "url": "https://www.etymonline.com/word/mission"
+        }
+      ]
+    },
+    {
+      "id": "en-transmit",
+      "form": "transmit",
+      "display": "transmit",
+      "language": "en",
+      "gloss": "to send across",
+      "attested": true,
+      "kind": "word",
+      "family_id": "mit",
+      "note": "Via Old French transmettre, from Latin transmittere, trans- 'across' + mittere.",
+      "sources": [
+        {
+          "name": "Wiktionary mitto",
+          "url": "https://en.wiktionary.org/wiki/mitto"
+        },
+        {
+          "name": "Etymonline mission",
+          "url": "https://www.etymonline.com/word/mission"
+        }
+      ]
+    },
+    {
+      "id": "en-permit",
+      "form": "permit",
+      "display": "permit",
+      "language": "en",
+      "gloss": "to let through, allow",
+      "attested": true,
+      "kind": "word",
+      "family_id": "mit",
+      "note": "Via Old French permettre, from Latin permittere, per- 'through' + mittere.",
+      "sources": [
+        {
+          "name": "Wiktionary mitto",
+          "url": "https://en.wiktionary.org/wiki/mitto"
+        },
+        {
+          "name": "Etymonline mission",
+          "url": "https://www.etymonline.com/word/mission"
+        }
+      ]
+    },
+    {
+      "id": "en-submit",
+      "form": "submit",
+      "display": "submit",
+      "language": "en",
+      "gloss": "to send under another's authority; to hand in",
+      "attested": true,
+      "kind": "word",
+      "family_id": "mit",
+      "note": "Via Old French soumettre, from Latin submittere, sub- 'under' + mittere.",
+      "sources": [
+        {
+          "name": "Wiktionary mitto",
+          "url": "https://en.wiktionary.org/wiki/mitto"
+        },
+        {
+          "name": "Etymonline mission",
+          "url": "https://www.etymonline.com/word/mission"
+        }
+      ]
+    },
+    {
+      "id": "en-commit",
+      "form": "commit",
+      "display": "commit",
+      "language": "en",
+      "gloss": "to entrust, hand over; to perpetrate",
+      "attested": true,
+      "kind": "word",
+      "family_id": "mit",
+      "note": "Via Old French commettre, from Latin committere, con- 'together, wholly' + mittere.",
+      "sources": [
+        {
+          "name": "Wiktionary mitto",
+          "url": "https://en.wiktionary.org/wiki/mitto"
+        },
+        {
+          "name": "Etymonline mission",
+          "url": "https://www.etymonline.com/word/mission"
+        }
+      ]
+    },
+    {
+      "id": "en-admit",
+      "form": "admit",
+      "display": "admit",
+      "language": "en",
+      "gloss": "to let in; to concede",
+      "attested": true,
+      "kind": "word",
+      "family_id": "mit",
+      "note": "Via Old French admettre, from Latin admittere, ad- 'to' + mittere.",
+      "sources": [
+        {
+          "name": "Wiktionary mitto",
+          "url": "https://en.wiktionary.org/wiki/mitto"
+        },
+        {
+          "name": "Etymonline mission",
+          "url": "https://www.etymonline.com/word/mission"
+        }
+      ]
+    },
+    {
+      "id": "en-emit",
+      "form": "emit",
+      "display": "emit",
+      "language": "en",
+      "gloss": "to send out",
+      "attested": true,
+      "kind": "word",
+      "family_id": "mit",
+      "note": "From Latin emittere, ex- 'out' + mittere.",
+      "sources": [
+        {
+          "name": "Wiktionary mitto",
+          "url": "https://en.wiktionary.org/wiki/mitto"
+        },
+        {
+          "name": "Etymonline mission",
+          "url": "https://www.etymonline.com/word/mission"
+        }
+      ]
+    },
+    {
+      "id": "en-dismiss",
+      "form": "dismiss",
+      "display": "dismiss",
+      "language": "en",
+      "gloss": "to send away",
+      "attested": true,
+      "kind": "word",
+      "family_id": "mit",
+      "note": "From Latin dimissus, past participle of dimittere, dis- 'apart, away' + mittere; the miss- stem.",
+      "sources": [
+        {
+          "name": "Wiktionary mitto",
+          "url": "https://en.wiktionary.org/wiki/mitto"
+        },
+        {
+          "name": "Etymonline mission",
+          "url": "https://www.etymonline.com/word/mission"
+        }
+      ]
+    },
+    {
+      "id": "en-mission",
+      "form": "mission",
+      "display": "mission",
+      "language": "en",
+      "gloss": "a task one is sent on; a sending",
+      "attested": true,
+      "kind": "word",
+      "family_id": "mit",
+      "note": "From Latin missio 'a sending', from mittere; the miss- stem.",
+      "sources": [
+        {
+          "name": "Wiktionary mitto",
+          "url": "https://en.wiktionary.org/wiki/mitto"
+        },
+        {
+          "name": "Etymonline mission",
+          "url": "https://www.etymonline.com/word/mission"
+        }
+      ]
+    },
+    {
+      "id": "en-promise",
+      "form": "promise",
+      "display": "promise",
+      "language": "en",
+      "gloss": "a declaration that one will do something",
+      "attested": true,
+      "kind": "word",
+      "family_id": "mit",
+      "note": "Via Old French promesse, from Latin promissum, from promittere, pro- 'forth' + mittere; the miss- stem.",
+      "sources": [
+        {
+          "name": "Wiktionary mitto",
+          "url": "https://en.wiktionary.org/wiki/mitto"
+        },
+        {
+          "name": "Etymonline mission",
+          "url": "https://www.etymonline.com/word/mission"
+        }
+      ]
+    },
+    {
+      "id": "en-omit",
+      "form": "omit",
+      "display": "omit",
+      "language": "en",
+      "gloss": "to leave out, let go",
+      "attested": true,
+      "kind": "word",
+      "family_id": "mit",
+      "note": "Via Old French omettre, from Latin omittere, ob- + mittere, literally let go.",
+      "sources": [
+        {
+          "name": "Wiktionary mitto",
+          "url": "https://en.wiktionary.org/wiki/mitto"
+        },
+        {
+          "name": "Etymonline mission",
+          "url": "https://www.etymonline.com/word/mission"
+        }
+      ]
+    },
+    {
+      "id": "en-remit",
+      "form": "remit",
+      "display": "remit",
+      "language": "en",
+      "gloss": "to send back; to cancel a debt",
+      "attested": true,
+      "kind": "word",
+      "family_id": "mit",
+      "note": "Via Old French remettre, from Latin remittere, re- 'back' + mittere.",
+      "sources": [
+        {
+          "name": "Wiktionary mitto",
+          "url": "https://en.wiktionary.org/wiki/mitto"
+        },
+        {
+          "name": "Etymonline mission",
+          "url": "https://www.etymonline.com/word/mission"
+        }
+      ]
+    },
+    {
+      "id": "en-commission",
+      "form": "commission",
+      "display": "commission",
+      "language": "en",
+      "gloss": "a task entrusted; a body appointed to do it",
+      "attested": true,
+      "kind": "word",
+      "family_id": "mit",
+      "note": "Via Old French commission, from Latin commissio, from committere, con- + mittere; the miss- stem.",
+      "sources": [
+        {
+          "name": "Wiktionary mitto",
+          "url": "https://en.wiktionary.org/wiki/mitto"
+        },
+        {
+          "name": "Etymonline mission",
+          "url": "https://www.etymonline.com/word/mission"
+        }
+      ]
+    },
+    {
+      "id": "pie-deuk",
+      "form": "*deuk-",
+      "display": "*deuk-",
+      "language": "pie",
+      "gloss": "to lead",
+      "attested": false,
+      "kind": "root",
+      "family_id": "deuk",
+      "note": "PIE root behind Latin ducere 'to lead' and dux 'leader'.",
+      "sources": [
+        {
+          "name": "Etymonline *deuk-",
+          "url": "https://www.etymonline.com/word/*deuk-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "id": "lat-ducere",
+      "form": "ducere",
+      "display": "ducere",
+      "language": "la",
+      "gloss": "to lead",
+      "attested": true,
+      "kind": "form",
+      "family_id": "deuk",
+      "note": "Latin verb, from PIE *deuk-; past participle ductus gives the duct- stem.",
+      "sources": [
+        {
+          "name": "Etymonline *deuk-",
+          "url": "https://www.etymonline.com/word/*deuk-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "id": "lat-dux",
+      "form": "dux",
+      "display": "dux",
+      "language": "la",
+      "gloss": "leader, commander",
+      "attested": true,
+      "kind": "form",
+      "family_id": "deuk",
+      "note": "Latin noun, genitive ducis, from ducere.",
+      "sources": [
+        {
+          "name": "Etymonline *deuk-",
+          "url": "https://www.etymonline.com/word/*deuk-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "id": "lat-ductus",
+      "form": "ductus",
+      "display": "ductus",
+      "language": "la",
+      "gloss": "a leading; a conduit, pipe",
+      "attested": true,
+      "kind": "form",
+      "family_id": "deuk",
+      "note": "Noun use of the past participle of ducere.",
+      "sources": [
+        {
+          "name": "Etymonline *deuk-",
+          "url": "https://www.etymonline.com/word/*deuk-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "id": "lat-educare",
+      "form": "educare",
+      "display": "educare",
+      "language": "la",
+      "gloss": "to bring up, rear, educate",
+      "attested": true,
+      "kind": "form",
+      "family_id": "deuk",
+      "note": "Frequentative of, or otherwise related to, educere 'to lead out', ex- + ducere.",
+      "sources": [
+        {
+          "name": "Etymonline *deuk-",
+          "url": "https://www.etymonline.com/word/*deuk-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "id": "en-produce",
+      "form": "produce",
+      "display": "produce",
+      "language": "en",
+      "gloss": "to bring forth, make",
+      "attested": true,
+      "kind": "word",
+      "family_id": "deuk",
+      "note": "From Latin producere, pro- 'forth' + ducere.",
+      "sources": [
+        {
+          "name": "Etymonline *deuk-",
+          "url": "https://www.etymonline.com/word/*deuk-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "id": "en-reduce",
+      "form": "reduce",
+      "display": "reduce",
+      "language": "en",
+      "gloss": "to lead back; to lessen",
+      "attested": true,
+      "kind": "word",
+      "family_id": "deuk",
+      "note": "Via Old French reduire, from Latin reducere, re- 'back' + ducere.",
+      "sources": [
+        {
+          "name": "Etymonline *deuk-",
+          "url": "https://www.etymonline.com/word/*deuk-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "id": "en-conduct",
+      "form": "conduct",
+      "display": "conduct",
+      "language": "en",
+      "gloss": "to lead, guide; behaviour",
+      "attested": true,
+      "kind": "word",
+      "family_id": "deuk",
+      "note": "From Latin conducere, con- 'together' + ducere, past participle conductus.",
+      "sources": [
+        {
+          "name": "Etymonline *deuk-",
+          "url": "https://www.etymonline.com/word/*deuk-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "id": "en-educate",
+      "form": "educate",
+      "display": "educate",
+      "language": "en",
+      "gloss": "to bring up, train, school",
+      "attested": true,
+      "kind": "word",
+      "family_id": "deuk",
+      "note": "From Latin educatus, past participle of educare 'bring up, rear', related to educere 'lead out'.",
+      "sources": [
+        {
+          "name": "Etymonline *deuk-",
+          "url": "https://www.etymonline.com/word/*deuk-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "id": "en-induce",
+      "form": "induce",
+      "display": "induce",
+      "language": "en",
+      "gloss": "to lead in, persuade",
+      "attested": true,
+      "kind": "word",
+      "family_id": "deuk",
+      "note": "Via Old French induire, from Latin inducere, in- 'in' + ducere.",
+      "sources": [
+        {
+          "name": "Etymonline *deuk-",
+          "url": "https://www.etymonline.com/word/*deuk-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "id": "en-introduce",
+      "form": "introduce",
+      "display": "introduce",
+      "language": "en",
+      "gloss": "to lead in, bring in",
+      "attested": true,
+      "kind": "word",
+      "family_id": "deuk",
+      "note": "Via Old French introduire, from Latin introducere, intro- 'inward' + ducere.",
+      "sources": [
+        {
+          "name": "Etymonline *deuk-",
+          "url": "https://www.etymonline.com/word/*deuk-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "id": "en-seduce",
+      "form": "seduce",
+      "display": "seduce",
+      "language": "en",
+      "gloss": "to lead astray",
+      "attested": true,
+      "kind": "word",
+      "family_id": "deuk",
+      "note": "From Latin seducere, se- 'aside, away' + ducere.",
+      "sources": [
+        {
+          "name": "Etymonline *deuk-",
+          "url": "https://www.etymonline.com/word/*deuk-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "id": "en-deduce",
+      "form": "deduce",
+      "display": "deduce",
+      "language": "en",
+      "gloss": "to lead down from premises, infer",
+      "attested": true,
+      "kind": "word",
+      "family_id": "deuk",
+      "note": "From Latin deducere, de- 'down, from' + ducere.",
+      "sources": [
+        {
+          "name": "Etymonline *deuk-",
+          "url": "https://www.etymonline.com/word/*deuk-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "id": "en-duct",
+      "form": "duct",
+      "display": "duct",
+      "language": "en",
+      "gloss": "a tube or channel for conveying air or fluid",
+      "attested": true,
+      "kind": "word",
+      "family_id": "deuk",
+      "note": "From Latin ductus 'a leading, a conduit pipe', past participle of ducere.",
+      "sources": [
+        {
+          "name": "Etymonline *deuk-",
+          "url": "https://www.etymonline.com/word/*deuk-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "id": "en-aqueduct",
+      "form": "aqueduct",
+      "display": "aqueduct",
+      "language": "en",
+      "gloss": "a channel carrying water",
+      "attested": true,
+      "kind": "word",
+      "family_id": "deuk",
+      "note": "From Latin aquaeductus, aqua 'water' + ductus 'a leading'.",
+      "sources": [
+        {
+          "name": "Etymonline *deuk-",
+          "url": "https://www.etymonline.com/word/*deuk-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "id": "en-duke",
+      "form": "duke",
+      "display": "duke",
+      "language": "en",
+      "gloss": "a sovereign prince; a nobleman of the highest rank",
+      "attested": true,
+      "kind": "word",
+      "family_id": "deuk",
+      "note": "Via Old French duc, from Latin dux, genitive ducis, 'leader, commander'. The duc- piece is not in the English spelling, so no duc- component edge.",
+      "sources": [
+        {
+          "name": "Etymonline *deuk-",
+          "url": "https://www.etymonline.com/word/*deuk-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "id": "en-conduit",
+      "form": "conduit",
+      "display": "conduit",
+      "language": "en",
+      "gloss": "a channel or pipe",
+      "attested": true,
+      "kind": "word",
+      "family_id": "deuk",
+      "note": "Via Old French conduit, from Latin conductus 'a leading, a pipe', past participle of conducere. The French outcome conduit hides the duct- stem, so no duc- component edge.",
+      "sources": [
+        {
+          "name": "Etymonline *deuk-",
+          "url": "https://www.etymonline.com/word/*deuk-?ref=etymonline_crossreference"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "pie-deik--lat-dicere--inherited",
+      "from": "pie-deik",
+      "to": "lat-dicere",
+      "type": "inherited",
+      "confidence": "reconstructed",
+      "note": "PIE *deik- to Latin dicere.",
+      "sources": [
+        {
+          "name": "Etymonline *deik-",
+          "url": "https://www.etymonline.com/word/*deik-"
+        }
+      ]
+    },
+    {
+      "id": "lat-dicere--lat-dictare--derived",
+      "from": "lat-dicere",
+      "to": "lat-dictare",
+      "type": "derived",
+      "confidence": "attested",
+      "note": "Frequentative of dicere.",
+      "sources": [
+        {
+          "name": "Etymonline *deik-",
+          "url": "https://www.etymonline.com/word/*deik-"
+        }
+      ]
+    },
+    {
+      "id": "lat-dicere--lat-dictio--derived",
+      "from": "lat-dicere",
+      "to": "lat-dictio",
+      "type": "derived",
+      "confidence": "attested",
+      "note": "Noun of action from dicere.",
+      "sources": [
+        {
+          "name": "Etymonline *deik-",
+          "url": "https://www.etymonline.com/word/*deik-"
+        }
+      ]
+    },
+    {
+      "id": "lat-dicere--lat-praedicere--derived",
+      "from": "lat-dicere",
+      "to": "lat-praedicere",
+      "type": "derived",
+      "confidence": "attested",
+      "note": "prae- + dicere.",
+      "sources": [
+        {
+          "name": "Etymonline *deik-",
+          "url": "https://www.etymonline.com/word/*deik-"
+        }
+      ]
+    },
+    {
+      "id": "lat-dicere--lat-indicare--derived",
+      "from": "lat-dicere",
+      "to": "lat-indicare",
+      "type": "derived",
+      "confidence": "probable",
+      "note": "in- + dicare, the proclaiming doublet of dicere.",
+      "sources": [
+        {
+          "name": "Etymonline *deik-",
+          "url": "https://www.etymonline.com/word/*deik-"
+        }
+      ]
+    },
+    {
+      "id": "lat-dictare--en-dictate--borrowed",
+      "from": "lat-dictare",
+      "to": "en-dictate",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Latin dictatus, past participle of dictare, frequentative of dicere.",
+      "sources": [
+        {
+          "name": "Etymonline *deik-",
+          "url": "https://www.etymonline.com/word/*deik-"
+        }
+      ]
+    },
+    {
+      "id": "lat-dictio--en-dictionary--borrowed",
+      "from": "lat-dictio",
+      "to": "en-dictionary",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Medieval Latin dictionarium, from dictio 'a saying, a word'.",
+      "sources": [
+        {
+          "name": "Etymonline *deik-",
+          "url": "https://www.etymonline.com/word/*deik-"
+        }
+      ]
+    },
+    {
+      "id": "lat-dictio--en-diction--borrowed",
+      "from": "lat-dictio",
+      "to": "en-diction",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Late Latin dictionem, nominative dictio.",
+      "sources": [
+        {
+          "name": "Etymonline *deik-",
+          "url": "https://www.etymonline.com/word/*deik-"
+        }
+      ]
+    },
+    {
+      "id": "lat-praedicere--en-predict--borrowed",
+      "from": "lat-praedicere",
+      "to": "en-predict",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Latin praedicere, prae- 'before' + dicere.",
+      "sources": [
+        {
+          "name": "Etymonline *deik-",
+          "url": "https://www.etymonline.com/word/*deik-"
+        }
+      ]
+    },
+    {
+      "id": "lat-dicere--en-verdict--borrowed",
+      "from": "lat-dicere",
+      "to": "en-verdict",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Via Anglo-French verdit, literally 'a true saying' (ver 'true' + dit, past participle of dire 'to say', from dicere); spelling influenced by Medieval Latin verdictum.",
+      "sources": [
+        {
+          "name": "Etymonline *deik-",
+          "url": "https://www.etymonline.com/word/*deik-"
+        }
+      ]
+    },
+    {
+      "id": "lat-indicare--en-indicate--borrowed",
+      "from": "lat-indicare",
+      "to": "en-indicate",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Latin indicatus, past participle of indicare 'to point out'. No dict- piece: the stem is dic- (dicare), not dict-.",
+      "sources": [
+        {
+          "name": "Etymonline *deik-",
+          "url": "https://www.etymonline.com/word/*deik-"
+        }
+      ]
+    },
+    {
+      "id": "lat-indicare--en-index--borrowed",
+      "from": "lat-indicare",
+      "to": "en-index",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Latin index 'one who points out; forefinger; pointer, list', from indicare. No dict- piece: indic-, not dict-.",
+      "sources": [
+        {
+          "name": "Etymonline *deik-",
+          "url": "https://www.etymonline.com/word/*deik-"
+        }
+      ]
+    },
+    {
+      "id": "lat-dicere--en-contradict--borrowed",
+      "from": "lat-dicere",
+      "to": "en-contradict",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Latin contradicere, contra- 'against' + dicere.",
+      "sources": [
+        {
+          "name": "Etymonline *deik-",
+          "url": "https://www.etymonline.com/word/*deik-"
+        }
+      ]
+    },
+    {
+      "id": "lat-dicere--en-edict--borrowed",
+      "from": "lat-dicere",
+      "to": "en-edict",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Latin edictum, from edicere 'to proclaim', e- + dicere.",
+      "sources": [
+        {
+          "name": "Etymonline *deik-",
+          "url": "https://www.etymonline.com/word/*deik-"
+        }
+      ]
+    },
+    {
+      "id": "lat-dicere--en-addict--borrowed",
+      "from": "lat-dicere",
+      "to": "en-addict",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Latin addictus, past participle of addicere 'to assign, devote', ad- + dicere.",
+      "sources": [
+        {
+          "name": "Etymonline *deik-",
+          "url": "https://www.etymonline.com/word/*deik-"
+        }
+      ]
+    },
+    {
+      "id": "lat-dictio--en-jurisdiction--borrowed",
+      "from": "lat-dictio",
+      "to": "en-jurisdiction",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Latin iurisdictio, ius 'law' + dictio 'a saying'.",
+      "sources": [
+        {
+          "name": "Etymonline *deik-",
+          "url": "https://www.etymonline.com/word/*deik-"
+        }
+      ]
+    },
+    {
+      "id": "aff-dict--en-dictate--component",
+      "from": "aff-dict",
+      "to": "en-dictate",
+      "type": "component",
+      "confidence": "attested",
+      "note": "dict- + -ate: dictare, frequentative of dicere.",
+      "sources": [
+        {
+          "name": "Etymonline *deik-",
+          "url": "https://www.etymonline.com/word/*deik-"
+        }
+      ]
+    },
+    {
+      "id": "aff-dict--en-dictionary--component",
+      "from": "aff-dict",
+      "to": "en-dictionary",
+      "type": "component",
+      "confidence": "attested",
+      "note": "dict- inside dictio.",
+      "sources": [
+        {
+          "name": "Etymonline *deik-",
+          "url": "https://www.etymonline.com/word/*deik-"
+        }
+      ]
+    },
+    {
+      "id": "aff-dict--en-diction--component",
+      "from": "aff-dict",
+      "to": "en-diction",
+      "type": "component",
+      "confidence": "attested",
+      "note": "dict- + -ion: dictio.",
+      "sources": [
+        {
+          "name": "Etymonline *deik-",
+          "url": "https://www.etymonline.com/word/*deik-"
+        }
+      ]
+    },
+    {
+      "id": "aff-dict--en-predict--component",
+      "from": "aff-dict",
+      "to": "en-predict",
+      "type": "component",
+      "confidence": "attested",
+      "note": "pre- + dict-: praedicere, say before.",
+      "sources": [
+        {
+          "name": "Etymonline *deik-",
+          "url": "https://www.etymonline.com/word/*deik-"
+        }
+      ]
+    },
+    {
+      "id": "aff-dict--en-contradict--component",
+      "from": "aff-dict",
+      "to": "en-contradict",
+      "type": "component",
+      "confidence": "attested",
+      "note": "contra- + dict-: say against.",
+      "sources": [
+        {
+          "name": "Etymonline *deik-",
+          "url": "https://www.etymonline.com/word/*deik-"
+        }
+      ]
+    },
+    {
+      "id": "aff-dict--en-edict--component",
+      "from": "aff-dict",
+      "to": "en-edict",
+      "type": "component",
+      "confidence": "attested",
+      "note": "e- + dict-: edictum, a proclamation.",
+      "sources": [
+        {
+          "name": "Etymonline *deik-",
+          "url": "https://www.etymonline.com/word/*deik-"
+        }
+      ]
+    },
+    {
+      "id": "aff-dict--en-addict--component",
+      "from": "aff-dict",
+      "to": "en-addict",
+      "type": "component",
+      "confidence": "attested",
+      "note": "ad- + dict-: addictus, assigned/devoted.",
+      "sources": [
+        {
+          "name": "Etymonline *deik-",
+          "url": "https://www.etymonline.com/word/*deik-"
+        }
+      ]
+    },
+    {
+      "id": "aff-dict--en-jurisdiction--component",
+      "from": "aff-dict",
+      "to": "en-jurisdiction",
+      "type": "component",
+      "confidence": "attested",
+      "note": "iuris- + dict- + -ion: iurisdictio.",
+      "sources": [
+        {
+          "name": "Etymonline *deik-",
+          "url": "https://www.etymonline.com/word/*deik-"
+        }
+      ]
+    },
+    {
+      "id": "aff-dict--en-verdict--component",
+      "from": "aff-dict",
+      "to": "en-verdict",
+      "type": "component",
+      "confidence": "probable",
+      "note": "ver- + dict- in the modern spelling, reshaped from Anglo-French verdit under Medieval Latin verdictum; the French form had dit, not dict-, hence probable.",
+      "sources": [
+        {
+          "name": "Etymonline *deik-",
+          "url": "https://www.etymonline.com/word/*deik-"
+        }
+      ]
+    },
+    {
+      "id": "pie-per-2--lat-portare--inherited",
+      "from": "pie-per-2",
+      "to": "lat-portare",
+      "type": "inherited",
+      "confidence": "reconstructed",
+      "note": "PIE *per- (2) to Latin portare.",
+      "sources": [
+        {
+          "name": "Etymonline *per- (2)",
+          "url": "https://www.etymonline.com/word/*per-#etymonline_v_52579"
+        }
+      ]
+    },
+    {
+      "id": "pie-per-2--lat-portus--inherited",
+      "from": "pie-per-2",
+      "to": "lat-portus",
+      "type": "inherited",
+      "confidence": "reconstructed",
+      "note": "PIE *prtu-, suffixed form of *per- (2), to Latin portus.",
+      "sources": [
+        {
+          "name": "Etymonline *per- (2)",
+          "url": "https://www.etymonline.com/word/*per-#etymonline_v_52579"
+        }
+      ]
+    },
+    {
+      "id": "pie-per-2--lat-porta--inherited",
+      "from": "pie-per-2",
+      "to": "lat-porta",
+      "type": "inherited",
+      "confidence": "reconstructed",
+      "note": "PIE *per- (2) to Latin porta.",
+      "sources": [
+        {
+          "name": "Etymonline *per- (2)",
+          "url": "https://www.etymonline.com/word/*per-#etymonline_v_52579"
+        }
+      ]
+    },
+    {
+      "id": "lat-portare--en-transport--borrowed",
+      "from": "lat-portare",
+      "to": "en-transport",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Latin transportare, trans- 'across' + portare.",
+      "sources": [
+        {
+          "name": "Etymonline *per- (2)",
+          "url": "https://www.etymonline.com/word/*per-#etymonline_v_52579"
+        }
+      ]
+    },
+    {
+      "id": "lat-portare--en-import--borrowed",
+      "from": "lat-portare",
+      "to": "en-import",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Latin importare, in- 'in' + portare.",
+      "sources": [
+        {
+          "name": "Etymonline *per- (2)",
+          "url": "https://www.etymonline.com/word/*per-#etymonline_v_52579"
+        }
+      ]
+    },
+    {
+      "id": "lat-portare--en-export--borrowed",
+      "from": "lat-portare",
+      "to": "en-export",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Latin exportare, ex- 'out' + portare.",
+      "sources": [
+        {
+          "name": "Etymonline *per- (2)",
+          "url": "https://www.etymonline.com/word/*per-#etymonline_v_52579"
+        }
+      ]
+    },
+    {
+      "id": "lat-portare--en-support--borrowed",
+      "from": "lat-portare",
+      "to": "en-support",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Via Old French supporter, from Latin supportare, sub- 'under' + portare: carry from below.",
+      "sources": [
+        {
+          "name": "Etymonline *per- (2)",
+          "url": "https://www.etymonline.com/word/*per-#etymonline_v_52579"
+        }
+      ]
+    },
+    {
+      "id": "lat-portare--en-report--borrowed",
+      "from": "lat-portare",
+      "to": "en-report",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Via Old French reporter, from Latin reportare, re- 'back' + portare.",
+      "sources": [
+        {
+          "name": "Etymonline *per- (2)",
+          "url": "https://www.etymonline.com/word/*per-#etymonline_v_52579"
+        }
+      ]
+    },
+    {
+      "id": "lat-portare--en-deport--borrowed",
+      "from": "lat-portare",
+      "to": "en-deport",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Via Old French deporter, from Latin deportare, de- 'away' + portare.",
+      "sources": [
+        {
+          "name": "Etymonline *per- (2)",
+          "url": "https://www.etymonline.com/word/*per-#etymonline_v_52579"
+        }
+      ]
+    },
+    {
+      "id": "lat-portare--en-portable--borrowed",
+      "from": "lat-portare",
+      "to": "en-portable",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Late Latin portabilis, from portare 'to carry'.",
+      "sources": [
+        {
+          "name": "Etymonline *per- (2)",
+          "url": "https://www.etymonline.com/word/*per-#etymonline_v_52579"
+        }
+      ]
+    },
+    {
+      "id": "lat-portare--en-important--borrowed",
+      "from": "lat-portare",
+      "to": "en-important",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Medieval Latin importantem, present participle of importare 'to bring in', in the sense 'be significant'.",
+      "sources": [
+        {
+          "name": "Etymonline *per- (2)",
+          "url": "https://www.etymonline.com/word/*per-#etymonline_v_52579"
+        }
+      ]
+    },
+    {
+      "id": "lat-portare--en-portfolio--borrowed",
+      "from": "lat-portare",
+      "to": "en-portfolio",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Italian portafoglio, porta 'carry!' (imperative of portare) + foglio 'sheet, leaf'.",
+      "sources": [
+        {
+          "name": "Etymonline *per- (2)",
+          "url": "https://www.etymonline.com/word/*per-#etymonline_v_52579"
+        }
+      ]
+    },
+    {
+      "id": "lat-portus--en-opportunity--borrowed",
+      "from": "lat-portus",
+      "to": "en-opportunity",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Via Old French opportunite, from Latin opportunitas, from opportunus 'fit, favorable', from ob portum veniens 'coming toward a port' (of wind). The port here is portus 'harbor', not portare 'carry', so no port- component edge.",
+      "sources": [
+        {
+          "name": "Etymonline *per- (2)",
+          "url": "https://www.etymonline.com/word/*per-#etymonline_v_52579"
+        }
+      ]
+    },
+    {
+      "id": "lat-portus--en-passport--borrowed",
+      "from": "lat-portus",
+      "to": "en-passport",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Via French passeport, passer 'to pass' + port 'harbor, gate', from Latin portus/porta. The port is the harbor/gate word, not portare 'carry', so no port- component edge.",
+      "sources": [
+        {
+          "name": "Etymonline *per- (2)",
+          "url": "https://www.etymonline.com/word/*per-#etymonline_v_52579"
+        }
+      ]
+    },
+    {
+      "id": "lat-porta--en-portal--borrowed",
+      "from": "lat-porta",
+      "to": "en-portal",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Via Old French portal, from Medieval Latin portale 'city gate', from porta 'gate'. No port- 'carry' piece.",
+      "sources": [
+        {
+          "name": "Etymonline *per- (2)",
+          "url": "https://www.etymonline.com/word/*per-#etymonline_v_52579"
+        }
+      ]
+    },
+    {
+      "id": "aff-port--en-transport--component",
+      "from": "aff-port",
+      "to": "en-transport",
+      "type": "component",
+      "confidence": "attested",
+      "note": "trans- + port-: carry across.",
+      "sources": [
+        {
+          "name": "Etymonline *per- (2)",
+          "url": "https://www.etymonline.com/word/*per-#etymonline_v_52579"
+        }
+      ]
+    },
+    {
+      "id": "aff-port--en-import--component",
+      "from": "aff-port",
+      "to": "en-import",
+      "type": "component",
+      "confidence": "attested",
+      "note": "im- (in-) + port-: carry in.",
+      "sources": [
+        {
+          "name": "Etymonline *per- (2)",
+          "url": "https://www.etymonline.com/word/*per-#etymonline_v_52579"
+        }
+      ]
+    },
+    {
+      "id": "aff-port--en-export--component",
+      "from": "aff-port",
+      "to": "en-export",
+      "type": "component",
+      "confidence": "attested",
+      "note": "ex- + port-: carry out.",
+      "sources": [
+        {
+          "name": "Etymonline *per- (2)",
+          "url": "https://www.etymonline.com/word/*per-#etymonline_v_52579"
+        }
+      ]
+    },
+    {
+      "id": "aff-port--en-support--component",
+      "from": "aff-port",
+      "to": "en-support",
+      "type": "component",
+      "confidence": "attested",
+      "note": "sup- (sub-) + port-: carry from below.",
+      "sources": [
+        {
+          "name": "Etymonline *per- (2)",
+          "url": "https://www.etymonline.com/word/*per-#etymonline_v_52579"
+        }
+      ]
+    },
+    {
+      "id": "aff-port--en-report--component",
+      "from": "aff-port",
+      "to": "en-report",
+      "type": "component",
+      "confidence": "attested",
+      "note": "re- + port-: carry back.",
+      "sources": [
+        {
+          "name": "Etymonline *per- (2)",
+          "url": "https://www.etymonline.com/word/*per-#etymonline_v_52579"
+        }
+      ]
+    },
+    {
+      "id": "aff-port--en-deport--component",
+      "from": "aff-port",
+      "to": "en-deport",
+      "type": "component",
+      "confidence": "attested",
+      "note": "de- + port-: carry away.",
+      "sources": [
+        {
+          "name": "Etymonline *per- (2)",
+          "url": "https://www.etymonline.com/word/*per-#etymonline_v_52579"
+        }
+      ]
+    },
+    {
+      "id": "aff-port--en-portable--component",
+      "from": "aff-port",
+      "to": "en-portable",
+      "type": "component",
+      "confidence": "attested",
+      "note": "port- + -able: able to be carried.",
+      "sources": [
+        {
+          "name": "Etymonline *per- (2)",
+          "url": "https://www.etymonline.com/word/*per-#etymonline_v_52579"
+        }
+      ]
+    },
+    {
+      "id": "aff-port--en-important--component",
+      "from": "aff-port",
+      "to": "en-important",
+      "type": "component",
+      "confidence": "attested",
+      "note": "im- + port- + -ant: importare, bring in.",
+      "sources": [
+        {
+          "name": "Etymonline *per- (2)",
+          "url": "https://www.etymonline.com/word/*per-#etymonline_v_52579"
+        }
+      ]
+    },
+    {
+      "id": "aff-port--en-portfolio--component",
+      "from": "aff-port",
+      "to": "en-portfolio",
+      "type": "component",
+      "confidence": "attested",
+      "note": "port- (porta, carry!) + folio: case for carrying sheets.",
+      "sources": [
+        {
+          "name": "Etymonline *per- (2)",
+          "url": "https://www.etymonline.com/word/*per-#etymonline_v_52579"
+        }
+      ]
+    },
+    {
+      "id": "pie-ye--lat-iacere--inherited",
+      "from": "pie-ye",
+      "to": "lat-iacere",
+      "type": "inherited",
+      "confidence": "reconstructed",
+      "note": "PIE *ye- to Latin iacere.",
+      "sources": [
+        {
+          "name": "Etymonline *ye-",
+          "url": "https://www.etymonline.com/word/*ye-?ref=chriscal.com"
+        }
+      ]
+    },
+    {
+      "id": "lat-iacere--lat-iactare--derived",
+      "from": "lat-iacere",
+      "to": "lat-iactare",
+      "type": "derived",
+      "confidence": "attested",
+      "note": "Frequentative of iacere.",
+      "sources": [
+        {
+          "name": "Etymonline *ye-",
+          "url": "https://www.etymonline.com/word/*ye-?ref=chriscal.com"
+        }
+      ]
+    },
+    {
+      "id": "lat-iacere--lat-iectus--derived",
+      "from": "lat-iacere",
+      "to": "lat-iectus",
+      "type": "derived",
+      "confidence": "attested",
+      "note": "Past participle of iacere in compound form.",
+      "sources": [
+        {
+          "name": "Etymonline *ye-",
+          "url": "https://www.etymonline.com/word/*ye-?ref=chriscal.com"
+        }
+      ]
+    },
+    {
+      "id": "lat-iacere--en-reject--borrowed",
+      "from": "lat-iacere",
+      "to": "en-reject",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Latin reicere, re- 'back' + iacere, past participle reiectus.",
+      "sources": [
+        {
+          "name": "Etymonline *ye-",
+          "url": "https://www.etymonline.com/word/*ye-?ref=chriscal.com"
+        }
+      ]
+    },
+    {
+      "id": "lat-iacere--en-inject--borrowed",
+      "from": "lat-iacere",
+      "to": "en-inject",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Latin inicere, in- 'in' + iacere, past participle iniectus.",
+      "sources": [
+        {
+          "name": "Etymonline *ye-",
+          "url": "https://www.etymonline.com/word/*ye-?ref=chriscal.com"
+        }
+      ]
+    },
+    {
+      "id": "lat-iacere--en-project--borrowed",
+      "from": "lat-iacere",
+      "to": "en-project",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Latin proicere, pro- 'forward' + iacere, past participle proiectus.",
+      "sources": [
+        {
+          "name": "Etymonline *ye-",
+          "url": "https://www.etymonline.com/word/*ye-?ref=chriscal.com"
+        }
+      ]
+    },
+    {
+      "id": "lat-iacere--en-subject--borrowed",
+      "from": "lat-iacere",
+      "to": "en-subject",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Latin subiectus, past participle of subicere, sub- 'under' + iacere.",
+      "sources": [
+        {
+          "name": "Etymonline *ye-",
+          "url": "https://www.etymonline.com/word/*ye-?ref=chriscal.com"
+        }
+      ]
+    },
+    {
+      "id": "lat-iacere--en-object--borrowed",
+      "from": "lat-iacere",
+      "to": "en-object",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Medieval Latin obiectum, from obicere, ob- 'against' + iacere.",
+      "sources": [
+        {
+          "name": "Etymonline *ye-",
+          "url": "https://www.etymonline.com/word/*ye-?ref=chriscal.com"
+        }
+      ]
+    },
+    {
+      "id": "lat-iacere--en-eject--borrowed",
+      "from": "lat-iacere",
+      "to": "en-eject",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Latin eiectus, past participle of eicere, ex- 'out' + iacere.",
+      "sources": [
+        {
+          "name": "Etymonline *ye-",
+          "url": "https://www.etymonline.com/word/*ye-?ref=chriscal.com"
+        }
+      ]
+    },
+    {
+      "id": "lat-iacere--en-trajectory--borrowed",
+      "from": "lat-iacere",
+      "to": "en-trajectory",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Modern Latin trajectorius, from Latin traiectus, past participle of traicere 'throw across', trans- + iacere.",
+      "sources": [
+        {
+          "name": "Etymonline *ye-",
+          "url": "https://www.etymonline.com/word/*ye-?ref=chriscal.com"
+        }
+      ]
+    },
+    {
+      "id": "lat-iacere--en-adjective--borrowed",
+      "from": "lat-iacere",
+      "to": "en-adjective",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Via Old French adjectif, from Latin adiectivum, from adicere, ad- 'to' + iacere.",
+      "sources": [
+        {
+          "name": "Etymonline *ye-",
+          "url": "https://www.etymonline.com/word/*ye-?ref=chriscal.com"
+        }
+      ]
+    },
+    {
+      "id": "lat-iacere--en-conjecture--borrowed",
+      "from": "lat-iacere",
+      "to": "en-conjecture",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Via Old French conjecture, from Latin coniectura, from conicere, con- 'together' + iacere.",
+      "sources": [
+        {
+          "name": "Etymonline *ye-",
+          "url": "https://www.etymonline.com/word/*ye-?ref=chriscal.com"
+        }
+      ]
+    },
+    {
+      "id": "lat-iacere--en-abject--borrowed",
+      "from": "lat-iacere",
+      "to": "en-abject",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Latin abiectus, past participle of abicere, ab- 'away' + iacere.",
+      "sources": [
+        {
+          "name": "Etymonline *ye-",
+          "url": "https://www.etymonline.com/word/*ye-?ref=chriscal.com"
+        }
+      ]
+    },
+    {
+      "id": "lat-iacere--en-interject--borrowed",
+      "from": "lat-iacere",
+      "to": "en-interject",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Latin intericere, inter- 'between' + iacere, past participle interiectus.",
+      "sources": [
+        {
+          "name": "Etymonline *ye-",
+          "url": "https://www.etymonline.com/word/*ye-?ref=chriscal.com"
+        }
+      ]
+    },
+    {
+      "id": "lat-iactare--en-jet--borrowed",
+      "from": "lat-iactare",
+      "to": "en-jet",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Via French jeter 'to throw', from Late Latin iectare, abstracted from compounds of iacere, replacing iactare. The French outcome jet- is not the ject- spelling, so no ject- component edge.",
+      "sources": [
+        {
+          "name": "Etymonline *ye-",
+          "url": "https://www.etymonline.com/word/*ye-?ref=chriscal.com"
+        }
+      ]
+    },
+    {
+      "id": "aff-ject--en-reject--component",
+      "from": "aff-ject",
+      "to": "en-reject",
+      "type": "component",
+      "confidence": "attested",
+      "note": "re- + ject-: throw back.",
+      "sources": [
+        {
+          "name": "Etymonline *ye-",
+          "url": "https://www.etymonline.com/word/*ye-?ref=chriscal.com"
+        }
+      ]
+    },
+    {
+      "id": "aff-ject--en-inject--component",
+      "from": "aff-ject",
+      "to": "en-inject",
+      "type": "component",
+      "confidence": "attested",
+      "note": "in- + ject-: throw in.",
+      "sources": [
+        {
+          "name": "Etymonline *ye-",
+          "url": "https://www.etymonline.com/word/*ye-?ref=chriscal.com"
+        }
+      ]
+    },
+    {
+      "id": "aff-ject--en-project--component",
+      "from": "aff-ject",
+      "to": "en-project",
+      "type": "component",
+      "confidence": "attested",
+      "note": "pro- + ject-: throw forward.",
+      "sources": [
+        {
+          "name": "Etymonline *ye-",
+          "url": "https://www.etymonline.com/word/*ye-?ref=chriscal.com"
+        }
+      ]
+    },
+    {
+      "id": "aff-ject--en-subject--component",
+      "from": "aff-ject",
+      "to": "en-subject",
+      "type": "component",
+      "confidence": "attested",
+      "note": "sub- + ject-: thrown under.",
+      "sources": [
+        {
+          "name": "Etymonline *ye-",
+          "url": "https://www.etymonline.com/word/*ye-?ref=chriscal.com"
+        }
+      ]
+    },
+    {
+      "id": "aff-ject--en-object--component",
+      "from": "aff-ject",
+      "to": "en-object",
+      "type": "component",
+      "confidence": "attested",
+      "note": "ob- + ject-: thrown against.",
+      "sources": [
+        {
+          "name": "Etymonline *ye-",
+          "url": "https://www.etymonline.com/word/*ye-?ref=chriscal.com"
+        }
+      ]
+    },
+    {
+      "id": "aff-ject--en-eject--component",
+      "from": "aff-ject",
+      "to": "en-eject",
+      "type": "component",
+      "confidence": "attested",
+      "note": "e- (ex-) + ject-: throw out.",
+      "sources": [
+        {
+          "name": "Etymonline *ye-",
+          "url": "https://www.etymonline.com/word/*ye-?ref=chriscal.com"
+        }
+      ]
+    },
+    {
+      "id": "aff-ject--en-trajectory--component",
+      "from": "aff-ject",
+      "to": "en-trajectory",
+      "type": "component",
+      "confidence": "attested",
+      "note": "tra- (trans-) + ject- + -ory: thrown across.",
+      "sources": [
+        {
+          "name": "Etymonline *ye-",
+          "url": "https://www.etymonline.com/word/*ye-?ref=chriscal.com"
+        }
+      ]
+    },
+    {
+      "id": "aff-ject--en-adjective--component",
+      "from": "aff-ject",
+      "to": "en-adjective",
+      "type": "component",
+      "confidence": "attested",
+      "note": "ad- + ject- + -ive: thrown to (a noun).",
+      "sources": [
+        {
+          "name": "Etymonline *ye-",
+          "url": "https://www.etymonline.com/word/*ye-?ref=chriscal.com"
+        }
+      ]
+    },
+    {
+      "id": "aff-ject--en-conjecture--component",
+      "from": "aff-ject",
+      "to": "en-conjecture",
+      "type": "component",
+      "confidence": "attested",
+      "note": "con- + ject- + -ure: a throwing together.",
+      "sources": [
+        {
+          "name": "Etymonline *ye-",
+          "url": "https://www.etymonline.com/word/*ye-?ref=chriscal.com"
+        }
+      ]
+    },
+    {
+      "id": "aff-ject--en-abject--component",
+      "from": "aff-ject",
+      "to": "en-abject",
+      "type": "component",
+      "confidence": "attested",
+      "note": "ab- + ject-: thrown away.",
+      "sources": [
+        {
+          "name": "Etymonline *ye-",
+          "url": "https://www.etymonline.com/word/*ye-?ref=chriscal.com"
+        }
+      ]
+    },
+    {
+      "id": "aff-ject--en-interject--component",
+      "from": "aff-ject",
+      "to": "en-interject",
+      "type": "component",
+      "confidence": "attested",
+      "note": "inter- + ject-: throw between.",
+      "sources": [
+        {
+          "name": "Etymonline *ye-",
+          "url": "https://www.etymonline.com/word/*ye-?ref=chriscal.com"
+        }
+      ]
+    },
+    {
+      "id": "lat-mittere--lat-missio--derived",
+      "from": "lat-mittere",
+      "to": "lat-missio",
+      "type": "derived",
+      "confidence": "attested",
+      "note": "missio, noun of action from mittere.",
+      "sources": [
+        {
+          "name": "Wiktionary mitto",
+          "url": "https://en.wiktionary.org/wiki/mitto"
+        },
+        {
+          "name": "Etymonline mission",
+          "url": "https://www.etymonline.com/word/mission"
+        }
+      ]
+    },
+    {
+      "id": "lat-mittere--lat-promissum--derived",
+      "from": "lat-mittere",
+      "to": "lat-promissum",
+      "type": "derived",
+      "confidence": "attested",
+      "note": "promissum, from promittere.",
+      "sources": [
+        {
+          "name": "Wiktionary mitto",
+          "url": "https://en.wiktionary.org/wiki/mitto"
+        },
+        {
+          "name": "Etymonline mission",
+          "url": "https://www.etymonline.com/word/mission"
+        }
+      ]
+    },
+    {
+      "id": "lat-mittere--en-transmit--borrowed",
+      "from": "lat-mittere",
+      "to": "en-transmit",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Via Old French transmettre, from Latin transmittere, trans- 'across' + mittere.",
+      "sources": [
+        {
+          "name": "Wiktionary mitto",
+          "url": "https://en.wiktionary.org/wiki/mitto"
+        },
+        {
+          "name": "Etymonline mission",
+          "url": "https://www.etymonline.com/word/mission"
+        }
+      ]
+    },
+    {
+      "id": "lat-mittere--en-permit--borrowed",
+      "from": "lat-mittere",
+      "to": "en-permit",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Via Old French permettre, from Latin permittere, per- 'through' + mittere.",
+      "sources": [
+        {
+          "name": "Wiktionary mitto",
+          "url": "https://en.wiktionary.org/wiki/mitto"
+        },
+        {
+          "name": "Etymonline mission",
+          "url": "https://www.etymonline.com/word/mission"
+        }
+      ]
+    },
+    {
+      "id": "lat-mittere--en-submit--borrowed",
+      "from": "lat-mittere",
+      "to": "en-submit",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Via Old French soumettre, from Latin submittere, sub- 'under' + mittere.",
+      "sources": [
+        {
+          "name": "Wiktionary mitto",
+          "url": "https://en.wiktionary.org/wiki/mitto"
+        },
+        {
+          "name": "Etymonline mission",
+          "url": "https://www.etymonline.com/word/mission"
+        }
+      ]
+    },
+    {
+      "id": "lat-mittere--en-commit--borrowed",
+      "from": "lat-mittere",
+      "to": "en-commit",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Via Old French commettre, from Latin committere, con- 'together, wholly' + mittere.",
+      "sources": [
+        {
+          "name": "Wiktionary mitto",
+          "url": "https://en.wiktionary.org/wiki/mitto"
+        },
+        {
+          "name": "Etymonline mission",
+          "url": "https://www.etymonline.com/word/mission"
+        }
+      ]
+    },
+    {
+      "id": "lat-mittere--en-admit--borrowed",
+      "from": "lat-mittere",
+      "to": "en-admit",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Via Old French admettre, from Latin admittere, ad- 'to' + mittere.",
+      "sources": [
+        {
+          "name": "Wiktionary mitto",
+          "url": "https://en.wiktionary.org/wiki/mitto"
+        },
+        {
+          "name": "Etymonline mission",
+          "url": "https://www.etymonline.com/word/mission"
+        }
+      ]
+    },
+    {
+      "id": "lat-mittere--en-emit--borrowed",
+      "from": "lat-mittere",
+      "to": "en-emit",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Latin emittere, ex- 'out' + mittere.",
+      "sources": [
+        {
+          "name": "Wiktionary mitto",
+          "url": "https://en.wiktionary.org/wiki/mitto"
+        },
+        {
+          "name": "Etymonline mission",
+          "url": "https://www.etymonline.com/word/mission"
+        }
+      ]
+    },
+    {
+      "id": "lat-mittere--en-dismiss--borrowed",
+      "from": "lat-mittere",
+      "to": "en-dismiss",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Latin dimissus, past participle of dimittere, dis- 'apart, away' + mittere; the miss- stem.",
+      "sources": [
+        {
+          "name": "Wiktionary mitto",
+          "url": "https://en.wiktionary.org/wiki/mitto"
+        },
+        {
+          "name": "Etymonline mission",
+          "url": "https://www.etymonline.com/word/mission"
+        }
+      ]
+    },
+    {
+      "id": "lat-missio--en-mission--borrowed",
+      "from": "lat-missio",
+      "to": "en-mission",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Latin missio 'a sending', from mittere; the miss- stem.",
+      "sources": [
+        {
+          "name": "Wiktionary mitto",
+          "url": "https://en.wiktionary.org/wiki/mitto"
+        },
+        {
+          "name": "Etymonline mission",
+          "url": "https://www.etymonline.com/word/mission"
+        }
+      ]
+    },
+    {
+      "id": "lat-promissum--en-promise--borrowed",
+      "from": "lat-promissum",
+      "to": "en-promise",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Via Old French promesse, from Latin promissum, from promittere, pro- 'forth' + mittere; the miss- stem.",
+      "sources": [
+        {
+          "name": "Wiktionary mitto",
+          "url": "https://en.wiktionary.org/wiki/mitto"
+        },
+        {
+          "name": "Etymonline mission",
+          "url": "https://www.etymonline.com/word/mission"
+        }
+      ]
+    },
+    {
+      "id": "lat-mittere--en-omit--borrowed",
+      "from": "lat-mittere",
+      "to": "en-omit",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Via Old French omettre, from Latin omittere, ob- + mittere, literally let go.",
+      "sources": [
+        {
+          "name": "Wiktionary mitto",
+          "url": "https://en.wiktionary.org/wiki/mitto"
+        },
+        {
+          "name": "Etymonline mission",
+          "url": "https://www.etymonline.com/word/mission"
+        }
+      ]
+    },
+    {
+      "id": "lat-mittere--en-remit--borrowed",
+      "from": "lat-mittere",
+      "to": "en-remit",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Via Old French remettre, from Latin remittere, re- 'back' + mittere.",
+      "sources": [
+        {
+          "name": "Wiktionary mitto",
+          "url": "https://en.wiktionary.org/wiki/mitto"
+        },
+        {
+          "name": "Etymonline mission",
+          "url": "https://www.etymonline.com/word/mission"
+        }
+      ]
+    },
+    {
+      "id": "lat-missio--en-commission--borrowed",
+      "from": "lat-missio",
+      "to": "en-commission",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Via Old French commission, from Latin commissio, from committere, con- + mittere; the miss- stem.",
+      "sources": [
+        {
+          "name": "Wiktionary mitto",
+          "url": "https://en.wiktionary.org/wiki/mitto"
+        },
+        {
+          "name": "Etymonline mission",
+          "url": "https://www.etymonline.com/word/mission"
+        }
+      ]
+    },
+    {
+      "id": "aff-mit--en-transmit--component",
+      "from": "aff-mit",
+      "to": "en-transmit",
+      "type": "component",
+      "confidence": "attested",
+      "note": "trans- + mit-: send across.",
+      "sources": [
+        {
+          "name": "Wiktionary mitto",
+          "url": "https://en.wiktionary.org/wiki/mitto"
+        },
+        {
+          "name": "Etymonline mission",
+          "url": "https://www.etymonline.com/word/mission"
+        }
+      ]
+    },
+    {
+      "id": "aff-mit--en-permit--component",
+      "from": "aff-mit",
+      "to": "en-permit",
+      "type": "component",
+      "confidence": "attested",
+      "note": "per- + mit-: let through.",
+      "sources": [
+        {
+          "name": "Wiktionary mitto",
+          "url": "https://en.wiktionary.org/wiki/mitto"
+        },
+        {
+          "name": "Etymonline mission",
+          "url": "https://www.etymonline.com/word/mission"
+        }
+      ]
+    },
+    {
+      "id": "aff-mit--en-submit--component",
+      "from": "aff-mit",
+      "to": "en-submit",
+      "type": "component",
+      "confidence": "attested",
+      "note": "sub- + mit-: send under.",
+      "sources": [
+        {
+          "name": "Wiktionary mitto",
+          "url": "https://en.wiktionary.org/wiki/mitto"
+        },
+        {
+          "name": "Etymonline mission",
+          "url": "https://www.etymonline.com/word/mission"
+        }
+      ]
+    },
+    {
+      "id": "aff-mit--en-commit--component",
+      "from": "aff-mit",
+      "to": "en-commit",
+      "type": "component",
+      "confidence": "attested",
+      "note": "com- + mit-: send over wholly, entrust.",
+      "sources": [
+        {
+          "name": "Wiktionary mitto",
+          "url": "https://en.wiktionary.org/wiki/mitto"
+        },
+        {
+          "name": "Etymonline mission",
+          "url": "https://www.etymonline.com/word/mission"
+        }
+      ]
+    },
+    {
+      "id": "aff-mit--en-admit--component",
+      "from": "aff-mit",
+      "to": "en-admit",
+      "type": "component",
+      "confidence": "attested",
+      "note": "ad- + mit-: send to, let in.",
+      "sources": [
+        {
+          "name": "Wiktionary mitto",
+          "url": "https://en.wiktionary.org/wiki/mitto"
+        },
+        {
+          "name": "Etymonline mission",
+          "url": "https://www.etymonline.com/word/mission"
+        }
+      ]
+    },
+    {
+      "id": "aff-mit--en-emit--component",
+      "from": "aff-mit",
+      "to": "en-emit",
+      "type": "component",
+      "confidence": "attested",
+      "note": "e- (ex-) + mit-: send out.",
+      "sources": [
+        {
+          "name": "Wiktionary mitto",
+          "url": "https://en.wiktionary.org/wiki/mitto"
+        },
+        {
+          "name": "Etymonline mission",
+          "url": "https://www.etymonline.com/word/mission"
+        }
+      ]
+    },
+    {
+      "id": "aff-mit--en-dismiss--component",
+      "from": "aff-mit",
+      "to": "en-dismiss",
+      "type": "component",
+      "confidence": "attested",
+      "note": "dis- + miss-: send away (miss- variant).",
+      "sources": [
+        {
+          "name": "Wiktionary mitto",
+          "url": "https://en.wiktionary.org/wiki/mitto"
+        },
+        {
+          "name": "Etymonline mission",
+          "url": "https://www.etymonline.com/word/mission"
+        }
+      ]
+    },
+    {
+      "id": "aff-mit--en-mission--component",
+      "from": "aff-mit",
+      "to": "en-mission",
+      "type": "component",
+      "confidence": "attested",
+      "note": "miss- + -ion: a sending (miss- variant).",
+      "sources": [
+        {
+          "name": "Wiktionary mitto",
+          "url": "https://en.wiktionary.org/wiki/mitto"
+        },
+        {
+          "name": "Etymonline mission",
+          "url": "https://www.etymonline.com/word/mission"
+        }
+      ]
+    },
+    {
+      "id": "aff-mit--en-promise--component",
+      "from": "aff-mit",
+      "to": "en-promise",
+      "type": "component",
+      "confidence": "attested",
+      "note": "pro- + miss-: sent forth (miss- variant).",
+      "sources": [
+        {
+          "name": "Wiktionary mitto",
+          "url": "https://en.wiktionary.org/wiki/mitto"
+        },
+        {
+          "name": "Etymonline mission",
+          "url": "https://www.etymonline.com/word/mission"
+        }
+      ]
+    },
+    {
+      "id": "aff-mit--en-omit--component",
+      "from": "aff-mit",
+      "to": "en-omit",
+      "type": "component",
+      "confidence": "attested",
+      "note": "o- (ob-) + mit-: let go, leave out.",
+      "sources": [
+        {
+          "name": "Wiktionary mitto",
+          "url": "https://en.wiktionary.org/wiki/mitto"
+        },
+        {
+          "name": "Etymonline mission",
+          "url": "https://www.etymonline.com/word/mission"
+        }
+      ]
+    },
+    {
+      "id": "aff-mit--en-remit--component",
+      "from": "aff-mit",
+      "to": "en-remit",
+      "type": "component",
+      "confidence": "attested",
+      "note": "re- + mit-: send back.",
+      "sources": [
+        {
+          "name": "Wiktionary mitto",
+          "url": "https://en.wiktionary.org/wiki/mitto"
+        },
+        {
+          "name": "Etymonline mission",
+          "url": "https://www.etymonline.com/word/mission"
+        }
+      ]
+    },
+    {
+      "id": "aff-mit--en-commission--component",
+      "from": "aff-mit",
+      "to": "en-commission",
+      "type": "component",
+      "confidence": "attested",
+      "note": "com- + miss- + -ion: a sending together (miss- variant).",
+      "sources": [
+        {
+          "name": "Wiktionary mitto",
+          "url": "https://en.wiktionary.org/wiki/mitto"
+        },
+        {
+          "name": "Etymonline mission",
+          "url": "https://www.etymonline.com/word/mission"
+        }
+      ]
+    },
+    {
+      "id": "pie-deuk--lat-ducere--inherited",
+      "from": "pie-deuk",
+      "to": "lat-ducere",
+      "type": "inherited",
+      "confidence": "reconstructed",
+      "note": "PIE *deuk- to Latin ducere.",
+      "sources": [
+        {
+          "name": "Etymonline *deuk-",
+          "url": "https://www.etymonline.com/word/*deuk-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "id": "lat-ducere--lat-dux--derived",
+      "from": "lat-ducere",
+      "to": "lat-dux",
+      "type": "derived",
+      "confidence": "probable",
+      "note": "dux 'leader', from ducere 'to lead'.",
+      "sources": [
+        {
+          "name": "Etymonline *deuk-",
+          "url": "https://www.etymonline.com/word/*deuk-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "id": "lat-ducere--lat-ductus--derived",
+      "from": "lat-ducere",
+      "to": "lat-ductus",
+      "type": "derived",
+      "confidence": "attested",
+      "note": "ductus, past participle of ducere used as a noun.",
+      "sources": [
+        {
+          "name": "Etymonline *deuk-",
+          "url": "https://www.etymonline.com/word/*deuk-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "id": "lat-ducere--lat-educare--derived",
+      "from": "lat-ducere",
+      "to": "lat-educare",
+      "type": "derived",
+      "confidence": "probable",
+      "note": "educare, frequentative of educere 'lead out'.",
+      "sources": [
+        {
+          "name": "Etymonline *deuk-",
+          "url": "https://www.etymonline.com/word/*deuk-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "id": "lat-ducere--en-produce--borrowed",
+      "from": "lat-ducere",
+      "to": "en-produce",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Latin producere, pro- 'forth' + ducere.",
+      "sources": [
+        {
+          "name": "Etymonline *deuk-",
+          "url": "https://www.etymonline.com/word/*deuk-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "id": "lat-ducere--en-reduce--borrowed",
+      "from": "lat-ducere",
+      "to": "en-reduce",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Via Old French reduire, from Latin reducere, re- 'back' + ducere.",
+      "sources": [
+        {
+          "name": "Etymonline *deuk-",
+          "url": "https://www.etymonline.com/word/*deuk-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "id": "lat-ducere--en-conduct--borrowed",
+      "from": "lat-ducere",
+      "to": "en-conduct",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Latin conducere, con- 'together' + ducere, past participle conductus.",
+      "sources": [
+        {
+          "name": "Etymonline *deuk-",
+          "url": "https://www.etymonline.com/word/*deuk-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "id": "lat-educare--en-educate--borrowed",
+      "from": "lat-educare",
+      "to": "en-educate",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Latin educatus, past participle of educare 'bring up, rear', related to educere 'lead out'.",
+      "sources": [
+        {
+          "name": "Etymonline *deuk-",
+          "url": "https://www.etymonline.com/word/*deuk-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "id": "lat-ducere--en-induce--borrowed",
+      "from": "lat-ducere",
+      "to": "en-induce",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Via Old French induire, from Latin inducere, in- 'in' + ducere.",
+      "sources": [
+        {
+          "name": "Etymonline *deuk-",
+          "url": "https://www.etymonline.com/word/*deuk-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "id": "lat-ducere--en-introduce--borrowed",
+      "from": "lat-ducere",
+      "to": "en-introduce",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Via Old French introduire, from Latin introducere, intro- 'inward' + ducere.",
+      "sources": [
+        {
+          "name": "Etymonline *deuk-",
+          "url": "https://www.etymonline.com/word/*deuk-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "id": "lat-ducere--en-seduce--borrowed",
+      "from": "lat-ducere",
+      "to": "en-seduce",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Latin seducere, se- 'aside, away' + ducere.",
+      "sources": [
+        {
+          "name": "Etymonline *deuk-",
+          "url": "https://www.etymonline.com/word/*deuk-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "id": "lat-ducere--en-deduce--borrowed",
+      "from": "lat-ducere",
+      "to": "en-deduce",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Latin deducere, de- 'down, from' + ducere.",
+      "sources": [
+        {
+          "name": "Etymonline *deuk-",
+          "url": "https://www.etymonline.com/word/*deuk-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "id": "lat-ductus--en-duct--borrowed",
+      "from": "lat-ductus",
+      "to": "en-duct",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Latin ductus 'a leading, a conduit pipe', past participle of ducere.",
+      "sources": [
+        {
+          "name": "Etymonline *deuk-",
+          "url": "https://www.etymonline.com/word/*deuk-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "id": "lat-ductus--en-aqueduct--borrowed",
+      "from": "lat-ductus",
+      "to": "en-aqueduct",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Latin aquaeductus, aqua 'water' + ductus 'a leading'.",
+      "sources": [
+        {
+          "name": "Etymonline *deuk-",
+          "url": "https://www.etymonline.com/word/*deuk-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "id": "lat-dux--en-duke--borrowed",
+      "from": "lat-dux",
+      "to": "en-duke",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Via Old French duc, from Latin dux, genitive ducis, 'leader, commander'. The duc- piece is not in the English spelling, so no duc- component edge.",
+      "sources": [
+        {
+          "name": "Etymonline *deuk-",
+          "url": "https://www.etymonline.com/word/*deuk-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "id": "lat-ductus--en-conduit--borrowed",
+      "from": "lat-ductus",
+      "to": "en-conduit",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Via Old French conduit, from Latin conductus 'a leading, a pipe', past participle of conducere. The French outcome conduit hides the duct- stem, so no duc- component edge.",
+      "sources": [
+        {
+          "name": "Etymonline *deuk-",
+          "url": "https://www.etymonline.com/word/*deuk-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "id": "aff-duc--en-produce--component",
+      "from": "aff-duc",
+      "to": "en-produce",
+      "type": "component",
+      "confidence": "attested",
+      "note": "pro- + duc-: lead forth.",
+      "sources": [
+        {
+          "name": "Etymonline *deuk-",
+          "url": "https://www.etymonline.com/word/*deuk-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "id": "aff-duc--en-reduce--component",
+      "from": "aff-duc",
+      "to": "en-reduce",
+      "type": "component",
+      "confidence": "attested",
+      "note": "re- + duc-: lead back.",
+      "sources": [
+        {
+          "name": "Etymonline *deuk-",
+          "url": "https://www.etymonline.com/word/*deuk-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "id": "aff-duc--en-conduct--component",
+      "from": "aff-duc",
+      "to": "en-conduct",
+      "type": "component",
+      "confidence": "attested",
+      "note": "con- + duc-/duct-: lead together.",
+      "sources": [
+        {
+          "name": "Etymonline *deuk-",
+          "url": "https://www.etymonline.com/word/*deuk-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "id": "aff-duc--en-educate--component",
+      "from": "aff-duc",
+      "to": "en-educate",
+      "type": "component",
+      "confidence": "attested",
+      "note": "e- (ex-) + duc- + -ate: educare, bring up.",
+      "sources": [
+        {
+          "name": "Etymonline *deuk-",
+          "url": "https://www.etymonline.com/word/*deuk-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "id": "aff-duc--en-induce--component",
+      "from": "aff-duc",
+      "to": "en-induce",
+      "type": "component",
+      "confidence": "attested",
+      "note": "in- + duc-: lead in.",
+      "sources": [
+        {
+          "name": "Etymonline *deuk-",
+          "url": "https://www.etymonline.com/word/*deuk-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "id": "aff-duc--en-introduce--component",
+      "from": "aff-duc",
+      "to": "en-introduce",
+      "type": "component",
+      "confidence": "attested",
+      "note": "intro- + duc-: lead inward.",
+      "sources": [
+        {
+          "name": "Etymonline *deuk-",
+          "url": "https://www.etymonline.com/word/*deuk-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "id": "aff-duc--en-seduce--component",
+      "from": "aff-duc",
+      "to": "en-seduce",
+      "type": "component",
+      "confidence": "attested",
+      "note": "se- + duc-: lead aside.",
+      "sources": [
+        {
+          "name": "Etymonline *deuk-",
+          "url": "https://www.etymonline.com/word/*deuk-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "id": "aff-duc--en-deduce--component",
+      "from": "aff-duc",
+      "to": "en-deduce",
+      "type": "component",
+      "confidence": "attested",
+      "note": "de- + duc-: lead down/from.",
+      "sources": [
+        {
+          "name": "Etymonline *deuk-",
+          "url": "https://www.etymonline.com/word/*deuk-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "id": "aff-duc--en-duct--component",
+      "from": "aff-duc",
+      "to": "en-duct",
+      "type": "component",
+      "confidence": "attested",
+      "note": "duct-: a leading, a pipe (duct- variant).",
+      "sources": [
+        {
+          "name": "Etymonline *deuk-",
+          "url": "https://www.etymonline.com/word/*deuk-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "id": "aff-duc--en-aqueduct--component",
+      "from": "aff-duc",
+      "to": "en-aqueduct",
+      "type": "component",
+      "confidence": "attested",
+      "note": "aqua- + duct-: a leading of water (duct- variant).",
+      "sources": [
+        {
+          "name": "Etymonline *deuk-",
+          "url": "https://www.etymonline.com/word/*deuk-?ref=etymonline_crossreference"
+        }
+      ]
+    }
+  ]
+}

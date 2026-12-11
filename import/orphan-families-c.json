@@ -1,0 +1,4431 @@
+{
+  "families": [
+    {
+      "id": "gwher",
+      "root_id": "pie-gwher",
+      "name": "*gʷʰer-",
+      "gloss": "to heat, warm",
+      "status": "curated"
+    },
+    {
+      "id": "chron",
+      "root_id": "grc-khronos",
+      "name": "khronos",
+      "gloss": "time",
+      "status": "curated"
+    },
+    {
+      "id": "morph",
+      "root_id": "grc-morphe",
+      "name": "morphē",
+      "gloss": "form, shape",
+      "status": "curated"
+    },
+    {
+      "id": "meh1",
+      "root_id": "pie-meh1",
+      "name": "*meh₁-",
+      "gloss": "to measure",
+      "status": "curated"
+    },
+    {
+      "id": "kar",
+      "root_id": "pie-kar",
+      "name": "*kar-",
+      "gloss": "hard; power, strength",
+      "status": "curated"
+    },
+    {
+      "id": "bhegw",
+      "root_id": "pie-bhegw",
+      "name": "*bʰegʷ-",
+      "gloss": "to run, flee",
+      "status": "curated"
+    },
+    {
+      "id": "phil",
+      "root_id": "grc-philos",
+      "name": "philos",
+      "gloss": "dear, loving; friend",
+      "status": "curated"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "pie-gwher",
+      "form": "*gʷʰer-",
+      "display": "*gʷʰer-",
+      "language": "pie",
+      "gloss": "to heat, warm",
+      "attested": false,
+      "kind": "root",
+      "family_id": "gwher",
+      "note": "PIE root behind Greek thermos/thermē. Etymonline writes *gwher-.",
+      "sources": [
+        {
+          "name": "Etymonline *gwher-",
+          "url": "https://www.etymonline.com/word/*gwher-"
+        }
+      ]
+    },
+    {
+      "id": "grc-thermos",
+      "form": "thermos",
+      "display": "thermos",
+      "language": "grc",
+      "gloss": "hot, warm",
+      "attested": true,
+      "kind": "form",
+      "family_id": "gwher",
+      "note": "Greek adjective, from PIE *gʷʰer-.",
+      "sources": [
+        {
+          "name": "Etymonline thermo-",
+          "url": "https://www.etymonline.com/word/thermo-"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "grc-therme",
+      "form": "thermē",
+      "display": "thermē",
+      "language": "grc",
+      "gloss": "heat, feverish heat",
+      "attested": true,
+      "kind": "form",
+      "family_id": "gwher",
+      "note": "Greek noun, beside thermos 'hot, warm'.",
+      "sources": [
+        {
+          "name": "Etymonline therm",
+          "url": "https://www.etymonline.com/word/therm"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "lat-thermae",
+      "form": "thermae",
+      "display": "thermae",
+      "language": "la",
+      "gloss": "hot baths, hot springs",
+      "attested": true,
+      "kind": "form",
+      "family_id": "gwher",
+      "note": "Latin, from Greek thermai (sc. pēgai) 'hot springs'.",
+      "sources": [
+        {
+          "name": "Etymonline thermo-",
+          "url": "https://www.etymonline.com/word/thermo-"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "en-thermal",
+      "form": "thermal",
+      "display": "thermal",
+      "language": "en",
+      "gloss": "relating to heat",
+      "attested": true,
+      "kind": "word",
+      "family_id": "gwher",
+      "note": "1756, from Greek thermē 'heat' + -al.",
+      "sources": [
+        {
+          "name": "Etymonline thermo-",
+          "url": "https://www.etymonline.com/word/thermo-"
+        }
+      ],
+      "frequency": 3
+    },
+    {
+      "id": "en-thermometer",
+      "form": "thermometer",
+      "display": "thermometer",
+      "language": "en",
+      "gloss": "instrument for measuring temperature",
+      "attested": true,
+      "kind": "word",
+      "family_id": "gwher",
+      "note": "1630s, from French thermomètre, coined by Jean Leuréchon from Greek thermos 'hot' + metron 'measure'. The -meter piece is added in batch 03.",
+      "sources": [
+        {
+          "name": "Etymonline thermometer",
+          "url": "https://www.etymonline.com/word/thermometer"
+        }
+      ],
+      "frequency": 3
+    },
+    {
+      "id": "en-thermostat",
+      "form": "thermostat",
+      "display": "thermostat",
+      "language": "en",
+      "gloss": "device that regulates temperature",
+      "attested": true,
+      "kind": "word",
+      "family_id": "gwher",
+      "note": "1831, from thermo- 'temperature, heat' + -stat 'device for stabilizing or regulating'.",
+      "sources": [
+        {
+          "name": "Etymonline thermostat",
+          "url": "https://www.etymonline.com/word/thermostat"
+        }
+      ],
+      "frequency": 3
+    },
+    {
+      "id": "en-hypothermia",
+      "form": "hypothermia",
+      "display": "hypothermia",
+      "language": "en",
+      "gloss": "dangerously low body temperature",
+      "attested": true,
+      "kind": "word",
+      "family_id": "gwher",
+      "note": "Modern coinage: hypo- 'under' + Greek thermē 'heat' + -ia.",
+      "sources": [
+        {
+          "name": "Etymonline *gwher-",
+          "url": "https://www.etymonline.com/word/*gwher-"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-hyperthermia",
+      "form": "hyperthermia",
+      "display": "hyperthermia",
+      "language": "en",
+      "gloss": "abnormally high body temperature",
+      "attested": true,
+      "kind": "word",
+      "family_id": "gwher",
+      "note": "Modern coinage: hyper- 'over' + Greek thermē 'heat' + -ia.",
+      "sources": [
+        {
+          "name": "Etymonline thermo-",
+          "url": "https://www.etymonline.com/word/thermo-"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "en-thermodynamics",
+      "form": "thermodynamics",
+      "display": "thermodynamics",
+      "language": "en",
+      "gloss": "the science of heat and energy",
+      "attested": true,
+      "kind": "word",
+      "family_id": "gwher",
+      "note": "Coined from thermo- 'heat' + dynamics.",
+      "sources": [
+        {
+          "name": "Etymonline thermo-",
+          "url": "https://www.etymonline.com/word/thermo-"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-exothermic",
+      "form": "exothermic",
+      "display": "exothermic",
+      "language": "en",
+      "gloss": "releasing heat (of a chemical reaction)",
+      "attested": true,
+      "kind": "word",
+      "family_id": "gwher",
+      "note": "Coined from exo- 'outside' + Greek thermos 'hot' + -ic.",
+      "sources": [
+        {
+          "name": "Etymonline thermo-",
+          "url": "https://www.etymonline.com/word/thermo-"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "en-endothermic",
+      "form": "endothermic",
+      "display": "endothermic",
+      "language": "en",
+      "gloss": "absorbing heat (of a chemical reaction)",
+      "attested": true,
+      "kind": "word",
+      "family_id": "gwher",
+      "note": "Coined from endo- 'within' + Greek thermos 'hot' + -ic.",
+      "sources": [
+        {
+          "name": "Etymonline thermo-",
+          "url": "https://www.etymonline.com/word/thermo-"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "en-thermos",
+      "form": "thermos",
+      "display": "thermos",
+      "language": "en",
+      "gloss": "vacuum flask for keeping drinks hot or cold",
+      "attested": true,
+      "kind": "word",
+      "family_id": "gwher",
+      "note": "Trademark registered in Britain 1907 for Dewar's vacuum flask, from Greek thermos 'hot'; now generic.",
+      "sources": [
+        {
+          "name": "Etymonline Thermos",
+          "url": "https://www.etymonline.com/word/Thermos"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-geothermal",
+      "form": "geothermal",
+      "display": "geothermal",
+      "language": "en",
+      "gloss": "relating to heat from inside the earth",
+      "attested": true,
+      "kind": "word",
+      "family_id": "gwher",
+      "note": "Coined from geo- 'earth' + thermal.",
+      "sources": [
+        {
+          "name": "Etymonline thermo-",
+          "url": "https://www.etymonline.com/word/thermo-"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "grc-khronos",
+      "form": "khronos",
+      "display": "khronos",
+      "language": "grc",
+      "gloss": "time, a defined time, a lifetime, a season, a while",
+      "attested": true,
+      "kind": "root",
+      "family_id": "chron",
+      "note": "Greek khronos 'time' is of uncertain origin (Etymonline chrono-). No PIE root is claimed; the family is rooted at the Greek form.",
+      "sources": [
+        {
+          "name": "Etymonline chrono-",
+          "url": "https://www.etymonline.com/word/chrono-"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "grc-khronikos",
+      "form": "khronikos",
+      "display": "khronikos",
+      "language": "grc",
+      "gloss": "of time, concerning time",
+      "attested": true,
+      "kind": "form",
+      "family_id": "chron",
+      "note": "Greek adjective, from khronos 'time'.",
+      "sources": [
+        {
+          "name": "Etymonline chronic",
+          "url": "https://www.etymonline.com/word/chronic"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "lat-chronicus",
+      "form": "chronicus",
+      "display": "chronicus",
+      "language": "la",
+      "gloss": "of time; long-lasting (of disease)",
+      "attested": true,
+      "kind": "form",
+      "family_id": "chron",
+      "note": "Latin, from Greek khronikos.",
+      "sources": [
+        {
+          "name": "Etymonline chronic",
+          "url": "https://www.etymonline.com/word/chronic"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "lat-chronica",
+      "form": "chronica",
+      "display": "chronica",
+      "language": "la",
+      "gloss": "annals, chronicles",
+      "attested": true,
+      "kind": "form",
+      "family_id": "chron",
+      "note": "Latin chronica, from Greek ta khronika (biblia) 'the books of annals'.",
+      "sources": [
+        {
+          "name": "Etymonline chronicle",
+          "url": "https://www.etymonline.com/word/chronicle"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "grc-synkhronos",
+      "form": "synkhronos",
+      "display": "synkhronos",
+      "language": "grc",
+      "gloss": "happening at the same time",
+      "attested": true,
+      "kind": "form",
+      "family_id": "chron",
+      "note": "Greek, syn- 'together' + khronos 'time'.",
+      "sources": [
+        {
+          "name": "Etymonline chrono-",
+          "url": "https://www.etymonline.com/word/chrono-"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "en-chronic",
+      "form": "chronic",
+      "display": "chronic",
+      "language": "en",
+      "gloss": "lasting a long time (especially of disease)",
+      "attested": true,
+      "kind": "word",
+      "family_id": "chron",
+      "note": "Early 15c., from Old French chronique and directly from Latin chronicus, from Greek khronikos 'of time'.",
+      "sources": [
+        {
+          "name": "Etymonline chronic",
+          "url": "https://www.etymonline.com/word/chronic"
+        }
+      ],
+      "frequency": 3
+    },
+    {
+      "id": "en-chronicle",
+      "form": "chronicle",
+      "display": "chronicle",
+      "language": "en",
+      "gloss": "historical account of events in time order",
+      "attested": true,
+      "kind": "word",
+      "family_id": "chron",
+      "note": "c. 1300, from Anglo-French cronicle, Old French cronique, from Latin chronica, from Greek ta khronika 'the annals'.",
+      "sources": [
+        {
+          "name": "Etymonline chronicle",
+          "url": "https://www.etymonline.com/word/chronicle"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-chronology",
+      "form": "chronology",
+      "display": "chronology",
+      "language": "en",
+      "gloss": "the arrangement of events in time order",
+      "attested": true,
+      "kind": "word",
+      "family_id": "chron",
+      "note": "Coined from chrono- 'time' + -logy 'study of'.",
+      "sources": [
+        {
+          "name": "Etymonline chrono-",
+          "url": "https://www.etymonline.com/word/chrono-"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-chronological",
+      "form": "chronological",
+      "display": "chronological",
+      "language": "en",
+      "gloss": "arranged in time order",
+      "attested": true,
+      "kind": "word",
+      "family_id": "chron",
+      "note": "From chronology + -ical; chrono- 'time' inside it.",
+      "sources": [
+        {
+          "name": "Etymonline chrono-",
+          "url": "https://www.etymonline.com/word/chrono-"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-anachronism",
+      "form": "anachronism",
+      "display": "anachronism",
+      "language": "en",
+      "gloss": "a thing placed in the wrong time period",
+      "attested": true,
+      "kind": "word",
+      "family_id": "chron",
+      "note": "1640s, from Latin anachronismus, from Greek anakhronismos, from ana 'against' + khronos 'time'.",
+      "sources": [
+        {
+          "name": "Etymonline anachronism",
+          "url": "https://www.etymonline.com/word/anachronism"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-synchronize",
+      "form": "synchronize",
+      "display": "synchronize",
+      "language": "en",
+      "gloss": "make happen at the same time",
+      "attested": true,
+      "kind": "word",
+      "family_id": "chron",
+      "note": "From Greek synkhronos 'happening at the same time' + -ize.",
+      "sources": [
+        {
+          "name": "Etymonline chrono-",
+          "url": "https://www.etymonline.com/word/chrono-"
+        }
+      ],
+      "frequency": 3
+    },
+    {
+      "id": "en-synchronous",
+      "form": "synchronous",
+      "display": "synchronous",
+      "language": "en",
+      "gloss": "happening at the same time",
+      "attested": true,
+      "kind": "word",
+      "family_id": "chron",
+      "note": "1660s, from Late Latin synchronus, from Greek synkhronos, syn- 'together' + khronos 'time'.",
+      "sources": [
+        {
+          "name": "Etymonline chrono-",
+          "url": "https://www.etymonline.com/word/chrono-"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-chronometer",
+      "form": "chronometer",
+      "display": "chronometer",
+      "language": "en",
+      "gloss": "a very accurate timekeeper",
+      "attested": true,
+      "kind": "word",
+      "family_id": "chron",
+      "note": "1735, from chrono- 'time' + -meter 'device for measuring'. The -meter piece is added in batch 03.",
+      "sources": [
+        {
+          "name": "Etymonline chronometer",
+          "url": "https://www.etymonline.com/word/chronometer"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "en-diachronic",
+      "form": "diachronic",
+      "display": "diachronic",
+      "language": "en",
+      "gloss": "concerned with change over time",
+      "attested": true,
+      "kind": "word",
+      "family_id": "chron",
+      "note": "1857, from Greek dia 'throughout' + khronos 'time'.",
+      "sources": [
+        {
+          "name": "Etymonline diachronic",
+          "url": "https://www.etymonline.com/word/diachronic"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "en-synchronic",
+      "form": "synchronic",
+      "display": "synchronic",
+      "language": "en",
+      "gloss": "concerned with a language at one point in time",
+      "attested": true,
+      "kind": "word",
+      "family_id": "chron",
+      "note": "Coined on Greek synkhronos 'happening at the same time'; the linguistics sense pairs with diachronic.",
+      "sources": [
+        {
+          "name": "Etymonline chrono-",
+          "url": "https://www.etymonline.com/word/chrono-"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "en-crony",
+      "form": "crony",
+      "display": "crony",
+      "language": "en",
+      "gloss": "a close friend or companion",
+      "attested": true,
+      "kind": "word",
+      "family_id": "chron",
+      "note": "1660s, Cambridge student slang, probably from Greek khronios 'long-lasting', from khronos 'time'. The chron- piece is not on the surface of the spelling, so no component edge.",
+      "sources": [
+        {
+          "name": "Etymonline crony",
+          "url": "https://www.etymonline.com/word/crony"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "grc-morphe",
+      "form": "morphē",
+      "display": "morphē",
+      "language": "grc",
+      "gloss": "form, shape; beauty, outward appearance",
+      "attested": true,
+      "kind": "root",
+      "family_id": "morph",
+      "note": "Greek morphē is a word of uncertain etymology (Etymonline morpho-). No PIE root is claimed; the family is rooted at the Greek form.",
+      "sources": [
+        {
+          "name": "Etymonline morpho-",
+          "url": "https://www.etymonline.com/word/morpho-"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "grc-amorphos",
+      "form": "amorphos",
+      "display": "amorphos",
+      "language": "grc",
+      "gloss": "without form, shapeless, deformed",
+      "attested": true,
+      "kind": "form",
+      "family_id": "morph",
+      "note": "Greek, a- 'without' + morphē 'form'.",
+      "sources": [
+        {
+          "name": "Etymonline amorphous",
+          "url": "https://www.etymonline.com/word/amorphous"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "grc-metamorphosis",
+      "form": "metamorphōsis",
+      "display": "metamorphōsis",
+      "language": "grc",
+      "gloss": "a transforming, a transformation",
+      "attested": true,
+      "kind": "form",
+      "family_id": "morph",
+      "note": "Greek, from metamorphoun 'to transform', meta- 'change' + morphē 'form'.",
+      "sources": [
+        {
+          "name": "Etymonline morph",
+          "url": "https://www.etymonline.com/word/morph"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "lat-metamorphosis",
+      "form": "metamorphosis",
+      "display": "metamorphosis",
+      "language": "la",
+      "gloss": "transformation",
+      "attested": true,
+      "kind": "form",
+      "family_id": "morph",
+      "note": "Latin, from Greek metamorphōsis.",
+      "sources": [
+        {
+          "name": "Etymonline morph",
+          "url": "https://www.etymonline.com/word/morph"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "grc-morpheus",
+      "form": "Morpheus",
+      "display": "Morpheus",
+      "language": "grc",
+      "gloss": "god of dreams, literally 'the maker of shapes'",
+      "attested": true,
+      "kind": "form",
+      "family_id": "morph",
+      "note": "Greek name from morphē 'form, shape, figure'; Ovid's name for the god of dreams.",
+      "sources": [
+        {
+          "name": "Etymonline morph",
+          "url": "https://www.etymonline.com/word/morph"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "en-metamorphosis",
+      "form": "metamorphosis",
+      "display": "metamorphosis",
+      "language": "en",
+      "gloss": "change of form or structure",
+      "attested": true,
+      "kind": "word",
+      "family_id": "morph",
+      "note": "1530s, from Latin metamorphosis, from Greek metamorphōsis 'a transforming', meta- 'change' + morphē 'form'.",
+      "sources": [
+        {
+          "name": "Etymonline morph",
+          "url": "https://www.etymonline.com/word/morph"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-amorphous",
+      "form": "amorphous",
+      "display": "amorphous",
+      "language": "en",
+      "gloss": "shapeless, having no determined form",
+      "attested": true,
+      "kind": "word",
+      "family_id": "morph",
+      "note": "1731, from Modern Latin amorphus, from Greek amorphos 'without form', a- 'without' + morphē 'form'.",
+      "sources": [
+        {
+          "name": "Etymonline amorphous",
+          "url": "https://www.etymonline.com/word/amorphous"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-morphology",
+      "form": "morphology",
+      "display": "morphology",
+      "language": "en",
+      "gloss": "the study of form and structure",
+      "attested": true,
+      "kind": "word",
+      "family_id": "morph",
+      "note": "1824 in biology, from German Morphologie (1817), morpho- 'shape' + -logy 'study of'.",
+      "sources": [
+        {
+          "name": "Etymonline morpho-",
+          "url": "https://www.etymonline.com/word/morpho-"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-morphine",
+      "form": "morphine",
+      "display": "morphine",
+      "language": "en",
+      "gloss": "the chief alkaloid of opium, a narcotic painkiller",
+      "attested": true,
+      "kind": "word",
+      "family_id": "morph",
+      "note": "1828, from French morphine or German Morphin (1816), coined by Sertürner in reference to Morpheus, god of dreams, from Greek morphē 'form'. The piece arrives via Morpheus.",
+      "sources": [
+        {
+          "name": "Etymonline morph",
+          "url": "https://www.etymonline.com/word/morph"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-polymorphic",
+      "form": "polymorphic",
+      "display": "polymorphic",
+      "language": "en",
+      "gloss": "having many forms",
+      "attested": true,
+      "kind": "word",
+      "family_id": "morph",
+      "note": "Coined from poly- 'many' + Greek morphē 'form' + -ic.",
+      "sources": [
+        {
+          "name": "Etymonline morpho-",
+          "url": "https://www.etymonline.com/word/morpho-"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "en-anthropomorphic",
+      "form": "anthropomorphic",
+      "display": "anthropomorphic",
+      "language": "en",
+      "gloss": "given human form",
+      "attested": true,
+      "kind": "word",
+      "family_id": "morph",
+      "note": "Coined from anthropo- 'human' + Greek morphē 'form' + -ic.",
+      "sources": [
+        {
+          "name": "Etymonline morpho-",
+          "url": "https://www.etymonline.com/word/morpho-"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "en-morpheme",
+      "form": "morpheme",
+      "display": "morpheme",
+      "language": "en",
+      "gloss": "the smallest meaningful unit of a language",
+      "attested": true,
+      "kind": "word",
+      "family_id": "morph",
+      "note": "Coined from morph- 'form' + -eme, on the model of phoneme.",
+      "sources": [
+        {
+          "name": "Etymonline morpho-",
+          "url": "https://www.etymonline.com/word/morpho-"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "en-metamorphose",
+      "form": "metamorphose",
+      "display": "metamorphose",
+      "language": "en",
+      "gloss": "change form completely",
+      "attested": true,
+      "kind": "word",
+      "family_id": "morph",
+      "note": "From Latin metamorphosis / Greek metamorphoun 'to transform', meta- 'change' + morphē 'form'.",
+      "sources": [
+        {
+          "name": "Etymonline morph",
+          "url": "https://www.etymonline.com/word/morph"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "en-polymorph",
+      "form": "polymorph",
+      "display": "polymorph",
+      "language": "en",
+      "gloss": "an organism or substance in several forms",
+      "attested": true,
+      "kind": "word",
+      "family_id": "morph",
+      "note": "Coined from poly- 'many' + Greek morphē 'form'.",
+      "sources": [
+        {
+          "name": "Etymonline morpho-",
+          "url": "https://www.etymonline.com/word/morpho-"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "en-isomorphic",
+      "form": "isomorphic",
+      "display": "isomorphic",
+      "language": "en",
+      "gloss": "having the same form or structure",
+      "attested": true,
+      "kind": "word",
+      "family_id": "morph",
+      "note": "Coined from iso- 'equal' + Greek morphē 'form' + -ic.",
+      "sources": [
+        {
+          "name": "Etymonline morpho-",
+          "url": "https://www.etymonline.com/word/morpho-"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "pie-meh1",
+      "form": "*meh₁-",
+      "display": "*meh₁-",
+      "language": "pie",
+      "gloss": "to measure",
+      "attested": false,
+      "kind": "root",
+      "family_id": "meh1",
+      "note": "PIE root behind Greek metron and Latin metiri. Etymonline writes *me- (2).",
+      "sources": [
+        {
+          "name": "Etymonline *me-",
+          "url": "https://www.etymonline.com/word/*me-"
+        }
+      ]
+    },
+    {
+      "id": "grc-metron",
+      "form": "metron",
+      "display": "metron",
+      "language": "grc",
+      "gloss": "measure; that by which anything is measured; a verse metre",
+      "attested": true,
+      "kind": "form",
+      "family_id": "meh1",
+      "note": "Greek, from PIE *meh₁- 'to measure'.",
+      "sources": [
+        {
+          "name": "Etymonline -meter",
+          "url": "https://www.etymonline.com/word/-meter"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "lat-metrum",
+      "form": "metrum",
+      "display": "metrum",
+      "language": "la",
+      "gloss": "measure; poetic metre",
+      "attested": true,
+      "kind": "form",
+      "family_id": "meh1",
+      "note": "Latin, from Greek metron.",
+      "sources": [
+        {
+          "name": "Etymonline -meter",
+          "url": "https://www.etymonline.com/word/-meter"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "grc-metria",
+      "form": "metria",
+      "display": "metria",
+      "language": "grc",
+      "gloss": "a measuring of",
+      "attested": true,
+      "kind": "form",
+      "family_id": "meh1",
+      "note": "Greek abstract noun from metron, as in geometria.",
+      "sources": [
+        {
+          "name": "Etymonline *me-",
+          "url": "https://www.etymonline.com/word/*me-"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "lat-metiri",
+      "form": "metiri",
+      "display": "metiri",
+      "language": "la",
+      "gloss": "to measure",
+      "attested": true,
+      "kind": "form",
+      "family_id": "meh1",
+      "note": "Latin verb, from PIE *meh₁- 'to measure'.",
+      "sources": [
+        {
+          "name": "Etymonline *me-",
+          "url": "https://www.etymonline.com/word/*me-"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "en-diameter",
+      "form": "diameter",
+      "display": "diameter",
+      "language": "en",
+      "gloss": "line through the centre of a circle; its length",
+      "attested": true,
+      "kind": "word",
+      "family_id": "meh1",
+      "note": "Late 14c., from Old French diametre, from Latin diametrus, from Greek diametros, dia 'across' + metron 'measure'.",
+      "sources": [
+        {
+          "name": "Etymonline diameter",
+          "url": "https://www.etymonline.com/word/diameter"
+        }
+      ],
+      "frequency": 3
+    },
+    {
+      "id": "en-parameter",
+      "form": "parameter",
+      "display": "parameter",
+      "language": "en",
+      "gloss": "a measurable factor; a limit or boundary",
+      "attested": true,
+      "kind": "word",
+      "family_id": "meh1",
+      "note": "1650s in geometry, from Modern Latin parameter, from Greek para- 'beside' + metron 'measure'.",
+      "sources": [
+        {
+          "name": "Etymonline parameter",
+          "url": "https://www.etymonline.com/word/parameter"
+        }
+      ],
+      "frequency": 3
+    },
+    {
+      "id": "en-perimeter",
+      "form": "perimeter",
+      "display": "perimeter",
+      "language": "en",
+      "gloss": "the outer boundary of a figure; its length",
+      "attested": true,
+      "kind": "word",
+      "family_id": "meh1",
+      "note": "Early 15c., from Latin perimetros, from Greek perimetron, peri 'around' + metron 'measure'.",
+      "sources": [
+        {
+          "name": "Etymonline parameter",
+          "url": "https://www.etymonline.com/word/parameter"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-barometer",
+      "form": "barometer",
+      "display": "barometer",
+      "language": "en",
+      "gloss": "instrument measuring atmospheric pressure",
+      "attested": true,
+      "kind": "word",
+      "family_id": "meh1",
+      "note": "1660s, from Greek baros 'weight' + -meter; the name probably coined by Robert Boyle.",
+      "sources": [
+        {
+          "name": "Etymonline barometer",
+          "url": "https://www.etymonline.com/word/barometer"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-altimeter",
+      "form": "altimeter",
+      "display": "altimeter",
+      "language": "en",
+      "gloss": "instrument measuring altitude",
+      "attested": true,
+      "kind": "word",
+      "family_id": "meh1",
+      "note": "Coined from Latin altus 'high' + -meter 'device for measuring'.",
+      "sources": [
+        {
+          "name": "Etymonline -meter",
+          "url": "https://www.etymonline.com/word/-meter"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "en-odometer",
+      "form": "odometer",
+      "display": "odometer",
+      "language": "en",
+      "gloss": "instrument measuring distance travelled",
+      "attested": true,
+      "kind": "word",
+      "family_id": "meh1",
+      "note": "Coined from Greek hodos 'road, way' + -meter.",
+      "sources": [
+        {
+          "name": "Etymonline -meter",
+          "url": "https://www.etymonline.com/word/-meter"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-pedometer",
+      "form": "pedometer",
+      "display": "pedometer",
+      "language": "en",
+      "gloss": "device counting steps walked",
+      "attested": true,
+      "kind": "word",
+      "family_id": "meh1",
+      "note": "Coined from Latin ped- 'foot' + -meter.",
+      "sources": [
+        {
+          "name": "Etymonline -meter",
+          "url": "https://www.etymonline.com/word/-meter"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-speedometer",
+      "form": "speedometer",
+      "display": "speedometer",
+      "language": "en",
+      "gloss": "instrument measuring speed",
+      "attested": true,
+      "kind": "word",
+      "family_id": "meh1",
+      "note": "Coined from speed + -o- + -meter.",
+      "sources": [
+        {
+          "name": "Etymonline -meter",
+          "url": "https://www.etymonline.com/word/-meter"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-centimeter",
+      "form": "centimeter",
+      "display": "centimeter",
+      "language": "en",
+      "gloss": "a hundredth of a metre",
+      "attested": true,
+      "kind": "word",
+      "family_id": "meh1",
+      "note": "From French centimètre, centi- 'hundredth' + mètre, from Greek metron. Here -meter is the unit, not a device.",
+      "sources": [
+        {
+          "name": "Etymonline *me-",
+          "url": "https://www.etymonline.com/word/*me-"
+        }
+      ],
+      "frequency": 3
+    },
+    {
+      "id": "en-kilometer",
+      "form": "kilometer",
+      "display": "kilometer",
+      "language": "en",
+      "gloss": "a thousand metres",
+      "attested": true,
+      "kind": "word",
+      "family_id": "meh1",
+      "note": "From French kilomètre, kilo- 'thousand' + mètre, from Greek metron. Here -meter is the unit, not a device.",
+      "sources": [
+        {
+          "name": "Etymonline *me-",
+          "url": "https://www.etymonline.com/word/*me-"
+        }
+      ],
+      "frequency": 3
+    },
+    {
+      "id": "en-meter",
+      "form": "meter",
+      "display": "meter",
+      "language": "en",
+      "gloss": "unit of length; a measuring device; poetic measure",
+      "attested": true,
+      "kind": "word",
+      "family_id": "meh1",
+      "note": "From French mètre, from Greek metron 'measure'. The standalone noun, not the -meter suffix, so no component edge.",
+      "sources": [
+        {
+          "name": "Etymonline *me-",
+          "url": "https://www.etymonline.com/word/*me-"
+        }
+      ],
+      "frequency": 3
+    },
+    {
+      "id": "en-metric",
+      "form": "metric",
+      "display": "metric",
+      "language": "en",
+      "gloss": "relating to measurement or the metre",
+      "attested": true,
+      "kind": "word",
+      "family_id": "meh1",
+      "note": "From Greek metrikos 'of measurement', from metron. The piece on the surface is metr-, not -meter, so no component edge.",
+      "sources": [
+        {
+          "name": "Etymonline *me-",
+          "url": "https://www.etymonline.com/word/*me-"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-geometry",
+      "form": "geometry",
+      "display": "geometry",
+      "language": "en",
+      "gloss": "the mathematics of shape and space",
+      "attested": true,
+      "kind": "word",
+      "family_id": "meh1",
+      "note": "Early 14c., from Old French geometrie, from Latin geometria, from Greek geometria 'measurement of earth', gē 'earth' + -metria. The piece is -metry, not -meter, so no component edge.",
+      "sources": [
+        {
+          "name": "Etymonline *me-",
+          "url": "https://www.etymonline.com/word/*me-"
+        }
+      ],
+      "frequency": 3
+    },
+    {
+      "id": "en-symmetry",
+      "form": "symmetry",
+      "display": "symmetry",
+      "language": "en",
+      "gloss": "balanced proportion between parts",
+      "attested": true,
+      "kind": "word",
+      "family_id": "meh1",
+      "note": "1560s, from French symmétrie and Latin symmetria, from Greek symmetria 'agreement in dimensions', syn- 'together' + metron 'measure'. The piece is -metry, not -meter, so no component edge.",
+      "sources": [
+        {
+          "name": "Etymonline symmetry",
+          "url": "https://www.etymonline.com/word/symmetry"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-metronome",
+      "form": "metronome",
+      "display": "metronome",
+      "language": "en",
+      "gloss": "device marking musical tempo",
+      "attested": true,
+      "kind": "word",
+      "family_id": "meh1",
+      "note": "1815, coined from Greek metron 'measure' + nomos 'regulating'. The piece on the surface is metro-, not -meter, so no component edge.",
+      "sources": [
+        {
+          "name": "Etymonline metronome",
+          "url": "https://www.etymonline.com/word/metronome"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "pie-kar",
+      "form": "*kar-",
+      "display": "*kar-",
+      "language": "pie",
+      "gloss": "hard",
+      "attested": false,
+      "kind": "root",
+      "family_id": "kar",
+      "note": "PIE root 'hard'; its suffixed form *kre-tes- 'power, strength' is behind Greek kratos (Etymonline -crat).",
+      "sources": [
+        {
+          "name": "Etymonline -crat",
+          "url": "https://www.etymonline.com/word/-crat"
+        }
+      ]
+    },
+    {
+      "id": "grc-kratos",
+      "form": "kratos",
+      "display": "kratos",
+      "language": "grc",
+      "gloss": "strength, power, rule",
+      "attested": true,
+      "kind": "form",
+      "family_id": "kar",
+      "note": "Greek, from PIE *kre-tes- 'power, strength', suffixed form of *kar- 'hard'.",
+      "sources": [
+        {
+          "name": "Etymonline -crat",
+          "url": "https://www.etymonline.com/word/-crat"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "grc-kratia",
+      "form": "kratia",
+      "display": "kratia",
+      "language": "grc",
+      "gloss": "power, might; rule, sway",
+      "attested": true,
+      "kind": "form",
+      "family_id": "kar",
+      "note": "Greek abstract noun from kratos, as in dēmokratia.",
+      "sources": [
+        {
+          "name": "Etymonline -cracy",
+          "url": "https://www.etymonline.com/word/-cracy"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "lat-cratia",
+      "form": "-cratia",
+      "display": "-cratia",
+      "language": "la",
+      "gloss": "rule, government by",
+      "attested": true,
+      "kind": "form",
+      "family_id": "kar",
+      "note": "Medieval Latin suffixal form, from Greek -kratia; French -cratie continues it.",
+      "sources": [
+        {
+          "name": "Etymonline -cracy",
+          "url": "https://www.etymonline.com/word/-cracy"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "grc-demokratia",
+      "form": "dēmokratia",
+      "display": "dēmokratia",
+      "language": "grc",
+      "gloss": "popular government",
+      "attested": true,
+      "kind": "form",
+      "family_id": "kar",
+      "note": "Greek, dēmos 'common people' + kratos 'rule, strength'.",
+      "sources": [
+        {
+          "name": "Etymonline democracy",
+          "url": "https://www.etymonline.com/word/democracy"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "grc-aristokratia",
+      "form": "aristokratia",
+      "display": "aristokratia",
+      "language": "grc",
+      "gloss": "government or rule of the best",
+      "attested": true,
+      "kind": "form",
+      "family_id": "kar",
+      "note": "Greek, aristos 'best' + abstract noun from kratos 'rule, power'.",
+      "sources": [
+        {
+          "name": "Etymonline democracy",
+          "url": "https://www.etymonline.com/word/democracy"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "en-democrat",
+      "form": "democrat",
+      "display": "democrat",
+      "language": "en",
+      "gloss": "an adherent or advocate of democracy",
+      "attested": true,
+      "kind": "word",
+      "family_id": "kar",
+      "note": "1790, from French démocrate, back-formation from démocratie, from Greek dēmokratia. The person-noun in -crat.",
+      "sources": [
+        {
+          "name": "Etymonline democracy",
+          "url": "https://www.etymonline.com/word/democracy"
+        }
+      ],
+      "frequency": 3
+    },
+    {
+      "id": "en-aristocrat",
+      "form": "aristocrat",
+      "display": "aristocrat",
+      "language": "en",
+      "gloss": "a member of the aristocracy",
+      "attested": true,
+      "kind": "word",
+      "family_id": "kar",
+      "note": "From French aristocrate, on Greek aristokratia; the person-noun in -crat.",
+      "sources": [
+        {
+          "name": "Etymonline -crat",
+          "url": "https://www.etymonline.com/word/-crat"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-autocrat",
+      "form": "autocrat",
+      "display": "autocrat",
+      "language": "en",
+      "gloss": "an absolute ruler",
+      "attested": true,
+      "kind": "word",
+      "family_id": "kar",
+      "note": "1800, from French autocrate, from Greek autokratēs 'ruling by oneself', autos 'self' + kratia 'rule', from kratos.",
+      "sources": [
+        {
+          "name": "Etymonline autocrat",
+          "url": "https://www.etymonline.com/word/autocrat"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-bureaucrat",
+      "form": "bureaucrat",
+      "display": "bureaucrat",
+      "language": "en",
+      "gloss": "an official in a bureaucracy",
+      "attested": true,
+      "kind": "word",
+      "family_id": "kar",
+      "note": "From French bureaucrate, bureau 'office' + -crate, from Greek -kratia 'rule'. A hybrid: French first element, Greek second.",
+      "sources": [
+        {
+          "name": "Etymonline -crat",
+          "url": "https://www.etymonline.com/word/-crat"
+        }
+      ],
+      "frequency": 3
+    },
+    {
+      "id": "en-technocrat",
+      "form": "technocrat",
+      "display": "technocrat",
+      "language": "en",
+      "gloss": "an advocate of rule by technical experts",
+      "attested": true,
+      "kind": "word",
+      "family_id": "kar",
+      "note": "Coined from techno- 'skill, craft' + -crat, on technocracy.",
+      "sources": [
+        {
+          "name": "Etymonline -crat",
+          "url": "https://www.etymonline.com/word/-crat"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "en-plutocrat",
+      "form": "plutocrat",
+      "display": "plutocrat",
+      "language": "en",
+      "gloss": "a person powerful through wealth",
+      "attested": true,
+      "kind": "word",
+      "family_id": "kar",
+      "note": "Coined from Greek ploutos 'wealth' + -crat, on plutocracy.",
+      "sources": [
+        {
+          "name": "Etymonline -crat",
+          "url": "https://www.etymonline.com/word/-crat"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "en-democracy",
+      "form": "democracy",
+      "display": "democracy",
+      "language": "en",
+      "gloss": "government by the people",
+      "attested": true,
+      "kind": "word",
+      "family_id": "kar",
+      "note": "1570s, from French démocratie, from Medieval Latin democratia, from Greek dēmokratia. The ending is -cracy, not -crat, so no component edge.",
+      "sources": [
+        {
+          "name": "Etymonline democracy",
+          "url": "https://www.etymonline.com/word/democracy"
+        }
+      ],
+      "frequency": 3
+    },
+    {
+      "id": "en-aristocracy",
+      "form": "aristocracy",
+      "display": "aristocracy",
+      "language": "en",
+      "gloss": "government by the best or noblest",
+      "attested": true,
+      "kind": "word",
+      "family_id": "kar",
+      "note": "1560s, from French aristocracie, from Late Latin aristocratia, from Greek aristokratia. The ending is -cracy, not -crat, so no component edge.",
+      "sources": [
+        {
+          "name": "Etymonline democracy",
+          "url": "https://www.etymonline.com/word/democracy"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-autocracy",
+      "form": "autocracy",
+      "display": "autocracy",
+      "language": "en",
+      "gloss": "government by one person with absolute power",
+      "attested": true,
+      "kind": "word",
+      "family_id": "kar",
+      "note": "From Greek autokrateia, autos 'self' + kratos 'rule'. The ending is -cracy, not -crat, so no component edge.",
+      "sources": [
+        {
+          "name": "Etymonline -cracy",
+          "url": "https://www.etymonline.com/word/-cracy"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-bureaucracy",
+      "form": "bureaucracy",
+      "display": "bureaucracy",
+      "language": "en",
+      "gloss": "government by officials and departments",
+      "attested": true,
+      "kind": "word",
+      "family_id": "kar",
+      "note": "From French bureaucratie, bureau 'office' + -cratie, from Greek -kratia 'rule'. The ending is -cracy, not -crat, so no component edge.",
+      "sources": [
+        {
+          "name": "Etymonline -cracy",
+          "url": "https://www.etymonline.com/word/-cracy"
+        }
+      ],
+      "frequency": 3
+    },
+    {
+      "id": "en-theocracy",
+      "form": "theocracy",
+      "display": "theocracy",
+      "language": "en",
+      "gloss": "government by priests or divine authority",
+      "attested": true,
+      "kind": "word",
+      "family_id": "kar",
+      "note": "From Greek theokratia, theos 'god' + kratos 'rule', via Medieval Latin theocratia. The ending is -cracy, not -crat, so no component edge.",
+      "sources": [
+        {
+          "name": "Etymonline -cracy",
+          "url": "https://www.etymonline.com/word/-cracy"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "en-plutocracy",
+      "form": "plutocracy",
+      "display": "plutocracy",
+      "language": "en",
+      "gloss": "government by the wealthy",
+      "attested": true,
+      "kind": "word",
+      "family_id": "kar",
+      "note": "From Greek ploutokratia, ploutos 'wealth' + kratos 'rule'. The ending is -cracy, not -crat, so no component edge.",
+      "sources": [
+        {
+          "name": "Etymonline -cracy",
+          "url": "https://www.etymonline.com/word/-cracy"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "pie-bhegw",
+      "form": "*bʰegʷ-",
+      "display": "*bʰegʷ-",
+      "language": "pie",
+      "gloss": "to run, flee",
+      "attested": false,
+      "kind": "root",
+      "family_id": "bhegw",
+      "note": "PIE root behind Greek phobos 'flight, fear'. Etymonline writes *bhegw- 'to run'.",
+      "sources": [
+        {
+          "name": "Etymonline phobia",
+          "url": "https://www.etymonline.com/word/phobia"
+        }
+      ]
+    },
+    {
+      "id": "grc-phobos",
+      "form": "phobos",
+      "display": "phobos",
+      "language": "grc",
+      "gloss": "fear, panic fear, terror; originally flight",
+      "attested": true,
+      "kind": "form",
+      "family_id": "bhegw",
+      "note": "Greek; in Homer only 'flight', later the common word for 'fear' via panic flight.",
+      "sources": [
+        {
+          "name": "Etymonline phobia",
+          "url": "https://www.etymonline.com/word/phobia"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "grc-phobein",
+      "form": "phobein",
+      "display": "phobein",
+      "language": "grc",
+      "gloss": "to put to flight; to frighten",
+      "attested": true,
+      "kind": "form",
+      "family_id": "bhegw",
+      "note": "Greek verb beside phobos.",
+      "sources": [
+        {
+          "name": "Etymonline -phobe",
+          "url": "https://www.etymonline.com/word/-phobe"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "grc-phobia",
+      "form": "-phobia",
+      "display": "-phobia",
+      "language": "grc",
+      "gloss": "panic fear of",
+      "attested": true,
+      "kind": "form",
+      "family_id": "bhegw",
+      "note": "Greek combining form, phob- + -ia; the stem is phob-, -phobia the abstract noun.",
+      "sources": [
+        {
+          "name": "Etymonline -phobia",
+          "url": "https://www.etymonline.com/word/-phobia"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "en-phobia",
+      "form": "phobia",
+      "display": "phobia",
+      "language": "en",
+      "gloss": "an irrational fear or aversion",
+      "attested": true,
+      "kind": "word",
+      "family_id": "bhegw",
+      "note": "1786, abstracted from compounds in -phobia, from Greek phobos 'fear, panic fear, terror', originally 'flight'.",
+      "sources": [
+        {
+          "name": "Etymonline phobia",
+          "url": "https://www.etymonline.com/word/phobia"
+        }
+      ],
+      "frequency": 3
+    },
+    {
+      "id": "en-phobic",
+      "form": "phobic",
+      "display": "phobic",
+      "language": "en",
+      "gloss": "having an irrational fear; averse",
+      "attested": true,
+      "kind": "word",
+      "family_id": "bhegw",
+      "note": "From -phobia / Greek phobos 'fear' + -ic.",
+      "sources": [
+        {
+          "name": "Etymonline -phobia",
+          "url": "https://www.etymonline.com/word/-phobia"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-xenophobe",
+      "form": "xenophobe",
+      "display": "xenophobe",
+      "language": "en",
+      "gloss": "one who fears or hates foreigners",
+      "attested": true,
+      "kind": "word",
+      "family_id": "bhegw",
+      "note": "From xeno- 'foreign' + -phobe 'one who dreads, fears, or hates', from Greek -phobos 'fearing'.",
+      "sources": [
+        {
+          "name": "Etymonline -phobe",
+          "url": "https://www.etymonline.com/word/-phobe"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-xenophobia",
+      "form": "xenophobia",
+      "display": "xenophobia",
+      "language": "en",
+      "gloss": "fear or hatred of foreigners",
+      "attested": true,
+      "kind": "word",
+      "family_id": "bhegw",
+      "note": "Coined from xeno- 'foreign' + -phobia 'panic fear of'.",
+      "sources": [
+        {
+          "name": "Etymonline -phobia",
+          "url": "https://www.etymonline.com/word/-phobia"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-hydrophobia",
+      "form": "hydrophobia",
+      "display": "hydrophobia",
+      "language": "en",
+      "gloss": "fear of water; rabies",
+      "attested": true,
+      "kind": "word",
+      "family_id": "bhegw",
+      "note": "From Greek hydro- 'water' + -phobia 'fear'; the old name for rabies, from the sufferer's aversion to water.",
+      "sources": [
+        {
+          "name": "Etymonline -phobia",
+          "url": "https://www.etymonline.com/word/-phobia"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "en-hydrophobe",
+      "form": "hydrophobe",
+      "display": "hydrophobe",
+      "language": "en",
+      "gloss": "a substance that repels water",
+      "attested": true,
+      "kind": "word",
+      "family_id": "bhegw",
+      "note": "Coined from hydro- 'water' + -phobe 'fearing': in chemistry, water-repelling.",
+      "sources": [
+        {
+          "name": "Etymonline -phobe",
+          "url": "https://www.etymonline.com/word/-phobe"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "en-arachnophobia",
+      "form": "arachnophobia",
+      "display": "arachnophobia",
+      "language": "en",
+      "gloss": "fear of spiders",
+      "attested": true,
+      "kind": "word",
+      "family_id": "bhegw",
+      "note": "Coined from Greek arakhnē 'spider' + -phobia 'fear'.",
+      "sources": [
+        {
+          "name": "Etymonline -phobia",
+          "url": "https://www.etymonline.com/word/-phobia"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-claustrophobia",
+      "form": "claustrophobia",
+      "display": "claustrophobia",
+      "language": "en",
+      "gloss": "fear of being shut in a confined space",
+      "attested": true,
+      "kind": "word",
+      "family_id": "bhegw",
+      "note": "Coined 1879 by Benjamin Ball, from Latin claustrum 'a place shut in' + -phobia 'fear'. A Latin-Greek hybrid.",
+      "sources": [
+        {
+          "name": "Etymonline -phobia",
+          "url": "https://www.etymonline.com/word/-phobia"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-agoraphobia",
+      "form": "agoraphobia",
+      "display": "agoraphobia",
+      "language": "en",
+      "gloss": "fear of open or public spaces",
+      "attested": true,
+      "kind": "word",
+      "family_id": "bhegw",
+      "note": "Coined 1871 by Carl Westphal, from Greek agora 'assembly, marketplace' + -phobia 'fear'.",
+      "sources": [
+        {
+          "name": "Etymonline -phobia",
+          "url": "https://www.etymonline.com/word/-phobia"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "en-acrophobia",
+      "form": "acrophobia",
+      "display": "acrophobia",
+      "language": "en",
+      "gloss": "morbid fear of heights",
+      "attested": true,
+      "kind": "word",
+      "family_id": "bhegw",
+      "note": "1887, medical Latin, from Greek akros 'topmost' + -phobia 'fear'.",
+      "sources": [
+        {
+          "name": "Etymonline -phobia",
+          "url": "https://www.etymonline.com/word/-phobia"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "grc-philos",
+      "form": "philos",
+      "display": "philos",
+      "language": "grc",
+      "gloss": "dear, loved, beloved; a friend",
+      "attested": true,
+      "kind": "root",
+      "family_id": "phil",
+      "note": "Greek philos, from philein 'to love', a word of unknown origin (Etymonline philo-). No PIE root is claimed; the family is rooted at the Greek form.",
+      "sources": [
+        {
+          "name": "Etymonline philo-",
+          "url": "https://www.etymonline.com/word/philo-"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "grc-philein",
+      "form": "philein",
+      "display": "philein",
+      "language": "grc",
+      "gloss": "to love, regard with affection",
+      "attested": true,
+      "kind": "form",
+      "family_id": "phil",
+      "note": "Greek verb, of unknown origin.",
+      "sources": [
+        {
+          "name": "Etymonline philo-",
+          "url": "https://www.etymonline.com/word/philo-"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "grc-philosophia",
+      "form": "philosophia",
+      "display": "philosophia",
+      "language": "grc",
+      "gloss": "love of wisdom",
+      "attested": true,
+      "kind": "form",
+      "family_id": "phil",
+      "note": "Greek, philos 'loving' + sophia 'wisdom, knowledge'.",
+      "sources": [
+        {
+          "name": "Etymonline philo-",
+          "url": "https://www.etymonline.com/word/philo-"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "lat-philosophia",
+      "form": "philosophia",
+      "display": "philosophia",
+      "language": "la",
+      "gloss": "philosophy, love of wisdom",
+      "attested": true,
+      "kind": "form",
+      "family_id": "phil",
+      "note": "Latin, from Greek philosophia.",
+      "sources": [
+        {
+          "name": "Etymonline philo-",
+          "url": "https://www.etymonline.com/word/philo-"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "en-philosophy",
+      "form": "philosophy",
+      "display": "philosophy",
+      "language": "en",
+      "gloss": "the study of fundamental questions; love of wisdom",
+      "attested": true,
+      "kind": "word",
+      "family_id": "phil",
+      "note": "From Old French filosofie, from Latin philosophia, from Greek philosophia 'love of wisdom', philos 'loving' + sophia 'wisdom'.",
+      "sources": [
+        {
+          "name": "Etymonline philo-",
+          "url": "https://www.etymonline.com/word/philo-"
+        }
+      ],
+      "frequency": 3
+    },
+    {
+      "id": "en-philosopher",
+      "form": "philosopher",
+      "display": "philosopher",
+      "language": "en",
+      "gloss": "one who studies philosophy",
+      "attested": true,
+      "kind": "word",
+      "family_id": "phil",
+      "note": "From Greek philosophos 'lover of wisdom', philos 'loving' + sophos 'wise', via Latin and Old French.",
+      "sources": [
+        {
+          "name": "Etymonline philo-",
+          "url": "https://www.etymonline.com/word/philo-"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-philology",
+      "form": "philology",
+      "display": "philology",
+      "language": "en",
+      "gloss": "the study of language in historical sources",
+      "attested": true,
+      "kind": "word",
+      "family_id": "phil",
+      "note": "From Greek philologia 'love of words, love of learning', philos 'loving' + logos 'word', via Latin and French.",
+      "sources": [
+        {
+          "name": "Etymonline philo-",
+          "url": "https://www.etymonline.com/word/philo-"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "en-philanthropy",
+      "form": "philanthropy",
+      "display": "philanthropy",
+      "language": "en",
+      "gloss": "love of humanity; charitable giving",
+      "attested": true,
+      "kind": "word",
+      "family_id": "phil",
+      "note": "From Greek philanthrōpia 'love of humankind', philos 'loving' + anthrōpos 'human being', via Latin.",
+      "sources": [
+        {
+          "name": "Etymonline philo-",
+          "url": "https://www.etymonline.com/word/philo-"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-philharmonic",
+      "form": "philharmonic",
+      "display": "philharmonic",
+      "language": "en",
+      "gloss": "loving harmony or music",
+      "attested": true,
+      "kind": "word",
+      "family_id": "phil",
+      "note": "1813, from French philharmonique, from Italian filarmonico, from Greek philos 'loving' + ta harmonika 'theory of harmony, music'.",
+      "sources": [
+        {
+          "name": "Etymonline philharmonic",
+          "url": "https://www.etymonline.com/word/philharmonic"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-philadelphia",
+      "form": "philadelphia",
+      "display": "Philadelphia",
+      "language": "en",
+      "gloss": "city in Pennsylvania, 'brotherly love'",
+      "attested": true,
+      "kind": "word",
+      "family_id": "phil",
+      "note": "Name from Greek philos 'loving' + adelphos 'brother': brotherly love.",
+      "sources": [
+        {
+          "name": "Etymonline philo-",
+          "url": "https://www.etymonline.com/word/philo-"
+        }
+      ],
+      "frequency": 2
+    },
+    {
+      "id": "en-philately",
+      "form": "philately",
+      "display": "philately",
+      "language": "en",
+      "gloss": "the collecting and study of postage stamps",
+      "attested": true,
+      "kind": "word",
+      "family_id": "phil",
+      "note": "Coined from philos 'loving' + ateleia 'exemption from tax': love of the tax-exempt (prepaid) stamp.",
+      "sources": [
+        {
+          "name": "Etymonline philo-",
+          "url": "https://www.etymonline.com/word/philo-"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "en-bibliophile",
+      "form": "bibliophile",
+      "display": "bibliophile",
+      "language": "en",
+      "gloss": "a lover and collector of books",
+      "attested": true,
+      "kind": "word",
+      "family_id": "phil",
+      "note": "Coined from biblio- 'book' + -phile 'loving', from Greek philos. The piece stands at the end here.",
+      "sources": [
+        {
+          "name": "Etymonline philo-",
+          "url": "https://www.etymonline.com/word/philo-"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "en-philander",
+      "form": "philander",
+      "display": "philander",
+      "language": "en",
+      "gloss": "to carry on love affairs frivolously",
+      "attested": true,
+      "kind": "word",
+      "family_id": "phil",
+      "note": "From Greek philandros 'loving men', philos 'loving' + anēr 'man'; the sense shifted to a man trifling with love.",
+      "sources": [
+        {
+          "name": "Etymonline philo-",
+          "url": "https://www.etymonline.com/word/philo-"
+        }
+      ],
+      "frequency": 1
+    },
+    {
+      "id": "en-anglophile",
+      "form": "anglophile",
+      "display": "anglophile",
+      "language": "en",
+      "gloss": "an admirer of England or English things",
+      "attested": true,
+      "kind": "word",
+      "family_id": "phil",
+      "note": "Coined from Anglo- 'English' + -phile 'loving', from Greek philos. The piece stands at the end here.",
+      "sources": [
+        {
+          "name": "Etymonline philo-",
+          "url": "https://www.etymonline.com/word/philo-"
+        }
+      ],
+      "frequency": 1
+    }
+  ],
+  "edges": [
+    {
+      "id": "pie-gwher--grc-thermos--inherited",
+      "from": "pie-gwher",
+      "to": "grc-thermos",
+      "type": "inherited",
+      "confidence": "reconstructed",
+      "note": "Reconstructed link, Greek form itself is attested.",
+      "sources": [
+        {
+          "name": "Etymonline thermo-",
+          "url": "https://www.etymonline.com/word/thermo-"
+        }
+      ]
+    },
+    {
+      "id": "grc-thermos--grc-therme--derived",
+      "from": "grc-thermos",
+      "to": "grc-therme",
+      "type": "derived",
+      "confidence": "probable",
+      "note": "Greek thermē 'heat', the noun beside thermos 'hot, warm'.",
+      "sources": [
+        {
+          "name": "Etymonline thermo-",
+          "url": "https://www.etymonline.com/word/thermo-"
+        }
+      ]
+    },
+    {
+      "id": "grc-therme--lat-thermae--borrowed",
+      "from": "grc-therme",
+      "to": "lat-thermae",
+      "type": "borrowed",
+      "confidence": "probable",
+      "note": "Latin thermae 'hot baths', from Greek thermai 'hot springs'.",
+      "sources": [
+        {
+          "name": "Etymonline thermo-",
+          "url": "https://www.etymonline.com/word/thermo-"
+        }
+      ]
+    },
+    {
+      "id": "grc-therme--en-thermal--borrowed",
+      "from": "grc-therme",
+      "to": "en-thermal",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "1756, from Greek thermē 'heat' + -al.",
+      "sources": [
+        {
+          "name": "Etymonline thermo-",
+          "url": "https://www.etymonline.com/word/thermo-"
+        }
+      ]
+    },
+    {
+      "id": "aff-therm--en-thermal--component",
+      "from": "aff-therm",
+      "to": "en-thermal",
+      "type": "component",
+      "confidence": "attested",
+      "note": "therm- 'heat' in thermal.",
+      "sources": [
+        {
+          "name": "Etymonline thermo-",
+          "url": "https://www.etymonline.com/word/thermo-"
+        }
+      ]
+    },
+    {
+      "id": "grc-thermos--en-thermometer--borrowed",
+      "from": "grc-thermos",
+      "to": "en-thermometer",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "1630s, from French thermomètre, coined by Jean Leuréchon from Greek thermos 'hot' + metron 'measure'. The -meter piece is added in batch 03.",
+      "sources": [
+        {
+          "name": "Etymonline thermometer",
+          "url": "https://www.etymonline.com/word/thermometer"
+        }
+      ]
+    },
+    {
+      "id": "aff-therm--en-thermometer--component",
+      "from": "aff-therm",
+      "to": "en-thermometer",
+      "type": "component",
+      "confidence": "attested",
+      "note": "therm- 'heat' in thermometer.",
+      "sources": [
+        {
+          "name": "Etymonline thermometer",
+          "url": "https://www.etymonline.com/word/thermometer"
+        }
+      ]
+    },
+    {
+      "id": "grc-thermos--en-thermostat--borrowed",
+      "from": "grc-thermos",
+      "to": "en-thermostat",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "1831, from thermo- 'temperature, heat' + -stat 'device for stabilizing or regulating'.",
+      "sources": [
+        {
+          "name": "Etymonline thermostat",
+          "url": "https://www.etymonline.com/word/thermostat"
+        }
+      ]
+    },
+    {
+      "id": "aff-therm--en-thermostat--component",
+      "from": "aff-therm",
+      "to": "en-thermostat",
+      "type": "component",
+      "confidence": "attested",
+      "note": "therm- 'heat' in thermostat.",
+      "sources": [
+        {
+          "name": "Etymonline thermostat",
+          "url": "https://www.etymonline.com/word/thermostat"
+        }
+      ]
+    },
+    {
+      "id": "grc-therme--en-hypothermia--borrowed",
+      "from": "grc-therme",
+      "to": "en-hypothermia",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Modern coinage: hypo- 'under' + Greek thermē 'heat' + -ia.",
+      "sources": [
+        {
+          "name": "Etymonline *gwher-",
+          "url": "https://www.etymonline.com/word/*gwher-"
+        }
+      ]
+    },
+    {
+      "id": "aff-therm--en-hypothermia--component",
+      "from": "aff-therm",
+      "to": "en-hypothermia",
+      "type": "component",
+      "confidence": "attested",
+      "note": "therm- 'heat' in hypothermia.",
+      "sources": [
+        {
+          "name": "Etymonline *gwher-",
+          "url": "https://www.etymonline.com/word/*gwher-"
+        }
+      ]
+    },
+    {
+      "id": "grc-therme--en-hyperthermia--borrowed",
+      "from": "grc-therme",
+      "to": "en-hyperthermia",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Modern coinage: hyper- 'over' + Greek thermē 'heat' + -ia.",
+      "sources": [
+        {
+          "name": "Etymonline thermo-",
+          "url": "https://www.etymonline.com/word/thermo-"
+        }
+      ]
+    },
+    {
+      "id": "aff-therm--en-hyperthermia--component",
+      "from": "aff-therm",
+      "to": "en-hyperthermia",
+      "type": "component",
+      "confidence": "attested",
+      "note": "therm- 'heat' in hyperthermia.",
+      "sources": [
+        {
+          "name": "Etymonline thermo-",
+          "url": "https://www.etymonline.com/word/thermo-"
+        }
+      ]
+    },
+    {
+      "id": "grc-thermos--en-thermodynamics--borrowed",
+      "from": "grc-thermos",
+      "to": "en-thermodynamics",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Coined from thermo- 'heat' + dynamics.",
+      "sources": [
+        {
+          "name": "Etymonline thermo-",
+          "url": "https://www.etymonline.com/word/thermo-"
+        }
+      ]
+    },
+    {
+      "id": "aff-therm--en-thermodynamics--component",
+      "from": "aff-therm",
+      "to": "en-thermodynamics",
+      "type": "component",
+      "confidence": "attested",
+      "note": "therm- 'heat' in thermodynamics.",
+      "sources": [
+        {
+          "name": "Etymonline thermo-",
+          "url": "https://www.etymonline.com/word/thermo-"
+        }
+      ]
+    },
+    {
+      "id": "grc-thermos--en-exothermic--borrowed",
+      "from": "grc-thermos",
+      "to": "en-exothermic",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Coined from exo- 'outside' + Greek thermos 'hot' + -ic.",
+      "sources": [
+        {
+          "name": "Etymonline thermo-",
+          "url": "https://www.etymonline.com/word/thermo-"
+        }
+      ]
+    },
+    {
+      "id": "aff-therm--en-exothermic--component",
+      "from": "aff-therm",
+      "to": "en-exothermic",
+      "type": "component",
+      "confidence": "attested",
+      "note": "therm- 'heat' in exothermic.",
+      "sources": [
+        {
+          "name": "Etymonline thermo-",
+          "url": "https://www.etymonline.com/word/thermo-"
+        }
+      ]
+    },
+    {
+      "id": "grc-thermos--en-endothermic--borrowed",
+      "from": "grc-thermos",
+      "to": "en-endothermic",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Coined from endo- 'within' + Greek thermos 'hot' + -ic.",
+      "sources": [
+        {
+          "name": "Etymonline thermo-",
+          "url": "https://www.etymonline.com/word/thermo-"
+        }
+      ]
+    },
+    {
+      "id": "aff-therm--en-endothermic--component",
+      "from": "aff-therm",
+      "to": "en-endothermic",
+      "type": "component",
+      "confidence": "attested",
+      "note": "therm- 'heat' in endothermic.",
+      "sources": [
+        {
+          "name": "Etymonline thermo-",
+          "url": "https://www.etymonline.com/word/thermo-"
+        }
+      ]
+    },
+    {
+      "id": "grc-thermos--en-thermos--borrowed",
+      "from": "grc-thermos",
+      "to": "en-thermos",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Trademark registered in Britain 1907 for Dewar's vacuum flask, from Greek thermos 'hot'; now generic.",
+      "sources": [
+        {
+          "name": "Etymonline Thermos",
+          "url": "https://www.etymonline.com/word/Thermos"
+        }
+      ]
+    },
+    {
+      "id": "aff-therm--en-thermos--component",
+      "from": "aff-therm",
+      "to": "en-thermos",
+      "type": "component",
+      "confidence": "attested",
+      "note": "therm- 'heat' in thermos.",
+      "sources": [
+        {
+          "name": "Etymonline Thermos",
+          "url": "https://www.etymonline.com/word/Thermos"
+        }
+      ]
+    },
+    {
+      "id": "en-thermal--en-geothermal--derived",
+      "from": "en-thermal",
+      "to": "en-geothermal",
+      "type": "derived",
+      "confidence": "attested",
+      "note": "English coinage, geo- + thermal.",
+      "sources": [
+        {
+          "name": "Etymonline thermo-",
+          "url": "https://www.etymonline.com/word/thermo-"
+        }
+      ]
+    },
+    {
+      "id": "aff-therm--en-geothermal--component",
+      "from": "aff-therm",
+      "to": "en-geothermal",
+      "type": "component",
+      "confidence": "attested",
+      "note": "therm- 'heat' inside thermal.",
+      "sources": [
+        {
+          "name": "Etymonline thermo-",
+          "url": "https://www.etymonline.com/word/thermo-"
+        }
+      ]
+    },
+    {
+      "id": "grc-khronos--grc-khronikos--derived",
+      "from": "grc-khronos",
+      "to": "grc-khronikos",
+      "type": "derived",
+      "confidence": "attested",
+      "note": "Greek khronikos 'of time', from khronos.",
+      "sources": [
+        {
+          "name": "Etymonline chronic",
+          "url": "https://www.etymonline.com/word/chronic"
+        }
+      ]
+    },
+    {
+      "id": "grc-khronikos--lat-chronicus--borrowed",
+      "from": "grc-khronikos",
+      "to": "lat-chronicus",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Latin chronicus, from Greek khronikos.",
+      "sources": [
+        {
+          "name": "Etymonline chronic",
+          "url": "https://www.etymonline.com/word/chronic"
+        }
+      ]
+    },
+    {
+      "id": "grc-khronikos--lat-chronica--borrowed",
+      "from": "grc-khronikos",
+      "to": "lat-chronica",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Latin chronica, from Greek ta khronika 'the annals'.",
+      "sources": [
+        {
+          "name": "Etymonline chronicle",
+          "url": "https://www.etymonline.com/word/chronicle"
+        }
+      ]
+    },
+    {
+      "id": "grc-khronos--grc-synkhronos--derived",
+      "from": "grc-khronos",
+      "to": "grc-synkhronos",
+      "type": "derived",
+      "confidence": "attested",
+      "note": "Greek synkhronos, syn- 'together' + khronos 'time'.",
+      "sources": [
+        {
+          "name": "Etymonline chrono-",
+          "url": "https://www.etymonline.com/word/chrono-"
+        }
+      ]
+    },
+    {
+      "id": "lat-chronicus--en-chronic--borrowed",
+      "from": "lat-chronicus",
+      "to": "en-chronic",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Early 15c., from Old French chronique and directly from Latin chronicus, from Greek khronikos 'of time'.",
+      "sources": [
+        {
+          "name": "Etymonline chronic",
+          "url": "https://www.etymonline.com/word/chronic"
+        }
+      ]
+    },
+    {
+      "id": "aff-chron--en-chronic--component",
+      "from": "aff-chron",
+      "to": "en-chronic",
+      "type": "component",
+      "confidence": "attested",
+      "note": "chron- 'time' in chronic.",
+      "sources": [
+        {
+          "name": "Etymonline chronic",
+          "url": "https://www.etymonline.com/word/chronic"
+        }
+      ]
+    },
+    {
+      "id": "lat-chronica--en-chronicle--borrowed",
+      "from": "lat-chronica",
+      "to": "en-chronicle",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "c. 1300, from Anglo-French cronicle, Old French cronique, from Latin chronica, from Greek ta khronika 'the annals'.",
+      "sources": [
+        {
+          "name": "Etymonline chronicle",
+          "url": "https://www.etymonline.com/word/chronicle"
+        }
+      ]
+    },
+    {
+      "id": "aff-chron--en-chronicle--component",
+      "from": "aff-chron",
+      "to": "en-chronicle",
+      "type": "component",
+      "confidence": "attested",
+      "note": "chron- 'time' in chronicle.",
+      "sources": [
+        {
+          "name": "Etymonline chronicle",
+          "url": "https://www.etymonline.com/word/chronicle"
+        }
+      ]
+    },
+    {
+      "id": "grc-khronos--en-chronology--borrowed",
+      "from": "grc-khronos",
+      "to": "en-chronology",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Coined from chrono- 'time' + -logy 'study of'.",
+      "sources": [
+        {
+          "name": "Etymonline chrono-",
+          "url": "https://www.etymonline.com/word/chrono-"
+        }
+      ]
+    },
+    {
+      "id": "aff-chron--en-chronology--component",
+      "from": "aff-chron",
+      "to": "en-chronology",
+      "type": "component",
+      "confidence": "attested",
+      "note": "chron- 'time' in chronology.",
+      "sources": [
+        {
+          "name": "Etymonline chrono-",
+          "url": "https://www.etymonline.com/word/chrono-"
+        }
+      ]
+    },
+    {
+      "id": "grc-khronos--en-chronological--borrowed",
+      "from": "grc-khronos",
+      "to": "en-chronological",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From chronology + -ical; chrono- 'time' inside it.",
+      "sources": [
+        {
+          "name": "Etymonline chrono-",
+          "url": "https://www.etymonline.com/word/chrono-"
+        }
+      ]
+    },
+    {
+      "id": "aff-chron--en-chronological--component",
+      "from": "aff-chron",
+      "to": "en-chronological",
+      "type": "component",
+      "confidence": "attested",
+      "note": "chron- 'time' in chronological.",
+      "sources": [
+        {
+          "name": "Etymonline chrono-",
+          "url": "https://www.etymonline.com/word/chrono-"
+        }
+      ]
+    },
+    {
+      "id": "grc-khronos--en-anachronism--borrowed",
+      "from": "grc-khronos",
+      "to": "en-anachronism",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "1640s, from Latin anachronismus, from Greek anakhronismos, from ana 'against' + khronos 'time'.",
+      "sources": [
+        {
+          "name": "Etymonline anachronism",
+          "url": "https://www.etymonline.com/word/anachronism"
+        }
+      ]
+    },
+    {
+      "id": "aff-chron--en-anachronism--component",
+      "from": "aff-chron",
+      "to": "en-anachronism",
+      "type": "component",
+      "confidence": "attested",
+      "note": "chron- 'time' in anachronism.",
+      "sources": [
+        {
+          "name": "Etymonline anachronism",
+          "url": "https://www.etymonline.com/word/anachronism"
+        }
+      ]
+    },
+    {
+      "id": "grc-synkhronos--en-synchronize--borrowed",
+      "from": "grc-synkhronos",
+      "to": "en-synchronize",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Greek synkhronos 'happening at the same time' + -ize.",
+      "sources": [
+        {
+          "name": "Etymonline chrono-",
+          "url": "https://www.etymonline.com/word/chrono-"
+        }
+      ]
+    },
+    {
+      "id": "aff-chron--en-synchronize--component",
+      "from": "aff-chron",
+      "to": "en-synchronize",
+      "type": "component",
+      "confidence": "attested",
+      "note": "chron- 'time' in synchronize.",
+      "sources": [
+        {
+          "name": "Etymonline chrono-",
+          "url": "https://www.etymonline.com/word/chrono-"
+        }
+      ]
+    },
+    {
+      "id": "grc-synkhronos--en-synchronous--borrowed",
+      "from": "grc-synkhronos",
+      "to": "en-synchronous",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "1660s, from Late Latin synchronus, from Greek synkhronos, syn- 'together' + khronos 'time'.",
+      "sources": [
+        {
+          "name": "Etymonline chrono-",
+          "url": "https://www.etymonline.com/word/chrono-"
+        }
+      ]
+    },
+    {
+      "id": "aff-chron--en-synchronous--component",
+      "from": "aff-chron",
+      "to": "en-synchronous",
+      "type": "component",
+      "confidence": "attested",
+      "note": "chron- 'time' in synchronous.",
+      "sources": [
+        {
+          "name": "Etymonline chrono-",
+          "url": "https://www.etymonline.com/word/chrono-"
+        }
+      ]
+    },
+    {
+      "id": "grc-khronos--en-chronometer--borrowed",
+      "from": "grc-khronos",
+      "to": "en-chronometer",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "1735, from chrono- 'time' + -meter 'device for measuring'. The -meter piece is added in batch 03.",
+      "sources": [
+        {
+          "name": "Etymonline chronometer",
+          "url": "https://www.etymonline.com/word/chronometer"
+        }
+      ]
+    },
+    {
+      "id": "aff-chron--en-chronometer--component",
+      "from": "aff-chron",
+      "to": "en-chronometer",
+      "type": "component",
+      "confidence": "attested",
+      "note": "chron- 'time' in chronometer.",
+      "sources": [
+        {
+          "name": "Etymonline chronometer",
+          "url": "https://www.etymonline.com/word/chronometer"
+        }
+      ]
+    },
+    {
+      "id": "grc-khronos--en-diachronic--borrowed",
+      "from": "grc-khronos",
+      "to": "en-diachronic",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "1857, from Greek dia 'throughout' + khronos 'time'.",
+      "sources": [
+        {
+          "name": "Etymonline diachronic",
+          "url": "https://www.etymonline.com/word/diachronic"
+        }
+      ]
+    },
+    {
+      "id": "aff-chron--en-diachronic--component",
+      "from": "aff-chron",
+      "to": "en-diachronic",
+      "type": "component",
+      "confidence": "attested",
+      "note": "chron- 'time' in diachronic.",
+      "sources": [
+        {
+          "name": "Etymonline diachronic",
+          "url": "https://www.etymonline.com/word/diachronic"
+        }
+      ]
+    },
+    {
+      "id": "grc-synkhronos--en-synchronic--borrowed",
+      "from": "grc-synkhronos",
+      "to": "en-synchronic",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Coined on Greek synkhronos 'happening at the same time'; the linguistics sense pairs with diachronic.",
+      "sources": [
+        {
+          "name": "Etymonline chrono-",
+          "url": "https://www.etymonline.com/word/chrono-"
+        }
+      ]
+    },
+    {
+      "id": "aff-chron--en-synchronic--component",
+      "from": "aff-chron",
+      "to": "en-synchronic",
+      "type": "component",
+      "confidence": "attested",
+      "note": "chron- 'time' in synchronic.",
+      "sources": [
+        {
+          "name": "Etymonline chrono-",
+          "url": "https://www.etymonline.com/word/chrono-"
+        }
+      ]
+    },
+    {
+      "id": "grc-khronos--en-crony--borrowed",
+      "from": "grc-khronos",
+      "to": "en-crony",
+      "type": "borrowed",
+      "confidence": "probable",
+      "note": "Probably from Greek khronios 'long-lasting', from khronos 'time'.",
+      "sources": [
+        {
+          "name": "Etymonline crony",
+          "url": "https://www.etymonline.com/word/crony"
+        }
+      ]
+    },
+    {
+      "id": "grc-morphe--grc-amorphos--derived",
+      "from": "grc-morphe",
+      "to": "grc-amorphos",
+      "type": "derived",
+      "confidence": "attested",
+      "note": "Greek amorphos, a- 'without' + morphē 'form'.",
+      "sources": [
+        {
+          "name": "Etymonline amorphous",
+          "url": "https://www.etymonline.com/word/amorphous"
+        }
+      ]
+    },
+    {
+      "id": "grc-morphe--grc-metamorphosis--derived",
+      "from": "grc-morphe",
+      "to": "grc-metamorphosis",
+      "type": "derived",
+      "confidence": "attested",
+      "note": "Greek metamorphōsis, meta- 'change' + morphē 'form'.",
+      "sources": [
+        {
+          "name": "Etymonline morph",
+          "url": "https://www.etymonline.com/word/morph"
+        }
+      ]
+    },
+    {
+      "id": "grc-metamorphosis--lat-metamorphosis--borrowed",
+      "from": "grc-metamorphosis",
+      "to": "lat-metamorphosis",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Latin metamorphosis, from Greek metamorphōsis.",
+      "sources": [
+        {
+          "name": "Etymonline morph",
+          "url": "https://www.etymonline.com/word/morph"
+        }
+      ]
+    },
+    {
+      "id": "grc-morphe--grc-morpheus--derived",
+      "from": "grc-morphe",
+      "to": "grc-morpheus",
+      "type": "derived",
+      "confidence": "attested",
+      "note": "Morpheus, literally 'the maker of shapes', from morphē.",
+      "sources": [
+        {
+          "name": "Etymonline morph",
+          "url": "https://www.etymonline.com/word/morph"
+        }
+      ]
+    },
+    {
+      "id": "lat-metamorphosis--en-metamorphosis--borrowed",
+      "from": "lat-metamorphosis",
+      "to": "en-metamorphosis",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "1530s, from Latin metamorphosis, from Greek metamorphōsis 'a transforming', meta- 'change' + morphē 'form'.",
+      "sources": [
+        {
+          "name": "Etymonline morph",
+          "url": "https://www.etymonline.com/word/morph"
+        }
+      ]
+    },
+    {
+      "id": "aff-morph--en-metamorphosis--component",
+      "from": "aff-morph",
+      "to": "en-metamorphosis",
+      "type": "component",
+      "confidence": "attested",
+      "note": "morph- 'form, shape' in metamorphosis.",
+      "sources": [
+        {
+          "name": "Etymonline morph",
+          "url": "https://www.etymonline.com/word/morph"
+        }
+      ]
+    },
+    {
+      "id": "grc-amorphos--en-amorphous--borrowed",
+      "from": "grc-amorphos",
+      "to": "en-amorphous",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "1731, from Modern Latin amorphus, from Greek amorphos 'without form', a- 'without' + morphē 'form'.",
+      "sources": [
+        {
+          "name": "Etymonline amorphous",
+          "url": "https://www.etymonline.com/word/amorphous"
+        }
+      ]
+    },
+    {
+      "id": "aff-morph--en-amorphous--component",
+      "from": "aff-morph",
+      "to": "en-amorphous",
+      "type": "component",
+      "confidence": "attested",
+      "note": "morph- 'form, shape' in amorphous.",
+      "sources": [
+        {
+          "name": "Etymonline amorphous",
+          "url": "https://www.etymonline.com/word/amorphous"
+        }
+      ]
+    },
+    {
+      "id": "grc-morphe--en-morphology--borrowed",
+      "from": "grc-morphe",
+      "to": "en-morphology",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "1824 in biology, from German Morphologie (1817), morpho- 'shape' + -logy 'study of'.",
+      "sources": [
+        {
+          "name": "Etymonline morpho-",
+          "url": "https://www.etymonline.com/word/morpho-"
+        }
+      ]
+    },
+    {
+      "id": "aff-morph--en-morphology--component",
+      "from": "aff-morph",
+      "to": "en-morphology",
+      "type": "component",
+      "confidence": "attested",
+      "note": "morph- 'form, shape' in morphology.",
+      "sources": [
+        {
+          "name": "Etymonline morpho-",
+          "url": "https://www.etymonline.com/word/morpho-"
+        }
+      ]
+    },
+    {
+      "id": "grc-morpheus--en-morphine--borrowed",
+      "from": "grc-morpheus",
+      "to": "en-morphine",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "1828, from French morphine or German Morphin (1816), coined by Sertürner in reference to Morpheus, god of dreams, from Greek morphē 'form'. The piece arrives via Morpheus.",
+      "sources": [
+        {
+          "name": "Etymonline morph",
+          "url": "https://www.etymonline.com/word/morph"
+        }
+      ]
+    },
+    {
+      "id": "aff-morph--en-morphine--component",
+      "from": "aff-morph",
+      "to": "en-morphine",
+      "type": "component",
+      "confidence": "attested",
+      "note": "morph- 'form, shape' in morphine.",
+      "sources": [
+        {
+          "name": "Etymonline morph",
+          "url": "https://www.etymonline.com/word/morph"
+        }
+      ]
+    },
+    {
+      "id": "grc-morphe--en-polymorphic--borrowed",
+      "from": "grc-morphe",
+      "to": "en-polymorphic",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Coined from poly- 'many' + Greek morphē 'form' + -ic.",
+      "sources": [
+        {
+          "name": "Etymonline morpho-",
+          "url": "https://www.etymonline.com/word/morpho-"
+        }
+      ]
+    },
+    {
+      "id": "aff-morph--en-polymorphic--component",
+      "from": "aff-morph",
+      "to": "en-polymorphic",
+      "type": "component",
+      "confidence": "attested",
+      "note": "morph- 'form, shape' in polymorphic.",
+      "sources": [
+        {
+          "name": "Etymonline morpho-",
+          "url": "https://www.etymonline.com/word/morpho-"
+        }
+      ]
+    },
+    {
+      "id": "grc-morphe--en-anthropomorphic--borrowed",
+      "from": "grc-morphe",
+      "to": "en-anthropomorphic",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Coined from anthropo- 'human' + Greek morphē 'form' + -ic.",
+      "sources": [
+        {
+          "name": "Etymonline morpho-",
+          "url": "https://www.etymonline.com/word/morpho-"
+        }
+      ]
+    },
+    {
+      "id": "aff-morph--en-anthropomorphic--component",
+      "from": "aff-morph",
+      "to": "en-anthropomorphic",
+      "type": "component",
+      "confidence": "attested",
+      "note": "morph- 'form, shape' in anthropomorphic.",
+      "sources": [
+        {
+          "name": "Etymonline morpho-",
+          "url": "https://www.etymonline.com/word/morpho-"
+        }
+      ]
+    },
+    {
+      "id": "grc-morphe--en-morpheme--borrowed",
+      "from": "grc-morphe",
+      "to": "en-morpheme",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Coined from morph- 'form' + -eme, on the model of phoneme.",
+      "sources": [
+        {
+          "name": "Etymonline morpho-",
+          "url": "https://www.etymonline.com/word/morpho-"
+        }
+      ]
+    },
+    {
+      "id": "aff-morph--en-morpheme--component",
+      "from": "aff-morph",
+      "to": "en-morpheme",
+      "type": "component",
+      "confidence": "attested",
+      "note": "morph- 'form, shape' in morpheme.",
+      "sources": [
+        {
+          "name": "Etymonline morpho-",
+          "url": "https://www.etymonline.com/word/morpho-"
+        }
+      ]
+    },
+    {
+      "id": "lat-metamorphosis--en-metamorphose--borrowed",
+      "from": "lat-metamorphosis",
+      "to": "en-metamorphose",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Latin metamorphosis / Greek metamorphoun 'to transform', meta- 'change' + morphē 'form'.",
+      "sources": [
+        {
+          "name": "Etymonline morph",
+          "url": "https://www.etymonline.com/word/morph"
+        }
+      ]
+    },
+    {
+      "id": "aff-morph--en-metamorphose--component",
+      "from": "aff-morph",
+      "to": "en-metamorphose",
+      "type": "component",
+      "confidence": "attested",
+      "note": "morph- 'form, shape' in metamorphose.",
+      "sources": [
+        {
+          "name": "Etymonline morph",
+          "url": "https://www.etymonline.com/word/morph"
+        }
+      ]
+    },
+    {
+      "id": "grc-morphe--en-polymorph--borrowed",
+      "from": "grc-morphe",
+      "to": "en-polymorph",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Coined from poly- 'many' + Greek morphē 'form'.",
+      "sources": [
+        {
+          "name": "Etymonline morpho-",
+          "url": "https://www.etymonline.com/word/morpho-"
+        }
+      ]
+    },
+    {
+      "id": "aff-morph--en-polymorph--component",
+      "from": "aff-morph",
+      "to": "en-polymorph",
+      "type": "component",
+      "confidence": "attested",
+      "note": "morph- 'form, shape' in polymorph.",
+      "sources": [
+        {
+          "name": "Etymonline morpho-",
+          "url": "https://www.etymonline.com/word/morpho-"
+        }
+      ]
+    },
+    {
+      "id": "grc-morphe--en-isomorphic--borrowed",
+      "from": "grc-morphe",
+      "to": "en-isomorphic",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Coined from iso- 'equal' + Greek morphē 'form' + -ic.",
+      "sources": [
+        {
+          "name": "Etymonline morpho-",
+          "url": "https://www.etymonline.com/word/morpho-"
+        }
+      ]
+    },
+    {
+      "id": "aff-morph--en-isomorphic--component",
+      "from": "aff-morph",
+      "to": "en-isomorphic",
+      "type": "component",
+      "confidence": "attested",
+      "note": "morph- 'form, shape' in isomorphic.",
+      "sources": [
+        {
+          "name": "Etymonline morpho-",
+          "url": "https://www.etymonline.com/word/morpho-"
+        }
+      ]
+    },
+    {
+      "id": "pie-meh1--grc-metron--inherited",
+      "from": "pie-meh1",
+      "to": "grc-metron",
+      "type": "inherited",
+      "confidence": "reconstructed",
+      "note": "Reconstructed link, Greek form itself is attested.",
+      "sources": [
+        {
+          "name": "Etymonline *me-",
+          "url": "https://www.etymonline.com/word/*me-"
+        }
+      ]
+    },
+    {
+      "id": "pie-meh1--lat-metiri--inherited",
+      "from": "pie-meh1",
+      "to": "lat-metiri",
+      "type": "inherited",
+      "confidence": "reconstructed",
+      "note": "Reconstructed link, Latin form itself is attested.",
+      "sources": [
+        {
+          "name": "Etymonline *me-",
+          "url": "https://www.etymonline.com/word/*me-"
+        }
+      ]
+    },
+    {
+      "id": "grc-metron--lat-metrum--borrowed",
+      "from": "grc-metron",
+      "to": "lat-metrum",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Latin metrum, from Greek metron.",
+      "sources": [
+        {
+          "name": "Etymonline -meter",
+          "url": "https://www.etymonline.com/word/-meter"
+        }
+      ]
+    },
+    {
+      "id": "grc-metron--grc-metria--derived",
+      "from": "grc-metron",
+      "to": "grc-metria",
+      "type": "derived",
+      "confidence": "attested",
+      "note": "Greek -metria 'a measuring of', from metron.",
+      "sources": [
+        {
+          "name": "Etymonline *me-",
+          "url": "https://www.etymonline.com/word/*me-"
+        }
+      ]
+    },
+    {
+      "id": "grc-metron--en-diameter--borrowed",
+      "from": "grc-metron",
+      "to": "en-diameter",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Late 14c., from Old French diametre, from Latin diametrus, from Greek diametros, dia 'across' + metron 'measure'.",
+      "sources": [
+        {
+          "name": "Etymonline diameter",
+          "url": "https://www.etymonline.com/word/diameter"
+        }
+      ]
+    },
+    {
+      "id": "aff-meter--en-diameter--component",
+      "from": "aff-meter",
+      "to": "en-diameter",
+      "type": "component",
+      "confidence": "attested",
+      "note": "-meter 'measure' in diameter.",
+      "sources": [
+        {
+          "name": "Etymonline diameter",
+          "url": "https://www.etymonline.com/word/diameter"
+        }
+      ]
+    },
+    {
+      "id": "grc-metron--en-parameter--borrowed",
+      "from": "grc-metron",
+      "to": "en-parameter",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "1650s in geometry, from Modern Latin parameter, from Greek para- 'beside' + metron 'measure'.",
+      "sources": [
+        {
+          "name": "Etymonline parameter",
+          "url": "https://www.etymonline.com/word/parameter"
+        }
+      ]
+    },
+    {
+      "id": "aff-meter--en-parameter--component",
+      "from": "aff-meter",
+      "to": "en-parameter",
+      "type": "component",
+      "confidence": "attested",
+      "note": "-meter 'measure' in parameter.",
+      "sources": [
+        {
+          "name": "Etymonline parameter",
+          "url": "https://www.etymonline.com/word/parameter"
+        }
+      ]
+    },
+    {
+      "id": "grc-metron--en-perimeter--borrowed",
+      "from": "grc-metron",
+      "to": "en-perimeter",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Early 15c., from Latin perimetros, from Greek perimetron, peri 'around' + metron 'measure'.",
+      "sources": [
+        {
+          "name": "Etymonline parameter",
+          "url": "https://www.etymonline.com/word/parameter"
+        }
+      ]
+    },
+    {
+      "id": "aff-meter--en-perimeter--component",
+      "from": "aff-meter",
+      "to": "en-perimeter",
+      "type": "component",
+      "confidence": "attested",
+      "note": "-meter 'measure' in perimeter.",
+      "sources": [
+        {
+          "name": "Etymonline parameter",
+          "url": "https://www.etymonline.com/word/parameter"
+        }
+      ]
+    },
+    {
+      "id": "grc-metron--en-barometer--borrowed",
+      "from": "grc-metron",
+      "to": "en-barometer",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "1660s, from Greek baros 'weight' + -meter; the name probably coined by Robert Boyle.",
+      "sources": [
+        {
+          "name": "Etymonline barometer",
+          "url": "https://www.etymonline.com/word/barometer"
+        }
+      ]
+    },
+    {
+      "id": "aff-meter--en-barometer--component",
+      "from": "aff-meter",
+      "to": "en-barometer",
+      "type": "component",
+      "confidence": "attested",
+      "note": "-meter 'measure' in barometer.",
+      "sources": [
+        {
+          "name": "Etymonline barometer",
+          "url": "https://www.etymonline.com/word/barometer"
+        }
+      ]
+    },
+    {
+      "id": "grc-metron--en-altimeter--borrowed",
+      "from": "grc-metron",
+      "to": "en-altimeter",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Coined from Latin altus 'high' + -meter 'device for measuring'.",
+      "sources": [
+        {
+          "name": "Etymonline -meter",
+          "url": "https://www.etymonline.com/word/-meter"
+        }
+      ]
+    },
+    {
+      "id": "aff-meter--en-altimeter--component",
+      "from": "aff-meter",
+      "to": "en-altimeter",
+      "type": "component",
+      "confidence": "attested",
+      "note": "-meter 'measure' in altimeter.",
+      "sources": [
+        {
+          "name": "Etymonline -meter",
+          "url": "https://www.etymonline.com/word/-meter"
+        }
+      ]
+    },
+    {
+      "id": "grc-metron--en-odometer--borrowed",
+      "from": "grc-metron",
+      "to": "en-odometer",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Coined from Greek hodos 'road, way' + -meter.",
+      "sources": [
+        {
+          "name": "Etymonline -meter",
+          "url": "https://www.etymonline.com/word/-meter"
+        }
+      ]
+    },
+    {
+      "id": "aff-meter--en-odometer--component",
+      "from": "aff-meter",
+      "to": "en-odometer",
+      "type": "component",
+      "confidence": "attested",
+      "note": "-meter 'measure' in odometer.",
+      "sources": [
+        {
+          "name": "Etymonline -meter",
+          "url": "https://www.etymonline.com/word/-meter"
+        }
+      ]
+    },
+    {
+      "id": "grc-metron--en-pedometer--borrowed",
+      "from": "grc-metron",
+      "to": "en-pedometer",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Coined from Latin ped- 'foot' + -meter.",
+      "sources": [
+        {
+          "name": "Etymonline -meter",
+          "url": "https://www.etymonline.com/word/-meter"
+        }
+      ]
+    },
+    {
+      "id": "aff-meter--en-pedometer--component",
+      "from": "aff-meter",
+      "to": "en-pedometer",
+      "type": "component",
+      "confidence": "attested",
+      "note": "-meter 'measure' in pedometer.",
+      "sources": [
+        {
+          "name": "Etymonline -meter",
+          "url": "https://www.etymonline.com/word/-meter"
+        }
+      ]
+    },
+    {
+      "id": "grc-metron--en-speedometer--borrowed",
+      "from": "grc-metron",
+      "to": "en-speedometer",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Coined from speed + -o- + -meter.",
+      "sources": [
+        {
+          "name": "Etymonline -meter",
+          "url": "https://www.etymonline.com/word/-meter"
+        }
+      ]
+    },
+    {
+      "id": "aff-meter--en-speedometer--component",
+      "from": "aff-meter",
+      "to": "en-speedometer",
+      "type": "component",
+      "confidence": "attested",
+      "note": "-meter 'measure' in speedometer.",
+      "sources": [
+        {
+          "name": "Etymonline -meter",
+          "url": "https://www.etymonline.com/word/-meter"
+        }
+      ]
+    },
+    {
+      "id": "grc-metron--en-centimeter--borrowed",
+      "from": "grc-metron",
+      "to": "en-centimeter",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From French centimètre, centi- 'hundredth' + mètre, from Greek metron. Here -meter is the unit, not a device.",
+      "sources": [
+        {
+          "name": "Etymonline *me-",
+          "url": "https://www.etymonline.com/word/*me-"
+        }
+      ]
+    },
+    {
+      "id": "aff-meter--en-centimeter--component",
+      "from": "aff-meter",
+      "to": "en-centimeter",
+      "type": "component",
+      "confidence": "attested",
+      "note": "-meter 'measure' in centimeter.",
+      "sources": [
+        {
+          "name": "Etymonline *me-",
+          "url": "https://www.etymonline.com/word/*me-"
+        }
+      ]
+    },
+    {
+      "id": "grc-metron--en-kilometer--borrowed",
+      "from": "grc-metron",
+      "to": "en-kilometer",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From French kilomètre, kilo- 'thousand' + mètre, from Greek metron. Here -meter is the unit, not a device.",
+      "sources": [
+        {
+          "name": "Etymonline *me-",
+          "url": "https://www.etymonline.com/word/*me-"
+        }
+      ]
+    },
+    {
+      "id": "aff-meter--en-kilometer--component",
+      "from": "aff-meter",
+      "to": "en-kilometer",
+      "type": "component",
+      "confidence": "attested",
+      "note": "-meter 'measure' in kilometer.",
+      "sources": [
+        {
+          "name": "Etymonline *me-",
+          "url": "https://www.etymonline.com/word/*me-"
+        }
+      ]
+    },
+    {
+      "id": "lat-metrum--en-meter--borrowed",
+      "from": "lat-metrum",
+      "to": "en-meter",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From French mètre, from Greek metron 'measure'. The standalone noun, not the -meter suffix, so no component edge.",
+      "sources": [
+        {
+          "name": "Etymonline *me-",
+          "url": "https://www.etymonline.com/word/*me-"
+        }
+      ]
+    },
+    {
+      "id": "grc-metron--en-metric--borrowed",
+      "from": "grc-metron",
+      "to": "en-metric",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Greek metrikos 'of measurement', from metron. The piece on the surface is metr-, not -meter, so no component edge.",
+      "sources": [
+        {
+          "name": "Etymonline *me-",
+          "url": "https://www.etymonline.com/word/*me-"
+        }
+      ]
+    },
+    {
+      "id": "grc-metria--en-geometry--borrowed",
+      "from": "grc-metria",
+      "to": "en-geometry",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Early 14c., from Old French geometrie, from Latin geometria, from Greek geometria 'measurement of earth', gē 'earth' + -metria. The piece is -metry, not -meter, so no component edge.",
+      "sources": [
+        {
+          "name": "Etymonline *me-",
+          "url": "https://www.etymonline.com/word/*me-"
+        }
+      ]
+    },
+    {
+      "id": "grc-metron--en-symmetry--borrowed",
+      "from": "grc-metron",
+      "to": "en-symmetry",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "1560s, from French symmétrie and Latin symmetria, from Greek symmetria 'agreement in dimensions', syn- 'together' + metron 'measure'. The piece is -metry, not -meter, so no component edge.",
+      "sources": [
+        {
+          "name": "Etymonline symmetry",
+          "url": "https://www.etymonline.com/word/symmetry"
+        }
+      ]
+    },
+    {
+      "id": "grc-metron--en-metronome--borrowed",
+      "from": "grc-metron",
+      "to": "en-metronome",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "1815, coined from Greek metron 'measure' + nomos 'regulating'. The piece on the surface is metro-, not -meter, so no component edge.",
+      "sources": [
+        {
+          "name": "Etymonline metronome",
+          "url": "https://www.etymonline.com/word/metronome"
+        }
+      ]
+    },
+    {
+      "id": "pie-kar--grc-kratos--inherited",
+      "from": "pie-kar",
+      "to": "grc-kratos",
+      "type": "inherited",
+      "confidence": "reconstructed",
+      "note": "Reconstructed link via suffixed *kre-tes- 'power, strength'; Greek form itself is attested.",
+      "sources": [
+        {
+          "name": "Etymonline -crat",
+          "url": "https://www.etymonline.com/word/-crat"
+        }
+      ]
+    },
+    {
+      "id": "grc-kratos--grc-kratia--derived",
+      "from": "grc-kratos",
+      "to": "grc-kratia",
+      "type": "derived",
+      "confidence": "attested",
+      "note": "Greek -kratia 'power, rule', from kratos.",
+      "sources": [
+        {
+          "name": "Etymonline -cracy",
+          "url": "https://www.etymonline.com/word/-cracy"
+        }
+      ]
+    },
+    {
+      "id": "grc-kratia--lat-cratia--borrowed",
+      "from": "grc-kratia",
+      "to": "lat-cratia",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Medieval Latin -cratia, from Greek -kratia.",
+      "sources": [
+        {
+          "name": "Etymonline -cracy",
+          "url": "https://www.etymonline.com/word/-cracy"
+        }
+      ]
+    },
+    {
+      "id": "grc-kratos--grc-demokratia--derived",
+      "from": "grc-kratos",
+      "to": "grc-demokratia",
+      "type": "derived",
+      "confidence": "attested",
+      "note": "Greek dēmokratia, dēmos 'people' + kratos 'rule'.",
+      "sources": [
+        {
+          "name": "Etymonline democracy",
+          "url": "https://www.etymonline.com/word/democracy"
+        }
+      ]
+    },
+    {
+      "id": "grc-kratos--grc-aristokratia--derived",
+      "from": "grc-kratos",
+      "to": "grc-aristokratia",
+      "type": "derived",
+      "confidence": "attested",
+      "note": "Greek aristokratia, aristos 'best' + kratos 'rule'.",
+      "sources": [
+        {
+          "name": "Etymonline democracy",
+          "url": "https://www.etymonline.com/word/democracy"
+        }
+      ]
+    },
+    {
+      "id": "grc-demokratia--en-democrat--borrowed",
+      "from": "grc-demokratia",
+      "to": "en-democrat",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "1790, from French démocrate, back-formation from démocratie, from Greek dēmokratia. The person-noun in -crat.",
+      "sources": [
+        {
+          "name": "Etymonline democracy",
+          "url": "https://www.etymonline.com/word/democracy"
+        }
+      ]
+    },
+    {
+      "id": "aff-crat--en-democrat--component",
+      "from": "aff-crat",
+      "to": "en-democrat",
+      "type": "component",
+      "confidence": "attested",
+      "note": "-crat 'rule, power' in democrat.",
+      "sources": [
+        {
+          "name": "Etymonline democracy",
+          "url": "https://www.etymonline.com/word/democracy"
+        }
+      ]
+    },
+    {
+      "id": "grc-aristokratia--en-aristocrat--borrowed",
+      "from": "grc-aristokratia",
+      "to": "en-aristocrat",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From French aristocrate, on Greek aristokratia; the person-noun in -crat.",
+      "sources": [
+        {
+          "name": "Etymonline -crat",
+          "url": "https://www.etymonline.com/word/-crat"
+        }
+      ]
+    },
+    {
+      "id": "aff-crat--en-aristocrat--component",
+      "from": "aff-crat",
+      "to": "en-aristocrat",
+      "type": "component",
+      "confidence": "attested",
+      "note": "-crat 'rule, power' in aristocrat.",
+      "sources": [
+        {
+          "name": "Etymonline -crat",
+          "url": "https://www.etymonline.com/word/-crat"
+        }
+      ]
+    },
+    {
+      "id": "grc-kratos--en-autocrat--borrowed",
+      "from": "grc-kratos",
+      "to": "en-autocrat",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "1800, from French autocrate, from Greek autokratēs 'ruling by oneself', autos 'self' + kratia 'rule', from kratos.",
+      "sources": [
+        {
+          "name": "Etymonline autocrat",
+          "url": "https://www.etymonline.com/word/autocrat"
+        }
+      ]
+    },
+    {
+      "id": "aff-crat--en-autocrat--component",
+      "from": "aff-crat",
+      "to": "en-autocrat",
+      "type": "component",
+      "confidence": "attested",
+      "note": "-crat 'rule, power' in autocrat.",
+      "sources": [
+        {
+          "name": "Etymonline autocrat",
+          "url": "https://www.etymonline.com/word/autocrat"
+        }
+      ]
+    },
+    {
+      "id": "lat-cratia--en-bureaucrat--borrowed",
+      "from": "lat-cratia",
+      "to": "en-bureaucrat",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From French bureaucrate, bureau 'office' + -crate, from Greek -kratia 'rule'. A hybrid: French first element, Greek second.",
+      "sources": [
+        {
+          "name": "Etymonline -crat",
+          "url": "https://www.etymonline.com/word/-crat"
+        }
+      ]
+    },
+    {
+      "id": "aff-crat--en-bureaucrat--component",
+      "from": "aff-crat",
+      "to": "en-bureaucrat",
+      "type": "component",
+      "confidence": "attested",
+      "note": "-crat 'rule, power' in bureaucrat.",
+      "sources": [
+        {
+          "name": "Etymonline -crat",
+          "url": "https://www.etymonline.com/word/-crat"
+        }
+      ]
+    },
+    {
+      "id": "lat-cratia--en-technocrat--borrowed",
+      "from": "lat-cratia",
+      "to": "en-technocrat",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Coined from techno- 'skill, craft' + -crat, on technocracy.",
+      "sources": [
+        {
+          "name": "Etymonline -crat",
+          "url": "https://www.etymonline.com/word/-crat"
+        }
+      ]
+    },
+    {
+      "id": "aff-crat--en-technocrat--component",
+      "from": "aff-crat",
+      "to": "en-technocrat",
+      "type": "component",
+      "confidence": "attested",
+      "note": "-crat 'rule, power' in technocrat.",
+      "sources": [
+        {
+          "name": "Etymonline -crat",
+          "url": "https://www.etymonline.com/word/-crat"
+        }
+      ]
+    },
+    {
+      "id": "lat-cratia--en-plutocrat--borrowed",
+      "from": "lat-cratia",
+      "to": "en-plutocrat",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Coined from Greek ploutos 'wealth' + -crat, on plutocracy.",
+      "sources": [
+        {
+          "name": "Etymonline -crat",
+          "url": "https://www.etymonline.com/word/-crat"
+        }
+      ]
+    },
+    {
+      "id": "aff-crat--en-plutocrat--component",
+      "from": "aff-crat",
+      "to": "en-plutocrat",
+      "type": "component",
+      "confidence": "attested",
+      "note": "-crat 'rule, power' in plutocrat.",
+      "sources": [
+        {
+          "name": "Etymonline -crat",
+          "url": "https://www.etymonline.com/word/-crat"
+        }
+      ]
+    },
+    {
+      "id": "grc-demokratia--en-democracy--borrowed",
+      "from": "grc-demokratia",
+      "to": "en-democracy",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "1570s, from French démocratie, from Medieval Latin democratia, from Greek dēmokratia. The ending is -cracy, not -crat, so no component edge.",
+      "sources": [
+        {
+          "name": "Etymonline democracy",
+          "url": "https://www.etymonline.com/word/democracy"
+        }
+      ]
+    },
+    {
+      "id": "grc-aristokratia--en-aristocracy--borrowed",
+      "from": "grc-aristokratia",
+      "to": "en-aristocracy",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "1560s, from French aristocracie, from Late Latin aristocratia, from Greek aristokratia. The ending is -cracy, not -crat, so no component edge.",
+      "sources": [
+        {
+          "name": "Etymonline democracy",
+          "url": "https://www.etymonline.com/word/democracy"
+        }
+      ]
+    },
+    {
+      "id": "grc-kratos--en-autocracy--borrowed",
+      "from": "grc-kratos",
+      "to": "en-autocracy",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Greek autokrateia, autos 'self' + kratos 'rule'. The ending is -cracy, not -crat, so no component edge.",
+      "sources": [
+        {
+          "name": "Etymonline -cracy",
+          "url": "https://www.etymonline.com/word/-cracy"
+        }
+      ]
+    },
+    {
+      "id": "lat-cratia--en-bureaucracy--borrowed",
+      "from": "lat-cratia",
+      "to": "en-bureaucracy",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From French bureaucratie, bureau 'office' + -cratie, from Greek -kratia 'rule'. The ending is -cracy, not -crat, so no component edge.",
+      "sources": [
+        {
+          "name": "Etymonline -cracy",
+          "url": "https://www.etymonline.com/word/-cracy"
+        }
+      ]
+    },
+    {
+      "id": "lat-cratia--en-theocracy--borrowed",
+      "from": "lat-cratia",
+      "to": "en-theocracy",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Greek theokratia, theos 'god' + kratos 'rule', via Medieval Latin theocratia. The ending is -cracy, not -crat, so no component edge.",
+      "sources": [
+        {
+          "name": "Etymonline -cracy",
+          "url": "https://www.etymonline.com/word/-cracy"
+        }
+      ]
+    },
+    {
+      "id": "lat-cratia--en-plutocracy--borrowed",
+      "from": "lat-cratia",
+      "to": "en-plutocracy",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Greek ploutokratia, ploutos 'wealth' + kratos 'rule'. The ending is -cracy, not -crat, so no component edge.",
+      "sources": [
+        {
+          "name": "Etymonline -cracy",
+          "url": "https://www.etymonline.com/word/-cracy"
+        }
+      ]
+    },
+    {
+      "id": "pie-bhegw--grc-phobos--inherited",
+      "from": "pie-bhegw",
+      "to": "grc-phobos",
+      "type": "inherited",
+      "confidence": "reconstructed",
+      "note": "Reconstructed link, Greek form itself is attested.",
+      "sources": [
+        {
+          "name": "Etymonline phobia",
+          "url": "https://www.etymonline.com/word/phobia"
+        }
+      ]
+    },
+    {
+      "id": "pie-bhegw--grc-phobein--inherited",
+      "from": "pie-bhegw",
+      "to": "grc-phobein",
+      "type": "inherited",
+      "confidence": "reconstructed",
+      "note": "Reconstructed link, Greek form itself is attested.",
+      "sources": [
+        {
+          "name": "Etymonline -phobe",
+          "url": "https://www.etymonline.com/word/-phobe"
+        }
+      ]
+    },
+    {
+      "id": "grc-phobos--grc-phobia--derived",
+      "from": "grc-phobos",
+      "to": "grc-phobia",
+      "type": "derived",
+      "confidence": "attested",
+      "note": "Greek -phobia 'panic fear of', from phobos 'fear'.",
+      "sources": [
+        {
+          "name": "Etymonline -phobia",
+          "url": "https://www.etymonline.com/word/-phobia"
+        }
+      ]
+    },
+    {
+      "id": "grc-phobia--en-phobia--borrowed",
+      "from": "grc-phobia",
+      "to": "en-phobia",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "1786, abstracted from compounds in -phobia, from Greek phobos 'fear, panic fear, terror', originally 'flight'.",
+      "sources": [
+        {
+          "name": "Etymonline phobia",
+          "url": "https://www.etymonline.com/word/phobia"
+        }
+      ]
+    },
+    {
+      "id": "aff-phob--en-phobia--component",
+      "from": "aff-phob",
+      "to": "en-phobia",
+      "type": "component",
+      "confidence": "attested",
+      "note": "-phob 'fear' in phobia (-phobia is phob- + -ia; -phobe is Greek -phobos 'fearing').",
+      "sources": [
+        {
+          "name": "Etymonline phobia",
+          "url": "https://www.etymonline.com/word/phobia"
+        }
+      ]
+    },
+    {
+      "id": "grc-phobos--en-phobic--borrowed",
+      "from": "grc-phobos",
+      "to": "en-phobic",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From -phobia / Greek phobos 'fear' + -ic.",
+      "sources": [
+        {
+          "name": "Etymonline -phobia",
+          "url": "https://www.etymonline.com/word/-phobia"
+        }
+      ]
+    },
+    {
+      "id": "aff-phob--en-phobic--component",
+      "from": "aff-phob",
+      "to": "en-phobic",
+      "type": "component",
+      "confidence": "attested",
+      "note": "-phob 'fear' in phobic (-phobia is phob- + -ia; -phobe is Greek -phobos 'fearing').",
+      "sources": [
+        {
+          "name": "Etymonline -phobia",
+          "url": "https://www.etymonline.com/word/-phobia"
+        }
+      ]
+    },
+    {
+      "id": "grc-phobos--en-xenophobe--borrowed",
+      "from": "grc-phobos",
+      "to": "en-xenophobe",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From xeno- 'foreign' + -phobe 'one who dreads, fears, or hates', from Greek -phobos 'fearing'.",
+      "sources": [
+        {
+          "name": "Etymonline -phobe",
+          "url": "https://www.etymonline.com/word/-phobe"
+        }
+      ]
+    },
+    {
+      "id": "aff-phob--en-xenophobe--component",
+      "from": "aff-phob",
+      "to": "en-xenophobe",
+      "type": "component",
+      "confidence": "attested",
+      "note": "-phob 'fear' in xenophobe (-phobia is phob- + -ia; -phobe is Greek -phobos 'fearing').",
+      "sources": [
+        {
+          "name": "Etymonline -phobe",
+          "url": "https://www.etymonline.com/word/-phobe"
+        }
+      ]
+    },
+    {
+      "id": "grc-phobia--en-xenophobia--borrowed",
+      "from": "grc-phobia",
+      "to": "en-xenophobia",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Coined from xeno- 'foreign' + -phobia 'panic fear of'.",
+      "sources": [
+        {
+          "name": "Etymonline -phobia",
+          "url": "https://www.etymonline.com/word/-phobia"
+        }
+      ]
+    },
+    {
+      "id": "aff-phob--en-xenophobia--component",
+      "from": "aff-phob",
+      "to": "en-xenophobia",
+      "type": "component",
+      "confidence": "attested",
+      "note": "-phob 'fear' in xenophobia (-phobia is phob- + -ia; -phobe is Greek -phobos 'fearing').",
+      "sources": [
+        {
+          "name": "Etymonline -phobia",
+          "url": "https://www.etymonline.com/word/-phobia"
+        }
+      ]
+    },
+    {
+      "id": "grc-phobia--en-hydrophobia--borrowed",
+      "from": "grc-phobia",
+      "to": "en-hydrophobia",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Greek hydro- 'water' + -phobia 'fear'; the old name for rabies, from the sufferer's aversion to water.",
+      "sources": [
+        {
+          "name": "Etymonline -phobia",
+          "url": "https://www.etymonline.com/word/-phobia"
+        }
+      ]
+    },
+    {
+      "id": "aff-phob--en-hydrophobia--component",
+      "from": "aff-phob",
+      "to": "en-hydrophobia",
+      "type": "component",
+      "confidence": "attested",
+      "note": "-phob 'fear' in hydrophobia (-phobia is phob- + -ia; -phobe is Greek -phobos 'fearing').",
+      "sources": [
+        {
+          "name": "Etymonline -phobia",
+          "url": "https://www.etymonline.com/word/-phobia"
+        }
+      ]
+    },
+    {
+      "id": "grc-phobos--en-hydrophobe--borrowed",
+      "from": "grc-phobos",
+      "to": "en-hydrophobe",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Coined from hydro- 'water' + -phobe 'fearing': in chemistry, water-repelling.",
+      "sources": [
+        {
+          "name": "Etymonline -phobe",
+          "url": "https://www.etymonline.com/word/-phobe"
+        }
+      ]
+    },
+    {
+      "id": "aff-phob--en-hydrophobe--component",
+      "from": "aff-phob",
+      "to": "en-hydrophobe",
+      "type": "component",
+      "confidence": "attested",
+      "note": "-phob 'fear' in hydrophobe (-phobia is phob- + -ia; -phobe is Greek -phobos 'fearing').",
+      "sources": [
+        {
+          "name": "Etymonline -phobe",
+          "url": "https://www.etymonline.com/word/-phobe"
+        }
+      ]
+    },
+    {
+      "id": "grc-phobia--en-arachnophobia--borrowed",
+      "from": "grc-phobia",
+      "to": "en-arachnophobia",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Coined from Greek arakhnē 'spider' + -phobia 'fear'.",
+      "sources": [
+        {
+          "name": "Etymonline -phobia",
+          "url": "https://www.etymonline.com/word/-phobia"
+        }
+      ]
+    },
+    {
+      "id": "aff-phob--en-arachnophobia--component",
+      "from": "aff-phob",
+      "to": "en-arachnophobia",
+      "type": "component",
+      "confidence": "attested",
+      "note": "-phob 'fear' in arachnophobia (-phobia is phob- + -ia; -phobe is Greek -phobos 'fearing').",
+      "sources": [
+        {
+          "name": "Etymonline -phobia",
+          "url": "https://www.etymonline.com/word/-phobia"
+        }
+      ]
+    },
+    {
+      "id": "grc-phobia--en-claustrophobia--borrowed",
+      "from": "grc-phobia",
+      "to": "en-claustrophobia",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Coined 1879 by Benjamin Ball, from Latin claustrum 'a place shut in' + -phobia 'fear'. A Latin-Greek hybrid.",
+      "sources": [
+        {
+          "name": "Etymonline -phobia",
+          "url": "https://www.etymonline.com/word/-phobia"
+        }
+      ]
+    },
+    {
+      "id": "aff-phob--en-claustrophobia--component",
+      "from": "aff-phob",
+      "to": "en-claustrophobia",
+      "type": "component",
+      "confidence": "attested",
+      "note": "-phob 'fear' in claustrophobia (-phobia is phob- + -ia; -phobe is Greek -phobos 'fearing').",
+      "sources": [
+        {
+          "name": "Etymonline -phobia",
+          "url": "https://www.etymonline.com/word/-phobia"
+        }
+      ]
+    },
+    {
+      "id": "grc-phobia--en-agoraphobia--borrowed",
+      "from": "grc-phobia",
+      "to": "en-agoraphobia",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Coined 1871 by Carl Westphal, from Greek agora 'assembly, marketplace' + -phobia 'fear'.",
+      "sources": [
+        {
+          "name": "Etymonline -phobia",
+          "url": "https://www.etymonline.com/word/-phobia"
+        }
+      ]
+    },
+    {
+      "id": "aff-phob--en-agoraphobia--component",
+      "from": "aff-phob",
+      "to": "en-agoraphobia",
+      "type": "component",
+      "confidence": "attested",
+      "note": "-phob 'fear' in agoraphobia (-phobia is phob- + -ia; -phobe is Greek -phobos 'fearing').",
+      "sources": [
+        {
+          "name": "Etymonline -phobia",
+          "url": "https://www.etymonline.com/word/-phobia"
+        }
+      ]
+    },
+    {
+      "id": "grc-phobia--en-acrophobia--borrowed",
+      "from": "grc-phobia",
+      "to": "en-acrophobia",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "1887, medical Latin, from Greek akros 'topmost' + -phobia 'fear'.",
+      "sources": [
+        {
+          "name": "Etymonline -phobia",
+          "url": "https://www.etymonline.com/word/-phobia"
+        }
+      ]
+    },
+    {
+      "id": "aff-phob--en-acrophobia--component",
+      "from": "aff-phob",
+      "to": "en-acrophobia",
+      "type": "component",
+      "confidence": "attested",
+      "note": "-phob 'fear' in acrophobia (-phobia is phob- + -ia; -phobe is Greek -phobos 'fearing').",
+      "sources": [
+        {
+          "name": "Etymonline -phobia",
+          "url": "https://www.etymonline.com/word/-phobia"
+        }
+      ]
+    },
+    {
+      "id": "grc-philos--grc-philein--derived",
+      "from": "grc-philos",
+      "to": "grc-philein",
+      "type": "derived",
+      "confidence": "probable",
+      "note": "Greek philein 'to love', the verb beside philos; deeper origin unknown.",
+      "sources": [
+        {
+          "name": "Etymonline philo-",
+          "url": "https://www.etymonline.com/word/philo-"
+        }
+      ]
+    },
+    {
+      "id": "grc-philos--grc-philosophia--derived",
+      "from": "grc-philos",
+      "to": "grc-philosophia",
+      "type": "derived",
+      "confidence": "attested",
+      "note": "Greek philosophia, philos 'loving' + sophia 'wisdom'.",
+      "sources": [
+        {
+          "name": "Etymonline philo-",
+          "url": "https://www.etymonline.com/word/philo-"
+        }
+      ]
+    },
+    {
+      "id": "grc-philosophia--lat-philosophia--borrowed",
+      "from": "grc-philosophia",
+      "to": "lat-philosophia",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Latin philosophia, from Greek philosophia.",
+      "sources": [
+        {
+          "name": "Etymonline philo-",
+          "url": "https://www.etymonline.com/word/philo-"
+        }
+      ]
+    },
+    {
+      "id": "lat-philosophia--en-philosophy--borrowed",
+      "from": "lat-philosophia",
+      "to": "en-philosophy",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Old French filosofie, from Latin philosophia, from Greek philosophia 'love of wisdom', philos 'loving' + sophia 'wisdom'.",
+      "sources": [
+        {
+          "name": "Etymonline philo-",
+          "url": "https://www.etymonline.com/word/philo-"
+        }
+      ]
+    },
+    {
+      "id": "aff-phil--en-philosophy--component",
+      "from": "aff-phil",
+      "to": "en-philosophy",
+      "type": "component",
+      "confidence": "attested",
+      "note": "phil- 'loving' in philosophy.",
+      "sources": [
+        {
+          "name": "Etymonline philo-",
+          "url": "https://www.etymonline.com/word/philo-"
+        }
+      ]
+    },
+    {
+      "id": "lat-philosophia--en-philosopher--borrowed",
+      "from": "lat-philosophia",
+      "to": "en-philosopher",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Greek philosophos 'lover of wisdom', philos 'loving' + sophos 'wise', via Latin and Old French.",
+      "sources": [
+        {
+          "name": "Etymonline philo-",
+          "url": "https://www.etymonline.com/word/philo-"
+        }
+      ]
+    },
+    {
+      "id": "aff-phil--en-philosopher--component",
+      "from": "aff-phil",
+      "to": "en-philosopher",
+      "type": "component",
+      "confidence": "attested",
+      "note": "phil- 'loving' in philosopher.",
+      "sources": [
+        {
+          "name": "Etymonline philo-",
+          "url": "https://www.etymonline.com/word/philo-"
+        }
+      ]
+    },
+    {
+      "id": "grc-philos--en-philology--borrowed",
+      "from": "grc-philos",
+      "to": "en-philology",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Greek philologia 'love of words, love of learning', philos 'loving' + logos 'word', via Latin and French.",
+      "sources": [
+        {
+          "name": "Etymonline philo-",
+          "url": "https://www.etymonline.com/word/philo-"
+        }
+      ]
+    },
+    {
+      "id": "aff-phil--en-philology--component",
+      "from": "aff-phil",
+      "to": "en-philology",
+      "type": "component",
+      "confidence": "attested",
+      "note": "phil- 'loving' in philology.",
+      "sources": [
+        {
+          "name": "Etymonline philo-",
+          "url": "https://www.etymonline.com/word/philo-"
+        }
+      ]
+    },
+    {
+      "id": "grc-philos--en-philanthropy--borrowed",
+      "from": "grc-philos",
+      "to": "en-philanthropy",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Greek philanthrōpia 'love of humankind', philos 'loving' + anthrōpos 'human being', via Latin.",
+      "sources": [
+        {
+          "name": "Etymonline philo-",
+          "url": "https://www.etymonline.com/word/philo-"
+        }
+      ]
+    },
+    {
+      "id": "aff-phil--en-philanthropy--component",
+      "from": "aff-phil",
+      "to": "en-philanthropy",
+      "type": "component",
+      "confidence": "attested",
+      "note": "phil- 'loving' in philanthropy.",
+      "sources": [
+        {
+          "name": "Etymonline philo-",
+          "url": "https://www.etymonline.com/word/philo-"
+        }
+      ]
+    },
+    {
+      "id": "grc-philos--en-philharmonic--borrowed",
+      "from": "grc-philos",
+      "to": "en-philharmonic",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "1813, from French philharmonique, from Italian filarmonico, from Greek philos 'loving' + ta harmonika 'theory of harmony, music'.",
+      "sources": [
+        {
+          "name": "Etymonline philharmonic",
+          "url": "https://www.etymonline.com/word/philharmonic"
+        }
+      ]
+    },
+    {
+      "id": "aff-phil--en-philharmonic--component",
+      "from": "aff-phil",
+      "to": "en-philharmonic",
+      "type": "component",
+      "confidence": "attested",
+      "note": "phil- 'loving' in philharmonic.",
+      "sources": [
+        {
+          "name": "Etymonline philharmonic",
+          "url": "https://www.etymonline.com/word/philharmonic"
+        }
+      ]
+    },
+    {
+      "id": "grc-philos--en-philadelphia--borrowed",
+      "from": "grc-philos",
+      "to": "en-philadelphia",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Name from Greek philos 'loving' + adelphos 'brother': brotherly love.",
+      "sources": [
+        {
+          "name": "Etymonline philo-",
+          "url": "https://www.etymonline.com/word/philo-"
+        }
+      ]
+    },
+    {
+      "id": "aff-phil--en-philadelphia--component",
+      "from": "aff-phil",
+      "to": "en-philadelphia",
+      "type": "component",
+      "confidence": "attested",
+      "note": "phil- 'loving' in philadelphia.",
+      "sources": [
+        {
+          "name": "Etymonline philo-",
+          "url": "https://www.etymonline.com/word/philo-"
+        }
+      ]
+    },
+    {
+      "id": "grc-philos--en-philately--borrowed",
+      "from": "grc-philos",
+      "to": "en-philately",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Coined from philos 'loving' + ateleia 'exemption from tax': love of the tax-exempt (prepaid) stamp.",
+      "sources": [
+        {
+          "name": "Etymonline philo-",
+          "url": "https://www.etymonline.com/word/philo-"
+        }
+      ]
+    },
+    {
+      "id": "aff-phil--en-philately--component",
+      "from": "aff-phil",
+      "to": "en-philately",
+      "type": "component",
+      "confidence": "attested",
+      "note": "phil- 'loving' in philately.",
+      "sources": [
+        {
+          "name": "Etymonline philo-",
+          "url": "https://www.etymonline.com/word/philo-"
+        }
+      ]
+    },
+    {
+      "id": "grc-philos--en-bibliophile--borrowed",
+      "from": "grc-philos",
+      "to": "en-bibliophile",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Coined from biblio- 'book' + -phile 'loving', from Greek philos. The piece stands at the end here.",
+      "sources": [
+        {
+          "name": "Etymonline philo-",
+          "url": "https://www.etymonline.com/word/philo-"
+        }
+      ]
+    },
+    {
+      "id": "aff-phil--en-bibliophile--component",
+      "from": "aff-phil",
+      "to": "en-bibliophile",
+      "type": "component",
+      "confidence": "attested",
+      "note": "phil- 'loving' in bibliophile.",
+      "sources": [
+        {
+          "name": "Etymonline philo-",
+          "url": "https://www.etymonline.com/word/philo-"
+        }
+      ]
+    },
+    {
+      "id": "grc-philos--en-philander--borrowed",
+      "from": "grc-philos",
+      "to": "en-philander",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "From Greek philandros 'loving men', philos 'loving' + anēr 'man'; the sense shifted to a man trifling with love.",
+      "sources": [
+        {
+          "name": "Etymonline philo-",
+          "url": "https://www.etymonline.com/word/philo-"
+        }
+      ]
+    },
+    {
+      "id": "aff-phil--en-philander--component",
+      "from": "aff-phil",
+      "to": "en-philander",
+      "type": "component",
+      "confidence": "attested",
+      "note": "phil- 'loving' in philander.",
+      "sources": [
+        {
+          "name": "Etymonline philo-",
+          "url": "https://www.etymonline.com/word/philo-"
+        }
+      ]
+    },
+    {
+      "id": "grc-philos--en-anglophile--borrowed",
+      "from": "grc-philos",
+      "to": "en-anglophile",
+      "type": "borrowed",
+      "confidence": "attested",
+      "note": "Coined from Anglo- 'English' + -phile 'loving', from Greek philos. The piece stands at the end here.",
+      "sources": [
+        {
+          "name": "Etymonline philo-",
+          "url": "https://www.etymonline.com/word/philo-"
+        }
+      ]
+    },
+    {
+      "id": "aff-phil--en-anglophile--component",
+      "from": "aff-phil",
+      "to": "en-anglophile",
+      "type": "component",
+      "confidence": "attested",
+      "note": "phil- 'loving' in anglophile.",
+      "sources": [
+        {
+          "name": "Etymonline philo-",
+          "url": "https://www.etymonline.com/word/philo-"
+        }
+      ]
+    }
+  ]
+}
