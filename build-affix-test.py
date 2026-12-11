@@ -1,6 +1,24 @@
+"""Build affix-test-tend-sist.json — the schema-02 test cluster.
+
+Two families (*ten- "stretch" and *stā- "stand") chosen because they
+share prefixes (in-, con-) across different roots, which is exactly
+the case schema 01 could not express: a piece like in- belongs to no
+single family. The cluster exercises every schema-02 addition at
+once — affix nodes (prefix/stem/suffix, family_id null), lemma nodes
+(intend, insist, ...), word forms (intention, insistent, ...) linked
+back by form_of edges, and component edges from pieces to both Latin
+forms and English forms.
+
+Output is a standalone fragment (schema_version "2-draft"), not a
+merge: merge-affix-test.py is the step that folds it into data.json
+and bumps the real schema_version to "2". The asserts at the bottom
+re-check the v2 invariants on the fragment itself, so a bad edit here
+fails before it ever reaches data.json.
+"""
 import json
 
 def src(name, url):
+    """One citation entry, in the {name, url} shape data.json uses."""
     return {"name": name, "url": url}
 
 ET_TEND = src("Etymonline tend", "https://www.etymonline.com/word/tend")
@@ -8,6 +26,11 @@ ET_STA = src("Etymonline *sta-", "https://www.etymonline.com/word/*sta-")
 ET_ION = src("Etymonline -ion", "https://www.etymonline.com/word/-ion")
 
 def node(nid, form, display, lang, gloss, attested, kind, fam, note, sources, affix_role=None, freq=None):
+    """Build one node dict; affix_role/frequency keys only when set.
+
+    Optional keys are omitted rather than null so the fragment matches
+    the shape hand-written nodes in data.json already have.
+    """
     n = {"id": nid, "form": form, "display": display, "language": lang, "gloss": gloss,
          "attested": attested, "kind": kind, "family_id": fam, "note": note, "sources": sources}
     if affix_role:
@@ -17,6 +40,7 @@ def node(nid, form, display, lang, gloss, attested, kind, fam, note, sources, af
     return n
 
 def edge(frm, to, typ, conf, note, sources):
+    """Build one edge dict; id encodes endpoints + type for uniqueness."""
     return {"id": f"{frm}--{to}--{typ}", "from": frm, "to": to, "type": typ,
             "confidence": conf, "note": note, "sources": sources}
 

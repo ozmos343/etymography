@@ -1,3 +1,22 @@
+"""Add the *ǵenh₁- family (genh1) to data.json — one-off, already run.
+
+Hand-curated seed family: kin/kind/king on the Germanic side,
+genus/generate/gender/nation/nature on the Latin side, genos/genesis
+on the Greek side, Sanskrit janati as an attested cognate (explicitly
+not a parent of the English words). Sources are Etymonline *gene- and
+Wiktionary *ǵenh₁-; the two spellings are transcription conventions
+for the same root, recorded as variants on the root node rather than
+as separate roots.
+
+Uncertainty is kept in the data, not smoothed over: king's link to
+kin is probable (Etymonline: uncertain origin), and gene is a 1909
+coinage, so its edge is probable too.
+
+This mutates data.json in place and is NOT idempotent — running it
+again would append a second copy of the family. It stays in the repo
+as the provenance record of where these nodes came from. Run
+validate.py after any edit like this.
+"""
 import json, pathlib
 p = pathlib.Path(__file__).resolve().parent / "data.json"
 d = json.loads(p.read_text())

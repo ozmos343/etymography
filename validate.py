@@ -1,5 +1,29 @@
 #!/usr/bin/env python3
-"""validate etymology-explorer/data.json against schema 02. exit 0 if valid, 1 if not."""
+"""Validate data.json (next to this script) against schema 02.
+
+Usage: python3 validate.py   (no arguments; path is __file__-relative,
+so it works from any cwd). Exit 0 and a one-line summary if valid;
+exit 1 with every error found, one per line, if not. It collects all
+errors instead of stopping at the first, because a bulk import can
+break dozens of rows at once and fixing them one run at a time is
+miserable.
+
+What is checked is the structural contract in schema-01.md as amended
+by schema-02-affixes-draft.md: unique ids, known languages/families,
+node kinds, the affix rule (affixes are family-free, family_id null,
+shared across families, with an affix_role), unattested forms spelled
+with a leading *, family roots that exist and are kind root, edge
+endpoints/types/confidences, component edges starting at an affix,
+form_of edges running lemma -> word, and no duplicate
+(from, to, type) edge triples.
+
+Deliberately not checked: whether an etymology is *right*. Imported
+families are messy on purpose (see README); uncertainty lives in edge
+confidence and notes, not in the validator. The one content rule
+enforced is gloss honesty: a gloss may be "" only for etymwn derived
+imports, whose source gives a form and a link but no meaning — a
+blank there is honest, an invented meaning would not be.
+"""
 import json, sys, pathlib
 p = pathlib.Path(__file__).with_name("data.json")
 d = json.loads(p.read_text())

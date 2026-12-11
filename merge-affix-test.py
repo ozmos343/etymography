@@ -3,6 +3,11 @@
 oz approved the draft defaults 2026-12-06 ~23:30 CST ("your defaults
 are sane i think"). No id collisions, no same-form duplicates were
 found before merging. Schema version goes 1 -> 2.
+
+One-off and already run: it asserts on id collisions, so a second
+run fails loudly instead of double-merging. Kept as provenance for
+the schema bump. Paths are cwd-relative (run from the repo root),
+unlike the later __file__-relative scripts.
 """
 import json
 
