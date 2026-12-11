@@ -1,0 +1,2021 @@
+{
+  "nodes": [],
+  "edges": [
+    {
+      "id": "aff-super--en-surrender--component",
+      "from": "aff-super",
+      "to": "en-surrender",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Old French surrendre, sur- (the French form of super-) + rendre 'give back'.",
+      "sources": [
+        {
+          "name": "Wiktionary surrender",
+          "url": "https://en.wiktionary.org/wiki/surrender"
+        }
+      ]
+    },
+    {
+      "id": "aff-re--en-surrender--component",
+      "from": "aff-re",
+      "to": "en-surrender",
+      "type": "component",
+      "confidence": "probable",
+      "note": "surrender contains rendre/render, re- 'back' + dare 'give'.",
+      "sources": [
+        {
+          "name": "Wiktionary surrender",
+          "url": "https://en.wiktionary.org/wiki/surrender"
+        }
+      ]
+    },
+    {
+      "id": "aff-a--en-ambrosia--component",
+      "from": "aff-a",
+      "to": "en-ambrosia",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Greek ambrotos 'immortal', a- 'not' + mbrotos 'mortal'; ambrosia is the food of the immortals.",
+      "sources": [
+        {
+          "name": "Etymonline ambrosia",
+          "url": "https://www.etymonline.com/word/ambrosia"
+        }
+      ]
+    },
+    {
+      "id": "aff-ic--en-hypnotic--component",
+      "from": "aff-ic",
+      "to": "en-hypnotic",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Greek hypnotikos, hypno- 'sleep' + -ikos, the -ic adjective suffix.",
+      "sources": [
+        {
+          "name": "Etymonline *swep-",
+          "url": "https://www.etymonline.com/word/*swep-"
+        }
+      ]
+    },
+    {
+      "id": "aff-ic--en-hypnagogic--component",
+      "from": "aff-ic",
+      "to": "en-hypnagogic",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Greek hypnagogos + -ic adjective suffix.",
+      "sources": [
+        {
+          "name": "Etymonline *swep-",
+          "url": "https://www.etymonline.com/word/*swep-"
+        }
+      ]
+    },
+    {
+      "id": "aff-th--en-farthing--component",
+      "from": "aff-th",
+      "to": "en-farthing",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Old English feording, from feorda 'fourth' + -ing; the -th ordinal piece is in fourth.",
+      "sources": [
+        {
+          "name": "Etymonline farthing",
+          "url": "https://www.etymonline.com/word/farthing?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "id": "aff-th--en-weight--component",
+      "from": "aff-th",
+      "to": "en-weight",
+      "type": "component",
+      "confidence": "attested",
+      "note": "weigh + -th, noun of action/state.",
+      "sources": [
+        {
+          "name": "Wiktionary: weigh",
+          "url": "https://en.wiktionary.org/wiki/weigh"
+        }
+      ]
+    },
+    {
+      "id": "aff-fac--en-facile--component",
+      "from": "aff-fac",
+      "to": "en-facile",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin facilis 'easy, doable', fac- stem of facere 'make, do'.",
+      "sources": [
+        {
+          "name": "Etymonline *dhe-",
+          "url": "https://www.etymonline.com/word/*dhe-"
+        }
+      ]
+    },
+    {
+      "id": "aff-or--en-suitor--component",
+      "from": "aff-or",
+      "to": "en-suitor",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Late Latin secutor 'follower', agent noun in -or.",
+      "sources": [
+        {
+          "name": "Etymonline suitor",
+          "url": "https://www.etymonline.com/word/suitor"
+        }
+      ]
+    },
+    {
+      "id": "aff-or--en-ancestor--component",
+      "from": "aff-or",
+      "to": "en-ancestor",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Late Latin antecessor 'fore-goer', agent noun in -or; ante- itself eroded to ance-.",
+      "sources": [
+        {
+          "name": "Etymonline *ant-",
+          "url": "https://www.etymonline.com/word/*ant-"
+        }
+      ]
+    },
+    {
+      "id": "aff-ity--en-nebulosity--component",
+      "from": "aff-ity",
+      "to": "en-nebulosity",
+      "type": "component",
+      "confidence": "attested",
+      "note": "nebulous + -ity, state/quality.",
+      "sources": [
+        {
+          "name": "Etymonline nebulosity",
+          "url": "https://www.etymonline.com/word/nebulosity"
+        }
+      ]
+    },
+    {
+      "id": "aff-in--en-indicate--component",
+      "from": "aff-in",
+      "to": "en-indicate",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin indicare, in- + dicare 'proclaim'; the stem is dic-, not dict-.",
+      "sources": [
+        {
+          "name": "Etymonline *deik-",
+          "url": "https://www.etymonline.com/word/*deik-"
+        }
+      ]
+    },
+    {
+      "id": "aff-ate--en-indicate--component",
+      "from": "aff-ate",
+      "to": "en-indicate",
+      "type": "component",
+      "confidence": "attested",
+      "note": "From Latin indicatus, past participle in -atus, giving English -ate.",
+      "sources": [
+        {
+          "name": "Etymonline *deik-",
+          "url": "https://www.etymonline.com/word/*deik-"
+        }
+      ]
+    },
+    {
+      "id": "aff-in--en-index--component",
+      "from": "aff-in",
+      "to": "en-index",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin index, in- + -dex 'pointer' (dicare family); indic-, not dict-.",
+      "sources": [
+        {
+          "name": "Etymonline *deik-",
+          "url": "https://www.etymonline.com/word/*deik-"
+        }
+      ]
+    },
+    {
+      "id": "aff-ity--en-opportunity--component",
+      "from": "aff-ity",
+      "to": "en-opportunity",
+      "type": "component",
+      "confidence": "attested",
+      "note": "opportun- + -ity; the port- here is portus 'harbor', not portare, so no port- edge.",
+      "sources": [
+        {
+          "name": "Etymonline *per- (2)",
+          "url": "https://www.etymonline.com/word/*per-#etymonline_v_52579"
+        }
+      ]
+    },
+    {
+      "id": "aff-al--en-portal--component",
+      "from": "aff-al",
+      "to": "en-portal",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Medieval Latin portale, porta 'gate' + -al; no port- 'carry' piece.",
+      "sources": [
+        {
+          "name": "Etymonline *per- (2)",
+          "url": "https://www.etymonline.com/word/*per-#etymonline_v_52579"
+        }
+      ]
+    },
+    {
+      "id": "aff-able--en-viable--component",
+      "from": "aff-able",
+      "to": "en-viable",
+      "type": "component",
+      "confidence": "attested",
+      "note": "French viable, vie 'life' + -able; vit- eroded to vi-, so no vit- edge.",
+      "sources": [
+        {
+          "name": "Etymonline viable",
+          "url": "https://www.etymonline.com/word/viable"
+        }
+      ]
+    },
+    {
+      "id": "aff-bio--en-biology--component",
+      "from": "aff-bio",
+      "to": "en-biology",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Greek bios 'life' + -logy; bio- combining form.",
+      "sources": [
+        {
+          "name": "Etymonline biology",
+          "url": "https://www.etymonline.com/word/biology"
+        }
+      ]
+    },
+    {
+      "id": "aff-log--en-biology--component",
+      "from": "aff-log",
+      "to": "en-biology",
+      "type": "component",
+      "confidence": "attested",
+      "note": "-log- inside -logy, from Greek logos 'word, discourse'.",
+      "sources": [
+        {
+          "name": "Etymonline biology",
+          "url": "https://www.etymonline.com/word/biology"
+        }
+      ]
+    },
+    {
+      "id": "aff-ology--en-biology--component",
+      "from": "aff-ology",
+      "to": "en-biology",
+      "type": "component",
+      "confidence": "attested",
+      "note": "bios + -ology 'study of'.",
+      "sources": [
+        {
+          "name": "Etymonline biology",
+          "url": "https://www.etymonline.com/word/biology"
+        }
+      ]
+    },
+    {
+      "id": "aff-log--en-zoology--component",
+      "from": "aff-log",
+      "to": "en-zoology",
+      "type": "component",
+      "confidence": "attested",
+      "note": "-log- inside -logy, from Greek logos.",
+      "sources": [
+        {
+          "name": "Etymonline zoology",
+          "url": "https://www.etymonline.com/word/zoology"
+        }
+      ]
+    },
+    {
+      "id": "aff-ology--en-zoology--component",
+      "from": "aff-ology",
+      "to": "en-zoology",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Greek zoion 'animal' + -ology 'study of'.",
+      "sources": [
+        {
+          "name": "Etymonline zoology",
+          "url": "https://www.etymonline.com/word/zoology"
+        }
+      ]
+    },
+    {
+      "id": "aff-geo--en-geometry--component",
+      "from": "aff-geo",
+      "to": "en-geometry",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Greek geometria, ge 'earth' (geo-) + -metria; the ending is -metry, not -meter.",
+      "sources": [
+        {
+          "name": "Etymonline *me-",
+          "url": "https://www.etymonline.com/word/*me-"
+        }
+      ]
+    },
+    {
+      "id": "aff-auto--en-autocracy--component",
+      "from": "aff-auto",
+      "to": "en-autocracy",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Greek autokrateia, autos 'self' (auto-) + kratos 'rule'; ending is -cracy, not -crat.",
+      "sources": [
+        {
+          "name": "Etymonline -cracy",
+          "url": "https://www.etymonline.com/word/-cracy"
+        }
+      ]
+    },
+    {
+      "id": "aff-ic--en-metric--component",
+      "from": "aff-ic",
+      "to": "en-metric",
+      "type": "component",
+      "confidence": "attested",
+      "note": "metre/meter + -ic by surface analysis; metr- is not the -meter piece.",
+      "sources": [
+        {
+          "name": "Wiktionary metric",
+          "url": "https://en.wiktionary.org/wiki/metric"
+        }
+      ]
+    },
+    {
+      "id": "aff-ic--en-aesthetic--component",
+      "from": "aff-ic",
+      "to": "en-aesthetic",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Greek aisthetikos, aisthet- 'perceive' + -ikos, the -ic suffix.",
+      "sources": [
+        {
+          "name": "Etymonline aesthetic",
+          "url": "https://www.etymonline.com/word/aesthetic"
+        }
+      ]
+    },
+    {
+      "id": "aff-ent--en-obedient--component",
+      "from": "aff-ent",
+      "to": "en-obedient",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin oboedientem, present participle in -ent; aud- eroded away, so no aud- edge.",
+      "sources": [
+        {
+          "name": "Etymonline obedient",
+          "url": "https://www.etymonline.com/word/obedient"
+        }
+      ]
+    },
+    {
+      "id": "aff-ent--en-prudent--component",
+      "from": "aff-ent",
+      "to": "en-prudent",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin prudentem, contracted providens, present participle in -ent; vid- contracted away.",
+      "sources": [
+        {
+          "name": "Etymonline prudent",
+          "url": "https://www.etymonline.com/word/prudent"
+        }
+      ]
+    },
+    {
+      "id": "aff-a--en-anecdotard--component",
+      "from": "aff-a",
+      "to": "en-anecdotard",
+      "type": "component",
+      "confidence": "attested",
+      "note": "anecdotard is built on anecdote, which contains Greek an- 'not' (a- privative) + didonai 'give'.",
+      "sources": [
+        {
+          "name": "Wiktionary anecdotard",
+          "url": "https://en.wiktionary.org/wiki/anecdotard"
+        }
+      ]
+    },
+    {
+      "id": "aff-a--en-anecdotish--component",
+      "from": "aff-a",
+      "to": "en-anecdotish",
+      "type": "component",
+      "confidence": "attested",
+      "note": "anecdotish is built on anecdote, which contains Greek an- 'not' (a- privative) + didonai 'give'.",
+      "sources": [
+        {
+          "name": "Wiktionary anecdotish",
+          "url": "https://en.wiktionary.org/wiki/anecdotish"
+        }
+      ]
+    },
+    {
+      "id": "aff-a--en-anecdotical--component",
+      "from": "aff-a",
+      "to": "en-anecdotical",
+      "type": "component",
+      "confidence": "attested",
+      "note": "anecdotical is built on anecdote, which contains Greek an- 'not' (a- privative) + didonai 'give'.",
+      "sources": [
+        {
+          "name": "Wiktionary anecdotical",
+          "url": "https://en.wiktionary.org/wiki/anecdotical"
+        }
+      ]
+    },
+    {
+      "id": "aff-a--en-anecdotarian--component",
+      "from": "aff-a",
+      "to": "en-anecdotarian",
+      "type": "component",
+      "confidence": "attested",
+      "note": "anecdotarian is built on anecdote, which contains Greek an- 'not' (a- privative) + didonai 'give'.",
+      "sources": [
+        {
+          "name": "Wiktionary anecdotarian",
+          "url": "https://en.wiktionary.org/wiki/anecdotarian"
+        }
+      ]
+    },
+    {
+      "id": "aff-th--en-birthmark--component",
+      "from": "aff-th",
+      "to": "en-birthmark",
+      "type": "component",
+      "confidence": "attested",
+      "note": "birthmark contains birth as a constituent; birth is bear + -th.",
+      "sources": [
+        {
+          "name": "Wiktionary birthmark",
+          "url": "https://en.wiktionary.org/wiki/birthmark"
+        }
+      ]
+    },
+    {
+      "id": "aff-th--en-birthroot--component",
+      "from": "aff-th",
+      "to": "en-birthroot",
+      "type": "component",
+      "confidence": "attested",
+      "note": "birthroot contains birth as a constituent; birth is bear + -th.",
+      "sources": [
+        {
+          "name": "Wiktionary birthroot",
+          "url": "https://en.wiktionary.org/wiki/birthroot"
+        }
+      ]
+    },
+    {
+      "id": "aff-th--en-birthwort--component",
+      "from": "aff-th",
+      "to": "en-birthwort",
+      "type": "component",
+      "confidence": "attested",
+      "note": "birthwort contains birth as a constituent; birth is bear + -th.",
+      "sources": [
+        {
+          "name": "Wiktionary birthwort",
+          "url": "https://en.wiktionary.org/wiki/birthwort"
+        }
+      ]
+    },
+    {
+      "id": "aff-th--en-gainbirth--component",
+      "from": "aff-th",
+      "to": "en-gainbirth",
+      "type": "component",
+      "confidence": "attested",
+      "note": "gainbirth contains birth as a constituent; birth is bear + -th.",
+      "sources": [
+        {
+          "name": "Wiktionary gainbirth",
+          "url": "https://en.wiktionary.org/wiki/gainbirth"
+        }
+      ]
+    },
+    {
+      "id": "aff-th--en-afterbirth--component",
+      "from": "aff-th",
+      "to": "en-afterbirth",
+      "type": "component",
+      "confidence": "attested",
+      "note": "afterbirth contains birth as a constituent; birth is bear + -th.",
+      "sources": [
+        {
+          "name": "Wiktionary afterbirth",
+          "url": "https://en.wiktionary.org/wiki/afterbirth"
+        }
+      ]
+    },
+    {
+      "id": "aff-th--en-birthnight--component",
+      "from": "aff-th",
+      "to": "en-birthnight",
+      "type": "component",
+      "confidence": "attested",
+      "note": "birthnight contains birth as a constituent; birth is bear + -th.",
+      "sources": [
+        {
+          "name": "Wiktionary birthnight",
+          "url": "https://en.wiktionary.org/wiki/birthnight"
+        }
+      ]
+    },
+    {
+      "id": "aff-th--en-stillbirth--component",
+      "from": "aff-th",
+      "to": "en-stillbirth",
+      "type": "component",
+      "confidence": "attested",
+      "note": "stillbirth contains birth as a constituent; birth is bear + -th.",
+      "sources": [
+        {
+          "name": "Wiktionary stillbirth",
+          "url": "https://en.wiktionary.org/wiki/stillbirth"
+        }
+      ]
+    },
+    {
+      "id": "aff-th--en-birthfather--component",
+      "from": "aff-th",
+      "to": "en-birthfather",
+      "type": "component",
+      "confidence": "attested",
+      "note": "birthfather contains birth as a constituent; birth is bear + -th.",
+      "sources": [
+        {
+          "name": "Wiktionary birthfather",
+          "url": "https://en.wiktionary.org/wiki/birthfather"
+        }
+      ]
+    },
+    {
+      "id": "aff-th--en-birthmother--component",
+      "from": "aff-th",
+      "to": "en-birthmother",
+      "type": "component",
+      "confidence": "attested",
+      "note": "birthmother contains birth as a constituent; birth is bear + -th.",
+      "sources": [
+        {
+          "name": "Wiktionary birthmother",
+          "url": "https://en.wiktionary.org/wiki/birthmother"
+        }
+      ]
+    },
+    {
+      "id": "aff-th--en-birthparent--component",
+      "from": "aff-th",
+      "to": "en-birthparent",
+      "type": "component",
+      "confidence": "attested",
+      "note": "birthparent contains birth as a constituent; birth is bear + -th.",
+      "sources": [
+        {
+          "name": "Wiktionary birthparent",
+          "url": "https://en.wiktionary.org/wiki/birthparent"
+        }
+      ]
+    },
+    {
+      "id": "aff-th--en-birthweight--component",
+      "from": "aff-th",
+      "to": "en-birthweight",
+      "type": "component",
+      "confidence": "attested",
+      "note": "birthweight contains birth as a constituent; birth is bear + -th.",
+      "sources": [
+        {
+          "name": "Wiktionary birthweight",
+          "url": "https://en.wiktionary.org/wiki/birthweight"
+        }
+      ]
+    },
+    {
+      "id": "aff-th--en-penny-farthing--component",
+      "from": "aff-th",
+      "to": "en-penny-farthing",
+      "type": "component",
+      "confidence": "attested",
+      "note": "penny-farthing contains farthing, from fourth + -ing; -th ordinal piece inside.",
+      "sources": [
+        {
+          "name": "Wiktionary penny-farthing",
+          "url": "https://en.wiktionary.org/wiki/penny-farthing"
+        }
+      ]
+    },
+    {
+      "id": "aff-th--en-flyweight--component",
+      "from": "aff-th",
+      "to": "en-flyweight",
+      "type": "component",
+      "confidence": "attested",
+      "note": "flyweight contains weight as a constituent; weight is weigh + -th.",
+      "sources": [
+        {
+          "name": "Wiktionary flyweight",
+          "url": "https://en.wiktionary.org/wiki/flyweight"
+        }
+      ]
+    },
+    {
+      "id": "aff-th--en-topweight--component",
+      "from": "aff-th",
+      "to": "en-topweight",
+      "type": "component",
+      "confidence": "attested",
+      "note": "topweight contains weight as a constituent; weight is weigh + -th.",
+      "sources": [
+        {
+          "name": "Wiktionary topweight",
+          "url": "https://en.wiktionary.org/wiki/topweight"
+        }
+      ]
+    },
+    {
+      "id": "aff-th--en-backweight--component",
+      "from": "aff-th",
+      "to": "en-backweight",
+      "type": "component",
+      "confidence": "attested",
+      "note": "backweight contains weight as a constituent; weight is weigh + -th.",
+      "sources": [
+        {
+          "name": "Wiktionary backweight",
+          "url": "https://en.wiktionary.org/wiki/backweight"
+        }
+      ]
+    },
+    {
+      "id": "aff-th--en-deadweight--component",
+      "from": "aff-th",
+      "to": "en-deadweight",
+      "type": "component",
+      "confidence": "attested",
+      "note": "deadweight contains weight as a constituent; weight is weigh + -th.",
+      "sources": [
+        {
+          "name": "Wiktionary deadweight",
+          "url": "https://en.wiktionary.org/wiki/deadweight"
+        }
+      ]
+    },
+    {
+      "id": "aff-th--en-laceweight--component",
+      "from": "aff-th",
+      "to": "en-laceweight",
+      "type": "component",
+      "confidence": "attested",
+      "note": "laceweight contains weight as a constituent; weight is weigh + -th.",
+      "sources": [
+        {
+          "name": "Wiktionary laceweight",
+          "url": "https://en.wiktionary.org/wiki/laceweight"
+        }
+      ]
+    },
+    {
+      "id": "aff-th--en-makeweight--component",
+      "from": "aff-th",
+      "to": "en-makeweight",
+      "type": "component",
+      "confidence": "attested",
+      "note": "makeweight contains weight as a constituent; weight is weigh + -th.",
+      "sources": [
+        {
+          "name": "Wiktionary makeweight",
+          "url": "https://en.wiktionary.org/wiki/makeweight"
+        }
+      ]
+    },
+    {
+      "id": "aff-th--en-weightlike--component",
+      "from": "aff-th",
+      "to": "en-weightlike",
+      "type": "component",
+      "confidence": "attested",
+      "note": "weightlike contains weight as a constituent; weight is weigh + -th.",
+      "sources": [
+        {
+          "name": "Wiktionary weightlike",
+          "url": "https://en.wiktionary.org/wiki/weightlike"
+        }
+      ]
+    },
+    {
+      "id": "aff-th--en-heavyweight--component",
+      "from": "aff-th",
+      "to": "en-heavyweight",
+      "type": "component",
+      "confidence": "attested",
+      "note": "heavyweight contains weight as a constituent; weight is weigh + -th.",
+      "sources": [
+        {
+          "name": "Wiktionary heavyweight",
+          "url": "https://en.wiktionary.org/wiki/heavyweight"
+        }
+      ]
+    },
+    {
+      "id": "aff-th--en-lightweight--component",
+      "from": "aff-th",
+      "to": "en-lightweight",
+      "type": "component",
+      "confidence": "attested",
+      "note": "lightweight contains weight as a constituent; weight is weigh + -th.",
+      "sources": [
+        {
+          "name": "Wiktionary lightweight",
+          "url": "https://en.wiktionary.org/wiki/lightweight"
+        }
+      ]
+    },
+    {
+      "id": "aff-th--en-strawweight--component",
+      "from": "aff-th",
+      "to": "en-strawweight",
+      "type": "component",
+      "confidence": "attested",
+      "note": "strawweight contains weight as a constituent; weight is weigh + -th.",
+      "sources": [
+        {
+          "name": "Wiktionary strawweight",
+          "url": "https://en.wiktionary.org/wiki/strawweight"
+        }
+      ]
+    },
+    {
+      "id": "aff-th--en-doubleweight--component",
+      "from": "aff-th",
+      "to": "en-doubleweight",
+      "type": "component",
+      "confidence": "attested",
+      "note": "doubleweight contains weight as a constituent; weight is weigh + -th.",
+      "sources": [
+        {
+          "name": "Wiktionary doubleweight",
+          "url": "https://en.wiktionary.org/wiki/doubleweight"
+        }
+      ]
+    },
+    {
+      "id": "aff-th--en-mediumweight--component",
+      "from": "aff-th",
+      "to": "en-mediumweight",
+      "type": "component",
+      "confidence": "attested",
+      "note": "mediumweight contains weight as a constituent; weight is weigh + -th.",
+      "sources": [
+        {
+          "name": "Wiktionary mediumweight",
+          "url": "https://en.wiktionary.org/wiki/mediumweight"
+        }
+      ]
+    },
+    {
+      "id": "aff-th--en-weightlifter--component",
+      "from": "aff-th",
+      "to": "en-weightlifter",
+      "type": "component",
+      "confidence": "attested",
+      "note": "weightlifter contains weight as a constituent; weight is weigh + -th.",
+      "sources": [
+        {
+          "name": "Wiktionary weightlifter",
+          "url": "https://en.wiktionary.org/wiki/weightlifter"
+        }
+      ]
+    },
+    {
+      "id": "aff-th--en-welterweight--component",
+      "from": "aff-th",
+      "to": "en-welterweight",
+      "type": "component",
+      "confidence": "attested",
+      "note": "welterweight contains weight as a constituent; weight is weigh + -th.",
+      "sources": [
+        {
+          "name": "Wiktionary welterweight",
+          "url": "https://en.wiktionary.org/wiki/welterweight"
+        }
+      ]
+    },
+    {
+      "id": "aff-th--en-witherweight--component",
+      "from": "aff-th",
+      "to": "en-witherweight",
+      "type": "component",
+      "confidence": "attested",
+      "note": "witherweight contains weight as a constituent; weight is weigh + -th.",
+      "sources": [
+        {
+          "name": "Wiktionary witherweight",
+          "url": "https://en.wiktionary.org/wiki/witherweight"
+        }
+      ]
+    },
+    {
+      "id": "aff-th--en-minimumweight--component",
+      "from": "aff-th",
+      "to": "en-minimumweight",
+      "type": "component",
+      "confidence": "attested",
+      "note": "minimumweight contains weight as a constituent; weight is weigh + -th.",
+      "sources": [
+        {
+          "name": "Wiktionary minimumweight",
+          "url": "https://en.wiktionary.org/wiki/minimumweight"
+        }
+      ]
+    },
+    {
+      "id": "aff-th--en-weightlifting--component",
+      "from": "aff-th",
+      "to": "en-weightlifting",
+      "type": "component",
+      "confidence": "attested",
+      "note": "weightlifting contains weight as a constituent; weight is weigh + -th.",
+      "sources": [
+        {
+          "name": "Wiktionary weightlifting",
+          "url": "https://en.wiktionary.org/wiki/weightlifting"
+        }
+      ]
+    },
+    {
+      "id": "aff-er--en-weightlifter--component",
+      "from": "aff-er",
+      "to": "en-weightlifter",
+      "type": "component",
+      "confidence": "attested",
+      "note": "weight + lift + -er, agent noun.",
+      "sources": [
+        {
+          "name": "Wiktionary weightlifter",
+          "url": "https://en.wiktionary.org/wiki/weightlifter"
+        }
+      ]
+    },
+    {
+      "id": "aff-ate--en-donatee--component",
+      "from": "aff-ate",
+      "to": "en-donatee",
+      "type": "component",
+      "confidence": "attested",
+      "note": "donatee is built on donate, which contains the -ate verb suffix.",
+      "sources": [
+        {
+          "name": "Wiktionary donatee",
+          "url": "https://en.wiktionary.org/wiki/donatee"
+        }
+      ]
+    },
+    {
+      "id": "aff-ation--en-donationware--component",
+      "from": "aff-ation",
+      "to": "en-donationware",
+      "type": "component",
+      "confidence": "attested",
+      "note": "donationware contains donation, don- + -ation.",
+      "sources": [
+        {
+          "name": "Wiktionary donationware",
+          "url": "https://en.wiktionary.org/wiki/donationware"
+        }
+      ]
+    },
+    {
+      "id": "aff-meta--en-metaphorical--component",
+      "from": "aff-meta",
+      "to": "en-metaphorical",
+      "type": "component",
+      "confidence": "attested",
+      "note": "metaphorical is built on metaphor, meta- + pherein 'carry over'; -ical tail not split.",
+      "sources": [
+        {
+          "name": "Wiktionary metaphorical",
+          "url": "https://en.wiktionary.org/wiki/metaphorical"
+        }
+      ]
+    },
+    {
+      "id": "aff-ist--en-skeptimist--component",
+      "from": "aff-ist",
+      "to": "en-skeptimist",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Blend of skeptic + optimist; the -ist person suffix is on the surface.",
+      "sources": [
+        {
+          "name": "Wiktionary skeptimist",
+          "url": "https://en.wiktionary.org/wiki/skeptimist"
+        }
+      ]
+    },
+    {
+      "id": "aff-con--en-cosleep--component",
+      "from": "aff-con",
+      "to": "en-cosleep",
+      "type": "component",
+      "confidence": "attested",
+      "note": "co- + sleep; co- is the form of con- before a vowel/sound, reusing aff-con.",
+      "sources": [
+        {
+          "name": "Wiktionary cosleep",
+          "url": "https://en.wiktionary.org/wiki/cosleep"
+        }
+      ]
+    },
+    {
+      "id": "aff-con--en-covector--component",
+      "from": "aff-con",
+      "to": "en-covector",
+      "type": "component",
+      "confidence": "attested",
+      "note": "co- + vector; co- reuses aff-con.",
+      "sources": [
+        {
+          "name": "Wiktionary covector",
+          "url": "https://en.wiktionary.org/wiki/covector"
+        }
+      ]
+    },
+    {
+      "id": "aff-er--en-vexer--component",
+      "from": "aff-er",
+      "to": "en-vexer",
+      "type": "component",
+      "confidence": "attested",
+      "note": "vex + -er, agent noun.",
+      "sources": [
+        {
+          "name": "Wiktionary vexer",
+          "url": "https://en.wiktionary.org/wiki/vexer"
+        }
+      ]
+    },
+    {
+      "id": "aff-super--en-surrenderee--component",
+      "from": "aff-super",
+      "to": "en-surrenderee",
+      "type": "component",
+      "confidence": "probable",
+      "note": "surrenderee contains surrender, sur- (super-) + rendre.",
+      "sources": [
+        {
+          "name": "Wiktionary surrenderee",
+          "url": "https://en.wiktionary.org/wiki/surrenderee"
+        }
+      ]
+    },
+    {
+      "id": "aff-re--en-surrenderee--component",
+      "from": "aff-re",
+      "to": "en-surrenderee",
+      "type": "component",
+      "confidence": "probable",
+      "note": "surrenderee contains surrender/render, re- 'back' + dare.",
+      "sources": [
+        {
+          "name": "Wiktionary surrenderee",
+          "url": "https://en.wiktionary.org/wiki/surrenderee"
+        }
+      ]
+    },
+    {
+      "id": "aff-super--en-surrenderor--component",
+      "from": "aff-super",
+      "to": "en-surrenderor",
+      "type": "component",
+      "confidence": "probable",
+      "note": "surrenderor contains surrender, sur- (super-) + rendre.",
+      "sources": [
+        {
+          "name": "Wiktionary surrenderor",
+          "url": "https://en.wiktionary.org/wiki/surrenderor"
+        }
+      ]
+    },
+    {
+      "id": "aff-re--en-surrenderor--component",
+      "from": "aff-re",
+      "to": "en-surrenderor",
+      "type": "component",
+      "confidence": "probable",
+      "note": "surrenderor contains surrender/render, re- 'back' + dare.",
+      "sources": [
+        {
+          "name": "Wiktionary surrenderor",
+          "url": "https://en.wiktionary.org/wiki/surrenderor"
+        }
+      ]
+    },
+    {
+      "id": "aff-or--en-surrenderor--component",
+      "from": "aff-or",
+      "to": "en-surrenderor",
+      "type": "component",
+      "confidence": "attested",
+      "note": "surrender + -or, agent noun (legal -or).",
+      "sources": [
+        {
+          "name": "Wiktionary surrenderor",
+          "url": "https://en.wiktionary.org/wiki/surrenderor"
+        }
+      ]
+    },
+    {
+      "id": "aff-man--lat-mandare--component",
+      "from": "aff-man",
+      "to": "lat-mandare",
+      "type": "component",
+      "confidence": "attested",
+      "note": "mandare, manus 'hand' (man-) + dare 'give': give into one's hand.",
+      "sources": [
+        {
+          "name": "Etymonline mandamus",
+          "url": "https://www.etymonline.com/word/mandamus"
+        }
+      ]
+    },
+    {
+      "id": "aff-fac--lat-facere--component",
+      "from": "aff-fac",
+      "to": "lat-facere",
+      "type": "component",
+      "confidence": "probable",
+      "note": "fac- is the stem of facere 'make, do'; stem piece, as fer- in ferre.",
+      "sources": [
+        {
+          "name": "Etymonline *dhe-",
+          "url": "https://www.etymonline.com/word/*dhe-"
+        }
+      ]
+    },
+    {
+      "id": "aff-fac--lat-facilis--component",
+      "from": "aff-fac",
+      "to": "lat-facilis",
+      "type": "component",
+      "confidence": "attested",
+      "note": "facilis 'easy, doable', fac- stem of facere.",
+      "sources": [
+        {
+          "name": "Etymonline *dhe-",
+          "url": "https://www.etymonline.com/word/*dhe-"
+        }
+      ]
+    },
+    {
+      "id": "aff-ex--lat-evenire--component",
+      "from": "aff-ex",
+      "to": "lat-evenire",
+      "type": "component",
+      "confidence": "attested",
+      "note": "evenire, e- (ex- reduced before v) + venire 'come out'.",
+      "sources": [
+        {
+          "name": "Etymonline *gwa-",
+          "url": "https://www.etymonline.com/word/*gwa-"
+        }
+      ]
+    },
+    {
+      "id": "aff-ante--lat-anteanus--component",
+      "from": "aff-ante",
+      "to": "lat-anteanus",
+      "type": "component",
+      "confidence": "attested",
+      "note": "*anteanus, ante- 'before' + -anus.",
+      "sources": [
+        {
+          "name": "Etymonline *ant-",
+          "url": "https://www.etymonline.com/word/*ant-"
+        }
+      ]
+    },
+    {
+      "id": "aff-ante--lat-antecessor--component",
+      "from": "aff-ante",
+      "to": "lat-antecessor",
+      "type": "component",
+      "confidence": "attested",
+      "note": "antecessor, ante- 'before' + cedere 'go': fore-goer.",
+      "sources": [
+        {
+          "name": "Etymonline *ant-",
+          "url": "https://www.etymonline.com/word/*ant-"
+        }
+      ]
+    },
+    {
+      "id": "aff-ante--lat-antecedere--component",
+      "from": "aff-ante",
+      "to": "lat-antecedere",
+      "type": "component",
+      "confidence": "attested",
+      "note": "antecedere, ante- + cedere 'go before'.",
+      "sources": [
+        {
+          "name": "Etymonline *ant-",
+          "url": "https://www.etymonline.com/word/*ant-"
+        }
+      ]
+    },
+    {
+      "id": "aff-ante--lat-anterior--component",
+      "from": "aff-ante",
+      "to": "lat-anterior",
+      "type": "component",
+      "confidence": "attested",
+      "note": "anterior, comparative of ante 'before'; ante- on the surface.",
+      "sources": [
+        {
+          "name": "Etymonline *ant-",
+          "url": "https://www.etymonline.com/word/*ant-"
+        }
+      ]
+    },
+    {
+      "id": "aff-con--lat-conviare--component",
+      "from": "aff-con",
+      "to": "lat-conviare",
+      "type": "component",
+      "confidence": "probable",
+      "note": "*conviare, com- (con-) + via 'way': accompany on the way.",
+      "sources": [
+        {
+          "name": "Etymonline convey",
+          "url": "https://www.etymonline.com/word/convey"
+        }
+      ]
+    },
+    {
+      "id": "aff-dict--lat-dictare--component",
+      "from": "aff-dict",
+      "to": "lat-dictare",
+      "type": "component",
+      "confidence": "attested",
+      "note": "dictare, frequentative of dicere; dict- past-participle stem.",
+      "sources": [
+        {
+          "name": "Etymonline *deik-",
+          "url": "https://www.etymonline.com/word/*deik-"
+        }
+      ]
+    },
+    {
+      "id": "aff-dict--lat-dictio--component",
+      "from": "aff-dict",
+      "to": "lat-dictio",
+      "type": "component",
+      "confidence": "attested",
+      "note": "dictio, dict- stem + -io.",
+      "sources": [
+        {
+          "name": "Etymonline *deik-",
+          "url": "https://www.etymonline.com/word/*deik-"
+        }
+      ]
+    },
+    {
+      "id": "aff-pre--lat-praedicere--component",
+      "from": "aff-pre",
+      "to": "lat-praedicere",
+      "type": "component",
+      "confidence": "attested",
+      "note": "praedicere, prae- (pre-) 'before' + dicere 'say beforehand'; dic-, not dict-.",
+      "sources": [
+        {
+          "name": "Etymonline *deik-",
+          "url": "https://www.etymonline.com/word/*deik-"
+        }
+      ]
+    },
+    {
+      "id": "aff-in--lat-indicare--component",
+      "from": "aff-in",
+      "to": "lat-indicare",
+      "type": "component",
+      "confidence": "attested",
+      "note": "indicare, in- + dicare 'point out'; dic-, not dict-.",
+      "sources": [
+        {
+          "name": "Etymonline *deik-",
+          "url": "https://www.etymonline.com/word/*deik-"
+        }
+      ]
+    },
+    {
+      "id": "aff-port--lat-portare--component",
+      "from": "aff-port",
+      "to": "lat-portare",
+      "type": "component",
+      "confidence": "probable",
+      "note": "port- is the stem of portare 'carry'.",
+      "sources": [
+        {
+          "name": "Etymonline *per- (2)",
+          "url": "https://www.etymonline.com/word/*per-#etymonline_v_52579"
+        }
+      ]
+    },
+    {
+      "id": "aff-ject--lat-iectus--component",
+      "from": "aff-ject",
+      "to": "lat-iectus",
+      "type": "component",
+      "confidence": "attested",
+      "note": "iectus, past participle of iacere; -iectus is the ject- stem spelling.",
+      "sources": [
+        {
+          "name": "Etymonline *ye-",
+          "url": "https://www.etymonline.com/word/*ye-?ref=chriscal.com"
+        }
+      ]
+    },
+    {
+      "id": "aff-mit--lat-missio--component",
+      "from": "aff-mit",
+      "to": "lat-missio",
+      "type": "component",
+      "confidence": "attested",
+      "note": "missio, miss- past-participle stem of mittere (aff-mit covers mit-/miss-).",
+      "sources": [
+        {
+          "name": "Wiktionary mitto",
+          "url": "https://en.wiktionary.org/wiki/mitto"
+        }
+      ]
+    },
+    {
+      "id": "aff-pro--lat-promissum--component",
+      "from": "aff-pro",
+      "to": "lat-promissum",
+      "type": "component",
+      "confidence": "attested",
+      "note": "promissum, pro- 'forth' + missum, from mittere.",
+      "sources": [
+        {
+          "name": "Wiktionary mitto",
+          "url": "https://en.wiktionary.org/wiki/mitto"
+        }
+      ]
+    },
+    {
+      "id": "aff-mit--lat-promissum--component",
+      "from": "aff-mit",
+      "to": "lat-promissum",
+      "type": "component",
+      "confidence": "attested",
+      "note": "promissum contains miss-, past-participle stem of mittere.",
+      "sources": [
+        {
+          "name": "Wiktionary mitto",
+          "url": "https://en.wiktionary.org/wiki/mitto"
+        }
+      ]
+    },
+    {
+      "id": "aff-duc--lat-ducere--component",
+      "from": "aff-duc",
+      "to": "lat-ducere",
+      "type": "component",
+      "confidence": "probable",
+      "note": "duc- is the stem of ducere 'lead'.",
+      "sources": [
+        {
+          "name": "Etymonline *deuk-",
+          "url": "https://www.etymonline.com/word/*deuk-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "id": "aff-duc--lat-ductus--component",
+      "from": "aff-duc",
+      "to": "lat-ductus",
+      "type": "component",
+      "confidence": "attested",
+      "note": "ductus, duct- past-participle stem of ducere (aff-duc covers duc-/duct-).",
+      "sources": [
+        {
+          "name": "Etymonline *deuk-",
+          "url": "https://www.etymonline.com/word/*deuk-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "id": "aff-ex--lat-educare--component",
+      "from": "aff-ex",
+      "to": "lat-educare",
+      "type": "component",
+      "confidence": "attested",
+      "note": "educare, e- (ex- reduced before d) + ducere 'lead out, bring up'.",
+      "sources": [
+        {
+          "name": "Etymonline *deuk-",
+          "url": "https://www.etymonline.com/word/*deuk-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "id": "aff-duc--lat-educare--component",
+      "from": "aff-duc",
+      "to": "lat-educare",
+      "type": "component",
+      "confidence": "attested",
+      "note": "educare contains duc-, stem of ducere.",
+      "sources": [
+        {
+          "name": "Etymonline *deuk-",
+          "url": "https://www.etymonline.com/word/*deuk-?ref=etymonline_crossreference"
+        }
+      ]
+    },
+    {
+      "id": "aff-voc--lat-vox--component",
+      "from": "aff-voc",
+      "to": "lat-vox",
+      "type": "component",
+      "confidence": "probable",
+      "note": "vox, genitive vocis; voc- stem, as ped- in pes (genitive pedis).",
+      "sources": [
+        {
+          "name": "Etymonline voice",
+          "url": "https://www.etymonline.com/word/voice"
+        }
+      ]
+    },
+    {
+      "id": "aff-voc--lat-vocare--component",
+      "from": "aff-voc",
+      "to": "lat-vocare",
+      "type": "component",
+      "confidence": "attested",
+      "note": "vocare 'call', voc- stem.",
+      "sources": [
+        {
+          "name": "Etymonline vocation",
+          "url": "https://www.etymonline.com/word/vocation"
+        }
+      ]
+    },
+    {
+      "id": "aff-voc--lat-vocalis--component",
+      "from": "aff-voc",
+      "to": "lat-vocalis",
+      "type": "component",
+      "confidence": "attested",
+      "note": "vocalis, voc- stem of vox/vocare.",
+      "sources": [
+        {
+          "name": "Etymonline vocal",
+          "url": "https://www.etymonline.com/word/vocal"
+        }
+      ]
+    },
+    {
+      "id": "aff-ad--lat-advocare--component",
+      "from": "aff-ad",
+      "to": "lat-advocare",
+      "type": "component",
+      "confidence": "attested",
+      "note": "advocare, ad- 'to' + vocare 'call to aid'.",
+      "sources": [
+        {
+          "name": "Etymonline advocate",
+          "url": "https://www.etymonline.com/word/advocate"
+        }
+      ]
+    },
+    {
+      "id": "aff-voc--lat-advocare--component",
+      "from": "aff-voc",
+      "to": "lat-advocare",
+      "type": "component",
+      "confidence": "attested",
+      "note": "advocare contains voc-, stem of vocare.",
+      "sources": [
+        {
+          "name": "Etymonline advocate",
+          "url": "https://www.etymonline.com/word/advocate"
+        }
+      ]
+    },
+    {
+      "id": "aff-in--lat-invocare--component",
+      "from": "aff-in",
+      "to": "lat-invocare",
+      "type": "component",
+      "confidence": "attested",
+      "note": "invocare, in- + vocare 'call upon'.",
+      "sources": [
+        {
+          "name": "Etymonline invoke",
+          "url": "https://www.etymonline.com/word/invoke"
+        }
+      ]
+    },
+    {
+      "id": "aff-voc--lat-invocare--component",
+      "from": "aff-voc",
+      "to": "lat-invocare",
+      "type": "component",
+      "confidence": "attested",
+      "note": "invocare contains voc-, stem of vocare.",
+      "sources": [
+        {
+          "name": "Etymonline invoke",
+          "url": "https://www.etymonline.com/word/invoke"
+        }
+      ]
+    },
+    {
+      "id": "aff-aud--lat-audire--component",
+      "from": "aff-aud",
+      "to": "lat-audire",
+      "type": "component",
+      "confidence": "probable",
+      "note": "aud- is the stem of audire 'hear'.",
+      "sources": [
+        {
+          "name": "Etymonline audio",
+          "url": "https://www.etymonline.com/word/audio"
+        }
+      ]
+    },
+    {
+      "id": "aff-aud--lat-auditus--component",
+      "from": "aff-aud",
+      "to": "lat-auditus",
+      "type": "component",
+      "confidence": "attested",
+      "note": "auditus 'a hearing', aud- stem of audire.",
+      "sources": [
+        {
+          "name": "Etymonline audit",
+          "url": "https://www.etymonline.com/word/audit"
+        }
+      ]
+    },
+    {
+      "id": "aff-vis--lat-videre--component",
+      "from": "aff-vis",
+      "to": "lat-videre",
+      "type": "component",
+      "confidence": "probable",
+      "note": "videre, vid- present stem (aff-vis covers vid-/vis-).",
+      "sources": [
+        {
+          "name": "Etymonline vision",
+          "url": "https://www.etymonline.com/word/vision"
+        }
+      ]
+    },
+    {
+      "id": "aff-vis--lat-visus--component",
+      "from": "aff-vis",
+      "to": "lat-visus",
+      "type": "component",
+      "confidence": "attested",
+      "note": "visus, vis- past-participle stem of videre.",
+      "sources": [
+        {
+          "name": "Etymonline visage",
+          "url": "https://www.etymonline.com/word/visage"
+        }
+      ]
+    },
+    {
+      "id": "aff-pro--lat-providere--component",
+      "from": "aff-pro",
+      "to": "lat-providere",
+      "type": "component",
+      "confidence": "attested",
+      "note": "providere, pro- 'ahead' + videre 'look ahead'.",
+      "sources": [
+        {
+          "name": "Etymonline prudent",
+          "url": "https://www.etymonline.com/word/prudent"
+        }
+      ]
+    },
+    {
+      "id": "aff-vis--lat-providere--component",
+      "from": "aff-vis",
+      "to": "lat-providere",
+      "type": "component",
+      "confidence": "attested",
+      "note": "providere contains vid-, present stem of videre.",
+      "sources": [
+        {
+          "name": "Etymonline prudent",
+          "url": "https://www.etymonline.com/word/prudent"
+        }
+      ]
+    },
+    {
+      "id": "aff-vit--lat-vita--component",
+      "from": "aff-vit",
+      "to": "lat-vita",
+      "type": "component",
+      "confidence": "probable",
+      "note": "vita 'life', vit- stem.",
+      "sources": [
+        {
+          "name": "Etymonline vita",
+          "url": "https://www.etymonline.com/word/vita"
+        }
+      ]
+    },
+    {
+      "id": "aff-vit--lat-vivere--component",
+      "from": "aff-vit",
+      "to": "lat-vivere",
+      "type": "component",
+      "confidence": "probable",
+      "note": "vivere 'live', viv- stem (aff-vit covers vit-/viv-).",
+      "sources": [
+        {
+          "name": "Etymonline vivid",
+          "url": "https://www.etymonline.com/word/vivid"
+        }
+      ]
+    },
+    {
+      "id": "aff-vit--lat-vivus--component",
+      "from": "aff-vit",
+      "to": "lat-vivus",
+      "type": "component",
+      "confidence": "attested",
+      "note": "vivus 'living', viv- stem.",
+      "sources": [
+        {
+          "name": "Etymonline *gwei-",
+          "url": "https://www.etymonline.com/word/*gwei-"
+        }
+      ]
+    },
+    {
+      "id": "aff-therm--lat-thermae--component",
+      "from": "aff-therm",
+      "to": "lat-thermae",
+      "type": "component",
+      "confidence": "attested",
+      "note": "thermae 'hot baths', therm- stem from Greek thermos 'hot'.",
+      "sources": [
+        {
+          "name": "Etymonline thermo-",
+          "url": "https://www.etymonline.com/word/thermo-"
+        }
+      ]
+    },
+    {
+      "id": "aff-chron--lat-chronicus--component",
+      "from": "aff-chron",
+      "to": "lat-chronicus",
+      "type": "component",
+      "confidence": "attested",
+      "note": "chronicus, chron- stem from Greek khronos 'time'.",
+      "sources": [
+        {
+          "name": "Etymonline chronic",
+          "url": "https://www.etymonline.com/word/chronic"
+        }
+      ]
+    },
+    {
+      "id": "aff-chron--lat-chronica--component",
+      "from": "aff-chron",
+      "to": "lat-chronica",
+      "type": "component",
+      "confidence": "attested",
+      "note": "chronica 'annals', chron- stem.",
+      "sources": [
+        {
+          "name": "Etymonline chronicle",
+          "url": "https://www.etymonline.com/word/chronicle"
+        }
+      ]
+    },
+    {
+      "id": "aff-meta--lat-metamorphosis--component",
+      "from": "aff-meta",
+      "to": "lat-metamorphosis",
+      "type": "component",
+      "confidence": "attested",
+      "note": "metamorphosis, meta- 'change' + morph- 'form'.",
+      "sources": [
+        {
+          "name": "Etymonline morph",
+          "url": "https://www.etymonline.com/word/morph"
+        }
+      ]
+    },
+    {
+      "id": "aff-morph--lat-metamorphosis--component",
+      "from": "aff-morph",
+      "to": "lat-metamorphosis",
+      "type": "component",
+      "confidence": "attested",
+      "note": "metamorphosis contains morph-, Greek morphe 'form'.",
+      "sources": [
+        {
+          "name": "Etymonline morph",
+          "url": "https://www.etymonline.com/word/morph"
+        }
+      ]
+    },
+    {
+      "id": "aff-crat--lat-cratia--component",
+      "from": "aff-crat",
+      "to": "lat-cratia",
+      "type": "component",
+      "confidence": "attested",
+      "note": "-cratia 'rule', crat- stem from Greek kratos 'power'.",
+      "sources": [
+        {
+          "name": "Etymonline -cracy",
+          "url": "https://www.etymonline.com/word/-cracy"
+        }
+      ]
+    },
+    {
+      "id": "aff-phil--lat-philosophia--component",
+      "from": "aff-phil",
+      "to": "lat-philosophia",
+      "type": "component",
+      "confidence": "attested",
+      "note": "philosophia, phil- 'loving' + sophia 'wisdom'.",
+      "sources": [
+        {
+          "name": "Etymonline philo-",
+          "url": "https://www.etymonline.com/word/philo-"
+        }
+      ]
+    },
+    {
+      "id": "aff-luc--lat-lux--component",
+      "from": "aff-luc",
+      "to": "lat-lux",
+      "type": "component",
+      "confidence": "probable",
+      "note": "lux 'light', genitive lucis; luc- stem, as ped- in pes.",
+      "sources": [
+        {
+          "name": "Etymonline *leuk-",
+          "url": "https://www.etymonline.com/word/*leuk-"
+        }
+      ]
+    },
+    {
+      "id": "aff-gen--la-generatim--component",
+      "from": "aff-gen",
+      "to": "la-generatim",
+      "type": "component",
+      "confidence": "attested",
+      "note": "generatim 'by kinds', gener- stem of genus (aff-gen).",
+      "sources": [
+        {
+          "name": "Wiktionary: generatim",
+          "url": "https://en.wiktionary.org/wiki/generatim"
+        }
+      ]
+    },
+    {
+      "id": "aff-ped--la-pedum--component",
+      "from": "aff-ped",
+      "to": "la-pedum",
+      "type": "component",
+      "confidence": "attested",
+      "note": "pedum 'shepherd's crook', ped- stem of pes 'foot'.",
+      "sources": [
+        {
+          "name": "Wiktionary: pedum",
+          "url": "https://en.wiktionary.org/wiki/pedum"
+        }
+      ]
+    },
+    {
+      "id": "aff-ab--la-avius--component",
+      "from": "aff-ab",
+      "to": "la-avius",
+      "type": "component",
+      "confidence": "attested",
+      "note": "avius 'out of the way', a- (ab- reduced before v) + via 'way'.",
+      "sources": [
+        {
+          "name": "Wiktionary: avius",
+          "url": "https://en.wiktionary.org/wiki/avius"
+        }
+      ]
+    },
+    {
+      "id": "aff-a--grc-ambrotos--component",
+      "from": "aff-a",
+      "to": "grc-ambrotos",
+      "type": "component",
+      "confidence": "attested",
+      "note": "ambrotos 'immortal', a- 'not' + brotos 'mortal'.",
+      "sources": [
+        {
+          "name": "Etymonline *mer-",
+          "url": "https://www.etymonline.com/word/*mer-"
+        }
+      ]
+    },
+    {
+      "id": "aff-a--grc-amorphos--component",
+      "from": "aff-a",
+      "to": "grc-amorphos",
+      "type": "component",
+      "confidence": "attested",
+      "note": "amorphos 'without form', a- 'without' + morphe 'form'.",
+      "sources": [
+        {
+          "name": "Etymonline amorphous",
+          "url": "https://www.etymonline.com/word/amorphous"
+        }
+      ]
+    },
+    {
+      "id": "aff-morph--grc-amorphos--component",
+      "from": "aff-morph",
+      "to": "grc-amorphos",
+      "type": "component",
+      "confidence": "attested",
+      "note": "amorphos contains morph-, morphe 'form'.",
+      "sources": [
+        {
+          "name": "Etymonline amorphous",
+          "url": "https://www.etymonline.com/word/amorphous"
+        }
+      ]
+    },
+    {
+      "id": "aff-meta--grc-metamorphosis--component",
+      "from": "aff-meta",
+      "to": "grc-metamorphosis",
+      "type": "component",
+      "confidence": "attested",
+      "note": "metamorphosis, meta- 'change' + morphe 'form'.",
+      "sources": [
+        {
+          "name": "Etymonline morph",
+          "url": "https://www.etymonline.com/word/morph"
+        }
+      ]
+    },
+    {
+      "id": "aff-morph--grc-metamorphosis--component",
+      "from": "aff-morph",
+      "to": "grc-metamorphosis",
+      "type": "component",
+      "confidence": "attested",
+      "note": "metamorphosis contains morph-.",
+      "sources": [
+        {
+          "name": "Etymonline morph",
+          "url": "https://www.etymonline.com/word/morph"
+        }
+      ]
+    },
+    {
+      "id": "aff-morph--grc-morpheus--component",
+      "from": "aff-morph",
+      "to": "grc-morpheus",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Morpheus, morph- 'form': maker of shapes.",
+      "sources": [
+        {
+          "name": "Etymonline morph",
+          "url": "https://www.etymonline.com/word/morph"
+        }
+      ]
+    },
+    {
+      "id": "aff-chron--grc-synkhronos--component",
+      "from": "aff-chron",
+      "to": "grc-synkhronos",
+      "type": "component",
+      "confidence": "attested",
+      "note": "synkhronos, syn- 'together' + khronos 'time' (chron-).",
+      "sources": [
+        {
+          "name": "Etymonline chrono-",
+          "url": "https://www.etymonline.com/word/chrono-"
+        }
+      ]
+    },
+    {
+      "id": "aff-chron--grc-khronikos--component",
+      "from": "aff-chron",
+      "to": "grc-khronikos",
+      "type": "component",
+      "confidence": "attested",
+      "note": "khronikos, chron- stem of khronos 'time'.",
+      "sources": [
+        {
+          "name": "Etymonline chronic",
+          "url": "https://www.etymonline.com/word/chronic"
+        }
+      ]
+    },
+    {
+      "id": "aff-phil--grc-philosophia--component",
+      "from": "aff-phil",
+      "to": "grc-philosophia",
+      "type": "component",
+      "confidence": "attested",
+      "note": "philosophia, phil- 'loving' + sophia 'wisdom'.",
+      "sources": [
+        {
+          "name": "Etymonline philo-",
+          "url": "https://www.etymonline.com/word/philo-"
+        }
+      ]
+    },
+    {
+      "id": "aff-phil--grc-philein--component",
+      "from": "aff-phil",
+      "to": "grc-philein",
+      "type": "component",
+      "confidence": "probable",
+      "note": "philein 'to love', phil- stem.",
+      "sources": [
+        {
+          "name": "Etymonline philo-",
+          "url": "https://www.etymonline.com/word/philo-"
+        }
+      ]
+    },
+    {
+      "id": "aff-phob--grc-phobia--component",
+      "from": "aff-phob",
+      "to": "grc-phobia",
+      "type": "component",
+      "confidence": "attested",
+      "note": "-phobia, phob- stem + -ia; the stem is phob-.",
+      "sources": [
+        {
+          "name": "Etymonline -phobia",
+          "url": "https://www.etymonline.com/word/-phobia"
+        }
+      ]
+    },
+    {
+      "id": "aff-phob--grc-phobos--component",
+      "from": "aff-phob",
+      "to": "grc-phobos",
+      "type": "component",
+      "confidence": "probable",
+      "note": "phobos 'fear, flight', phob- stem.",
+      "sources": [
+        {
+          "name": "Etymonline phobia",
+          "url": "https://www.etymonline.com/word/phobia"
+        }
+      ]
+    },
+    {
+      "id": "aff-phob--grc-phobein--component",
+      "from": "aff-phob",
+      "to": "grc-phobein",
+      "type": "component",
+      "confidence": "attested",
+      "note": "phobein 'put to flight, frighten', phob- stem.",
+      "sources": [
+        {
+          "name": "Etymonline -phobe",
+          "url": "https://www.etymonline.com/word/-phobe"
+        }
+      ]
+    },
+    {
+      "id": "aff-crat--grc-kratos--component",
+      "from": "aff-crat",
+      "to": "grc-kratos",
+      "type": "component",
+      "confidence": "probable",
+      "note": "kratos 'strength, power', krat- stem (aff-crat).",
+      "sources": [
+        {
+          "name": "Etymonline -crat",
+          "url": "https://www.etymonline.com/word/-crat"
+        }
+      ]
+    },
+    {
+      "id": "aff-crat--grc-kratia--component",
+      "from": "aff-crat",
+      "to": "grc-kratia",
+      "type": "component",
+      "confidence": "attested",
+      "note": "kratia 'power, rule', krat- stem.",
+      "sources": [
+        {
+          "name": "Etymonline -cracy",
+          "url": "https://www.etymonline.com/word/-cracy"
+        }
+      ]
+    },
+    {
+      "id": "aff-crat--grc-demokratia--component",
+      "from": "aff-crat",
+      "to": "grc-demokratia",
+      "type": "component",
+      "confidence": "attested",
+      "note": "demokratia, demos + kratia 'rule'; crat- inside.",
+      "sources": [
+        {
+          "name": "Etymonline democracy",
+          "url": "https://www.etymonline.com/word/democracy"
+        }
+      ]
+    },
+    {
+      "id": "aff-crat--grc-aristokratia--component",
+      "from": "aff-crat",
+      "to": "grc-aristokratia",
+      "type": "component",
+      "confidence": "attested",
+      "note": "aristokratia, aristos + kratia 'rule'; crat- inside.",
+      "sources": [
+        {
+          "name": "Etymonline democracy",
+          "url": "https://www.etymonline.com/word/democracy"
+        }
+      ]
+    },
+    {
+      "id": "aff-therm--grc-thermos--component",
+      "from": "aff-therm",
+      "to": "grc-thermos",
+      "type": "component",
+      "confidence": "probable",
+      "note": "thermos 'hot, warm', therm- stem.",
+      "sources": [
+        {
+          "name": "Etymonline thermo-",
+          "url": "https://www.etymonline.com/word/thermo-"
+        }
+      ]
+    },
+    {
+      "id": "aff-therm--grc-therme--component",
+      "from": "aff-therm",
+      "to": "grc-therme",
+      "type": "component",
+      "confidence": "probable",
+      "note": "therme 'heat', therm- stem.",
+      "sources": [
+        {
+          "name": "Etymonline therm",
+          "url": "https://www.etymonline.com/word/therm"
+        }
+      ]
+    },
+    {
+      "id": "aff-bio--grc-bios--component",
+      "from": "aff-bio",
+      "to": "grc-bios",
+      "type": "component",
+      "confidence": "probable",
+      "note": "bios 'life'; bio- combining form is from bios.",
+      "sources": [
+        {
+          "name": "Etymonline biota",
+          "url": "https://www.etymonline.com/word/biota"
+        }
+      ]
+    },
+    {
+      "id": "aff-phon--grc-phonos--component",
+      "from": "aff-phon",
+      "to": "grc-phonos",
+      "type": "component",
+      "confidence": "probable",
+      "note": "phonos 'sound, voice', phon- stem (-phon piece).",
+      "sources": [
+        {
+          "name": "Wiktionary: *gʷʰónos",
+          "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/g%CA%B7%CA%B0%C3%B3nos"
+        }
+      ]
+    }
+  ]
+}

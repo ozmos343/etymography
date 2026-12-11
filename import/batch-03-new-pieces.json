@@ -1,0 +1,1584 @@
+{
+  "nodes": [
+    {
+      "id": "aff-cracy",
+      "form": "-cracy",
+      "display": "-cracy",
+      "language": "grc",
+      "gloss": "rule, government by",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "From Greek -kratia 'power, rule', from kratos 'strength, power'. The government noun beside -crat, the person noun: democracy is the system, a democrat its adherent.",
+      "sources": [
+        {
+          "name": "Etymonline -cracy",
+          "url": "https://www.etymonline.com/word/-cracy"
+        }
+      ],
+      "affix_role": "suffix"
+    },
+    {
+      "id": "aff-metry",
+      "form": "-metry",
+      "display": "-metry",
+      "language": "grc",
+      "gloss": "measurement, the science or art of measuring",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "From Greek -metria 'measurement', from metron 'measure'. Beside -meter, the instrument: geometry is the measuring, a thermometer the measurer.",
+      "sources": [
+        {
+          "name": "Etymonline -metry",
+          "url": "https://www.etymonline.com/word/-metry"
+        }
+      ],
+      "affix_role": "suffix"
+    },
+    {
+      "id": "aff-ish",
+      "form": "-ish",
+      "display": "-ish",
+      "language": "ang",
+      "gloss": "somewhat, rather; like, characteristic of; approximately",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "From Old English -isc, 'of, belonging to, like'. On adjectives and numbers it hedges: somewhat, approximately (bluish, fortyish); on nouns, characteristic of (waggish). Fish compounds and perish do not contain it.",
+      "sources": [
+        {
+          "name": "Etymonline -ish",
+          "url": "https://www.etymonline.com/word/-ish"
+        }
+      ],
+      "affix_role": "suffix"
+    },
+    {
+      "id": "aff-ee",
+      "form": "-ee",
+      "display": "-ee",
+      "language": "en",
+      "gloss": "the person to whom something is done; recipient",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "Recipient suffix, from Anglo-French -e, the past-participle ending, extended in English to the person an act is done to: a transferee is transferred, a vendee is sold to. Pedigree and pawnee do not contain it.",
+      "sources": [
+        {
+          "name": "Etymonline -ee",
+          "url": "https://www.etymonline.com/word/-ee"
+        }
+      ],
+      "affix_role": "suffix"
+    },
+    {
+      "id": "aff-like",
+      "form": "-like",
+      "display": "-like",
+      "language": "ang",
+      "gloss": "like, resembling, characteristic of",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "From Old English -lic 'like, having the form of', from lic 'body, form'. The same element that worn down into -ly; here it stays whole and transparent.",
+      "sources": [
+        {
+          "name": "Etymonline -like",
+          "url": "https://www.etymonline.com/word/-like"
+        }
+      ],
+      "affix_role": "suffix"
+    },
+    {
+      "id": "aff-osis",
+      "form": "-osis",
+      "display": "-osis",
+      "language": "grc",
+      "gloss": "condition, process, state",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "From Greek -osis, forming nouns of condition or process, originally from verbs in -oo. Direct formations only here: autohypnosis and narcohypnosis contain hypnosis whole.",
+      "sources": [
+        {
+          "name": "Etymonline -osis",
+          "url": "https://www.etymonline.com/word/-osis"
+        }
+      ],
+      "affix_role": "suffix"
+    },
+    {
+      "id": "aff-hypo",
+      "form": "hypo-",
+      "display": "hypo-",
+      "language": "grc",
+      "gloss": "under, below, less than",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "From Greek hypo 'under, below'. The opposite number to hyper-.",
+      "sources": [
+        {
+          "name": "Etymonline hypo-",
+          "url": "https://www.etymonline.com/word/hypo-"
+        }
+      ],
+      "affix_role": "prefix"
+    },
+    {
+      "id": "aff-intra",
+      "form": "intra-",
+      "display": "intra-",
+      "language": "la",
+      "gloss": "within, inside",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "From Latin intra 'within, inside'. Between is inter-; intra- stays inside the one thing.",
+      "sources": [
+        {
+          "name": "Etymonline intra-",
+          "url": "https://www.etymonline.com/word/intra-"
+        }
+      ],
+      "affix_role": "prefix"
+    },
+    {
+      "id": "aff-peri",
+      "form": "peri-",
+      "display": "peri-",
+      "language": "grc",
+      "gloss": "around, about, surrounding",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "From Greek peri 'around, about'. Perish does not contain it (Latin perire, per- + ire).",
+      "sources": [
+        {
+          "name": "Etymonline peri-",
+          "url": "https://www.etymonline.com/word/peri-"
+        }
+      ],
+      "affix_role": "prefix"
+    },
+    {
+      "id": "aff-para",
+      "form": "para-",
+      "display": "para-",
+      "language": "grc",
+      "gloss": "beside, alongside, beyond",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "From Greek para 'beside, alongside, beyond'.",
+      "sources": [
+        {
+          "name": "Etymonline para-",
+          "url": "https://www.etymonline.com/word/para-"
+        }
+      ],
+      "affix_role": "prefix"
+    },
+    {
+      "id": "aff-syn",
+      "form": "syn-",
+      "display": "syn-",
+      "language": "grc",
+      "gloss": "with, together, same",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "From Greek syn 'with, together'. Assimilates to sym- before labials, as in symmetry — one prefix, two spellings, one node (the aff-in / im- pattern).",
+      "sources": [
+        {
+          "name": "Etymonline syn-",
+          "url": "https://www.etymonline.com/word/syn-"
+        }
+      ],
+      "affix_role": "prefix"
+    },
+    {
+      "id": "aff-dia",
+      "form": "dia-",
+      "display": "dia-",
+      "language": "grc",
+      "gloss": "through, across, throughout",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "From Greek dia 'through, across, throughout'.",
+      "sources": [
+        {
+          "name": "Etymonline dia-",
+          "url": "https://www.etymonline.com/word/dia-"
+        }
+      ],
+      "affix_role": "prefix"
+    },
+    {
+      "id": "aff-cis",
+      "form": "cis-",
+      "display": "cis-",
+      "language": "la",
+      "gloss": "on this side, on the same side",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "From Latin cis 'on this side'. The opposite number to trans-; in modern coinages, on the same side as assigned or originating.",
+      "sources": [
+        {
+          "name": "Etymonline cis-",
+          "url": "https://www.etymonline.com/word/cis-"
+        }
+      ],
+      "affix_role": "prefix"
+    },
+    {
+      "id": "aff-endo",
+      "form": "endo-",
+      "display": "endo-",
+      "language": "grc",
+      "gloss": "within, inner, internal",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "From Greek endon 'within, at home'. Endow does not contain it.",
+      "sources": [
+        {
+          "name": "Etymonline endo-",
+          "url": "https://www.etymonline.com/word/endo-"
+        }
+      ],
+      "affix_role": "prefix"
+    },
+    {
+      "id": "aff-hydro",
+      "form": "hydro-",
+      "display": "hydro-",
+      "language": "grc",
+      "gloss": "water",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "Combining form of Greek hydor 'water'. Hydropedal is left out: its formation (a mosasaur's paddle limbs) is not established in the db and was not verified.",
+      "sources": [
+        {
+          "name": "Etymonline hydro-",
+          "url": "https://www.etymonline.com/word/hydro-"
+        }
+      ],
+      "affix_role": "stem"
+    },
+    {
+      "id": "aff-xeno",
+      "form": "xeno-",
+      "display": "xeno-",
+      "language": "grc",
+      "gloss": "foreign, strange, guest",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "Combining form of Greek xenos 'stranger, guest, foreigner'.",
+      "sources": [
+        {
+          "name": "Etymonline xeno-",
+          "url": "https://www.etymonline.com/word/xeno-"
+        }
+      ],
+      "affix_role": "stem"
+    },
+    {
+      "id": "aff-quadri",
+      "form": "quadri-",
+      "display": "quadri-",
+      "language": "la",
+      "gloss": "four",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "From Latin quadri-, combining form of quattuor 'four'. Quadrant, quadrate and quaternary have quadr-, not quadri-, and are not linked here.",
+      "sources": [
+        {
+          "name": "Etymonline quadri-",
+          "url": "https://www.etymonline.com/word/quadri-"
+        }
+      ],
+      "affix_role": "prefix"
+    },
+    {
+      "id": "aff-demo",
+      "form": "demo-",
+      "display": "demo-",
+      "language": "grc",
+      "gloss": "people, the populace",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "Combining form of Greek demos 'people, populace, district'.",
+      "sources": [
+        {
+          "name": "Etymonline demo-",
+          "url": "https://www.etymonline.com/word/demo-"
+        }
+      ],
+      "affix_role": "stem"
+    },
+    {
+      "id": "aff-soph",
+      "form": "-soph",
+      "display": "-soph",
+      "language": "grc",
+      "gloss": "wise, wisdom",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "From Greek sophos 'wise', sophia 'wisdom'. It stands at the end of its words here, after phil-: philosophy is the love of wisdom, a philosopher its lover.",
+      "sources": [
+        {
+          "name": "Etymonline soph-",
+          "url": "https://www.etymonline.com/word/soph-"
+        }
+      ],
+      "affix_role": "stem"
+    },
+    {
+      "id": "aff-somn",
+      "form": "somn-",
+      "display": "somn-",
+      "language": "la",
+      "gloss": "sleep",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "Stem of Latin somnus 'sleep', in somn-, somni- and somno- shapes. The Latin half of the swep family words; hypno- is its Greek counterpart, not added here (hypnosis/hypnotic only, and -osis took the slot).",
+      "sources": [
+        {
+          "name": "Etymonline somn-",
+          "url": "https://www.etymonline.com/word/somn-"
+        }
+      ],
+      "affix_role": "stem"
+    }
+  ],
+  "edges": [
+    {
+      "id": "aff-cracy--en-aristocracy--component",
+      "from": "aff-cracy",
+      "to": "en-aristocracy",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Greek aristokratia, aristos 'best' + -kratia 'rule'.",
+      "sources": [
+        {
+          "name": "Wiktionary aristocracy",
+          "url": "https://en.wiktionary.org/wiki/aristocracy"
+        }
+      ]
+    },
+    {
+      "id": "aff-cracy--en-autocracy--component",
+      "from": "aff-cracy",
+      "to": "en-autocracy",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Greek autokrateia, autos 'self' + -kratia 'rule'.",
+      "sources": [
+        {
+          "name": "Wiktionary autocracy",
+          "url": "https://en.wiktionary.org/wiki/autocracy"
+        }
+      ]
+    },
+    {
+      "id": "aff-cracy--en-bureaucracy--component",
+      "from": "aff-cracy",
+      "to": "en-bureaucracy",
+      "type": "component",
+      "confidence": "attested",
+      "note": "French bureaucratie, bureau 'office' + -cracy 'rule'.",
+      "sources": [
+        {
+          "name": "Wiktionary bureaucracy",
+          "url": "https://en.wiktionary.org/wiki/bureaucracy"
+        }
+      ]
+    },
+    {
+      "id": "aff-cracy--en-democracy--component",
+      "from": "aff-cracy",
+      "to": "en-democracy",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Greek demokratia, demos 'people' + -kratia 'rule'.",
+      "sources": [
+        {
+          "name": "Wiktionary democracy",
+          "url": "https://en.wiktionary.org/wiki/democracy"
+        }
+      ]
+    },
+    {
+      "id": "aff-cracy--en-plutocracy--component",
+      "from": "aff-cracy",
+      "to": "en-plutocracy",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Greek ploutokratia, ploutos 'wealth' + -kratia 'rule'.",
+      "sources": [
+        {
+          "name": "Wiktionary plutocracy",
+          "url": "https://en.wiktionary.org/wiki/plutocracy"
+        }
+      ]
+    },
+    {
+      "id": "aff-cracy--en-theocracy--component",
+      "from": "aff-cracy",
+      "to": "en-theocracy",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Greek theokratia, theos 'god' + -kratia 'rule'.",
+      "sources": [
+        {
+          "name": "Wiktionary theocracy",
+          "url": "https://en.wiktionary.org/wiki/theocracy"
+        }
+      ]
+    },
+    {
+      "id": "aff-metry--en-geometry--component",
+      "from": "aff-metry",
+      "to": "en-geometry",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Greek geometria, ge 'earth' + -metria 'measurement'.",
+      "sources": [
+        {
+          "name": "Wiktionary geometry",
+          "url": "https://en.wiktionary.org/wiki/geometry"
+        }
+      ]
+    },
+    {
+      "id": "aff-metry--en-symmetry--component",
+      "from": "aff-metry",
+      "to": "en-symmetry",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Greek symmetria, syn- 'together' + metron 'measure', agreement in dimensions.",
+      "sources": [
+        {
+          "name": "Wiktionary symmetry",
+          "url": "https://en.wiktionary.org/wiki/symmetry"
+        }
+      ]
+    },
+    {
+      "id": "aff-ish--en-anecdotish--component",
+      "from": "aff-ish",
+      "to": "en-anecdotish",
+      "type": "component",
+      "confidence": "attested",
+      "note": "anecdot + -ish.",
+      "sources": [
+        {
+          "name": "Wiktionary anecdotish",
+          "url": "https://en.wiktionary.org/wiki/anecdotish"
+        }
+      ]
+    },
+    {
+      "id": "aff-ish--en-blackish--component",
+      "from": "aff-ish",
+      "to": "en-blackish",
+      "type": "component",
+      "confidence": "attested",
+      "note": "black + -ish.",
+      "sources": [
+        {
+          "name": "Wiktionary blackish",
+          "url": "https://en.wiktionary.org/wiki/blackish"
+        }
+      ]
+    },
+    {
+      "id": "aff-ish--en-blondish--component",
+      "from": "aff-ish",
+      "to": "en-blondish",
+      "type": "component",
+      "confidence": "attested",
+      "note": "blond + -ish.",
+      "sources": [
+        {
+          "name": "Wiktionary blondish",
+          "url": "https://en.wiktionary.org/wiki/blondish"
+        }
+      ]
+    },
+    {
+      "id": "aff-ish--en-blueish--component",
+      "from": "aff-ish",
+      "to": "en-blueish",
+      "type": "component",
+      "confidence": "attested",
+      "note": "blue + -ish.",
+      "sources": [
+        {
+          "name": "Wiktionary blueish",
+          "url": "https://en.wiktionary.org/wiki/blueish"
+        }
+      ]
+    },
+    {
+      "id": "aff-ish--en-bluish--component",
+      "from": "aff-ish",
+      "to": "en-bluish",
+      "type": "component",
+      "confidence": "attested",
+      "note": "blu + -ish.",
+      "sources": [
+        {
+          "name": "Wiktionary bluish",
+          "url": "https://en.wiktionary.org/wiki/bluish"
+        }
+      ]
+    },
+    {
+      "id": "aff-ish--en-fortyish--component",
+      "from": "aff-ish",
+      "to": "en-fortyish",
+      "type": "component",
+      "confidence": "attested",
+      "note": "forty + -ish.",
+      "sources": [
+        {
+          "name": "Wiktionary fortyish",
+          "url": "https://en.wiktionary.org/wiki/fortyish"
+        }
+      ]
+    },
+    {
+      "id": "aff-ish--en-fourish--component",
+      "from": "aff-ish",
+      "to": "en-fourish",
+      "type": "component",
+      "confidence": "attested",
+      "note": "four + -ish.",
+      "sources": [
+        {
+          "name": "Wiktionary fourish",
+          "url": "https://en.wiktionary.org/wiki/fourish"
+        }
+      ]
+    },
+    {
+      "id": "aff-ish--en-fourteenish--component",
+      "from": "aff-ish",
+      "to": "en-fourteenish",
+      "type": "component",
+      "confidence": "attested",
+      "note": "fourteen + -ish.",
+      "sources": [
+        {
+          "name": "Wiktionary fourteenish",
+          "url": "https://en.wiktionary.org/wiki/fourteenish"
+        }
+      ]
+    },
+    {
+      "id": "aff-ish--en-sleepish--component",
+      "from": "aff-ish",
+      "to": "en-sleepish",
+      "type": "component",
+      "confidence": "attested",
+      "note": "sleep + -ish.",
+      "sources": [
+        {
+          "name": "Wiktionary sleepish",
+          "url": "https://en.wiktionary.org/wiki/sleepish"
+        }
+      ]
+    },
+    {
+      "id": "aff-ish--en-squarish--component",
+      "from": "aff-ish",
+      "to": "en-squarish",
+      "type": "component",
+      "confidence": "attested",
+      "note": "squar + -ish.",
+      "sources": [
+        {
+          "name": "Wiktionary squarish",
+          "url": "https://en.wiktionary.org/wiki/squarish"
+        }
+      ]
+    },
+    {
+      "id": "aff-ish--en-waggish--component",
+      "from": "aff-ish",
+      "to": "en-waggish",
+      "type": "component",
+      "confidence": "attested",
+      "note": "wagg + -ish.",
+      "sources": [
+        {
+          "name": "Wiktionary waggish",
+          "url": "https://en.wiktionary.org/wiki/waggish"
+        }
+      ]
+    },
+    {
+      "id": "aff-ee--en-conveyee--component",
+      "from": "aff-ee",
+      "to": "en-conveyee",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Recipient in -ee: conveyee.",
+      "sources": [
+        {
+          "name": "Wiktionary conveyee",
+          "url": "https://en.wiktionary.org/wiki/conveyee"
+        }
+      ]
+    },
+    {
+      "id": "aff-ee--en-donatee--component",
+      "from": "aff-ee",
+      "to": "en-donatee",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Recipient in -ee: donatee.",
+      "sources": [
+        {
+          "name": "Wiktionary donatee",
+          "url": "https://en.wiktionary.org/wiki/donatee"
+        }
+      ]
+    },
+    {
+      "id": "aff-ee--en-murderee--component",
+      "from": "aff-ee",
+      "to": "en-murderee",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Recipient in -ee: murderee.",
+      "sources": [
+        {
+          "name": "Wiktionary murderee",
+          "url": "https://en.wiktionary.org/wiki/murderee"
+        }
+      ]
+    },
+    {
+      "id": "aff-ee--en-surrenderee--component",
+      "from": "aff-ee",
+      "to": "en-surrenderee",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Recipient in -ee: surrenderee.",
+      "sources": [
+        {
+          "name": "Wiktionary surrenderee",
+          "url": "https://en.wiktionary.org/wiki/surrenderee"
+        }
+      ]
+    },
+    {
+      "id": "aff-ee--en-transferee--component",
+      "from": "aff-ee",
+      "to": "en-transferee",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Recipient in -ee: transferee.",
+      "sources": [
+        {
+          "name": "Wiktionary transferee",
+          "url": "https://en.wiktionary.org/wiki/transferee"
+        }
+      ]
+    },
+    {
+      "id": "aff-ee--en-vendee--component",
+      "from": "aff-ee",
+      "to": "en-vendee",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Recipient in -ee: vendee.",
+      "sources": [
+        {
+          "name": "Wiktionary vendee",
+          "url": "https://en.wiktionary.org/wiki/vendee"
+        }
+      ]
+    },
+    {
+      "id": "aff-like--en-amphoralike--component",
+      "from": "aff-like",
+      "to": "en-amphoralike",
+      "type": "component",
+      "confidence": "attested",
+      "note": "amphora + -like.",
+      "sources": [
+        {
+          "name": "Wiktionary amphoralike",
+          "url": "https://en.wiktionary.org/wiki/amphoralike"
+        }
+      ]
+    },
+    {
+      "id": "aff-like--en-bairnlike--component",
+      "from": "aff-like",
+      "to": "en-bairnlike",
+      "type": "component",
+      "confidence": "attested",
+      "note": "bairn + -like.",
+      "sources": [
+        {
+          "name": "Wiktionary bairnlike",
+          "url": "https://en.wiktionary.org/wiki/bairnlike"
+        }
+      ]
+    },
+    {
+      "id": "aff-like--en-barrowlike--component",
+      "from": "aff-like",
+      "to": "en-barrowlike",
+      "type": "component",
+      "confidence": "attested",
+      "note": "barrow + -like.",
+      "sources": [
+        {
+          "name": "Wiktionary barrowlike",
+          "url": "https://en.wiktionary.org/wiki/barrowlike"
+        }
+      ]
+    },
+    {
+      "id": "aff-like--en-bishoplike--component",
+      "from": "aff-like",
+      "to": "en-bishoplike",
+      "type": "component",
+      "confidence": "attested",
+      "note": "bishop + -like.",
+      "sources": [
+        {
+          "name": "Wiktionary bishoplike",
+          "url": "https://en.wiktionary.org/wiki/bishoplike"
+        }
+      ]
+    },
+    {
+      "id": "aff-like--en-blanketlike--component",
+      "from": "aff-like",
+      "to": "en-blanketlike",
+      "type": "component",
+      "confidence": "attested",
+      "note": "blanket + -like.",
+      "sources": [
+        {
+          "name": "Wiktionary blanketlike",
+          "url": "https://en.wiktionary.org/wiki/blanketlike"
+        }
+      ]
+    },
+    {
+      "id": "aff-like--en-bleachlike--component",
+      "from": "aff-like",
+      "to": "en-bleachlike",
+      "type": "component",
+      "confidence": "attested",
+      "note": "bleach + -like.",
+      "sources": [
+        {
+          "name": "Wiktionary bleachlike",
+          "url": "https://en.wiktionary.org/wiki/bleachlike"
+        }
+      ]
+    },
+    {
+      "id": "aff-like--en-datalike--component",
+      "from": "aff-like",
+      "to": "en-datalike",
+      "type": "component",
+      "confidence": "attested",
+      "note": "data + -like.",
+      "sources": [
+        {
+          "name": "Wiktionary datalike",
+          "url": "https://en.wiktionary.org/wiki/datalike"
+        }
+      ]
+    },
+    {
+      "id": "aff-like--en-datelike--component",
+      "from": "aff-like",
+      "to": "en-datelike",
+      "type": "component",
+      "confidence": "attested",
+      "note": "date + -like.",
+      "sources": [
+        {
+          "name": "Wiktionary datelike",
+          "url": "https://en.wiktionary.org/wiki/datelike"
+        }
+      ]
+    },
+    {
+      "id": "aff-like--en-ferretlike--component",
+      "from": "aff-like",
+      "to": "en-ferretlike",
+      "type": "component",
+      "confidence": "attested",
+      "note": "ferret + -like.",
+      "sources": [
+        {
+          "name": "Wiktionary ferretlike",
+          "url": "https://en.wiktionary.org/wiki/ferretlike"
+        }
+      ]
+    },
+    {
+      "id": "aff-like--en-flamelike--component",
+      "from": "aff-like",
+      "to": "en-flamelike",
+      "type": "component",
+      "confidence": "attested",
+      "note": "flame + -like.",
+      "sources": [
+        {
+          "name": "Wiktionary flamelike",
+          "url": "https://en.wiktionary.org/wiki/flamelike"
+        }
+      ]
+    },
+    {
+      "id": "aff-like--en-footlike--component",
+      "from": "aff-like",
+      "to": "en-footlike",
+      "type": "component",
+      "confidence": "attested",
+      "note": "foot + -like.",
+      "sources": [
+        {
+          "name": "Wiktionary footlike",
+          "url": "https://en.wiktionary.org/wiki/footlike"
+        }
+      ]
+    },
+    {
+      "id": "aff-like--en-genelike--component",
+      "from": "aff-like",
+      "to": "en-genelike",
+      "type": "component",
+      "confidence": "attested",
+      "note": "gene + -like.",
+      "sources": [
+        {
+          "name": "Wiktionary genelike",
+          "url": "https://en.wiktionary.org/wiki/genelike"
+        }
+      ]
+    },
+    {
+      "id": "aff-like--en-kinglike--component",
+      "from": "aff-like",
+      "to": "en-kinglike",
+      "type": "component",
+      "confidence": "attested",
+      "note": "king + -like.",
+      "sources": [
+        {
+          "name": "Wiktionary kinglike",
+          "url": "https://en.wiktionary.org/wiki/kinglike"
+        }
+      ]
+    },
+    {
+      "id": "aff-like--en-manaclelike--component",
+      "from": "aff-like",
+      "to": "en-manaclelike",
+      "type": "component",
+      "confidence": "attested",
+      "note": "manacle + -like.",
+      "sources": [
+        {
+          "name": "Wiktionary manaclelike",
+          "url": "https://en.wiktionary.org/wiki/manaclelike"
+        }
+      ]
+    },
+    {
+      "id": "aff-like--en-manurelike--component",
+      "from": "aff-like",
+      "to": "en-manurelike",
+      "type": "component",
+      "confidence": "attested",
+      "note": "manure + -like.",
+      "sources": [
+        {
+          "name": "Wiktionary manurelike",
+          "url": "https://en.wiktionary.org/wiki/manurelike"
+        }
+      ]
+    },
+    {
+      "id": "aff-like--en-nationlike--component",
+      "from": "aff-like",
+      "to": "en-nationlike",
+      "type": "component",
+      "confidence": "attested",
+      "note": "nation + -like.",
+      "sources": [
+        {
+          "name": "Wiktionary nationlike",
+          "url": "https://en.wiktionary.org/wiki/nationlike"
+        }
+      ]
+    },
+    {
+      "id": "aff-like--en-octopuslike--component",
+      "from": "aff-like",
+      "to": "en-octopuslike",
+      "type": "component",
+      "confidence": "attested",
+      "note": "octopus + -like.",
+      "sources": [
+        {
+          "name": "Wiktionary octopuslike",
+          "url": "https://en.wiktionary.org/wiki/octopuslike"
+        }
+      ]
+    },
+    {
+      "id": "aff-like--en-sleeplike--component",
+      "from": "aff-like",
+      "to": "en-sleeplike",
+      "type": "component",
+      "confidence": "attested",
+      "note": "sleep + -like.",
+      "sources": [
+        {
+          "name": "Wiktionary sleeplike",
+          "url": "https://en.wiktionary.org/wiki/sleeplike"
+        }
+      ]
+    },
+    {
+      "id": "aff-like--en-specieslike--component",
+      "from": "aff-like",
+      "to": "en-specieslike",
+      "type": "component",
+      "confidence": "attested",
+      "note": "species + -like.",
+      "sources": [
+        {
+          "name": "Wiktionary specieslike",
+          "url": "https://en.wiktionary.org/wiki/specieslike"
+        }
+      ]
+    },
+    {
+      "id": "aff-like--en-spylike--component",
+      "from": "aff-like",
+      "to": "en-spylike",
+      "type": "component",
+      "confidence": "attested",
+      "note": "spy + -like.",
+      "sources": [
+        {
+          "name": "Wiktionary spylike",
+          "url": "https://en.wiktionary.org/wiki/spylike"
+        }
+      ]
+    },
+    {
+      "id": "aff-like--en-vehiclelike--component",
+      "from": "aff-like",
+      "to": "en-vehiclelike",
+      "type": "component",
+      "confidence": "attested",
+      "note": "vehicle + -like.",
+      "sources": [
+        {
+          "name": "Wiktionary vehiclelike",
+          "url": "https://en.wiktionary.org/wiki/vehiclelike"
+        }
+      ]
+    },
+    {
+      "id": "aff-like--en-wagonlike--component",
+      "from": "aff-like",
+      "to": "en-wagonlike",
+      "type": "component",
+      "confidence": "attested",
+      "note": "wagon + -like.",
+      "sources": [
+        {
+          "name": "Wiktionary wagonlike",
+          "url": "https://en.wiktionary.org/wiki/wagonlike"
+        }
+      ]
+    },
+    {
+      "id": "aff-like--en-wavelike--component",
+      "from": "aff-like",
+      "to": "en-wavelike",
+      "type": "component",
+      "confidence": "attested",
+      "note": "wave + -like.",
+      "sources": [
+        {
+          "name": "Wiktionary wavelike",
+          "url": "https://en.wiktionary.org/wiki/wavelike"
+        }
+      ]
+    },
+    {
+      "id": "aff-like--en-wedgelike--component",
+      "from": "aff-like",
+      "to": "en-wedgelike",
+      "type": "component",
+      "confidence": "attested",
+      "note": "wedge + -like.",
+      "sources": [
+        {
+          "name": "Wiktionary wedgelike",
+          "url": "https://en.wiktionary.org/wiki/wedgelike"
+        }
+      ]
+    },
+    {
+      "id": "aff-like--en-weightlike--component",
+      "from": "aff-like",
+      "to": "en-weightlike",
+      "type": "component",
+      "confidence": "attested",
+      "note": "weight + -like.",
+      "sources": [
+        {
+          "name": "Wiktionary weightlike",
+          "url": "https://en.wiktionary.org/wiki/weightlike"
+        }
+      ]
+    },
+    {
+      "id": "aff-osis--en-hypnosis--component",
+      "from": "aff-osis",
+      "to": "en-hypnosis",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Coined from hypno- 'sleep' + -osis 'condition'.",
+      "sources": [
+        {
+          "name": "Wiktionary hypnosis",
+          "url": "https://en.wiktionary.org/wiki/hypnosis"
+        }
+      ]
+    },
+    {
+      "id": "aff-osis--en-metamorphosis--component",
+      "from": "aff-osis",
+      "to": "en-metamorphosis",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Greek metamorphosis, meta- 'change' + morphe 'form' + -osis.",
+      "sources": [
+        {
+          "name": "Wiktionary metamorphosis",
+          "url": "https://en.wiktionary.org/wiki/metamorphosis"
+        }
+      ]
+    },
+    {
+      "id": "aff-hypo--en-hypothesis--component",
+      "from": "aff-hypo",
+      "to": "en-hypothesis",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Greek hypothesis, hypo- 'under' + thesis 'a setting down'.",
+      "sources": [
+        {
+          "name": "Wiktionary hypothesis",
+          "url": "https://en.wiktionary.org/wiki/hypothesis"
+        }
+      ]
+    },
+    {
+      "id": "aff-hypo--en-hypothermia--component",
+      "from": "aff-hypo",
+      "to": "en-hypothermia",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Modern coinage: hypo- 'under' + Greek therme 'heat' + -ia.",
+      "sources": [
+        {
+          "name": "Wiktionary hypothermia",
+          "url": "https://en.wiktionary.org/wiki/hypothermia"
+        }
+      ]
+    },
+    {
+      "id": "aff-intra--en-intragender--component",
+      "from": "aff-intra",
+      "to": "en-intragender",
+      "type": "component",
+      "confidence": "attested",
+      "note": "intra- 'within' + gender.",
+      "sources": [
+        {
+          "name": "Wiktionary intragender",
+          "url": "https://en.wiktionary.org/wiki/intragender"
+        }
+      ]
+    },
+    {
+      "id": "aff-intra--en-intraspecies--component",
+      "from": "aff-intra",
+      "to": "en-intraspecies",
+      "type": "component",
+      "confidence": "attested",
+      "note": "intra- 'within' + species; within one species (the db gloss 'between/among' describes interspecies).",
+      "sources": [
+        {
+          "name": "Wiktionary intraspecies",
+          "url": "https://en.wiktionary.org/wiki/intraspecies"
+        }
+      ]
+    },
+    {
+      "id": "aff-intra--en-intrasquad--component",
+      "from": "aff-intra",
+      "to": "en-intrasquad",
+      "type": "component",
+      "confidence": "attested",
+      "note": "intra- 'within' + squad.",
+      "sources": [
+        {
+          "name": "Wiktionary intrasquad",
+          "url": "https://en.wiktionary.org/wiki/intrasquad"
+        }
+      ]
+    },
+    {
+      "id": "aff-peri--en-perigenesis--component",
+      "from": "aff-peri",
+      "to": "en-perigenesis",
+      "type": "component",
+      "confidence": "attested",
+      "note": "peri- 'around' + genesis; Haeckel's coinage.",
+      "sources": [
+        {
+          "name": "Wiktionary perigenesis",
+          "url": "https://en.wiktionary.org/wiki/perigenesis"
+        }
+      ]
+    },
+    {
+      "id": "aff-peri--en-perimeter--component",
+      "from": "aff-peri",
+      "to": "en-perimeter",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Greek perimetron, peri 'around' + metron 'measure'.",
+      "sources": [
+        {
+          "name": "Wiktionary perimeter",
+          "url": "https://en.wiktionary.org/wiki/perimeter"
+        }
+      ]
+    },
+    {
+      "id": "aff-peri--en-periphery--component",
+      "from": "aff-peri",
+      "to": "en-periphery",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Greek periphereia, peri- 'around' + pherein 'to carry'.",
+      "sources": [
+        {
+          "name": "Wiktionary periphery",
+          "url": "https://en.wiktionary.org/wiki/periphery"
+        }
+      ]
+    },
+    {
+      "id": "aff-para--en-parameter--component",
+      "from": "aff-para",
+      "to": "en-parameter",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Greek para- 'beside' + metron 'measure'.",
+      "sources": [
+        {
+          "name": "Wiktionary parameter",
+          "url": "https://en.wiktionary.org/wiki/parameter"
+        }
+      ]
+    },
+    {
+      "id": "aff-para--en-paravector--component",
+      "from": "aff-para",
+      "to": "en-paravector",
+      "type": "component",
+      "confidence": "attested",
+      "note": "para- 'beside' + vector; a sum of a scalar and a vector.",
+      "sources": [
+        {
+          "name": "Wiktionary paravector",
+          "url": "https://en.wiktionary.org/wiki/paravector"
+        }
+      ]
+    },
+    {
+      "id": "aff-syn--en-synchronic--component",
+      "from": "aff-syn",
+      "to": "en-synchronic",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Coined on Greek synkhronos 'happening at the same time', syn- + khronos.",
+      "sources": [
+        {
+          "name": "Wiktionary synchronic",
+          "url": "https://en.wiktionary.org/wiki/synchronic"
+        }
+      ]
+    },
+    {
+      "id": "aff-syn--en-synchronize--component",
+      "from": "aff-syn",
+      "to": "en-synchronize",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Greek synkhronos 'happening at the same time' + -ize.",
+      "sources": [
+        {
+          "name": "Wiktionary synchronize",
+          "url": "https://en.wiktionary.org/wiki/synchronize"
+        }
+      ]
+    },
+    {
+      "id": "aff-syn--en-synchronous--component",
+      "from": "aff-syn",
+      "to": "en-synchronous",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Late Latin synchronus, from Greek synkhronos, syn- 'together' + khronos 'time'.",
+      "sources": [
+        {
+          "name": "Wiktionary synchronous",
+          "url": "https://en.wiktionary.org/wiki/synchronous"
+        }
+      ]
+    },
+    {
+      "id": "aff-syn--en-symmetry--component",
+      "from": "aff-syn",
+      "to": "en-symmetry",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Greek symmetria, syn- 'together' (as sym- before m) + metron 'measure'.",
+      "sources": [
+        {
+          "name": "Wiktionary symmetry",
+          "url": "https://en.wiktionary.org/wiki/symmetry"
+        }
+      ]
+    },
+    {
+      "id": "aff-dia--en-diachronic--component",
+      "from": "aff-dia",
+      "to": "en-diachronic",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Greek dia 'throughout' + khronos 'time'.",
+      "sources": [
+        {
+          "name": "Wiktionary diachronic",
+          "url": "https://en.wiktionary.org/wiki/diachronic"
+        }
+      ]
+    },
+    {
+      "id": "aff-dia--en-diameter--component",
+      "from": "aff-dia",
+      "to": "en-diameter",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Greek diametros, dia 'across' + metron 'measure'.",
+      "sources": [
+        {
+          "name": "Wiktionary diameter",
+          "url": "https://en.wiktionary.org/wiki/diameter"
+        }
+      ]
+    },
+    {
+      "id": "aff-cis--en-cisgender--component",
+      "from": "aff-cis",
+      "to": "en-cisgender",
+      "type": "component",
+      "confidence": "attested",
+      "note": "cis- 'on the same side' + gender.",
+      "sources": [
+        {
+          "name": "Wiktionary cisgender",
+          "url": "https://en.wiktionary.org/wiki/cisgender"
+        }
+      ]
+    },
+    {
+      "id": "aff-cis--en-cisgenesis--component",
+      "from": "aff-cis",
+      "to": "en-cisgenesis",
+      "type": "component",
+      "confidence": "attested",
+      "note": "cis- 'on the same side' + genesis; genes not crossing the breeding boundary.",
+      "sources": [
+        {
+          "name": "Wiktionary cisgenesis",
+          "url": "https://en.wiktionary.org/wiki/cisgenesis"
+        }
+      ]
+    },
+    {
+      "id": "aff-endo--en-endogenesis--component",
+      "from": "aff-endo",
+      "to": "en-endogenesis",
+      "type": "component",
+      "confidence": "attested",
+      "note": "endo- 'within' + genesis; growth from within.",
+      "sources": [
+        {
+          "name": "Wiktionary endogenesis",
+          "url": "https://en.wiktionary.org/wiki/endogenesis"
+        }
+      ]
+    },
+    {
+      "id": "aff-endo--en-endothermic--component",
+      "from": "aff-endo",
+      "to": "en-endothermic",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Coined from endo- 'within' + Greek thermos 'hot' + -ic.",
+      "sources": [
+        {
+          "name": "Wiktionary endothermic",
+          "url": "https://en.wiktionary.org/wiki/endothermic"
+        }
+      ]
+    },
+    {
+      "id": "aff-hydro--en-hydrophobe--component",
+      "from": "aff-hydro",
+      "to": "en-hydrophobe",
+      "type": "component",
+      "confidence": "attested",
+      "note": "hydro- 'water' + -phobe 'one who dreads'.",
+      "sources": [
+        {
+          "name": "Wiktionary hydrophobe",
+          "url": "https://en.wiktionary.org/wiki/hydrophobe"
+        }
+      ]
+    },
+    {
+      "id": "aff-hydro--en-hydrophobia--component",
+      "from": "aff-hydro",
+      "to": "en-hydrophobia",
+      "type": "component",
+      "confidence": "attested",
+      "note": "hydro- 'water' + -phobia 'panic fear of'; dread of water.",
+      "sources": [
+        {
+          "name": "Wiktionary hydrophobia",
+          "url": "https://en.wiktionary.org/wiki/hydrophobia"
+        }
+      ]
+    },
+    {
+      "id": "aff-xeno--en-xenophobe--component",
+      "from": "aff-xeno",
+      "to": "en-xenophobe",
+      "type": "component",
+      "confidence": "attested",
+      "note": "xeno- 'foreign' + -phobe 'one who dreads, fears, or hates'.",
+      "sources": [
+        {
+          "name": "Wiktionary xenophobe",
+          "url": "https://en.wiktionary.org/wiki/xenophobe"
+        }
+      ]
+    },
+    {
+      "id": "aff-xeno--en-xenophobia--component",
+      "from": "aff-xeno",
+      "to": "en-xenophobia",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Coined from xeno- 'foreign' + -phobia 'panic fear of'.",
+      "sources": [
+        {
+          "name": "Wiktionary xenophobia",
+          "url": "https://en.wiktionary.org/wiki/xenophobia"
+        }
+      ]
+    },
+    {
+      "id": "aff-quadri--en-quadriceps--component",
+      "from": "aff-quadri",
+      "to": "en-quadriceps",
+      "type": "component",
+      "confidence": "attested",
+      "note": "quadri- 'four' + -ceps 'headed'; the four-headed muscle.",
+      "sources": [
+        {
+          "name": "Wiktionary quadriceps",
+          "url": "https://en.wiktionary.org/wiki/quadriceps"
+        }
+      ]
+    },
+    {
+      "id": "aff-quadri--en-quadrilateral--component",
+      "from": "aff-quadri",
+      "to": "en-quadrilateral",
+      "type": "component",
+      "confidence": "attested",
+      "note": "quadri- 'four' + Latin latus 'side'.",
+      "sources": [
+        {
+          "name": "Wiktionary quadrilateral",
+          "url": "https://en.wiktionary.org/wiki/quadrilateral"
+        }
+      ]
+    },
+    {
+      "id": "aff-quadri--en-quadripedal--component",
+      "from": "aff-quadri",
+      "to": "en-quadripedal",
+      "type": "component",
+      "confidence": "attested",
+      "note": "quadri- 'four' + pedal 'of the foot'; four-footed.",
+      "sources": [
+        {
+          "name": "Wiktionary quadripedal",
+          "url": "https://en.wiktionary.org/wiki/quadripedal"
+        }
+      ]
+    },
+    {
+      "id": "aff-demo--en-democracy--component",
+      "from": "aff-demo",
+      "to": "en-democracy",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Greek demokratia, demos 'people' + -kratia 'rule'.",
+      "sources": [
+        {
+          "name": "Wiktionary democracy",
+          "url": "https://en.wiktionary.org/wiki/democracy"
+        }
+      ]
+    },
+    {
+      "id": "aff-demo--en-democrat--component",
+      "from": "aff-demo",
+      "to": "en-democrat",
+      "type": "component",
+      "confidence": "attested",
+      "note": "French democrate, back-formation from democratie, Greek demos 'people' + -kratia.",
+      "sources": [
+        {
+          "name": "Wiktionary democrat",
+          "url": "https://en.wiktionary.org/wiki/democrat"
+        }
+      ]
+    },
+    {
+      "id": "aff-soph--en-philosophy--component",
+      "from": "aff-soph",
+      "to": "en-philosophy",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Greek philosophia 'love of wisdom', philos 'loving' + sophia 'wisdom'.",
+      "sources": [
+        {
+          "name": "Wiktionary philosophy",
+          "url": "https://en.wiktionary.org/wiki/philosophy"
+        }
+      ]
+    },
+    {
+      "id": "aff-soph--en-philosopher--component",
+      "from": "aff-soph",
+      "to": "en-philosopher",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Greek philosophos 'lover of wisdom', philos 'loving' + sophos 'wise'.",
+      "sources": [
+        {
+          "name": "Wiktionary philosopher",
+          "url": "https://en.wiktionary.org/wiki/philosopher"
+        }
+      ]
+    },
+    {
+      "id": "aff-somn--en-somnolence--component",
+      "from": "aff-somn",
+      "to": "en-somnolence",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Old French sompnolence, from Latin somnolentia, from somnolentus, from somnus 'sleep'.",
+      "sources": [
+        {
+          "name": "Wiktionary somnolence",
+          "url": "https://en.wiktionary.org/wiki/somnolence"
+        }
+      ]
+    },
+    {
+      "id": "aff-somn--en-somnolent--component",
+      "from": "aff-somn",
+      "to": "en-somnolent",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Old French somnolent and Latin somnolentus, from somnus 'sleep'.",
+      "sources": [
+        {
+          "name": "Wiktionary somnolent",
+          "url": "https://en.wiktionary.org/wiki/somnolent"
+        }
+      ]
+    },
+    {
+      "id": "aff-somn--en-somnambulate--component",
+      "from": "aff-somn",
+      "to": "en-somnambulate",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Back-formation from somnambulism, Latin somnus 'sleep' + ambulare 'to walk'.",
+      "sources": [
+        {
+          "name": "Wiktionary somnambulate",
+          "url": "https://en.wiktionary.org/wiki/somnambulate"
+        }
+      ]
+    },
+    {
+      "id": "aff-somn--en-somniferous--component",
+      "from": "aff-somn",
+      "to": "en-somniferous",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin somnifer, somni- 'sleep' + ferre 'to bear, carry'.",
+      "sources": [
+        {
+          "name": "Wiktionary somniferous",
+          "url": "https://en.wiktionary.org/wiki/somniferous"
+        }
+      ]
+    }
+  ]
+}
