@@ -37,12 +37,14 @@ by_id = {n["id"]: n for n in data["nodes"]}
 triples = {(e["from"], e["to"], e["type"]) for e in data["edges"]}
 
 def add_node(node):
+    """Add a node, asserting the id is new; keeps by_id in sync."""
     assert node["id"] not in by_id, f"node exists: {node['id']}"
     by_id[node["id"]] = node
     data["nodes"].append(node)
     print(f"+ node {node['id']}")
 
 def add_edge(edge):
+    """Add an edge, asserting no duplicate triple and real endpoints."""
     key = (edge["from"], edge["to"], edge["type"])
     assert key not in triples, f"duplicate edge: {key}"
     assert edge["from"] in by_id and edge["to"] in by_id, f"unknown endpoint: {edge['id']}"
@@ -51,6 +53,12 @@ def add_edge(edge):
     print(f"+ edge {edge['id']}")
 
 def drop_edge(frm, to, typ):
+    """Remove the (frm, to, typ) edge, asserting it exists first.
+
+    The assert is the point: a cleanup script that silently drops
+    nothing because a triple was mistyped would report success while
+    leaving the wrong parent in place.
+    """
     key = (frm, to, typ)
     assert key in triples, f"no such edge: {key}"
     triples.discard(key)
@@ -59,6 +67,11 @@ def drop_edge(frm, to, typ):
     print(f"- edge {frm} -> {to} ({typ})")
 
 def drop_node(nid):
+    """Remove a node, asserting no edge still touches it.
+
+    Callers must drop the node's edges explicitly first, so every
+    removed relationship is a deliberate, listed decision.
+    """
     assert nid in by_id, f"no such node: {nid}"
     touching = [e for e in data["edges"] if e["from"] == nid or e["to"] == nid]
     assert not touching, f"{nid} still has edges: {[e['id'] for e in touching]}"

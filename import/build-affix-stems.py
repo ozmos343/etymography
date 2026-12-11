@@ -25,6 +25,7 @@ EIDS = {e["id"] for e in DATA["edges"]}
 EPAIRS = {(e["from"], e["to"], e["type"]) for e in DATA["edges"]}
 
 def src(name, url):
+    """One citation entry, in the {name, url} shape data.json uses."""
     return {"name": name, "url": url}
 
 ETYM = "Etymonline"
@@ -359,6 +360,7 @@ NODES = [
 STEM_SRC = {n["id"]: n["sources"] for n in NODES}
 
 def wikt(word):
+    """Citation list pointing at a Wiktionary word page."""
     return [src(f"Wiktionary: {word}", f"https://en.wiktionary.org/wiki/{word}")]
 
 # --- attested component edges -------------------------------------------
@@ -723,10 +725,18 @@ EXTRA_PROBABLE = [
 
 
 def build_edges():
+    """Assemble component edges from ATTESTED / PROBABLE / LATIN_EDGES.
+
+    Every edge is checked against data.json as it is added: no id
+    collision, no duplicate, no edge that already exists, target must
+    be a real node. A fragment that would corrupt the merge fails
+    here, in the builder, not later in the coordinator's merge.
+    """
     edges = []
     seen = set()
 
     def add(frm, to, confidence, note, sources):
+        """Append one checked component edge (see build_edges)."""
         eid = f"{frm}--{to}--component"
         assert eid not in EIDS, f"edge id collides with data.json: {eid}"
         assert eid not in seen, f"duplicate edge id in fragment: {eid}"
@@ -761,6 +771,13 @@ def build_edges():
 
 
 def main():
+    """Validate the fragment against data.json, then write affix-stems.json.
+
+    Probable edges get the extra proof obligation: the base word must
+    itself carry the piece and the derived edge base -> target must
+    already exist in data.json, so "probable" means implied by the
+    graph, not guessed from spelling.
+    """
     # node checks
     nids = [n["id"] for n in NODES]
     assert len(nids) == len(set(nids)), "duplicate node ids in fragment"

@@ -16,6 +16,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 CACHE_LOCK = threading.Lock()
 
 def save_cache(cache):
+    """Persist the lookup cache atomically (snapshot + os.replace)."""
     # snapshot under lock + atomic replace: never leave a torn file behind
     with CACHE_LOCK:
         snap = dict(cache)
@@ -35,6 +36,7 @@ CACHE_PATH = "import/gloss-fill-cache.json"
 DATA_PATH = "data.json"
 
 def clean_def(raw):
+    """Reduce a Wiktionary definition's HTML to one plain-text line."""
     # strip <style>/<script> blocks FIRST (their CSS text survives tag-stripping)
     txt = re.sub(r"<(style|script)[^>]*>.*?</\1>", "", raw or "", flags=re.S | re.I)
     txt = re.sub(r"<[^>]+>", "", txt)
@@ -45,6 +47,7 @@ def clean_def(raw):
     return txt
 
 def first_sentence(txt, limit=220):
+    """First sense only, capped: a gloss is a label, not the article."""
     # take up to the first sentence end, but keep short definitions whole
     if len(txt) <= limit:
         return txt
@@ -54,11 +57,26 @@ def first_sentence(txt, limit=220):
     return txt[:limit].rsplit(" ", 1)[0] + "…"
 
 def cache_set(cache, key, value):
+    """Store a lookup result (including failures) and return it.
+
+    Failures are cached too — "no entry" is a finding, and re-asking
+    Wiktionary for the same 67 blanks every run helps nobody.
+    """
     with CACHE_LOCK:
         cache[key] = value
         return cache[key]
 
 def lookup(word, lang, cache):
+    """First usable Wiktionary sense for `word`, or a status dict.
+
+    Returns {"status": "filled", "gloss": ..., "lang_found": ...} on
+    success; "no-entry" / "no-definition" / "http-<code>" / "error:..."
+    otherwise, which the caller leaves as a blank gloss. Prefers the
+    node's own language, then English. Retries transient 429/5xx and
+    network errors with backoff; a 404 is final. Bare cross-reference
+    senses ("Alternative form of X") are skipped because they carry
+    no meaning to quote — quoting verbatim is the whole honesty rule.
+    """
     key = f"{lang}:{word}"
     with CACHE_LOCK:
         if key in cache:
@@ -109,6 +127,13 @@ def lookup(word, lang, cache):
     return cache_set(cache, key, {"status": "no-definition"})
 
 def main():
+    """Two passes over empty glosses: piece-using words first, then rest.
+
+    Paths are cwd-relative — run from the repo root. Writes data.json
+    in place plus import/gloss-fill-01-results.json; the cache makes
+    re-runs cheap and resumable. Env: WIKTIONARY_API_BASE,
+    WIKTIONARY_PAGE_URL (see README config section).
+    """
     d = json.load(open(DATA_PATH))
     try:
         cache = json.load(open(CACHE_PATH))
@@ -121,6 +146,7 @@ def main():
     print(f"empty total {len(empty)}; piece-using {len(group1)}; rest {len(group2)}")
 
     def process(nodes, label):
+        """Look up a group concurrently (8 workers, polite rate)."""
         results = {}
         with ThreadPoolExecutor(max_workers=8) as ex:
             futs = {ex.submit(lookup, n["form"], n["language"], cache): n for n in nodes}

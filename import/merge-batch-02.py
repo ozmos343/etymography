@@ -1,6 +1,12 @@
 #!/usr/bin/env python3
 """Merge the batch-02 fragments into data.json, preserving existing data exactly.
-Batch-02 files only (batch-01 fragments are already merged and must not be re-read)."""
+
+Batch-02 files only, named explicitly (batch-01 fragments are already
+merged and must not be re-read — globbing family-*.json here would
+re-merge them and assert). Same discipline as merge-batch-01.py:
+imported status required, collisions assert, swaps and messiest
+links printed. One-off, already run, not idempotent.
+"""
 import json, pathlib, sys
 _HERE = pathlib.Path(__file__).resolve().parent
 base_p = _HERE

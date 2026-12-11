@@ -1,5 +1,18 @@
 #!/usr/bin/env python3
-"""Merge the 5 bulk-batch fragments into data.json, preserving existing data exactly."""
+"""Merge the 5 bulk-batch fragments into data.json, preserving existing data exactly.
+
+Bulk import, messy on purpose (oz: no hand-checking required):
+imported families are marked status "imported" and the pre-existing
+seed families are stamped "curated", so a reader can always tell
+which parts of the graph were hand-checked. Every fragment is
+assert-checked for id collisions and language conflicts before it
+lands; swapped-out roots and messiest links reported by the workers
+are collected and printed, not silently dropped.
+
+One-off, already run, NOT idempotent (a re-run asserts on family
+collisions). Paths are absolute workspace paths from before the
+__file__-relative convention; kept as the provenance record.
+"""
 import json, glob, pathlib, collections
 base_p = pathlib.Path("/home/hatch/workspace/etymology-explorer/data.json")
 d = json.loads(base_p.read_text())

@@ -39,6 +39,14 @@ seen_ids = {n["id"] for n in data["nodes"]}
 dropped = []
 
 def merge(name, keep_node=True):
+    """Merge one fragment, deduping triples and applying adjudications.
+
+    Duplicate (from, to, type) triples are dropped, not asserted on,
+    because the parallel workers legitimately overlapped; the two
+    named drops are the parent adjudications in the module docstring.
+    Node id collisions still assert — those mean real disagreement.
+    Returns (nodes_added, edges_added).
+    """
     frag = json.loads((REPO / "import" / f"{name}.json").read_text())
     added_n, added_e = 0, 0
     for n in frag["nodes"]:

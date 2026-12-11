@@ -284,6 +284,12 @@ EXTRA = {
 CON_NOTE = " co-/com- is the assimilated form of con- (com- before b/m/p, co- before vowels and h)."
 
 def main():
+    """Validate NODES/TARGETS against data.json, write the fragment.
+
+    Collects every error before exiting (like validate.py) so one run
+    reports all bad targets at once. Writes import/affix-prefixes.json
+    only; merging is merge-affix-batch-01.py's job.
+    """
     d = json.loads(ROOT.read_text())
     db_nodes = {n["id"]: n for n in d["nodes"]}
     db_edge_ids = {e["id"] for e in d["edges"]}

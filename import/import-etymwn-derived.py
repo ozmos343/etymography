@@ -57,6 +57,12 @@ INFLECT_SUFFIXES = ("s", "es", "d", "ed", "ing")
 
 
 def is_inflection(parent, child):
+    """True if `child` is just an inflected form of `parent`.
+
+    Inflections (plurals, past tenses) are grammar, not etymology:
+    keeping them would flood the graph with nodes that teach nothing
+    about descent. Derivational forms (-er, -ness, -able) are kept.
+    """
     p, c = parent.lower(), child.lower()
     if c == p:
         return True
@@ -88,6 +94,13 @@ def clean_word(s):
 
 
 def main():
+    """Scan the etymwn TSV, add pruned derived children, rewrite data.json.
+
+    Idempotent by construction (see module docstring): imported nodes
+    are never parents, so a second run adds nothing. The TSV itself
+    is gitignored — 6M lines of someone else's dataset do not belong
+    in this repo; import/etymwn-derived-01.md records the run.
+    """
     d = json.loads(DATA.read_text())
     nodes, edges = d["nodes"], d["edges"]
     node_by_id = {n["id"]: n for n in nodes}
