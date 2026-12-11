@@ -52,7 +52,7 @@ check() { # check <label> <command...>
 check "index.html 200" \
   bash -c "curl -sf -o /dev/null -w '%{http_code}' '$SITE/' | grep -qx 200"
 check "index.html counts string" \
-  bash -c "curl -sf '$SITE/' | grep -q '2,222 nodes, 3,019 edges, 25 families'"
+  bash -c "curl -sf '$SITE/' | grep -q '2,243 nodes, 3,347 edges, 25 families'"
 check "index.html builder block present once" \
   bash -c "[ \"\$(curl -sf '$SITE/' | grep -c 'wordspace-builder:begin')\" = 1 ]"
 check "index.html manifest link + sw registration" \

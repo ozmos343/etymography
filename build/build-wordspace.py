@@ -34,7 +34,7 @@ what it does:
     <!-- wordspace-builder:begin --> ... <!-- wordspace-builder:end -->
     is removed and re-inserted on every run, so re-runs never double-inject.
   - verifies the patched page: the embedded data blob still decodes to
-    data.json exactly (2,222 nodes, 3,019 edges, 25 families, 67 empty
+    data.json exactly (2,243 nodes, 3,347 edges, 25 families, 67 empty
     glosses at time of writing), the counts string is present, the head
     tags are present exactly once, and all pngs are real png bytes at
     the right dimensions.
@@ -359,7 +359,7 @@ def main():
                    'property="og:image:height" content="630"'):
         assert patched.count(needle) == 1, f"{needle} count != 1"
     verify_data_blob(patched)
-    assert "2,222 nodes, 3,019 edges, 25 families" in patched
+    assert "2,243 nodes, 3,347 edges, 25 families" in patched
 
     out_dir.mkdir(parents=True, exist_ok=True)
     (out_dir / "index.html").write_text(patched)

@@ -1,0 +1,1482 @@
+{
+  "nodes": [
+    {
+      "id": "aff-counter",
+      "form": "counter-",
+      "display": "counter-",
+      "language": "la",
+      "gloss": "against, opposite, in return",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "From Old French contre-, Latin contra 'against, opposite, in return'.",
+      "sources": [
+        {
+          "name": "Etymonline counter-",
+          "url": "https://www.etymonline.com/word/counter-"
+        }
+      ],
+      "affix_role": "prefix"
+    },
+    {
+      "id": "aff-hyper",
+      "form": "hyper-",
+      "display": "hyper-",
+      "language": "grc",
+      "gloss": "over, above, excessive, to excess",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "From Greek hyper 'over, above', from PIE *uper 'over'.",
+      "sources": [
+        {
+          "name": "Etymonline hyper-",
+          "url": "https://www.etymonline.com/word/hyper-"
+        }
+      ],
+      "affix_role": "prefix"
+    },
+    {
+      "id": "aff-micro",
+      "form": "micro-",
+      "display": "micro-",
+      "language": "grc",
+      "gloss": "small, little",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "From Greek mikros 'small, little'.",
+      "sources": [
+        {
+          "name": "Etymonline micro-",
+          "url": "https://www.etymonline.com/word/micro-"
+        }
+      ],
+      "affix_role": "prefix"
+    },
+    {
+      "id": "aff-neo",
+      "form": "neo-",
+      "display": "neo-",
+      "language": "grc",
+      "gloss": "new",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "From Greek neos 'new'.",
+      "sources": [
+        {
+          "name": "Etymonline neo-",
+          "url": "https://www.etymonline.com/word/neo-"
+        }
+      ],
+      "affix_role": "prefix"
+    },
+    {
+      "id": "aff-pseudo",
+      "form": "pseudo-",
+      "display": "pseudo-",
+      "language": "grc",
+      "gloss": "false, pretended, unreal",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "From Greek pseudes 'false, lying', from pseudesthai 'to lie'.",
+      "sources": [
+        {
+          "name": "Etymonline pseudo-",
+          "url": "https://www.etymonline.com/word/pseudo-"
+        }
+      ],
+      "affix_role": "prefix"
+    },
+    {
+      "id": "aff-eu",
+      "form": "eu-",
+      "display": "eu-",
+      "language": "grc",
+      "gloss": "well, good",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "From Greek eu 'well, good', from PIE *esu- 'good'.",
+      "sources": [
+        {
+          "name": "Etymonline eu-",
+          "url": "https://www.etymonline.com/word/eu-"
+        }
+      ],
+      "affix_role": "prefix"
+    },
+    {
+      "id": "aff-meta",
+      "form": "meta-",
+      "display": "meta-",
+      "language": "grc",
+      "gloss": "after, behind; changed; beyond, higher",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "From Greek meta 'after, behind; changed; beyond, higher', from PIE *me- 'in the middle, between'.",
+      "sources": [
+        {
+          "name": "Etymonline meta-",
+          "url": "https://www.etymonline.com/word/meta-"
+        }
+      ],
+      "affix_role": "prefix"
+    },
+    {
+      "id": "aff-ante",
+      "form": "ante-",
+      "display": "ante-",
+      "language": "la",
+      "gloss": "before, in front of (in time or place)",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "From Latin ante 'before, in front of', from PIE *anti 'against, opposite, in front of'.",
+      "sources": [
+        {
+          "name": "Etymonline ante-",
+          "url": "https://www.etymonline.com/word/ante-"
+        }
+      ],
+      "affix_role": "prefix"
+    },
+    {
+      "id": "aff-mid",
+      "form": "mid-",
+      "display": "mid-",
+      "language": "ang",
+      "gloss": "middle, in the middle",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "From Old English mid 'middle', from PGmc *midja-, PIE *medhyo- 'middle'.",
+      "sources": [
+        {
+          "name": "Etymonline mid-",
+          "url": "https://www.etymonline.com/word/mid-"
+        }
+      ],
+      "affix_role": "prefix"
+    },
+    {
+      "id": "aff-ian",
+      "form": "-ian",
+      "display": "-ian",
+      "language": "la",
+      "gloss": "from, related to, or like; one belonging to",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "From Latin -ianus, adjective suffix of belonging or origin; variant -an after -i-.",
+      "sources": [
+        {
+          "name": "Wiktionary -ian",
+          "url": "https://en.wiktionary.org/wiki/-ian"
+        }
+      ],
+      "affix_role": "suffix"
+    },
+    {
+      "id": "aff-ary",
+      "form": "-ary",
+      "display": "-ary",
+      "language": "la",
+      "gloss": "of or pertaining to; a place for",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "From Latin -arius (adjective, 'pertaining to') and neuter -arium ('a place for'). Doublet of -eer.",
+      "sources": [
+        {
+          "name": "Wiktionary -ary",
+          "url": "https://en.wiktionary.org/wiki/-ary"
+        }
+      ],
+      "affix_role": "suffix"
+    },
+    {
+      "id": "aff-ate",
+      "form": "-ate",
+      "display": "-ate",
+      "language": "la",
+      "gloss": "forming verbs from Latin past participles in -atus; cause to be, make",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "Etymonline -ate (1): verb-forming suffix from Latin past participles in -atus. The words here are the verb use; -ate also forms nouns and adjectives from -atus participles.",
+      "sources": [
+        {
+          "name": "Etymonline -ate",
+          "url": "https://www.etymonline.com/word/-ate"
+        }
+      ],
+      "affix_role": "suffix"
+    },
+    {
+      "id": "aff-cide",
+      "form": "-cide",
+      "display": "-cide",
+      "language": "la",
+      "gloss": "killer, killing",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "From Latin -cida 'killer', -cidium 'a killing', from caedere 'to cut, kill'.",
+      "sources": [
+        {
+          "name": "Etymonline -cide",
+          "url": "https://www.etymonline.com/word/-cide"
+        }
+      ],
+      "affix_role": "suffix"
+    },
+    {
+      "id": "aff-ure",
+      "form": "-ure",
+      "display": "-ure",
+      "language": "la",
+      "gloss": "a process, a condition, a result of an action",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "From Old French -ure, Latin -tura, the result/process suffix.",
+      "sources": [
+        {
+          "name": "Wiktionary -ure",
+          "url": "https://en.wiktionary.org/wiki/-ure"
+        }
+      ],
+      "affix_role": "suffix"
+    },
+    {
+      "id": "aff-ology",
+      "form": "-ology",
+      "display": "-ology",
+      "language": "grc",
+      "gloss": "a branch of knowledge, the study of",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "From Greek -logia 'a speaking, discourse, treatise, doctrine, science', from logos 'word, reason, study'.",
+      "sources": [
+        {
+          "name": "Etymonline -ology",
+          "url": "https://www.etymonline.com/word/-ology"
+        }
+      ],
+      "affix_role": "suffix"
+    },
+    {
+      "id": "aff-or",
+      "form": "-or",
+      "display": "-or",
+      "language": "la",
+      "gloss": "one who does, an agent or doer",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "Latin agent-noun suffix -or (from -tor). Distinct from the native English -er (aff-er), the Germanic agent ending — same function, different origin.",
+      "sources": [
+        {
+          "name": "Etymonline -or",
+          "url": "https://www.etymonline.com/word/-or"
+        }
+      ],
+      "affix_role": "suffix"
+    },
+    {
+      "id": "aff-oid",
+      "form": "-oid",
+      "display": "-oid",
+      "language": "grc",
+      "gloss": "like, resembling, of the form of",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "From Greek -oeides 'like, resembling', from eidos 'form, shape'.",
+      "sources": [
+        {
+          "name": "Etymonline -oid",
+          "url": "https://www.etymonline.com/word/-oid"
+        }
+      ],
+      "affix_role": "suffix"
+    },
+    {
+      "id": "aff-let",
+      "form": "-let",
+      "display": "-let",
+      "language": "ang",
+      "gloss": "small, little (diminutive)",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "Diminutive suffix, from Middle English -let, Old French -elet, diminutive of -el.",
+      "sources": [
+        {
+          "name": "Etymonline -let",
+          "url": "https://www.etymonline.com/word/-let"
+        }
+      ],
+      "affix_role": "suffix"
+    },
+    {
+      "id": "aff-ling",
+      "form": "-ling",
+      "display": "-ling",
+      "language": "ang",
+      "gloss": "little, small; one belonging to or coming from",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "Diminutive suffix, from Old English -ling, PGmc *-linga-, 'a person or thing of the kind named'.",
+      "sources": [
+        {
+          "name": "Etymonline -ling",
+          "url": "https://www.etymonline.com/word/-ling"
+        }
+      ],
+      "affix_role": "suffix"
+    }
+  ],
+  "edges": [
+    {
+      "id": "aff-counter--en-counteroffer--component",
+      "from": "aff-counter",
+      "to": "en-counteroffer",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary counteroffer",
+          "url": "https://en.wiktionary.org/wiki/counteroffer"
+        }
+      ]
+    },
+    {
+      "id": "aff-counter--en-counterspy--component",
+      "from": "aff-counter",
+      "to": "en-counterspy",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary counterspy",
+          "url": "https://en.wiktionary.org/wiki/counterspy"
+        }
+      ]
+    },
+    {
+      "id": "aff-counter--en-counterwave--component",
+      "from": "aff-counter",
+      "to": "en-counterwave",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary counterwave",
+          "url": "https://en.wiktionary.org/wiki/counterwave"
+        }
+      ]
+    },
+    {
+      "id": "aff-counter--en-counterweigh--component",
+      "from": "aff-counter",
+      "to": "en-counterweigh",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary counterweigh",
+          "url": "https://en.wiktionary.org/wiki/counterweigh"
+        }
+      ]
+    },
+    {
+      "id": "aff-counter--en-counterweight--component",
+      "from": "aff-counter",
+      "to": "en-counterweight",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary counterweight",
+          "url": "https://en.wiktionary.org/wiki/counterweight"
+        }
+      ]
+    },
+    {
+      "id": "aff-hyper--en-hypergenesis--component",
+      "from": "aff-hyper",
+      "to": "en-hypergenesis",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary hypergenesis",
+          "url": "https://en.wiktionary.org/wiki/hypergenesis"
+        }
+      ]
+    },
+    {
+      "id": "aff-hyper--en-hypersleep--component",
+      "from": "aff-hyper",
+      "to": "en-hypersleep",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary hypersleep",
+          "url": "https://en.wiktionary.org/wiki/hypersleep"
+        }
+      ]
+    },
+    {
+      "id": "aff-hyper--en-hypersomnolence--component",
+      "from": "aff-hyper",
+      "to": "en-hypersomnolence",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary hypersomnolence",
+          "url": "https://en.wiktionary.org/wiki/hypersomnolence"
+        }
+      ]
+    },
+    {
+      "id": "aff-micro--en-microdata--component",
+      "from": "aff-micro",
+      "to": "en-microdata",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary microdata",
+          "url": "https://en.wiktionary.org/wiki/microdata"
+        }
+      ]
+    },
+    {
+      "id": "aff-micro--en-microdonation--component",
+      "from": "aff-micro",
+      "to": "en-microdonation",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary microdonation",
+          "url": "https://en.wiktionary.org/wiki/microdonation"
+        }
+      ]
+    },
+    {
+      "id": "aff-micro--en-microdose--component",
+      "from": "aff-micro",
+      "to": "en-microdose",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary microdose",
+          "url": "https://en.wiktionary.org/wiki/microdose"
+        }
+      ]
+    },
+    {
+      "id": "aff-micro--en-microfortnight--component",
+      "from": "aff-micro",
+      "to": "en-microfortnight",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary microfortnight",
+          "url": "https://en.wiktionary.org/wiki/microfortnight"
+        }
+      ]
+    },
+    {
+      "id": "aff-micro--en-microgeneration--component",
+      "from": "aff-micro",
+      "to": "en-microgeneration",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary microgeneration",
+          "url": "https://en.wiktionary.org/wiki/microgeneration"
+        }
+      ]
+    },
+    {
+      "id": "aff-micro--en-microgenesis--component",
+      "from": "aff-micro",
+      "to": "en-microgenesis",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary microgenesis",
+          "url": "https://en.wiktionary.org/wiki/microgenesis"
+        }
+      ]
+    },
+    {
+      "id": "aff-micro--en-microgenre--component",
+      "from": "aff-micro",
+      "to": "en-microgenre",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary microgenre",
+          "url": "https://en.wiktionary.org/wiki/microgenre"
+        }
+      ]
+    },
+    {
+      "id": "aff-micro--en-micromanage--component",
+      "from": "aff-micro",
+      "to": "en-micromanage",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary micromanage",
+          "url": "https://en.wiktionary.org/wiki/micromanage"
+        }
+      ]
+    },
+    {
+      "id": "aff-micro--en-microperspective--component",
+      "from": "aff-micro",
+      "to": "en-microperspective",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary microperspective",
+          "url": "https://en.wiktionary.org/wiki/microperspective"
+        }
+      ]
+    },
+    {
+      "id": "aff-micro--en-microsleep--component",
+      "from": "aff-micro",
+      "to": "en-microsleep",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary microsleep",
+          "url": "https://en.wiktionary.org/wiki/microsleep"
+        }
+      ]
+    },
+    {
+      "id": "aff-micro--en-microspecies--component",
+      "from": "aff-micro",
+      "to": "en-microspecies",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary microspecies",
+          "url": "https://en.wiktionary.org/wiki/microspecies"
+        }
+      ]
+    },
+    {
+      "id": "aff-micro--en-microwave--component",
+      "from": "aff-micro",
+      "to": "en-microwave",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary microwave",
+          "url": "https://en.wiktionary.org/wiki/microwave"
+        }
+      ]
+    },
+    {
+      "id": "aff-neo--en-neogenesis--component",
+      "from": "aff-neo",
+      "to": "en-neogenesis",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary neogenesis",
+          "url": "https://en.wiktionary.org/wiki/neogenesis"
+        }
+      ]
+    },
+    {
+      "id": "aff-neo--en-neonatal--component",
+      "from": "aff-neo",
+      "to": "en-neonatal",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary neonatal",
+          "url": "https://en.wiktionary.org/wiki/neonatal"
+        }
+      ]
+    },
+    {
+      "id": "aff-neo--en-neophyte--component",
+      "from": "aff-neo",
+      "to": "en-neophyte",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary neophyte",
+          "url": "https://en.wiktionary.org/wiki/neophyte"
+        }
+      ]
+    },
+    {
+      "id": "aff-pseudo--en-pseudodata--component",
+      "from": "aff-pseudo",
+      "to": "en-pseudodata",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary pseudodata",
+          "url": "https://en.wiktionary.org/wiki/pseudodata"
+        }
+      ]
+    },
+    {
+      "id": "aff-pseudo--en-pseudogene--component",
+      "from": "aff-pseudo",
+      "to": "en-pseudogene",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary pseudogene",
+          "url": "https://en.wiktionary.org/wiki/pseudogene"
+        }
+      ]
+    },
+    {
+      "id": "aff-pseudo--en-pseudovector--component",
+      "from": "aff-pseudo",
+      "to": "en-pseudovector",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary pseudovector",
+          "url": "https://en.wiktionary.org/wiki/pseudovector"
+        }
+      ]
+    },
+    {
+      "id": "aff-pseudo--en-pseudoweight--component",
+      "from": "aff-pseudo",
+      "to": "en-pseudoweight",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary pseudoweight",
+          "url": "https://en.wiktionary.org/wiki/pseudoweight"
+        }
+      ]
+    },
+    {
+      "id": "aff-eu--en-euphoria--component",
+      "from": "aff-eu",
+      "to": "en-euphoria",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary euphoria",
+          "url": "https://en.wiktionary.org/wiki/euphoria"
+        }
+      ]
+    },
+    {
+      "id": "aff-eu--en-euphoric--component",
+      "from": "aff-eu",
+      "to": "en-euphoric",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary euphoric",
+          "url": "https://en.wiktionary.org/wiki/euphoric"
+        }
+      ]
+    },
+    {
+      "id": "aff-meta--en-metaphor--component",
+      "from": "aff-meta",
+      "to": "en-metaphor",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary metaphor",
+          "url": "https://en.wiktionary.org/wiki/metaphor"
+        }
+      ]
+    },
+    {
+      "id": "aff-meta--en-metacommand--component",
+      "from": "aff-meta",
+      "to": "en-metacommand",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary metacommand",
+          "url": "https://en.wiktionary.org/wiki/metacommand"
+        }
+      ]
+    },
+    {
+      "id": "aff-meta--en-metadata--component",
+      "from": "aff-meta",
+      "to": "en-metadata",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary metadata",
+          "url": "https://en.wiktionary.org/wiki/metadata"
+        }
+      ]
+    },
+    {
+      "id": "aff-meta--en-metadatum--component",
+      "from": "aff-meta",
+      "to": "en-metadatum",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary metadatum",
+          "url": "https://en.wiktionary.org/wiki/metadatum"
+        }
+      ]
+    },
+    {
+      "id": "aff-meta--en-metagene--component",
+      "from": "aff-meta",
+      "to": "en-metagene",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary metagene",
+          "url": "https://en.wiktionary.org/wiki/metagene"
+        }
+      ]
+    },
+    {
+      "id": "aff-meta--en-metaperspective--component",
+      "from": "aff-meta",
+      "to": "en-metaperspective",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary metaperspective",
+          "url": "https://en.wiktionary.org/wiki/metaperspective"
+        }
+      ]
+    },
+    {
+      "id": "aff-ante--en-anterior--component",
+      "from": "aff-ante",
+      "to": "en-anterior",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary anterior",
+          "url": "https://en.wiktionary.org/wiki/anterior"
+        }
+      ]
+    },
+    {
+      "id": "aff-ante--en-antecedent--component",
+      "from": "aff-ante",
+      "to": "en-antecedent",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary antecedent",
+          "url": "https://en.wiktionary.org/wiki/antecedent"
+        }
+      ]
+    },
+    {
+      "id": "aff-mid--en-midflame--component",
+      "from": "aff-mid",
+      "to": "en-midflame",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary midflame",
+          "url": "https://en.wiktionary.org/wiki/midflame"
+        }
+      ]
+    },
+    {
+      "id": "aff-mid--en-midfoot--component",
+      "from": "aff-mid",
+      "to": "en-midfoot",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary midfoot",
+          "url": "https://en.wiktionary.org/wiki/midfoot"
+        }
+      ]
+    },
+    {
+      "id": "aff-mid--en-midquarter--component",
+      "from": "aff-mid",
+      "to": "en-midquarter",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary midquarter",
+          "url": "https://en.wiktionary.org/wiki/midquarter"
+        }
+      ]
+    },
+    {
+      "id": "aff-mid--en-midweight--component",
+      "from": "aff-mid",
+      "to": "en-midweight",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary midweight",
+          "url": "https://en.wiktionary.org/wiki/midweight"
+        }
+      ]
+    },
+    {
+      "id": "aff-ian--en-pedestrian--component",
+      "from": "aff-ian",
+      "to": "en-pedestrian",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Etymonline pedestrian",
+          "url": "https://www.etymonline.com/word/pedestrian"
+        }
+      ]
+    },
+    {
+      "id": "aff-ian--en-vestalian--component",
+      "from": "aff-ian",
+      "to": "en-vestalian",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Vestal + -ian, 'of or relating to Vesta'.",
+      "sources": [
+        {
+          "name": "Wiktionary vestalian",
+          "url": "https://en.wiktionary.org/wiki/vestalian"
+        }
+      ]
+    },
+    {
+      "id": "aff-ary--en-quaternary--component",
+      "from": "aff-ary",
+      "to": "en-quaternary",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary quaternary",
+          "url": "https://en.wiktionary.org/wiki/quaternary"
+        }
+      ]
+    },
+    {
+      "id": "aff-ary--en-mortuary--component",
+      "from": "aff-ary",
+      "to": "en-mortuary",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary mortuary",
+          "url": "https://en.wiktionary.org/wiki/mortuary"
+        }
+      ]
+    },
+    {
+      "id": "aff-ary--en-mandatary--component",
+      "from": "aff-ary",
+      "to": "en-mandatary",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary mandatary",
+          "url": "https://en.wiktionary.org/wiki/mandatary"
+        }
+      ]
+    },
+    {
+      "id": "aff-ary--en-itinerary--component",
+      "from": "aff-ary",
+      "to": "en-itinerary",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary itinerary",
+          "url": "https://en.wiktionary.org/wiki/itinerary"
+        }
+      ]
+    },
+    {
+      "id": "aff-ary--en-abortuary--component",
+      "from": "aff-ary",
+      "to": "en-abortuary",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Abort + -uary, a modern coinage modelled on mortuary.",
+      "sources": [
+        {
+          "name": "Wiktionary abortuary",
+          "url": "https://en.wiktionary.org/wiki/abortuary"
+        }
+      ]
+    },
+    {
+      "id": "aff-ate--en-generate--component",
+      "from": "aff-ate",
+      "to": "en-generate",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary generate",
+          "url": "https://en.wiktionary.org/wiki/generate"
+        }
+      ]
+    },
+    {
+      "id": "aff-ate--en-donate--component",
+      "from": "aff-ate",
+      "to": "en-donate",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary donate",
+          "url": "https://en.wiktionary.org/wiki/donate"
+        }
+      ]
+    },
+    {
+      "id": "aff-ate--en-mandate--component",
+      "from": "aff-ate",
+      "to": "en-mandate",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary mandate",
+          "url": "https://en.wiktionary.org/wiki/mandate"
+        }
+      ]
+    },
+    {
+      "id": "aff-ate--en-emancipate--component",
+      "from": "aff-ate",
+      "to": "en-emancipate",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary emancipate",
+          "url": "https://en.wiktionary.org/wiki/emancipate"
+        }
+      ]
+    },
+    {
+      "id": "aff-ate--en-speculate--component",
+      "from": "aff-ate",
+      "to": "en-speculate",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary speculate",
+          "url": "https://en.wiktionary.org/wiki/speculate"
+        }
+      ]
+    },
+    {
+      "id": "aff-ate--en-deviate--component",
+      "from": "aff-ate",
+      "to": "en-deviate",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary deviate",
+          "url": "https://en.wiktionary.org/wiki/deviate"
+        }
+      ]
+    },
+    {
+      "id": "aff-ate--en-lucubrate--component",
+      "from": "aff-ate",
+      "to": "en-lucubrate",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary lucubrate",
+          "url": "https://en.wiktionary.org/wiki/lucubrate"
+        }
+      ]
+    },
+    {
+      "id": "aff-ate--en-illuminate--component",
+      "from": "aff-ate",
+      "to": "en-illuminate",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary illuminate",
+          "url": "https://en.wiktionary.org/wiki/illuminate"
+        }
+      ]
+    },
+    {
+      "id": "aff-ate--en-illustrate--component",
+      "from": "aff-ate",
+      "to": "en-illustrate",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary illustrate",
+          "url": "https://en.wiktionary.org/wiki/illustrate"
+        }
+      ]
+    },
+    {
+      "id": "aff-ate--en-elucidate--component",
+      "from": "aff-ate",
+      "to": "en-elucidate",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary elucidate",
+          "url": "https://en.wiktionary.org/wiki/elucidate"
+        }
+      ]
+    },
+    {
+      "id": "aff-ate--en-associate--component",
+      "from": "aff-ate",
+      "to": "en-associate",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary associate",
+          "url": "https://en.wiktionary.org/wiki/associate"
+        }
+      ]
+    },
+    {
+      "id": "aff-ate--en-anticipate--component",
+      "from": "aff-ate",
+      "to": "en-anticipate",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary anticipate",
+          "url": "https://en.wiktionary.org/wiki/anticipate"
+        }
+      ]
+    },
+    {
+      "id": "aff-ate--en-somnambulate--component",
+      "from": "aff-ate",
+      "to": "en-somnambulate",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Probably a back-formation from somnambulism, but the -ate is the Latin -atus participle ending of ambulare, as in generate.",
+      "sources": [
+        {
+          "name": "Etymonline somnambulate",
+          "url": "https://www.etymonline.com/word/somnambulate"
+        }
+      ]
+    },
+    {
+      "id": "aff-cide--en-gendercide--component",
+      "from": "aff-cide",
+      "to": "en-gendercide",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary gendercide",
+          "url": "https://en.wiktionary.org/wiki/gendercide"
+        }
+      ]
+    },
+    {
+      "id": "aff-cide--en-homicide--component",
+      "from": "aff-cide",
+      "to": "en-homicide",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary homicide",
+          "url": "https://en.wiktionary.org/wiki/homicide"
+        }
+      ]
+    },
+    {
+      "id": "aff-ure--en-nature--component",
+      "from": "aff-ure",
+      "to": "en-nature",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary nature",
+          "url": "https://en.wiktionary.org/wiki/nature"
+        }
+      ]
+    },
+    {
+      "id": "aff-ure--en-manufacture--component",
+      "from": "aff-ure",
+      "to": "en-manufacture",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary manufacture",
+          "url": "https://en.wiktionary.org/wiki/manufacture"
+        }
+      ]
+    },
+    {
+      "id": "aff-ure--en-adventure--component",
+      "from": "aff-ure",
+      "to": "en-adventure",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary adventure",
+          "url": "https://en.wiktionary.org/wiki/adventure"
+        }
+      ]
+    },
+    {
+      "id": "aff-ology--en-dosology--component",
+      "from": "aff-ology",
+      "to": "en-dosology",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary dosology",
+          "url": "https://en.wiktionary.org/wiki/dosology"
+        }
+      ]
+    },
+    {
+      "id": "aff-ology--en-spectrology--component",
+      "from": "aff-ology",
+      "to": "en-spectrology",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary spectrology",
+          "url": "https://en.wiktionary.org/wiki/spectrology"
+        }
+      ]
+    },
+    {
+      "id": "aff-or--en-donor--component",
+      "from": "aff-or",
+      "to": "en-donor",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary donor",
+          "url": "https://en.wiktionary.org/wiki/donor"
+        }
+      ]
+    },
+    {
+      "id": "aff-or--en-donator--component",
+      "from": "aff-or",
+      "to": "en-donator",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary donator",
+          "url": "https://en.wiktionary.org/wiki/donator"
+        }
+      ]
+    },
+    {
+      "id": "aff-or--en-inspector--component",
+      "from": "aff-or",
+      "to": "en-inspector",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary inspector",
+          "url": "https://en.wiktionary.org/wiki/inspector"
+        }
+      ]
+    },
+    {
+      "id": "aff-or--en-mandator--component",
+      "from": "aff-or",
+      "to": "en-mandator",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary mandator",
+          "url": "https://en.wiktionary.org/wiki/mandator"
+        }
+      ]
+    },
+    {
+      "id": "aff-or--en-conveyor--component",
+      "from": "aff-or",
+      "to": "en-conveyor",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary conveyor",
+          "url": "https://en.wiktionary.org/wiki/conveyor"
+        }
+      ]
+    },
+    {
+      "id": "aff-or--en-deviator--component",
+      "from": "aff-or",
+      "to": "en-deviator",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary deviator",
+          "url": "https://en.wiktionary.org/wiki/deviator"
+        }
+      ]
+    },
+    {
+      "id": "aff-oid--en-squaroid--component",
+      "from": "aff-oid",
+      "to": "en-squaroid",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary squaroid",
+          "url": "https://en.wiktionary.org/wiki/squaroid"
+        }
+      ]
+    },
+    {
+      "id": "aff-oid--en-vestoid--component",
+      "from": "aff-oid",
+      "to": "en-vestoid",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary vestoid",
+          "url": "https://en.wiktionary.org/wiki/vestoid"
+        }
+      ]
+    },
+    {
+      "id": "aff-let--en-flamelet--component",
+      "from": "aff-let",
+      "to": "en-flamelet",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary flamelet",
+          "url": "https://en.wiktionary.org/wiki/flamelet"
+        }
+      ]
+    },
+    {
+      "id": "aff-let--en-kinglet--component",
+      "from": "aff-let",
+      "to": "en-kinglet",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary kinglet",
+          "url": "https://en.wiktionary.org/wiki/kinglet"
+        }
+      ]
+    },
+    {
+      "id": "aff-let--en-wavelet--component",
+      "from": "aff-let",
+      "to": "en-wavelet",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary wavelet",
+          "url": "https://en.wiktionary.org/wiki/wavelet"
+        }
+      ]
+    },
+    {
+      "id": "aff-ling--en-fourling--component",
+      "from": "aff-ling",
+      "to": "en-fourling",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary fourling",
+          "url": "https://en.wiktionary.org/wiki/fourling"
+        }
+      ]
+    },
+    {
+      "id": "aff-ling--en-kingling--component",
+      "from": "aff-ling",
+      "to": "en-kingling",
+      "type": "component",
+      "confidence": "attested",
+      "note": "",
+      "sources": [
+        {
+          "name": "Wiktionary kingling",
+          "url": "https://en.wiktionary.org/wiki/kingling"
+        }
+      ]
+    }
+  ]
+}

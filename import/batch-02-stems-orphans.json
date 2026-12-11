@@ -1,0 +1,792 @@
+{
+  "nodes": [
+    {
+      "id": "aff-fac",
+      "form": "fac-",
+      "display": "fac-",
+      "language": "la",
+      "gloss": "make, do",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "Stem of Latin facere 'to make, do', past participle factus (factum 'a thing done'). One node covers all allomorphs, as with in- (im-/il-/ir-): fac- in factor, factory; fact- in fact, factum; fect- in compounds (defectus, effectus, perfectus). From PIE *dheh1- 'to put, set, do, make' (family dheh1, root pie-dheh1). Distinct from the reconstructed root node: this is the Latin stem piece used in English formations.",
+      "sources": [
+        {
+          "name": "Etymonline fact",
+          "url": "https://www.etymonline.com/word/fact"
+        },
+        {
+          "name": "Wikipedia: List of Greek and Latin roots in English (F)",
+          "url": "https://en.wikipedia.org/wiki/List_of_Greek_and_Latin_roots_in_English/F"
+        }
+      ],
+      "affix_role": "stem"
+    },
+    {
+      "id": "aff-nat",
+      "form": "nat-",
+      "display": "nat-",
+      "language": "la",
+      "gloss": "be born; birth, nature",
+      "attested": true,
+      "kind": "affix",
+      "family_id": null,
+      "note": "Past participle stem of Latin nasci 'to be born' (natus 'born', natura 'birth, innate character'). The Latin shape of PIE *genh1- 'to produce, beget, give birth' (family genh1, root pie-genh1), distinct from the reconstructed root node and from the gen- stem piece (gignere/generare). Present stem nasc- (nascent) is not covered here.",
+      "sources": [
+        {
+          "name": "Etymonline natal",
+          "url": "https://www.etymonline.com/word/natal"
+        },
+        {
+          "name": "Etymonline nature",
+          "url": "https://www.etymonline.com/word/nature"
+        }
+      ],
+      "affix_role": "stem"
+    }
+  ],
+  "edges": [
+    {
+      "id": "aff-fac--lat-factum--component",
+      "from": "aff-fac",
+      "to": "lat-factum",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin factum, neuter past participle of facere.",
+      "sources": [
+        {
+          "name": "Etymonline fact",
+          "url": "https://www.etymonline.com/word/fact"
+        }
+      ]
+    },
+    {
+      "id": "aff-fac--en-fact--component",
+      "from": "aff-fac",
+      "to": "en-fact",
+      "type": "component",
+      "confidence": "attested",
+      "note": "From Latin factum, past participle of facere.",
+      "sources": [
+        {
+          "name": "Etymonline fact",
+          "url": "https://www.etymonline.com/word/fact"
+        }
+      ]
+    },
+    {
+      "id": "aff-fac--en-factor--component",
+      "from": "aff-fac",
+      "to": "en-factor",
+      "type": "component",
+      "confidence": "attested",
+      "note": "From Latin factor, a maker, doer, from facere.",
+      "sources": [
+        {
+          "name": "Etymonline fact",
+          "url": "https://www.etymonline.com/word/fact"
+        }
+      ]
+    },
+    {
+      "id": "aff-fac--en-factory--component",
+      "from": "aff-fac",
+      "to": "en-factory",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Formed in English from factor, a maker, + -y; fac- via factor.",
+      "sources": [
+        {
+          "name": "Etymonline fact",
+          "url": "https://www.etymonline.com/word/fact"
+        }
+      ]
+    },
+    {
+      "id": "aff-fac--en-defect--component",
+      "from": "aff-fac",
+      "to": "en-defect",
+      "type": "component",
+      "confidence": "attested",
+      "note": "From Latin defectus, past participle of deficere (de- + facere); fect- is the compound form of fact-.",
+      "sources": [
+        {
+          "name": "Wikipedia: List of Greek and Latin roots in English (F)",
+          "url": "https://en.wikipedia.org/wiki/List_of_Greek_and_Latin_roots_in_English/F"
+        }
+      ]
+    },
+    {
+      "id": "aff-fac--en-effect--component",
+      "from": "aff-fac",
+      "to": "en-effect",
+      "type": "component",
+      "confidence": "attested",
+      "note": "From Latin effectus, past participle of efficere (ex- + facere); fect- is the compound form of fact-.",
+      "sources": [
+        {
+          "name": "Wikipedia: List of Greek and Latin roots in English (F)",
+          "url": "https://en.wikipedia.org/wiki/List_of_Greek_and_Latin_roots_in_English/F"
+        }
+      ]
+    },
+    {
+      "id": "aff-fac--en-perfect--component",
+      "from": "aff-fac",
+      "to": "en-perfect",
+      "type": "component",
+      "confidence": "attested",
+      "note": "From Latin perfectus, past participle of perficere (per- + facere); fect- is the compound form of fact-.",
+      "sources": [
+        {
+          "name": "Wikipedia: List of Greek and Latin roots in English (F)",
+          "url": "https://en.wikipedia.org/wiki/List_of_Greek_and_Latin_roots_in_English/F"
+        }
+      ]
+    },
+    {
+      "id": "aff-nat--lat-natus--component",
+      "from": "aff-nat",
+      "to": "lat-natus",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin natus, past participle of nasci.",
+      "sources": [
+        {
+          "name": "Etymonline natal",
+          "url": "https://www.etymonline.com/word/natal"
+        }
+      ]
+    },
+    {
+      "id": "aff-nat--la-natura--component",
+      "from": "aff-nat",
+      "to": "la-natura",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin natura, birth, innate character, from natus.",
+      "sources": [
+        {
+          "name": "Etymonline nature",
+          "url": "https://www.etymonline.com/word/nature"
+        }
+      ]
+    },
+    {
+      "id": "aff-nat--la-natalis--component",
+      "from": "aff-nat",
+      "to": "la-natalis",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin natalis, pertaining to birth, from natus.",
+      "sources": [
+        {
+          "name": "Etymonline natal",
+          "url": "https://www.etymonline.com/word/natal"
+        }
+      ]
+    },
+    {
+      "id": "aff-nat--la-nato--component",
+      "from": "aff-nat",
+      "to": "la-nato",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Inflected form of natus, born.",
+      "sources": [
+        {
+          "name": "Etymonline natal",
+          "url": "https://www.etymonline.com/word/natal"
+        }
+      ]
+    },
+    {
+      "id": "aff-nat--la-natu--component",
+      "from": "aff-nat",
+      "to": "la-natu",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Inflected form of natus, born.",
+      "sources": [
+        {
+          "name": "Etymonline natal",
+          "url": "https://www.etymonline.com/word/natal"
+        }
+      ]
+    },
+    {
+      "id": "aff-nat--la-natui--component",
+      "from": "aff-nat",
+      "to": "la-natui",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Inflected form of natus, born.",
+      "sources": [
+        {
+          "name": "Etymonline natal",
+          "url": "https://www.etymonline.com/word/natal"
+        }
+      ]
+    },
+    {
+      "id": "aff-nat--la-natuum--component",
+      "from": "aff-nat",
+      "to": "la-natuum",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Inflected form of natus, born.",
+      "sources": [
+        {
+          "name": "Etymonline natal",
+          "url": "https://www.etymonline.com/word/natal"
+        }
+      ]
+    },
+    {
+      "id": "aff-nat--la-natibus--component",
+      "from": "aff-nat",
+      "to": "la-natibus",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Inflected form of natus, born.",
+      "sources": [
+        {
+          "name": "Etymonline natal",
+          "url": "https://www.etymonline.com/word/natal"
+        }
+      ]
+    },
+    {
+      "id": "aff-nat--la-nativus--component",
+      "from": "aff-nat",
+      "to": "la-nativus",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin nativus, innate, produced by birth, from natus.",
+      "sources": [
+        {
+          "name": "Etymonline natal",
+          "url": "https://www.etymonline.com/word/natal"
+        }
+      ]
+    },
+    {
+      "id": "aff-nat--la-cognatus--component",
+      "from": "aff-nat",
+      "to": "la-cognatus",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin cognatus, born together, from co- + gnatus (natus).",
+      "sources": [
+        {
+          "name": "Etymonline natal",
+          "url": "https://www.etymonline.com/word/natal"
+        }
+      ]
+    },
+    {
+      "id": "aff-nat--la-nativitas--component",
+      "from": "aff-nat",
+      "to": "la-nativitas",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Latin nativitas, birth, from nativus.",
+      "sources": [
+        {
+          "name": "Etymonline natal",
+          "url": "https://www.etymonline.com/word/natal"
+        }
+      ]
+    },
+    {
+      "id": "aff-nat--en-native--component",
+      "from": "aff-nat",
+      "to": "en-native",
+      "type": "component",
+      "confidence": "attested",
+      "note": "From Latin nativus, from natus.",
+      "sources": [
+        {
+          "name": "Etymonline natal",
+          "url": "https://www.etymonline.com/word/natal"
+        }
+      ]
+    },
+    {
+      "id": "aff-nat--en-nation--component",
+      "from": "aff-nat",
+      "to": "en-nation",
+      "type": "component",
+      "confidence": "attested",
+      "note": "From Latin natio, birth, origin, from nasci.",
+      "sources": [
+        {
+          "name": "Etymonline natal",
+          "url": "https://www.etymonline.com/word/natal"
+        }
+      ]
+    },
+    {
+      "id": "aff-nat--en-nature--component",
+      "from": "aff-nat",
+      "to": "en-nature",
+      "type": "component",
+      "confidence": "attested",
+      "note": "From Latin natura, birth, innate character, from nasci.",
+      "sources": [
+        {
+          "name": "Etymonline nature",
+          "url": "https://www.etymonline.com/word/nature"
+        }
+      ]
+    },
+    {
+      "id": "aff-nat--en-natal--component",
+      "from": "aff-nat",
+      "to": "en-natal",
+      "type": "component",
+      "confidence": "attested",
+      "note": "From Latin natalis, pertaining to birth, from natus.",
+      "sources": [
+        {
+          "name": "Etymonline natal",
+          "url": "https://www.etymonline.com/word/natal"
+        }
+      ]
+    },
+    {
+      "id": "aff-nat--en-conatal--component",
+      "from": "aff-nat",
+      "to": "en-conatal",
+      "type": "component",
+      "confidence": "attested",
+      "note": "con- + natal, born at the same time.",
+      "sources": [
+        {
+          "name": "Etymonline natal",
+          "url": "https://www.etymonline.com/word/natal"
+        }
+      ]
+    },
+    {
+      "id": "aff-nat--en-neonatal--component",
+      "from": "aff-nat",
+      "to": "en-neonatal",
+      "type": "component",
+      "confidence": "attested",
+      "note": "neo- + natal, of the newborn.",
+      "sources": [
+        {
+          "name": "Etymonline natal",
+          "url": "https://www.etymonline.com/word/natal"
+        }
+      ]
+    },
+    {
+      "id": "aff-nat--en-natalism--component",
+      "from": "aff-nat",
+      "to": "en-natalism",
+      "type": "component",
+      "confidence": "attested",
+      "note": "nat- inside natal, the word's first element.",
+      "sources": [
+        {
+          "name": "Etymonline natal",
+          "url": "https://www.etymonline.com/word/natal"
+        }
+      ]
+    },
+    {
+      "id": "aff-nat--en-natalist--component",
+      "from": "aff-nat",
+      "to": "en-natalist",
+      "type": "component",
+      "confidence": "attested",
+      "note": "nat- inside natal, the word's first element.",
+      "sources": [
+        {
+          "name": "Etymonline natal",
+          "url": "https://www.etymonline.com/word/natal"
+        }
+      ]
+    },
+    {
+      "id": "aff-nat--en-nationism--component",
+      "from": "aff-nat",
+      "to": "en-nationism",
+      "type": "component",
+      "confidence": "attested",
+      "note": "nat- inside nation, the word's first element.",
+      "sources": [
+        {
+          "name": "Etymonline natal",
+          "url": "https://www.etymonline.com/word/natal"
+        }
+      ]
+    },
+    {
+      "id": "aff-nat--en-nationist--component",
+      "from": "aff-nat",
+      "to": "en-nationist",
+      "type": "component",
+      "confidence": "attested",
+      "note": "nat- inside nation, the word's first element.",
+      "sources": [
+        {
+          "name": "Etymonline natal",
+          "url": "https://www.etymonline.com/word/natal"
+        }
+      ]
+    },
+    {
+      "id": "aff-nat--en-nationhood--component",
+      "from": "aff-nat",
+      "to": "en-nationhood",
+      "type": "component",
+      "confidence": "attested",
+      "note": "nat- inside nation, the word's first element.",
+      "sources": [
+        {
+          "name": "Etymonline natal",
+          "url": "https://www.etymonline.com/word/natal"
+        }
+      ]
+    },
+    {
+      "id": "aff-nat--en-nationless--component",
+      "from": "aff-nat",
+      "to": "en-nationless",
+      "type": "component",
+      "confidence": "attested",
+      "note": "nat- inside nation, the word's first element.",
+      "sources": [
+        {
+          "name": "Etymonline natal",
+          "url": "https://www.etymonline.com/word/natal"
+        }
+      ]
+    },
+    {
+      "id": "aff-nat--en-nationlike--component",
+      "from": "aff-nat",
+      "to": "en-nationlike",
+      "type": "component",
+      "confidence": "attested",
+      "note": "nat- inside nation, the word's first element.",
+      "sources": [
+        {
+          "name": "Etymonline natal",
+          "url": "https://www.etymonline.com/word/natal"
+        }
+      ]
+    },
+    {
+      "id": "aff-nat--en-nationwide--component",
+      "from": "aff-nat",
+      "to": "en-nationwide",
+      "type": "component",
+      "confidence": "attested",
+      "note": "nat- inside nation, the word's first element.",
+      "sources": [
+        {
+          "name": "Etymonline natal",
+          "url": "https://www.etymonline.com/word/natal"
+        }
+      ]
+    },
+    {
+      "id": "aff-nat--en-multination--component",
+      "from": "aff-nat",
+      "to": "en-multination",
+      "type": "component",
+      "confidence": "attested",
+      "note": "nat- inside nation, the word's first element.",
+      "sources": [
+        {
+          "name": "Etymonline natal",
+          "url": "https://www.etymonline.com/word/natal"
+        }
+      ]
+    },
+    {
+      "id": "aff-nat--en-supernation--component",
+      "from": "aff-nat",
+      "to": "en-supernation",
+      "type": "component",
+      "confidence": "attested",
+      "note": "nat- inside nation, the word's first element.",
+      "sources": [
+        {
+          "name": "Etymonline natal",
+          "url": "https://www.etymonline.com/word/natal"
+        }
+      ]
+    },
+    {
+      "id": "aff-nat--en-nation-state--component",
+      "from": "aff-nat",
+      "to": "en-nation-state",
+      "type": "component",
+      "confidence": "attested",
+      "note": "nat- inside nation, the word's first element.",
+      "sources": [
+        {
+          "name": "Etymonline natal",
+          "url": "https://www.etymonline.com/word/natal"
+        }
+      ]
+    },
+    {
+      "id": "aff-nat--en-natively--component",
+      "from": "aff-nat",
+      "to": "en-natively",
+      "type": "component",
+      "confidence": "attested",
+      "note": "nat- inside native, the word's first element.",
+      "sources": [
+        {
+          "name": "Etymonline natal",
+          "url": "https://www.etymonline.com/word/natal"
+        }
+      ]
+    },
+    {
+      "id": "aff-nat--en-nativism--component",
+      "from": "aff-nat",
+      "to": "en-nativism",
+      "type": "component",
+      "confidence": "attested",
+      "note": "nat- inside native, the word's first element.",
+      "sources": [
+        {
+          "name": "Etymonline natal",
+          "url": "https://www.etymonline.com/word/natal"
+        }
+      ]
+    },
+    {
+      "id": "aff-nat--en-nonnative--component",
+      "from": "aff-nat",
+      "to": "en-nonnative",
+      "type": "component",
+      "confidence": "attested",
+      "note": "nat- inside native, the word's first element.",
+      "sources": [
+        {
+          "name": "Etymonline natal",
+          "url": "https://www.etymonline.com/word/natal"
+        }
+      ]
+    },
+    {
+      "id": "aff-nat--en-nativeness--component",
+      "from": "aff-nat",
+      "to": "en-nativeness",
+      "type": "component",
+      "confidence": "attested",
+      "note": "nat- inside native, the word's first element.",
+      "sources": [
+        {
+          "name": "Etymonline natal",
+          "url": "https://www.etymonline.com/word/natal"
+        }
+      ]
+    },
+    {
+      "id": "aff-nat--en-naturity--component",
+      "from": "aff-nat",
+      "to": "en-naturity",
+      "type": "component",
+      "confidence": "attested",
+      "note": "nat- inside nature, the word's first element.",
+      "sources": [
+        {
+          "name": "Etymonline nature",
+          "url": "https://www.etymonline.com/word/nature"
+        }
+      ]
+    },
+    {
+      "id": "aff-nat--en-naturize--component",
+      "from": "aff-nat",
+      "to": "en-naturize",
+      "type": "component",
+      "confidence": "attested",
+      "note": "nat- inside nature, the word's first element.",
+      "sources": [
+        {
+          "name": "Etymonline nature",
+          "url": "https://www.etymonline.com/word/nature"
+        }
+      ]
+    },
+    {
+      "id": "aff-nat--en-unnature--component",
+      "from": "aff-nat",
+      "to": "en-unnature",
+      "type": "component",
+      "confidence": "attested",
+      "note": "nat- inside nature, the word's first element.",
+      "sources": [
+        {
+          "name": "Etymonline nature",
+          "url": "https://www.etymonline.com/word/nature"
+        }
+      ]
+    },
+    {
+      "id": "aff-nat--en-nonnature--component",
+      "from": "aff-nat",
+      "to": "en-nonnature",
+      "type": "component",
+      "confidence": "attested",
+      "note": "nat- inside nature, the word's first element.",
+      "sources": [
+        {
+          "name": "Etymonline nature",
+          "url": "https://www.etymonline.com/word/nature"
+        }
+      ]
+    },
+    {
+      "id": "aff-nat--en-antinature--component",
+      "from": "aff-nat",
+      "to": "en-antinature",
+      "type": "component",
+      "confidence": "attested",
+      "note": "nat- inside nature, the word's first element.",
+      "sources": [
+        {
+          "name": "Etymonline nature",
+          "url": "https://www.etymonline.com/word/nature"
+        }
+      ]
+    },
+    {
+      "id": "aff-nat--en-natureless--component",
+      "from": "aff-nat",
+      "to": "en-natureless",
+      "type": "component",
+      "confidence": "attested",
+      "note": "nat- inside nature, the word's first element.",
+      "sources": [
+        {
+          "name": "Etymonline nature",
+          "url": "https://www.etymonline.com/word/nature"
+        }
+      ]
+    },
+    {
+      "id": "aff-nat--en-transnature--component",
+      "from": "aff-nat",
+      "to": "en-transnature",
+      "type": "component",
+      "confidence": "attested",
+      "note": "nat- inside nature, the word's first element.",
+      "sources": [
+        {
+          "name": "Etymonline nature",
+          "url": "https://www.etymonline.com/word/nature"
+        }
+      ]
+    },
+    {
+      "id": "aff-nat--en-preternature--component",
+      "from": "aff-nat",
+      "to": "en-preternature",
+      "type": "component",
+      "confidence": "attested",
+      "note": "nat- inside nature, the word's first element.",
+      "sources": [
+        {
+          "name": "Etymonline nature",
+          "url": "https://www.etymonline.com/word/nature"
+        }
+      ]
+    },
+    {
+      "id": "aff-ant--en-flagrant--component",
+      "from": "aff-ant",
+      "to": "en-flagrant",
+      "type": "component",
+      "confidence": "attested",
+      "note": "From Latin flagrantem, present participle of flagrare, to burn, blaze; -ant is the participial ending, as with -ent in insistent.",
+      "sources": [
+        {
+          "name": "Wiktionary flagrant",
+          "url": "https://en.wiktionary.org/wiki/flagrant"
+        }
+      ]
+    },
+    {
+      "id": "aff-ant--en-euphoriant--component",
+      "from": "aff-ant",
+      "to": "en-euphoriant",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Euphoria + -ant, an agent that produces euphoria.",
+      "sources": [
+        {
+          "name": "Wiktionary euphoriant",
+          "url": "https://en.wiktionary.org/wiki/euphoriant"
+        }
+      ]
+    },
+    {
+      "id": "aff-ant--en-flame-retardant--component",
+      "from": "aff-ant",
+      "to": "en-flame-retardant",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Retard + -ant, an agent that retards flame; -ant inside retardant.",
+      "sources": [
+        {
+          "name": "Wiktionary flame-retardant",
+          "url": "https://en.wiktionary.org/wiki/flame-retardant"
+        }
+      ]
+    },
+    {
+      "id": "aff-ant--en-itinerant--component",
+      "from": "aff-ant",
+      "to": "en-itinerant",
+      "type": "component",
+      "confidence": "attested",
+      "note": "From Late Latin itinerantem, present participle of itinerari, to journey.",
+      "sources": [
+        {
+          "name": "Wiktionary itinerant",
+          "url": "https://en.wiktionary.org/wiki/itinerant"
+        }
+      ]
+    },
+    {
+      "id": "aff-ant--en-gender-variant--component",
+      "from": "aff-ant",
+      "to": "en-gender-variant",
+      "type": "component",
+      "confidence": "attested",
+      "note": "Variant, from Latin variantem, present participle of variare, to change; -ant inside variant, the word's second element.",
+      "sources": [
+        {
+          "name": "Etymonline variant",
+          "url": "https://www.etymonline.com/word/variant"
+        }
+      ]
+    },
+    {
+      "id": "aff-ab--en-abortuary--component",
+      "from": "aff-ab",
+      "to": "en-abortuary",
+      "type": "component",
+      "confidence": "probable",
+      "note": "Abortuary is built on abort, from Latin aboriri 'to miscarry', ab- 'away' + oriri 'to rise'; ab- is two steps inside the word, and the word itself is an unreviewed etymwn import, hence probable.",
+      "sources": [
+        {
+          "name": "Wiktionary abort",
+          "url": "https://en.wiktionary.org/wiki/abort"
+        }
+      ]
+    }
+  ]
+}
