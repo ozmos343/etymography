@@ -51,8 +51,14 @@ check() { # check <label> <command...>
 
 check "index.html 200" \
   bash -c "curl -sf -o /dev/null -w '%{http_code}' '$SITE/' | grep -qx 200"
-check "index.html counts string" \
-  bash -c "curl -sf '$SITE/' | grep -q '2,243 nodes, 3,347 edges, 25 families'"
+# counts string derived from data.json, never hardcoded (Dec 11, 2026)
+COUNTS="$(python3 -c "
+import json
+d = json.load(open('$SCRIPT_DIR/../data.json'))
+print(f\"{len(d['nodes']):,} nodes, {len(d['edges']):,} edges, {len(d['families'])} families\")
+")"
+check "index.html counts string ($COUNTS)" \
+  bash -c "curl -sf '$SITE/' | grep -q '$COUNTS'"
 check "index.html builder block present once" \
   bash -c "[ \"\$(curl -sf '$SITE/' | grep -c 'wordspace-builder:begin')\" = 1 ]"
 check "index.html manifest link + sw registration" \

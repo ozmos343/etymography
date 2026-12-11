@@ -239,20 +239,6 @@
       "type": "borrowed"
     },
     {
-      "confidence": "probable",
-      "from": "lat-ferre",
-      "id": "lat-ferre--en-ferret",
-      "note": "Probable. Via Old French furet, probably from Latin fur thief, probably from *bhor- / *bher-. The thief as carrier-away link is probable, not certain.",
-      "sources": [
-        {
-          "name": "Etymonline *bher-",
-          "url": "https://www.etymonline.com/word/*bher-"
-        }
-      ],
-      "to": "en-ferret",
-      "type": "borrowed"
-    },
-    {
       "confidence": "attested",
       "from": "grk-pherein",
       "id": "grk-pherein--en-metaphor",
@@ -4298,34 +4284,6 @@
         }
       ],
       "to": "en-vector",
-      "type": "borrowed"
-    },
-    {
-      "confidence": "probable",
-      "from": "lat-vehere",
-      "id": "lat-vehere--en-convey",
-      "note": "From Old French conveier, from Latin convehere, con- + vehere.",
-      "sources": [
-        {
-          "name": "Etymonline *wegh-",
-          "url": "https://WWW.Etymonline.com/word/*wegh-"
-        }
-      ],
-      "to": "en-convey",
-      "type": "borrowed"
-    },
-    {
-      "confidence": "probable",
-      "from": "lat-vehere",
-      "id": "lat-vehere--en-convoy",
-      "note": "From French convoyer, from Latin convehere, the same Latin parent as convey, borrowed later.",
-      "sources": [
-        {
-          "name": "Etymonline *wegh-",
-          "url": "https://WWW.Etymonline.com/word/*wegh-"
-        }
-      ],
-      "to": "en-convoy",
       "type": "borrowed"
     },
     {
@@ -23431,20 +23389,6 @@
     {
       "confidence": "probable",
       "from": "lat-pes",
-      "id": "lat-pes--la-pedo",
-      "note": "etymwn derived form, imported, unreviewed",
-      "sources": [
-        {
-          "name": "Etymological WordNet (Wiktionary)",
-          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
-        }
-      ],
-      "to": "la-pedo",
-      "type": "derived"
-    },
-    {
-      "confidence": "probable",
-      "from": "lat-pes",
       "id": "lat-pes--la-pedes",
       "note": "etymwn derived form, imported, unreviewed",
       "sources": [
@@ -23468,20 +23412,6 @@
         }
       ],
       "to": "la-pedum",
-      "type": "derived"
-    },
-    {
-      "confidence": "probable",
-      "from": "lat-pes",
-      "id": "lat-pes--la-pedica",
-      "note": "etymwn derived form, imported, unreviewed",
-      "sources": [
-        {
-          "name": "Etymological WordNet (Wiktionary)",
-          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
-        }
-      ],
-      "to": "la-pedica",
       "type": "derived"
     },
     {
@@ -23524,20 +23454,6 @@
         }
       ],
       "to": "la-pedibus",
-      "type": "derived"
-    },
-    {
-      "confidence": "probable",
-      "from": "lat-pes",
-      "id": "lat-pes--la-impedire",
-      "note": "etymwn derived form, imported, unreviewed",
-      "sources": [
-        {
-          "name": "Etymological WordNet (Wiktionary)",
-          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
-        }
-      ],
-      "to": "la-impedire",
       "type": "derived"
     },
     {
@@ -46637,40 +46553,12 @@
       ]
     },
     {
-      "id": "aff-ped--la-pedica--component",
-      "from": "aff-ped",
-      "to": "la-pedica",
-      "type": "component",
-      "confidence": "attested",
-      "note": "pes + -ica, a shackle, fetter. (Duplicate node of lat-pedica; pre-existing db duplication.)",
-      "sources": [
-        {
-          "name": "Etymological WordNet (Wiktionary)",
-          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
-        }
-      ]
-    },
-    {
       "id": "aff-ped--lat-pedo--component",
       "from": "aff-ped",
       "to": "lat-pedo",
       "type": "component",
       "confidence": "attested",
       "note": "pes, one going on foot, a foot soldier.",
-      "sources": [
-        {
-          "name": "Etymological WordNet (Wiktionary)",
-          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
-        }
-      ]
-    },
-    {
-      "id": "aff-ped--la-pedo--component",
-      "from": "aff-ped",
-      "to": "la-pedo",
-      "type": "component",
-      "confidence": "attested",
-      "note": "pes, to furnish with feet.",
       "sources": [
         {
           "name": "Etymological WordNet (Wiktionary)",
@@ -46985,6 +46873,76 @@
           "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
         }
       ]
+    },
+    {
+      "id": "pie-bher-1--lat-fur--inherited",
+      "from": "pie-bher-1",
+      "to": "lat-fur",
+      "type": "inherited",
+      "confidence": "probable",
+      "note": "Latin fur 'thief' from PIE *bhor-, from *bher- 'to carry'. The carrier-away link is probable, not certain.",
+      "sources": [
+        {
+          "name": "Etymonline ferret",
+          "url": "https://www.etymonline.com/word/ferret"
+        }
+      ]
+    },
+    {
+      "id": "lat-fur--en-ferret--borrowed",
+      "from": "lat-fur",
+      "to": "en-ferret",
+      "type": "borrowed",
+      "confidence": "probable",
+      "note": "Via Old French furet, from Latin fur 'thief'.",
+      "sources": [
+        {
+          "name": "Etymonline ferret",
+          "url": "https://www.etymonline.com/word/ferret"
+        }
+      ]
+    },
+    {
+      "id": "lat-via--lat-conviare--derived",
+      "from": "lat-via",
+      "to": "lat-conviare",
+      "type": "derived",
+      "confidence": "probable",
+      "note": "com- + via, reconstructed Vulgar Latin *conviare.",
+      "sources": [
+        {
+          "name": "Etymonline convey",
+          "url": "https://www.etymonline.com/word/convey"
+        }
+      ]
+    },
+    {
+      "id": "lat-conviare--en-convey--borrowed",
+      "from": "lat-conviare",
+      "to": "en-convey",
+      "type": "borrowed",
+      "confidence": "probable",
+      "note": "Via Old French conveier, from Vulgar Latin *conviare, com- + via.",
+      "sources": [
+        {
+          "name": "Etymonline convey",
+          "url": "https://www.etymonline.com/word/convey"
+        }
+      ]
+    },
+    {
+      "id": "lat-conviare--en-convoy--borrowed",
+      "from": "lat-conviare",
+      "to": "en-convoy",
+      "type": "borrowed",
+      "confidence": "probable",
+      "note": "Via French convoyer, from Vulgar Latin *conviare, com- + via, as convey, borrowed later.",
+      "sources": [
+        {
+          "name": "Etymonline convoy",
+          "url": "https://www.etymonline.com/word/convoy"
+        }
+      ]
     }
   ],
   "families": [
@@ -47256,7 +47214,7 @@
   "meta": {
     "name": "etymology explorer",
     "note": "schema 2: affixes as first-class nodes, lemmas + word forms; affix batch 01 (93 affixes, 870 component edges); affix batch 02 (21 affixes, 328 component edges). see schema-02-affixes-draft.md",
-    "updated": "2026-12-10"
+    "updated": "2026-12-11"
   },
   "nodes": [
     {
@@ -47602,8 +47560,12 @@
       "id": "en-ferret",
       "kind": "word",
       "language": "en",
-      "note": "Probable. Via Old French furet, probably from Latin fur thief, probably from *bhor- / *bher- carry. The thief as carrier-away link is probable, not certain.",
+      "note": "Via Old French furet, from Latin fur 'thief', from PIE *bhor-, from *bher- 'to carry' — the thief as carrier-away. The fur derivation is probable, not certain.",
       "sources": [
+        {
+          "name": "Etymonline ferret",
+          "url": "https://www.etymonline.com/word/ferret"
+        },
         {
           "name": "Etymonline *bher-",
           "url": "https://www.etymonline.com/word/*bher-"
@@ -51602,7 +51564,7 @@
       "id": "lat-pedo",
       "kind": "form",
       "language": "la",
-      "note": "Late Latin pedo, nominative of pedonem, one going on foot, a foot soldier, from pes.",
+      "note": "Late Latin pedo, nominative of pedonem, one going on foot, a foot soldier, from pes. The same form is also the verb pedo, pedare 'to furnish with feet' — the inflection children hanging off this node (pedabo, pedat, pedamus and the rest) are the verb's forms, imported unreviewed; peon, pawn and pioneer descend from the noun.",
       "sources": [
         {
           "name": "Etymonline peon",
@@ -81529,27 +81491,6 @@
     },
     {
       "attested": true,
-      "display": "pedo",
-      "family_id": "ped",
-      "form": "pedo",
-      "gloss": "to furnish with feet",
-      "id": "la-pedo",
-      "kind": "word",
-      "language": "la",
-      "note": "etymwn derived form, imported, unreviewed",
-      "sources": [
-        {
-          "name": "Etymological WordNet (Wiktionary)",
-          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
-        },
-        {
-          "name": "Wiktionary: pedo",
-          "url": "https://en.wiktionary.org/wiki/pedo"
-        }
-      ]
-    },
-    {
-      "attested": true,
       "display": "pedes",
       "family_id": "ped",
       "form": "pedes",
@@ -81587,27 +81528,6 @@
         {
           "name": "Wiktionary: pedum",
           "url": "https://en.wiktionary.org/wiki/pedum"
-        }
-      ]
-    },
-    {
-      "attested": true,
-      "display": "pedica",
-      "family_id": "ped",
-      "form": "pedica",
-      "gloss": "shackle, fetter",
-      "id": "la-pedica",
-      "kind": "word",
-      "language": "la",
-      "note": "etymwn derived form, imported, unreviewed",
-      "sources": [
-        {
-          "name": "Etymological WordNet (Wiktionary)",
-          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
-        },
-        {
-          "name": "Wiktionary: pedica",
-          "url": "https://en.wiktionary.org/wiki/pedica"
         }
       ]
     },
@@ -81671,27 +81591,6 @@
         {
           "name": "Wiktionary: pedibus",
           "url": "https://en.wiktionary.org/wiki/pedibus"
-        }
-      ]
-    },
-    {
-      "attested": true,
-      "display": "impedire",
-      "family_id": "ped",
-      "form": "impedire",
-      "gloss": "inflection of impediō: present active infinitive second-person singular present passive imperative/indicative",
-      "id": "la-impedire",
-      "kind": "word",
-      "language": "la",
-      "note": "etymwn derived form, imported, unreviewed",
-      "sources": [
-        {
-          "name": "Etymological WordNet (Wiktionary)",
-          "url": "https://huggingface.co/datasets/ruoxining/ety-diction-en"
-        },
-        {
-          "name": "Wiktionary: impedire",
-          "url": "https://en.wiktionary.org/wiki/impedire"
         }
       ]
     },
@@ -92356,6 +92255,40 @@
         }
       ],
       "affix_role": "stem"
+    },
+    {
+      "id": "lat-fur",
+      "form": "fur",
+      "display": "fur",
+      "language": "la",
+      "gloss": "thief",
+      "attested": true,
+      "kind": "form",
+      "family_id": "bher-1",
+      "note": "Latin fur 'thief', from PIE *bhor- 'thief', from *bher- 'to carry' — the thief as the one who carries off.",
+      "sources": [
+        {
+          "name": "Etymonline ferret",
+          "url": "https://www.etymonline.com/word/ferret"
+        }
+      ]
+    },
+    {
+      "id": "lat-conviare",
+      "form": "*conviare",
+      "display": "*conviare",
+      "language": "la",
+      "gloss": "to accompany on the way",
+      "attested": false,
+      "kind": "form",
+      "family_id": "wegh",
+      "note": "Vulgar Latin *conviare 'to accompany on the way', com- 'together' + via 'way, road'. Reconstructed; the source of convey and convoy, not Latin convehere from vehere.",
+      "sources": [
+        {
+          "name": "Etymonline convey",
+          "url": "https://www.etymonline.com/word/convey"
+        }
+      ]
     }
   ],
   "schema_version": "2"

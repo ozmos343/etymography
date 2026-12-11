@@ -33,9 +33,15 @@ what it does:
     and the full opengraph/twitter set (oz's standing rule). a marker block
     <!-- wordspace-builder:begin --> ... <!-- wordspace-builder:end -->
     is removed and re-inserted on every run, so re-runs never double-inject.
-  - verifies the patched page: the embedded data blob still decodes to
-    data.json exactly (2,243 nodes, 3,347 edges, 25 families, 67 empty
-    glosses at time of writing), the counts string is present, the head
+  - re-embeds the data blob from data.json and rewrites the static
+    counts string ("N nodes, M edges, K families" in the loading text)
+    from data.json too. data.json is the source of truth; both the blob
+    and the counts are mechanical derivations of it, so a data change
+    needs no hand edits here or in the page. (Dec 11, 2026: before this,
+    every data change meant hand-updating the blob plus three hardcoded
+    counts strings.)
+  - verifies the patched page: the embedded data blob decodes to
+    data.json exactly, the counts string matches data.json, the head
     tags are present exactly once, and all pngs are real png bytes at
     the right dimensions.
 
@@ -300,6 +306,29 @@ def verify_data_blob(html):
     return data
 
 
+def counts_string(data):
+    return (f"{len(data['nodes']):,} nodes, {len(data['edges']):,} edges, "
+            f"{len(data['families'])} families")
+
+
+def reembed_data(html):
+    """replace the embedded data blob with the current data.json and
+    rewrite the static counts string from it. data.json is the source
+    of truth; an artifact export carrying older data gets currentized
+    here, which is the point."""
+    data = json.loads(DATA_JSON.read_text())
+    blob = base64.b64encode(
+        json.dumps(data, indent=2, ensure_ascii=False).encode()).decode()
+    html, n = re.subn(r"data:application/json;base64,[A-Za-z0-9+/=]+",
+                      "data:application/json;base64," + blob, html, count=1)
+    assert n == 1, f"data blob replaced {n} times"
+    html, n = re.subn(r"[\d,]+ nodes, [\d,]+ edges, \d+ families",
+                      counts_string(data), html, count=1)
+    assert n == 1, f"counts string replaced {n} times"
+    print(f"  re-embedded data.json: {counts_string(data)}")
+    return html
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--input", default=None,
@@ -344,6 +373,7 @@ def main():
     print(f"  pwa: manifest ok, sw cache {cache_name}")
 
     html = src.read_text()
+    html = reembed_data(html)
     data = verify_data_blob(html)
     patched = inject(html)
 
@@ -359,7 +389,7 @@ def main():
                    'property="og:image:height" content="630"'):
         assert patched.count(needle) == 1, f"{needle} count != 1"
     verify_data_blob(patched)
-    assert "2,243 nodes, 3,347 edges, 25 families" in patched
+    assert counts_string(data) in patched
 
     out_dir.mkdir(parents=True, exist_ok=True)
     (out_dir / "index.html").write_text(patched)
@@ -377,8 +407,8 @@ def main():
     print(f"  wrote {out_dir / 'manifest.webmanifest'}")
     print(f"  wrote {out_dir / 'sw.js'} (cache {cache_name})")
 
-    # second run must be a no-op on the tags (idempotency check)
-    again = inject(patched)
+    # second run must be a no-op (idempotency check, whole pipeline)
+    again = inject(reembed_data(patched))
     assert again == patched, "second run changed the page - not idempotent"
     print("  idempotency check passed: second run is a no-op")
     print("done. deploy with: cd ~/workspace/vercel-apps/wordspace && "
