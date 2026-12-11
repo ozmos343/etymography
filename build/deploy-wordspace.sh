@@ -15,6 +15,12 @@
 #
 # order: build (icons, manifest, sw.js, head injection) -> vercel deploy
 # -> curl-verify live. set -e: any failure stops the deploy.
+#
+# env: ETYMOGRAPHY_SITE_URL (site url for og tags + live checks,
+# default https://wordspace.casuconsulto.click), VERCEL_SCOPE
+# (default ozmos). paths below are this workspace's layout: the
+# deploy dir is a sibling vercel-apps checkout, not part of this repo,
+# and the builder writes the full seven-file deploy set into it.
 set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
