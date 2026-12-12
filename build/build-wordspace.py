@@ -33,6 +33,9 @@ what it does:
     and the full opengraph/twitter set (oz's standing rule). a marker block
     <!-- wordspace-builder:begin --> ... <!-- wordspace-builder:end -->
     is removed and re-inserted on every run, so re-runs never double-inject.
+  - rewrites <title> to the lowercase TITLE (the artifact export
+    still carries title case; oz's Dec 11, 2026 rule is lowercase
+    title/display typography site-wide), matching og:title/twitter:title
   - re-embeds the data blob from data.json and rewrites the static
     counts string ("N nodes, M edges, K families" in the loading text)
     from data.json too. data.json is the source of truth; both the blob
@@ -46,7 +49,11 @@ what it does:
     the right dimensions.
 
 title/description come from the page's own copy, never invented:
-  title "Etymology Explorer" is the page <title>; the description is
+  title "etymology explorer" is the page <title> (lowercase per oz's
+  Dec 11, 2026 site-wide rule: display/title typography never gets
+  title case; the artifact export still says "Etymology Explorer", so
+  the builder rewrites <title> on every run, same as og/twitter); the
+  description is
   built from the page's own labels ("Roots — PIE roots, families &
   descendants", "Word pieces", "start at a modern word, work back to
   its roots, and explore laterally").
@@ -69,7 +76,9 @@ DEFAULT_OUT = Path.home() / "workspace" / "vercel-apps" / "wordspace"
 
 SITE_URL = os.environ.get(
     "ETYMOGRAPHY_SITE_URL", "https://wordspace.casuconsulto.click/")
-TITLE = "Etymology Explorer"
+# lowercase per oz's Dec 11, 2026 rule: title/display typography is
+# lowercase site-wide, even (especially) title copy.
+TITLE = "etymology explorer"
 DESCRIPTION = (
     "Start at a modern word, work back to its roots, and explore laterally "
     "- PIE roots, families and descendants, and the word pieces they are made of."
@@ -307,7 +316,7 @@ def make_og_image(path):
     draw_tree(d, 960, 560, 130, 1.5708, 5, 10)
     d.ellipse([944, 544, 976, 576], fill=BROWN, outline=(255, 253, 247), width=3)
     d.text((80, 190), "wordspace", font=font(110, bold=True), fill=INK)
-    d.text((84, 320), "Etymology Explorer", font=font(52), fill=BROWN_DARK)
+    d.text((84, 320), TITLE, font=font(52), fill=BROWN_DARK)
     d.text((84, 400),
            "start at a modern word, work back to its roots.",
            font=font(30), fill=INK2)
@@ -323,6 +332,20 @@ def verify_png(path, size):
         assert im.format == "PNG", f"{path} is not PNG"
         assert im.size == size, f"{path} is {im.size}, expected {size}"
     assert path.read_bytes()[:8] == b"\x89PNG\r\n\x1a\n"
+
+
+def rewrite_title(html):
+    """Force <title> to TITLE (lowercase, Dec 11, 2026 rule).
+
+    The artifact export carries <title>Etymology Explorer</title> and
+    there is no template on disk to fix, so the builder — the durable
+    post-export step — rewrites it on every run, keeping <title>,
+    og:title, and twitter:title the same lowercase string.
+    """
+    html, n = re.subn(r"<title>.*?</title>", f"<title>{TITLE}</title>",
+                      html, count=1, flags=re.S)
+    assert n == 1, f"<title> rewritten {n} times"
+    return html
 
 
 def inject(html):
@@ -438,7 +461,7 @@ def main():
     html = src.read_text()
     html = reembed_data(html)
     data = verify_data_blob(html)
-    patched = inject(html)
+    patched = inject(rewrite_title(html))
 
     # verify: tags present exactly once, no double injection
     assert patched.count(BEGIN) == 1 and patched.count(END) == 1
@@ -453,6 +476,11 @@ def main():
         assert patched.count(needle) == 1, f"{needle} count != 1"
     verify_data_blob(patched)
     assert counts_string(data) in patched
+    # title typography is lowercase everywhere it appears (Dec 11, 2026)
+    for needle in (f"<title>{TITLE}</title>",
+                   f'property="og:title" content="{TITLE}"',
+                   f'name="twitter:title" content="{TITLE}"'):
+        assert patched.count(needle) == 1, f"{needle} count != 1"
 
     out_dir.mkdir(parents=True, exist_ok=True)
     (out_dir / "index.html").write_text(patched)
@@ -471,7 +499,7 @@ def main():
     print(f"  wrote {out_dir / 'sw.js'} (cache {cache_name})")
 
     # second run must be a no-op (idempotency check, whole pipeline)
-    again = inject(reembed_data(patched))
+    again = inject(rewrite_title(reembed_data(patched)))
     assert again == patched, "second run changed the page - not idempotent"
     print("  idempotency check passed: second run is a no-op")
     print("done. deploy with: cd ~/workspace/vercel-apps/wordspace && "
